@@ -6,8 +6,8 @@ Reader: Karan, in India (IST). English only. Finance and economy matter most.
 
 ## 1. Which edition
 
-- **Morning edition** (run around 6:40 am IST): full rebuild for the new day. 22 to 26 stories. Replace the whole file.
-- **4 pm edition** (run around 4:07 pm IST): a top-up. Keep the morning's stories, add 6 to 10 new ones, update stories that moved on (edit the text and set `updatedNote` such as "Updated 4:10 pm"), refresh `markets` with the India close, and refresh `brief`. Do not re-add stories already in the file.
+- **Morning edition** (run around 6:40 am IST): full rebuild for the new day. 32 to 36 stories (about 16 of them markets and economy). Replace the whole file.
+- **4 pm edition** (run around 4:07 pm IST): a top-up. Keep the morning's stories, add 10 to 12 new ones (at least 5 in markets and economy), update stories that moved on (edit the text and set `updatedNote` such as "Updated 4:10 pm"), refresh `markets` with the India close, and refresh `brief`. Do not re-add stories already in the file.
 - **Sunday morning:** also add 6 to 8 `review` section stories covering the week's most important events and what changed.
 - Read `data/today.json` first. On a morning run, use the previous file only to avoid repeating yesterday's stories unless there is real news on them.
 
@@ -15,14 +15,14 @@ Reader: Karan, in India (IST). English only. Finance and economy matter most.
 
 | id | Section | Stories |
 | --- | --- | --- |
-| markets | Markets: Nifty, Sensex, Bank Nifty, US indices, bonds, rupee, crude, gold, big movers | 4–6 |
-| econ-in | Economy and finance, India: RBI, inflation, GDP, budget, banks, SEBI, IPOs, earnings | 4–6 |
-| econ-gl | Economy and finance, global: Fed, ECB, China, US data, trade, oil | 3–4 |
-| india | India: national news, policy, courts, business | 2–3 |
-| politics | Indian politics | 2–3 |
-| world | World and geopolitics: US (incl. Trump administration), China, Russia–Ukraine, Middle East, India's foreign policy | 2–3 |
-| tech | Tech and AI | 2 |
-| startups | Startups, India and global (funding, IPOs, shutdowns) | 2 |
+| markets | Markets: Nifty, Sensex, Bank Nifty, US indices, bonds, rupee, crude, gold, big movers | 6 |
+| econ-in | Economy and finance, India: RBI, inflation, GDP, budget, banks, SEBI, IPOs, earnings | 6 |
+| econ-gl | Economy and finance, global: Fed, ECB, China, US data, trade, oil | 4 |
+| india | India: national news, policy, courts, business | 4 |
+| politics | Indian politics | 4 |
+| world | World and geopolitics: US (incl. Trump administration), China, Russia–Ukraine, Middle East, India's foreign policy | 4 |
+| tech | Tech and AI | 3 |
+| startups | Startups, India and global (funding, IPOs, shutdowns) | 3 |
 
 Mark the 8 to 10 most important stories with `"top": true` and `"rank"` 1 to 10. Each story appears once, in its best section.
 
