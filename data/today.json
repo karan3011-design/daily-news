@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-06T23:30:00+05:30",
- "edition": "Sunday edition",
+ "updated": "2026-12-07T06:50:00+05:30",
+ "edition": "Morning edition",
  "brief": [
-  "RBI raised the repo rate 50 bps to 6%; banks are already passing it on to loans.",
-  "Fed decides early Thursday IST; markets expect a 25 bps hike despite 6,000 US job losses.",
-  "AI stocks sold off on Friday after Nvidia's filing delay and a report of weak OpenAI revenue.",
-  "Lok Sabha passed the delimitation and women's quota amendment, 363–166.",
-  "India–US trade deal \"first tranche\" is close, says Goyal; Modi visits Canada Dec 11–12."
+  "Asia opens higher; Nifty faces 26,000 resistance after Wall Street's Friday drop.",
+  "Oil eases to $91.60 as Saudi Aramco cuts January prices for Asia.",
+  "States begin ratifying the women's quota amendment today, led by Bihar.",
+  "Bank of Japan plans a hike to 1.5% next week; Fed decides early Thursday IST.",
+  "Israel's Eisenkot claims a government to replace Netanyahu; confidence vote due within a week."
  ],
- "marketsAsOf": "Friday Dec 4 close; Brent intraday",
+ "marketsAsOf": "India and US: Friday Dec 4 close · Nikkei: Monday open · Brent: Monday 5:54 am",
  "markets": [
   {
    "name": "Nifty 50",
@@ -26,14 +26,8 @@
    "pct": 1.33
   },
   {
-   "name": "Nifty IT",
-   "value": "32,923.9",
-   "pct": 1.94
-  },
-  {
-   "name": "India VIX",
-   "value": "15.06",
-   "pct": -1.63
+   "name": "₹ per $",
+   "value": "93.00"
   },
   {
    "name": "S&P 500",
@@ -51,656 +45,1037 @@
    "pct": -0.77
   },
   {
+   "name": "US 10Y",
+   "value": "~5.00%"
+  },
+  {
+   "name": "Nikkei (open)",
+   "value": "60,586.7",
+   "pct": 1.07
+  },
+  {
    "name": "Brent $",
-   "value": "~90.5",
-   "pct": -2.61
+   "value": "91.60",
+   "pct": -0.03
   }
  ],
  "watchlist": [],
  "calendar": [
   {
    "when": "Mon 7",
-   "what": "New NSE/BSE closing auction and 3:45 pm F&O close begin"
+   "what": "NSE's 10-minute closing auction starts; states ratify women's quota; Telangana summit"
   },
   {
    "when": "Tue 8",
-   "what": "Supreme Court bench on Election Commission law"
+   "what": "Integris Medtech IPO closes; Supreme Court on Election Commission law"
   },
   {
    "when": "Wed 9",
-   "what": "InCred IPO opens (to Dec 11)"
+   "what": "Veritas Finance and InCred IPOs open (to Dec 11)"
   },
   {
    "when": "Thu 10",
-   "what": "Fed decision 12:30 am IST; US CPI 7 pm IST"
+   "what": "Fed decision 12:30 am IST; US CPI 7 pm IST; Congress Working Committee"
   },
   {
    "when": "Fri 11",
-   "what": "Modi in Canada (Dec 11–12)"
+   "what": "Modi in Toronto; Anything's app editor shuts"
   },
   {
    "when": "Sat 12",
-   "what": "India November CPI inflation"
+   "what": "Modi in Ottawa; India November CPI inflation"
   },
   {
-   "when": "Dec 21",
-   "what": "Parliament winter session begins (to Dec 30)"
+   "when": "Fri 18",
+   "what": "Bank of Japan decision (expected hike to 1.5%)"
   }
  ],
  "glossary": {
   "repo rate": "The rate at which the RBI lends to banks. When it rises, loan rates linked to it rise too.",
   "basis points": "One basis point is 0.01%. 50 basis points (bps) is 0.5%.",
-  "MPC": "The RBI's six-member Monetary Policy Committee, which sets the repo rate.",
-  "SDF": "Standing Deposit Facility: the rate the RBI pays banks for parking spare money. The floor of the rate corridor.",
-  "FIIs": "Foreign institutional investors: overseas funds buying and selling Indian shares. Their flows move the market and the rupee.",
-  "DIIs": "Domestic institutional investors: Indian mutual funds, insurers and pension funds.",
-  "DRHP": "Draft Red Herring Prospectus: the document a company files with SEBI before an IPO.",
-  "OFS": "Offer for sale: existing shareholders sell shares in an IPO; the company gets no new money.",
-  "closing auction": "A short session after regular trading where the closing price is set by matching orders at one price.",
-  "delimitation": "Redrawing constituency boundaries and seat numbers based on population.",
-  "Series A": "Usually a startup's first big institutional round, after seed funding.",
-  "annualised revenue": "Current monthly revenue multiplied by 12; a run-rate, not actual yearly revenue."
+  "FPI": "Foreign portfolio investor: an overseas fund buying Indian shares or bonds. Their flows move the market and the rupee.",
+  "fiscal deficit": "How much more the government spends than it earns in a year. It is filled by borrowing.",
+  "DRHP": "Draft red herring prospectus: the first IPO document filed with SEBI, before price and size are fixed.",
+  "offer for sale (OFS)": "Existing shareholders selling their shares in an IPO. The company gets no new money from this part.",
+  "anchor investors": "Large institutions that commit to an IPO a day before it opens, signalling demand.",
+  "closing auction": "A short window after 3:30 pm where the day's official closing price is set from matched orders.",
+  "Treasury yield": "The return on US government bonds. Higher yields pull money toward the US and away from markets like India.",
+  "payrolls": "The monthly US count of jobs added or lost, a key input for Fed decisions.",
+  "CEPA": "Comprehensive economic partnership agreement: a broad trade deal covering goods, services and investment.",
+  "ratification": "Approval by state assemblies needed for some constitutional amendments; at least half the states must agree.",
+  "Strategic Petroleum Reserve": "The US government's emergency oil stockpile, used to cool prices during supply shocks.",
+  "post-quantum cryptography": "New encryption designed to stay safe against future quantum computers.",
+  "sponsor support undertaking": "A parent company's promise to lenders that it will cover a project's shortfalls."
  },
  "stories": [
   {
-   "id": "rbi-hike-dec26",
-   "section": "econ-in",
-   "time": "Fri, Dec 4",
-   "headline": "RBI hikes repo rate by 50 bps to 6%, its biggest move since 2022",
-   "gist": "Unanimous vote as retail inflation crossed 6%; growth forecast raised to 7.5%.",
-   "what": "The RBI raised the repo rate by **50 basis points to 6.00%**, after a 25 bps hike in October. All six MPC members voted for it.",
+   "id": "asia-open-dec7",
+   "section": "markets",
+   "time": "Today, 5:30 am",
+   "headline": "Asian shares open higher on Monday after Friday's Wall Street fall",
+   "gist": "Nikkei up 1.07% and KOSPI up 1.9% at the open, led by chipmakers.",
+   "what": "Asia started the week firmer. Japan's **Nikkei 225 rose 1.07% to 60,586.68** at the open and South Korea's **KOSPI opened 1.9% higher** at 5,341.38.",
    "bullets": [
-    "October retail inflation was 6.09%, above the RBI's 6% upper limit",
-    "FY27 GDP forecast raised to 7.5% from 7.1%; Q2 grew 7.9%",
-    "FY27 inflation forecast is 5.3%, with Q3 at 6.3%"
+    "SK Hynix and Samsung Electronics each rose more than 2% early in Seoul",
+    "On Friday the Nasdaq fell 2.37% and the S&P 500 1.47%",
+    "Indian markets open at 9:15 am, with a shorter closing auction from today"
    ],
-   "why": "Loan EMIs linked to the repo rate rise from this month; deposit rates should follow.",
+   "why": "Indian IT and AI-linked stocks track US tech mood, so a firm Asian start is the first signal for Dalal Street today.",
    "more": [
-    "The RBI framed the move as \"calibrated tightening\". Core inflation has risen from 3.7% early in the year to 4.5% in October, and West Asia tensions have kept crude high.",
-    "Strong 7.9% growth in Q2 gave the RBI room to put inflation first. The SDF rate is now 5.75% and the MSF rate 6.25%."
+    "Friday's US slide was led by AI stocks: the Nasdaq closed at 24,186.78, the S&P 500 at 7,297.07 and the Dow at 50,760.79.",
+    "From today, NSE's closing auction runs 3:30 to 3:40 pm instead of 20 minutes, and stock futures and options trade until 3:45 pm on all days. The final settlement price of derivatives will now be the average price of 3:00 to 3:30 pm."
    ],
    "sources": [
     {
-     "name": "Angel One research note",
-     "url": "https://www.angelone.in/news/research/rbi-monetary-policy-review-report-december-2026-repo-rate-hiked-by-50-bps-to-6-growth-and-inflation-projections"
+     "name": "Phemex market news",
+     "url": "https://phemex.com/news/article/asia-markets-open-higher-kospi-gains-19-nikkei-225-rallies-107-105840"
     },
     {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-will-sensex-nifty-extend-gains-fed-policy-budget-expectations-and-crude-oil-hold-the-key-571467-2026-12-06"
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/market/2026/12/07/kospi-opens-190-percent-higher-at-534138"
+    },
+    {
+     "name": "Market close data",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+    },
+    {
+     "name": "Asianet Newsable (NSE rules)",
+     "url": "https://newsable.asianetnews.com/business/nse-announces-revised-trading-hours-and-settlement-rules-from-dec-7-articleshow-zn5dkmb"
     }
    ],
-   "addedAt": "2026-12-06T23:30:00+05:30",
-   "watch": "India's November CPI on Dec 12; next MPC meeting Feb 3–5, 2027.",
-   "figures": "Repo 6.00% · SDF 5.75% · MSF 6.25% · FY27 GDP 7.5% · FY27 CPI 5.3%",
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "watch": "Indian open at 9:15 am; new closing auction 3:30–3:40 pm.",
+   "figures": "Nikkei +1.07% · KOSPI +1.9% · Nasdaq Fri −2.37%",
    "top": true,
    "rank": 1
   },
   {
-   "id": "banks-lending-rates",
-   "section": "econ-in",
-   "time": "Sat, Dec 5",
-   "headline": "Banks pass on the hike: home and car loans get costlier",
-   "gist": "Bank of Baroda, PNB and other state banks raise repo-linked rates by 50 bps.",
-   "what": "Several public sector banks raised their repo-linked lending rates by **50 bps** within a day of the RBI's move.",
-   "bullets": [
-    "Bank of Baroda's repo-linked rate rose to 8.65% from Dec 5",
-    "PNB's rate rose from 8.35% to 8.85%",
-    "Bank of India, Indian Bank and IOB also raised rates"
-   ],
-   "why": "If your home loan is repo-linked, expect a higher EMI or a longer tenure at the next reset.",
-   "more": [
-    "Repo-linked loans reset at intervals set in your loan terms, so borrowers feel this hike sooner than on older MCLR-linked loans."
-   ],
-   "sources": [
-    {
-     "name": "PSU Connect",
-     "url": "https://www.psuconnect.in/bank-news/bank-of-baroda-raises-brllr-by-50-bps-to-8-65-from-december-5-2026/68874"
-    },
-    {
-     "name": "Dainik Jagran roundup",
-     "url": "https://english.dainikjagranmpcg.com/special-news/top-news-today-december-5-2026-politics-business-world/article-49044"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30"
-  },
-  {
-   "id": "mkts-week",
+   "id": "oil-monday-dec7",
    "section": "markets",
-   "time": "Fri, Dec 4",
-   "headline": "Sensex and Nifty end the week slightly higher; banks led",
-   "gist": "Nifty closed at 25,698.9 and Sensex at 83,796.9; Bank Nifty rose 1.3% on Friday.",
-   "what": "Indian shares shrugged off the RBI hike. **Nifty closed at 25,698.9** and **Sensex at 83,796.9** on Friday, small gains for the week.",
+   "time": "Today, 5:54 am",
+   "headline": "Oil slips for a third day; Saudi Aramco cuts prices for Asia",
+   "gist": "Brent at $91.60 early Monday; Aramco's January price for Asian buyers is the lowest in decades.",
+   "what": "Brent was down 3 cents at **$91.60 a barrel** early on Monday, after a 1.4% fall on Friday. On Saturday Saudi Aramco cut January crude prices for Asian buyers to their **lowest levels in decades**.",
    "bullets": [
-    "Kotak Mahindra Bank (+6%), Axis Bank and ICICI Bank led weekly gainers",
-    "UltraTech Cement (−5.6%) and Bajaj Auto (−4.4%) were the biggest laggards",
-    "Defence (+4.6%) and pharma (+3%) were the best sectors"
+    "US benchmark WTI was at $83.10, down 5 cents",
+    "Middle East oil loadings were above 80% of pre-war levels in November",
+    "The IEA expects the market to return to surplus in the fourth quarter"
    ],
-   "why": "Banks are rallying because higher rates usually widen lending margins.",
+   "why": "Cheaper Saudi crude helps Indian refiners and the import bill, which eases pressure on inflation and the rupee.",
    "more": [
-    "FIIs bought a net ₹6,645 crore in the cash market over the week, but sold ₹1,552 crore on Thursday and Friday. DIIs bought a net ₹604 crore after selling ₹57,759 crore in November.",
-    "Religare Broking sees 25,300–25,500 as support for Nifty, and a move above 25,800 as a sign of strength."
+    "Reuters said Aramco cut prices to draw demand amid shipping problems. US crude stocks rose, and refineries ran harder, per the EIA.",
+    "Houthi attacks and strikes on shipping continue, but the report says that Middle East risk is \"already being absorbed into the price\". ANZ said traders are reluctant to take big positions and liquidity has fallen sharply."
    ],
    "sources": [
     {
-     "name": "Upstox week ahead",
-     "url": "https://upstox.com/news/market-news/trading/week-ahead-us-fed-meeting-inflation-data-crude-oil-prices-and-fi-is-activity-among-key-market-triggers-to-watch/article-204531/"
-    },
-    {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-will-sensex-nifty-extend-gains-fed-policy-budget-expectations-and-crude-oil-hold-the-key-571467-2026-12-06"
-    },
-    {
-     "name": "Zerodha Kite prices",
-     "url": "https://kite.zerodha.com"
+     "name": "Reuters via Investing.com",
+     "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
     }
    ],
-   "addedAt": "2026-12-06T23:30:00+05:30",
-   "watch": "Fed decision early Thursday IST, and a weak Wall Street Friday that India has not traded yet.",
-   "top": true,
-   "rank": 3
-  },
-  {
-   "id": "trading-hours",
-   "section": "markets",
-   "time": "Mon, Dec 7",
-   "headline": "New trading hours start Monday: closing auction and later F&O close",
-   "gist": "A 3:30–3:40 pm closing auction begins; stock derivatives trade until 3:45 pm.",
-   "what": "Under SEBI's revised framework, a **closing auction session runs 3:30–3:40 pm**, and derivatives trading extends to **3:45 pm** from Monday.",
-   "bullets": [
-    "Regular cash trading still ends at 3:30 pm",
-    "Expiring index contracts stop at 3:30 pm on expiry day",
-    "The closing price will come from the auction"
-   ],
-   "why": "If you trade near the close, the final price and your order timing work differently from Monday.",
-   "more": [
-    "The closing auction is meant to make the day's closing price harder to move with a few late trades. Check your broker's notes on which order types the auction accepts."
-   ],
-   "sources": [
-    {
-     "name": "Upstox",
-     "url": "https://upstox.com/news/market-news/trading/week-ahead-us-fed-meeting-inflation-data-crude-oil-prices-and-fi-is-activity-among-key-market-triggers-to-watch/article-204531/"
-    },
-    {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-will-sensex-nifty-extend-gains-fed-policy-budget-expectations-and-crude-oil-hold-the-key-571467-2026-12-06"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30"
-  },
-  {
-   "id": "ipos-week",
-   "section": "markets",
-   "time": "Sat, Dec 5",
-   "headline": "IPO week: InCred opens Dec 9, OYO parent PRISM to follow",
-   "gist": "InCred prices at ₹123–130 a share; Razorpay files an updated DRHP.",
-   "what": "InCred Holdings' **₹1,494 crore IPO** opens Dec 9–11 at **₹123–130 a share**, valuing it at about ₹9,475 crore at the top end.",
-   "bullets": [
-    "PRISM, OYO's parent, plans to launch its IPO next week, with a fresh issue of up to ₹3,350 crore",
-    "Razorpay filed an updated DRHP: ₹2,700 crore fresh issue plus an OFS",
-    "InCred is due to list on Dec 16"
-   ],
-   "why": "A busy primary market is a sign that risk appetite holds despite rate hikes.",
-   "more": [
-    "Smaller issues from Gujarat Victory Forging, Milestone Gears, Mehta Hitech Industries and Veritas Finance are also lined up, dates not yet confirmed."
-   ],
-   "sources": [
-    {
-     "name": "Inc42",
-     "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
-    },
-    {
-     "name": "Upstox",
-     "url": "https://upstox.com/news/market-news/trading/week-ahead-us-fed-meeting-inflation-data-crude-oil-prices-and-fi-is-activity-among-key-market-triggers-to-watch/article-204531/"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30"
-  },
-  {
-   "id": "us-close",
-   "section": "markets",
-   "time": "Fri, Dec 4",
-   "headline": "AI sell-off drags Wall Street: Nasdaq −2.4%, S&P 500 −1.5%",
-   "gist": "Nvidia fell 7.8% after a filing delay; a report of weak OpenAI revenue added pressure.",
-   "what": "Sharp drops in AI stocks wiped out the week's gains. **S&P 500 fell 1.5% to 7,297.07** and the **Nasdaq 2.4% to 24,186.78**.",
-   "bullets": [
-    "Dow lost 0.8% to 50,760.79; small caps fell only 0.2%",
-    "Bond yields eased after a weak jobs report",
-    "Oil prices fell"
-   ],
-   "why": "Indian IT and AI-linked stocks could feel this when markets open on Monday.",
-   "more": [
-    "Investors are questioning whether AI spending on chips and data centres will earn enough to justify it. Microsoft fell 3.7%. For the year, the S&P 500 is still up 6.6%."
-   ],
-   "sources": [
-    {
-     "name": "AP via Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30",
-   "top": true,
-   "rank": 5
-  },
-  {
-   "id": "us-jobs-nov",
-   "section": "econ-gl",
-   "time": "Fri, Dec 4",
-   "headline": "US economy loses 6,000 jobs in November",
-   "gist": "Payrolls fell unexpectedly; unemployment edged down to 4.0%.",
-   "what": "US employers **cut 6,000 jobs** in November, against forecasts of a gain. The **unemployment rate was 4.0%**.",
-   "bullets": [
-    "September and October were revised down by a combined 78,000",
-    "Wages rose 0.2% on the month and 3.0% on the year",
-    "Health care (+17,000) and manufacturing (+13,000) grew; couriers lost 22,000"
-   ],
-   "why": "A cooling job market makes the Fed's next move harder to call.",
-   "more": [
-    "September's gain is now just 3,000 jobs after revision. Weak hiring alongside sticky inflation puts the Fed in a bind ahead of this week's meeting."
-   ],
-   "sources": [
-    {
-     "name": "US Bureau of Labor Statistics",
-     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30",
-   "watch": "Fed decision Dec 9; US CPI Dec 10.",
-   "top": true,
-   "rank": 4
-  },
-  {
-   "id": "fed-week",
-   "section": "econ-gl",
-   "time": "Sun, Dec 6",
-   "headline": "Fed meets Dec 8–9; markets expect another 25 bps hike",
-   "gist": "A hike would take the target range to 4.00–4.25%; decision at 12:30 am IST Thursday.",
-   "what": "Markets expect the US Federal Reserve to raise rates by **25 bps to 4.00–4.25%** on Dec 9. The decision lands at **12:30 am IST on Thursday**.",
-   "bullets": [
-    "The Fed also hiked 25 bps in September",
-    "Friday's weak jobs data has added doubt",
-    "Press conference follows at 1:00 am IST"
-   ],
-   "why": "Higher US rates tend to pull foreign money out of India and weaken the rupee.",
-   "more": [
-    "The Fed faces weaker hiring and still-high inflation at the same time. US November CPI comes out the day after the decision."
-   ],
-   "sources": [
-    {
-     "name": "Upstox",
-     "url": "https://upstox.com/news/market-news/trading/week-ahead-us-fed-meeting-inflation-data-crude-oil-prices-and-fi-is-activity-among-key-market-triggers-to-watch/article-204531/"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30",
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "figures": "Brent $91.60 · WTI $83.10 (Mon, 5:54 am IST)",
    "top": true,
    "rank": 2
   },
   {
-   "id": "oil-hormuz",
-   "section": "econ-gl",
-   "time": "Fri, Dec 4",
-   "headline": "Oil slips toward $90 as supply catches up, despite Hormuz attacks",
-   "gist": "Brent fell about 2.6% on Friday; Hormuz flows are about half of pre-war levels.",
-   "what": "Brent fell to about **$90.5 a barrel** on Friday, heading for a weekly drop of more than 3%, as rising US supply offset tanker attacks in the Gulf.",
+   "id": "fpi-dec-inflow",
+   "section": "markets",
+   "time": "Sun, Dec 6",
+   "headline": "Foreign investors put ₹12,733 crore into Indian shares in four days",
+   "gist": "Inflows continue after a record November, though FIIs turned small sellers by Friday.",
+   "what": "Foreign portfolio investors bought a net **₹12,733 crore** of Indian equities in the first four trading days of December. That follows a record **₹1.56 trillion** inflow in November.",
    "bullets": [
-    "US crude stocks rose 3.3 million barrels",
-    "The IEA says supply outpaced demand for the first time since the conflict began",
-    "About 9 million barrels a day pass Hormuz, versus 17.1 million before the war"
+    "They had pulled out ₹34,843 crore in October and ₹35,861 crore in September",
+    "On Friday, FIIs were net sellers of ₹456 crore in the cash market (provisional)",
+    "Domestic institutions bought a net ₹743 crore on Friday"
    ],
-   "why": "Oil below $100 is a relief for India's import bill and inflation; above $100 is the level analysts flag as a risk.",
+   "why": "Steady foreign buying supports the rupee and large-cap stocks; the Fed decision this week is the next test.",
    "more": [
-    "Peace efforts and a new US energy permitting law have also weighed on prices. A tanker reportedly hit a mine, but that was not enough to lift prices."
+    "The buying is concentrated in shares. In debt, foreign investors withdrew ₹3,566 crore through the fully accessible route, ₹2,183 crore through the general route and ₹306 crore through the voluntary retention route.",
+    "Business Standard notes FIIs turned marginal net sellers towards the end of the week."
    ],
    "sources": [
     {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30",
-   "figures": "Brent ~$90.5 · WTI ~$82.2 (Fri, intraday)"
-  },
-  {
-   "id": "nvidia-10q",
-   "section": "tech",
-   "time": "Fri, Dec 4",
-   "headline": "Nvidia delays its quarterly filing and admits control failures",
-   "gist": "Shares fell 7.8%; past internal-control sign-offs \"should no longer be relied upon\".",
-   "what": "Nvidia filed a notice that its **quarterly report will be late**, and withdrew past sign-offs on its internal financial controls. The stock **fell 7.8% to $138.81**.",
-   "bullets": [
-    "It says senior management failed to set the right \"tone at the top\" and did not report relationships as required",
-    "The board is reviewing possible export-control violations on Taiwan shipments; none found so far",
-    "Nvidia says no past financial statements were misstated"
-   ],
-   "why": "Nvidia is the AI trade's anchor; doubts about it hit chip and AI stocks worldwide.",
-   "more": [
-    "The board began its investigation on Nov 8. Taiwan accounted for $30.3 billion of third-quarter revenue. Nvidia expects to file within the extension period, which runs to about Dec 9.",
-    "Nvidia's market value fell to $3.35 trillion, almost level with Microsoft."
-   ],
-   "sources": [
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/fpis-invest-12-733-cr-in-indian-equities-in-first-four-trading-days-of-dec-126120600252_1.html"
+    },
     {
-     "name": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
+     "name": "Quantsapp FII/DII data",
+     "url": "https://www.quantsapp.com/fii-dii"
     }
    ],
-   "addedAt": "2026-12-06T23:30:00+05:30",
-   "watch": "10-Q filing by about Dec 9; Jensen Huang's congressional testimony.",
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "figures": "FPI Dec 1–4 +₹12,733 cr · Fri FII −₹456 cr · DII +₹743 cr",
    "top": true,
    "rank": 6
   },
   {
-   "id": "openai-revenue",
-   "section": "tech",
+   "id": "rupee-93",
+   "section": "markets",
    "time": "Fri, Dec 4",
-   "headline": "OpenAI reportedly falls about 20% short of its revenue target",
-   "gist": "Annualised revenue stayed near $50 billion, sparking a broad AI stock sell-off.",
-   "what": "OpenAI ended November at about **$50 billion in annualised revenue**, roughly flat since September and **nearly 20% below** its internal target, according to reports.",
+   "headline": "Rupee closes at 93 per dollar after the RBI hike",
+   "gist": "Down 3 paise on the day; the RBI says it will step in to curb excessive volatility.",
+   "what": "The rupee **fell 3 paise to 93.00** (provisional) against the US dollar on Friday, the day of the RBI's rate hike. It had closed at 92.97 on Thursday.",
    "bullets": [
-    "Reports cite slower than expected uptake of GPT-6.2",
-    "Competition from Anthropic is also cited",
-    "AI infrastructure and chip stocks fell sharply on Friday"
+    "The RBI raised the repo rate by 50 bps to 6% the same day",
+    "The RBI said it would intervene to curb excessive volatility",
+    "The dollar index was at 105.23, up 0.19%, during Indian trading"
    ],
-   "why": "If the biggest AI company is missing targets, the case for huge AI spending looks weaker.",
+   "why": "A weaker rupee makes oil, gold and electronics imports dearer, adding to inflation that is already above 6%.",
    "more": [
-    "OpenAI has not commented. The report landed the same day as Nvidia's filing delay, which made Friday's AI sell-off worse."
+    "The rupee held near 93 even after a 50 bps repo rate hike, which normally attracts foreign money. Brent was around $91 at the time, per the same report.",
+    "Lower US bond yields after Friday's weak jobs data, and cheaper oil on Monday, could give the rupee some relief this week."
    ],
    "sources": [
     {
-     "name": "Barchart via Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/ai/articles/know-openai-falls-short-revenue-223226556.html"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30",
-   "reportedBy": "The Wall Street Journal"
-  },
-  {
-   "id": "india-us-trade",
-   "section": "econ-in",
-   "time": "Sun, Dec 6",
-   "headline": "India–US trade deal: \"first tranche\" close, says Goyal",
-   "gist": "Talks with the US described as positive; Modi visits Canada Dec 11–12.",
-   "what": "Commerce Minister Piyush Goyal said India will **\"soon finalise a good first tranche\"** of the trade deal with the US, after a three-day round in New Delhi last week.",
-   "bullets": [
-    "US chief negotiator Brendan Lynch led the American side",
-    "No date has been set to sign",
-    "A Canada deal could come \"in the coming few days\", Goyal said"
-   ],
-   "why": "A deal would cut tariff uncertainty for Indian exporters and is a key market hope.",
-   "more": [
-    "Goyal named technology, defence and critical minerals as areas of cooperation. Talks with Canada aim to protect agriculture and dairy. PM Modi visits Ottawa and Toronto on Dec 11–12."
-   ],
-   "sources": [
-    {
-     "name": "Nation Press",
-     "url": "https://www.nationpress.com/national/goyal-india-us-trade-pact-first-tranche-near"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30",
-   "top": true,
-   "rank": 7
-  },
-  {
-   "id": "delimitation",
-   "section": "politics",
-   "time": "Week",
-   "headline": "Lok Sabha passes delimitation bill linked to women's quota, 363–166",
-   "gist": "Constitution amendment clears two-thirds; opposition cross-voting splits the INDIA bloc.",
-   "what": "The Lok Sabha passed the **Constitution (132nd Amendment) Bill** by **363 votes to 166**. It enables delimitation and 33% reservation for women in Parliament and state assemblies.",
-   "bullets": [
-    "Linked bills increase Lok Sabha seats by about 50%",
-    "Some opposition MPs cross-voted",
-    "Mamata Banerjee warned TMC could quit the INDIA bloc if defectors are taken back"
-   ],
-   "why": "This redraws India's electoral map and sets up the next general election.",
-   "more": [
-    "PM Modi called it a historic day. The opposition has alleged \"vote theft\" around the process."
-   ],
-   "sources": [
-    {
-     "name": "LiveLaw",
-     "url": "https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828"
+     "name": "Deccan Herald (PTI)",
+     "url": "https://www.deccanherald.com/business/markets/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision-4241991"
     },
     {
-     "name": "Outlook",
-     "url": "https://www.outlookindia.com/national/delimitation-bill-passed-latest-update-50-percent-lok-sabha-seat-increase-womens-reservation-2026"
+     "name": "Reuters via Investing.com",
+     "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
     }
    ],
-   "addedAt": "2026-12-06T23:30:00+05:30",
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "figures": "₹/$ 93.00 · DXY 105.23"
+  },
+  {
+   "id": "us-yields-jobs",
+   "section": "markets",
+   "time": "Fri, Dec 4",
+   "headline": "US 10-year yield falls to about 5% after surprise job losses",
+   "gist": "Yields dropped nearly 9 bps as November payrolls fell 6,000 and earlier months were revised down.",
+   "what": "The US 10-year Treasury yield **fell nearly 9 bps to about 5%** on Friday. Payrolls fell by 6,000 in November against forecasts of a gain of about **90,000**.",
+   "bullets": [
+    "Unemployment dipped to 4.0% from 4.1%",
+    "September's job gain was revised to 3,000 from 60,000",
+    "Average hourly earnings rose 3.0% from a year earlier"
+   ],
+   "why": "Lower US yields make Indian assets more attractive to foreign investors and ease pressure on the rupee.",
+   "more": [
+    "Even so, a Fed hike this week is still expected. Trading Economics put the market odds of a hike at about 88%, down from 94%, and said swaps still price at least two more hikes in 2027.",
+    "October's payroll gain was also revised down, to 144,000 from 165,000, per Fox Business."
+   ],
+   "sources": [
+    {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/607110"
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "watch": "Fed decision 12:30 am IST Thursday.",
+   "figures": "US 10Y ~5.00% · Payrolls −6,000 · Jobless 4.0%"
+  },
+  {
+   "id": "nifty-week-ahead",
+   "section": "markets",
+   "time": "Week",
+   "headline": "Nifty week ahead: 26,000 is the hurdle, 25,500 the support",
+   "gist": "Analysts are cautious, citing high US yields, crude and a weak rupee before the Fed.",
+   "what": "Nifty ended Friday at **25,698.90** (+0.20%) and Bank Nifty at **64,118.75** (+1.33%). Analysts see 26,000 as the key resistance for Nifty this week.",
+   "bullets": [
+    "A move above 26,000 could open 26,400; supports are 25,500 and 25,250 (Goodreturns)",
+    "Bank Nifty: resistance 65,300, supports 63,200 and 62,500",
+    "Anand Rathi calls the bias \"cautious\""
+   ],
+   "why": "This week's mix of a Fed decision, a weak Wall Street Friday and firmer Asia makes the 25,500–26,000 band the range to watch.",
+   "more": [
+    "Sensex closed Friday at 83,796.94, up 0.52%. PSU banks (+1.94%) and private banks (+1.44%) led on the day of the RBI hike.",
+    "Anand Rathi lists rising US yields, elevated crude, a weaker rupee and uncertainty over the Fed as the main global factors."
+   ],
+   "sources": [
+    {
+     "name": "Goodreturns",
+     "url": "https://www.goodreturns.in/news/indian-stock-market-outlook-next-week-7-11-dec-sensex-nifty-may-extend-gains-amid-india-us-trade-1551707.html"
+    },
+    {
+     "name": "Anand Rathi",
+     "url": "https://anandrathi.com/blog/share-market-prediction-tomorrow"
+    },
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/stock-market-rebounds-as-sensex-nifty-break-losing-streak/"
+    },
+    {
+     "name": "KC Securities",
+     "url": "https://kcsecurities.com/news-detail/stock-market-today-4-december-2026/"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "figures": "Nifty 25,698.9 · Sensex 83,796.9 · Bank Nifty 64,118.8"
+  },
+  {
+   "id": "fm-inflation-fiscal",
+   "section": "econ-in",
+   "time": "Sat, Dec 5",
+   "headline": "Sitharaman: inflation \"not a worry\", fiscal deficit target will hold",
+   "gist": "Supply-side steps on food will continue; tax collections up 7% in April–October.",
+   "what": "Finance Minister Nirmala Sitharaman said she will keep the **fiscal deficit** number as planned and continue supply-side steps against inflation, which hit **6.09%** in October.",
+   "bullets": [
+    "Tax collections rose 7% to ₹13.57 trillion in April–October",
+    "The fiscal deficit reached 56% of the full-year target by October",
+    "Capital spending rose 14% to ₹7.05 trillion"
+   ],
+   "why": "A steady deficit keeps government borrowing in check, which matters for bond yields, the rupee and future rate hikes.",
+   "more": [
+    "She said the RBI \"on its own wants to address\" inflation and that growth will continue \"with its momentum intact\". On revenue: \"I am not worried.\"",
+    "Supply steps include releasing rice and wheat from buffer stocks, easing import curbs on pulses and edible oils, and temporarily diverting less sugar to ethanol. Total spending is up about 11% to ₹29.05 trillion, and the fertiliser subsidy has used 77% of its budget."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/govt-to-continue-supply-side-steps-to-curb-inflation-growth-intact-fm-126120500772_1.html"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "figures": "Deficit 56% of target · Tax +7% · Capex +14%",
+   "top": true,
+   "rank": 4
+  },
+  {
+   "id": "rbi-more-hikes",
+   "section": "econ-in",
+   "time": "Fri, Dec 4",
+   "headline": "More RBI hikes possible: economists see the repo rate peaking at 6.5%",
+   "gist": "Governor doesn't rule out more; Morgan Stanley expects another 50 bps, HSBC none.",
+   "what": "After Friday's hike to 6%, the RBI governor did not rule out more. Several economists see the repo rate peaking at **6.5%**, and Morgan Stanley expects another **50 bps**.",
+   "bullets": [
+    "HSBC does not expect further hikes",
+    "The RBI sees inflation at or above about 6% for the next three quarters",
+    "Bank of Maharashtra raised deposit rates by up to 125 bps on some tenures"
+   ],
+   "why": "Floating-rate borrowers may face more EMI increases; savers may see better fixed-deposit rates.",
+   "more": [
+    "The RBI's inflation path: 6.3% in Q3 FY27, 6.1% in Q4, 5.8% in Q1 FY28 and 5.3% in Q2 FY28. It sees GDP growth of 7.5% this year.",
+    "Retail and small business loans linked to the repo rate are repriced immediately. Bank of Maharashtra's higher deposit rates took effect on Dec 5."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/loans-to-get-dearer-as-rbi-hikes-repo-rate-by-50-bps-more-tightening-seen-126120401311_1.html"
+    },
+    {
+     "name": "Business Standard (MPC forecasts)",
+     "url": "https://www.business-standard.com/economy/news/rbi-mpc-raises-fy27-inflation-forecast-to-5-3-projects-gdp-growth-at-7-5-126120400215_1.html"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "figures": "Repo 6.00% · Seen peak 6.5% · Q3 CPI f'cast 6.3%"
+  },
+  {
+   "id": "oecd-india-gdp",
+   "section": "econ-in",
+   "time": "Fri, Dec 4",
+   "headline": "OECD raises India's growth forecast to 7.5% for this year",
+   "gist": "Up 40 bps from September, in line with the RBI; inflation forecast also raised.",
+   "what": "The OECD raised its forecast for India's FY27 GDP growth by 40 bps to **7.5%**, matching the RBI. It also lifted its inflation forecast to **5.2%** from 4.7%.",
+   "bullets": [
+    "FY28 growth forecast raised to 6.9% from 6.5%",
+    "FY28 inflation forecast raised to 4.8% from 4.2%",
+    "The previous forecast, in September, was 7.1% for FY27"
+   ],
+   "why": "Two independent forecasters now agree on 7.5%, which supports earnings expectations but also explains the RBI's focus on inflation.",
+   "more": [
+    "Higher growth and higher inflation forecasts together back the case the RBI made for raising rates on Friday: the economy is strong enough to handle tighter money while prices run above target."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/economy/news/oecd-raises-india-s-fy27-gdp-forecast-by-40-bps-to-7-5-in-line-with-rbi-126120401105_1.html"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "figures": "FY27 GDP 7.5% · FY27 CPI 5.2% · FY28 GDP 6.9%"
+  },
+  {
+   "id": "coal-gasification",
+   "section": "econ-in",
+   "time": "Sat, Dec 5",
+   "headline": "Coal India commits ₹6,254 crore to coal gasification venture with BHEL",
+   "gist": "The project will also raise about ₹19,000 crore of debt.",
+   "what": "Coal India committed **₹6,254 crore** of equity to Bharat Coal Gasification and Chemicals Ltd, its joint venture with BHEL. The project plans debt of about **₹19,000 crore**.",
+   "bullets": [
+    "Coal India owns 51% of the venture; BHEL is the partner",
+    "Its board approved a sponsor support undertaking for lenders",
+    "That covers cost overruns, cash needs and debt servicing"
+   ],
+   "why": "Coal India is taking on more risk for this project, which matters for its shareholders and dividends.",
+   "more": [
+    "A sponsor support undertaking is a promise to lenders that the parent will cover shortfalls. It makes the debt easier to raise but puts more risk on Coal India's balance sheet."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/coal-india-equity-infusion-rs-6254-crore-coal-gasification-project-bhel-bcgcl-debt-financing-126120500409_1.html"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "figures": "Equity ₹6,254 cr · Debt ~₹19,000 cr"
+  },
+  {
+   "id": "ipos-dec-week",
+   "section": "econ-in",
+   "time": "Week",
+   "headline": "IPO week: Veritas Finance opens Dec 9; Integris Medtech closes Tuesday",
+   "gist": "Veritas seeks ₹1,183.57 crore at ₹333–351 a share; Integris drew ₹500.67 crore from anchors.",
+   "what": "Veritas Finance opens a **₹1,183.57 crore** IPO on Dec 9 at ₹333–351 a share. Integris Medtech's **₹1,112.60 crore** issue closes on Dec 8.",
+   "bullets": [
+    "Veritas: ₹900 crore fresh issue plus ₹283.57 crore offer for sale",
+    "Veritas: minimum lot 42 shares (₹14,742); listing due Dec 16",
+    "Integris: price band ₹450–473; 29 anchor investors put in ₹500.67 crore"
+   ],
+   "why": "Several mid-size issues in one week test how much money retail and institutions still have for new listings.",
+   "more": [
+    "Veritas Finance is a lender whose total assets grew to ₹10,633.65 crore in FY26 from ₹6,421.59 crore in FY24. Its anchor book opens Dec 8, subscription runs Dec 9–11 and allotment is due Dec 14.",
+    "Integris Medtech's listing is expected on Dec 11. Swara Baby Products' ₹800 crore IPO was only 66% subscribed on its final day, with retail at 28%."
+   ],
+   "sources": [
+    {
+     "name": "Alice Blue",
+     "url": "https://aliceblueonline.com/news/veritas-finance-ipo-december-2026-price-band-set-at-rs-333-351"
+    },
+    {
+     "name": "Multibagg",
+     "url": "https://www.multibagg.ai/market-pulse/articles/ipo/veritas-finance-ipo-december-2026-cmx8p7znk000mskom00789rrp"
+    },
+    {
+     "name": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/"
+    },
+    {
+     "name": "IndiaIPO daily report",
+     "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-05th-december-2026"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "watch": "Integris closes Dec 8; Veritas and InCred open Dec 9."
+  },
+  {
+   "id": "razorpay-drhp",
+   "section": "econ-in",
+   "time": "Thu, Dec 3",
+   "headline": "Razorpay files updated IPO papers with a ₹2,700 crore fresh issue",
+   "gist": "Existing investors can also sell up to 30.64 crore shares; FabHotels is also in the queue.",
+   "what": "Payments firm Razorpay filed an updated draft prospectus for a **₹2,700 crore** fresh issue, plus an offer for sale of up to **30.64 crore shares**.",
+   "bullets": [
+    "Filed on Dec 3, per Entrackr's weekly report",
+    "InCred Holdings cut its fresh issue to ₹750 crore from ₹1,250 crore",
+    "FabHotels plans an offer for sale of about ₹462.65 crore"
+   ],
+   "why": "Razorpay is one of the most-watched Indian startup IPOs; its pricing will set the tone for new-age listings.",
+   "more": [
+    "An updated DRHP is a revised draft prospectus filed with SEBI. The final issue price and size are set later.",
+    "InCred also cut its offer for sale to 5.72 crore shares from 9.90 crore before opening on Dec 9."
+   ],
+   "sources": [
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "boj-hike-dec",
+   "section": "econ-gl",
+   "time": "Sun, Dec 6",
+   "headline": "Bank of Japan plans rate hike to 1.5% next week, Kyodo says",
+   "gist": "The BoJ has told the government it will lift rates at its Dec 17–18 meeting.",
+   "what": "The Bank of Japan has told the government it plans to raise its policy rate **to 1.5% from 1.25%** at its Dec 17–18 meeting, Kyodo reported.",
+   "bullets": [
+    "Reuters said on Friday a hike was \"all but certain\" after hawkish signals from Governor Kazuo Ueda",
+    "Many expect rates of 1.75% or 2.0% by June, then a pause",
+    "The BoJ expects price pressures to intensify next year"
+   ],
+   "why": "Higher Japanese rates can pull global money back to Japan, a risk for foreign flows into markets like India.",
+   "more": [
+    "People familiar with the matter cited rising producer costs, food inflation, a weak yen and government spending as reasons. The BoJ and the prime minister's office could not be reached for comment."
+   ],
+   "sources": [
+    {
+     "name": "Reuters via Investing.com",
+     "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "watch": "BoJ decision Dec 18.",
+   "figures": "BoJ 1.25% → 1.5% (planned)",
+   "top": true,
+   "rank": 5
+  },
+  {
+   "id": "trump-factory-tariffs",
+   "section": "econ-gl",
+   "time": "Fri, Dec 4",
+   "headline": "Trump threatens 100–300% tariffs on firms that don't build in the US",
+   "gist": "He named Korea, China, Japan, Mexico and Canada as having \"abused\" the US on trade.",
+   "what": "President Trump said companies that sell in America without building US factories will pay tariffs of **100%, 200% or 300%**, depending on the industry. He spoke at a defence forum in Simi Valley, California.",
+   "bullets": [
+    "He named South Korea, China, Japan, Mexico and Canada",
+    "He said TSMC \"will probably build one in Texas too\"",
+    "USTR separately proposed action against \"structural excess capacity\" on Dec 2"
+   ],
+   "why": "India was not named, but a factory-linked tariff rule would hit Indian exporters too while trade talks continue.",
+   "more": [
+    "The USTR proposal, under Section 301 of US trade law, names China, the EU, Vietnam, Thailand and Brazil and seeks public comment. It gives no tariff rates.",
+    "The reports give no timeline or legal detail for the factory tariff threat."
+   ],
+   "sources": [
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/06/trump-says-tsmc-will-likely-build-texas-plant-revives-300"
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/05/trump-says-korea-japan-china-abused-us-with-tariffs-warns"
+    },
+    {
+     "name": "USTR",
+     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30",
    "top": true,
    "rank": 8
   },
   {
-   "id": "sc-ec-law",
-   "section": "politics",
-   "time": "Sat, Dec 5",
-   "headline": "Supreme Court bench to hear challenge to Election Commission appointments law on Dec 8",
-   "gist": "CJI Surya Kant recused; Justice MM Sundresh heads the five-judge bench.",
-   "what": "A **five-judge Constitution Bench** will hear challenges to the 2023 law on appointing election commissioners from **Dec 8**.",
+   "id": "lagarde-wef",
+   "section": "econ-gl",
+   "time": "Fri, Dec 4",
+   "headline": "ECB's Lagarde picked to lead the World Economic Forum",
+   "gist": "She leaves the ECB in February 2027; the race for her successor is now open.",
+   "what": "The World Economic Forum's board voted unanimously to make Christine Lagarde, 70, its head. She steps down as **ECB president in February 2027** and would likely start at the WEF in the **second half of March**.",
    "bullets": [
-    "The petitions question removing the CJI from the selection panel",
-    "The panel now has the PM, a minister he picks, and the Leader of Opposition",
-    "CJI Surya Kant stepped aside because of that issue"
+    "The move needs approval from the ECB's ethics committee and Governing Council",
+    "She will lead the ECB through the January Davos meeting",
+    "No successor at the ECB has been named"
    ],
-   "why": "The ruling could change who controls India's election body.",
-   "more": [],
-   "sources": [
-    {
-     "name": "Dainik Jagran roundup",
-     "url": "https://english.dainikjagranmpcg.com/special-news/top-news-today-december-5-2026-politics-business-world/article-49044"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30"
-  },
-  {
-   "id": "local-results",
-   "section": "politics",
-   "time": "Sat, Dec 5",
-   "headline": "Congress leads in Ladakh hill council count; AAP sweeps Punjab civic polls",
-   "gist": "AAP won 45 of 52 seats in three Punjab towns.",
-   "what": "In Ladakh's Hill Council count, **Congress led in 48 seats**, independents in 24 and BJP in 17 as counting went on. In Punjab, **AAP won 45 of 52** municipal seats.",
-   "bullets": [
-    "Punjab polls were in Patiala, Dharmkot and Baghapurana",
-    "Congress won 4 and BJP 3 in Punjab",
-    "Ladakh figures were leads, not final results"
-   ],
-   "why": "Small polls, but a read on mood in two sensitive regions.",
-   "more": [],
-   "sources": [
-    {
-     "name": "Dainik Jagran roundup",
-     "url": "https://english.dainikjagranmpcg.com/special-news/top-news-today-december-5-2026-politics-business-world/article-49044"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30"
-  },
-  {
-   "id": "winter-session",
-   "section": "politics",
-   "time": "Week",
-   "headline": "Parliament's winter session to run Dec 21–30",
-   "gist": "A short session; Congress objects to the dates over Christmas.",
-   "what": "Parliamentary Affairs Minister Kiren Rijiju said the **winter session will run from Dec 21 to 30**.",
-   "bullets": [
-    "The session overlaps with Christmas, which Congress has objected to"
-   ],
-   "why": "Short sessions leave little time for debate on big bills.",
-   "more": [],
-   "sources": [
-    {
-     "name": "Nation Press",
-     "url": "https://www.nationpress.com/national/winter-session-from-dec-21-to-30-says-rijiju"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30"
-  },
-  {
-   "id": "spicejet",
-   "section": "india",
-   "time": "Sat, Dec 5",
-   "headline": "SpiceJet suspends all scheduled flights until Dec 10",
-   "gist": "Financial and operational trouble; charters continue, schedule to resume Dec 11.",
-   "what": "SpiceJet **suspended all scheduled flights from Dec 5 to 10**, citing financial and operational difficulties. Charter services continue.",
-   "bullets": [
-    "Scheduled flights are due to resume Dec 11 on a revised timetable",
-    "Passengers should check refund or rebooking options"
-   ],
-   "why": "If you are booked on SpiceJet this week, your flight is cancelled.",
-   "more": [],
-   "sources": [
-    {
-     "name": "Dainik Jagran roundup",
-     "url": "https://english.dainikjagranmpcg.com/special-news/top-news-today-december-5-2026-politics-business-world/article-49044"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30"
-  },
-  {
-   "id": "kindle-india",
-   "section": "india",
-   "time": "Sat, Dec 5",
-   "headline": "Amazon to close its Kindle store in India in February",
-   "gist": "No new purchases after Feb 26, 2027; Kindle Unlimited ends too.",
-   "what": "Amazon's India Kindle store will **stop selling after Feb 26, 2027**. Indian buyers will have to use the US store after that.",
-   "bullets": [
-    "Books you own stay in your library",
-    "Kindle Unlimited and Prime Reading end for Indian users",
-    "Unlimited memberships stop renewing from Jan 27, 2027"
-   ],
-   "why": "If you read on Kindle, finish or cancel subscriptions before late January.",
-   "more": [],
-   "sources": [
-    {
-     "name": "Dainik Jagran roundup",
-     "url": "https://english.dainikjagranmpcg.com/special-news/top-news-today-december-5-2026-politics-business-world/article-49044"
-    }
-   ],
-   "addedAt": "2026-12-06T23:30:00+05:30"
-  },
-  {
-   "id": "ukraine-talks",
-   "section": "world",
-   "time": "Sat, Dec 5",
-   "headline": "Ukraine and allies agree a joint position; Russia yet to set talks date",
-   "gist": "Witkoff and Kushner joined EU and NATO officials; the Kremlin wants Europe to clarify.",
-   "what": "Ukraine, the EU, NATO, five European security advisers and US envoys **Steve Witkoff and Jared Kushner** agreed a common position and asked Russia to **set a date** for talks.",
-   "bullets": [
-    "They propose talks among Ukraine, Russia, the US and Europe",
-    "The Kremlin says it is waiting for European countries to clarify their positions",
-    "A Russian missile strike on Ukraine killed 12"
-   ],
-   "why": "The first real multi-party peace framework in months, but no date yet.",
+   "why": "The next ECB president will shape euro-area rates, which affect global bond markets and the euro–rupee rate.",
    "more": [
-    "Post-war security guarantees for Ukraine were discussed. Russia circulated a call transcript that London and Paris rejected as a forgery."
+    "WEF co-chairs Larry Fink and André Hoffmann announced the choice. Lagarde said she was \"deeply honoured\" and pointed to \"enormous challenges\" facing the global economy."
    ],
    "sources": [
     {
-     "name": "H.ua",
-     "url": "https://en.h.ua/index.php/2026/12/05/ukraine-us-allies-coordinate-position-for-russia-talks"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum"
     }
    ],
-   "addedAt": "2026-12-06T23:30:00+05:30"
+   "addedAt": "2026-12-07T06:50:00+05:30"
   },
   {
-   "id": "f16-hormuz",
-   "section": "world",
-   "time": "Sat, Dec 5",
-   "headline": "US F-16 goes down near Strait of Hormuz; Iran signals openness to talks",
-   "gist": "Pilot rescued; Pentagon reportedly believes an Iranian missile hit the jet.",
-   "what": "A US **F-16 crashed near the Strait of Hormuz**; the pilot was rescued by a naval drone boat. The Washington Post reports the Pentagon believes an **Iranian surface-to-air missile** hit it.",
+   "id": "us-spr-low",
+   "section": "econ-gl",
+   "time": "Wed, Dec 2",
+   "headline": "US emergency oil reserve falls to its lowest in over four decades",
+   "gist": "The Strategic Petroleum Reserve is down to 270.5 million barrels after a 172 million barrel release.",
+   "what": "The US Strategic Petroleum Reserve fell to **270.5 million barrels**, its lowest in more than four decades, after a **172 million barrel** release agreed in March.",
    "bullets": [
-    "Trump said the pilot is \"in great shape\" and the cause is unclear",
-    "Iran's foreign minister said at the Doha Forum that Tehran is ready for talks with the US",
-    "Saudi forces intercepted a Houthi missile aimed at Riyadh"
+    "Refilling it will not be complete until late 2028",
+    "Benchmark crude peaked at $116.72 a barrel in October",
+    "Record US output has helped offset the drawdown"
    ],
-   "why": "Any escalation around Hormuz moves oil, and oil moves Indian inflation and markets.",
+   "why": "A smaller US buffer leaves less room to cool prices if Gulf supply is hit again, a direct risk for India's import bill.",
    "more": [
-    "The Houthi strikes are a spillover of the US-Israeli war on Iran. Hormuz shipping is still at about half its pre-war level."
+    "The drawdown is part of a 172 million barrel release agreed in March. Al Jazeera put global benchmark crude at $93.58 when it published, down from October's $116.72 peak."
    ],
    "sources": [
     {
-     "name": "Times of Israel liveblog",
-     "url": "https://www.timesofisrael.com/liveblog-december-05-2026/"
-    },
-    {
-     "name": "Dainik Jagran roundup",
-     "url": "https://english.dainikjagranmpcg.com/special-news/top-news-today-december-5-2026-politics-business-world/article-49044"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades"
     }
    ],
-   "addedAt": "2026-12-06T23:30:00+05:30",
-   "reportedBy": "The Wall Street Journal and The Washington Post",
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "odisha-hooch",
+   "section": "india",
+   "time": "Sun, Dec 6",
+   "headline": "Odisha hooch tragedy: death toll rises to 41, 15 arrested",
+   "gist": "About 350 people fell ill after drinking spurious liquor in Balasore district.",
+   "what": "Police say **41 people** have died after drinking spurious liquor at Simulia in Balasore district on Thursday. The state information department puts the toll at 35, counting only completed post-mortems.",
+   "bullets": [
+    "36 deaths were in Balasore and 5 in Bhadrak",
+    "146 people are still in hospital, 61 of them at SCB Medical College, Cuttack",
+    "The Crime Branch has arrested 15 people"
+   ],
+   "why": "It is one of the deadliest hooch tragedies in recent years and puts pressure on the state's excise enforcement.",
+   "more": [
+    "About 350 people were admitted. Of those still being treated, 84 are at Bhadrak district hospital and one at AIIMS Bhubaneswar.",
+    "BJD youth and student wings protested outside Chief Minister Mohan Charan Majhi's residence in Bhubaneswar. The Crime Branch, led by IG Sarthak Sarangi, is searching for more accused."
+   ],
+   "sources": [
+    {
+     "name": "The Federal (PTI)",
+     "url": "https://thefederal.com/category/states/east/odisha/odisha-hooch-tragedy-death-toll-rises-to-forty-one-fifteen-arrested-265194"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30",
    "top": true,
    "rank": 9
   },
   {
-   "id": "reko-diq",
-   "section": "world",
-   "time": "Sat, Dec 5",
-   "headline": "Militants attack Barrick's Reko Diq mine in Pakistan; hostages killed",
-   "gist": "India rejects Pakistan's claim of an \"Indian proxy\" link.",
-   "what": "Gunmen attacked a camp at **Barrick's Reko Diq copper-gold project** in Balochistan and took about two dozen people hostage. Pakistan says all attackers were killed.",
+   "id": "telangana-summit",
+   "section": "india",
+   "time": "Today",
+   "headline": "Invest Telangana summit opens today; Rajnath Singh is chief guest",
+   "gist": "Three days at Bharat Future City, with nearly a thousand exhibitors.",
+   "what": "The Invest Telangana Global Summit runs **Dec 7–9** at Bharat Future City, Hyderabad. Last year's edition produced agreements worth **₹5.75 lakh crore**.",
    "bullets": [
-    "Casualty counts differ across reports; The Hindu reports 8 hostages and a soldier killed",
-    "Foreign workers were among the dead",
-    "Indian government sources rejected Pakistan's allegation of Indian involvement"
+    "115 sessions at 13 venues; more than 4,000 registered guests",
+    "Focus sectors: defence technology, pharma, AI and agriculture",
+    "Union Coal Minister G Kishan Reddy is also attending"
    ],
-   "why": "It raises India–Pakistan tension and threatens one of the world's biggest copper projects.",
-   "more": [],
+   "why": "State investment summits signal where new factories and jobs may go; Telangana is pitching defence and pharma.",
+   "more": [
+    "The venue covers over 80,000 sq m with six exhibition halls. Organisers have not given an investment target for this year."
+   ],
    "sources": [
     {
-     "name": "The Star / Reuters",
-     "url": "https://www.thestar.com.my/news/world/2026/12/05/militants-attack-barrick039s-reko-diq-project-in-pakistan-take-hostages"
+     "name": "Siasat (PTI)",
+     "url": "https://www.siasat.com/invest-telangana-global-summit-2026-to-begin-on-monday-3594507/"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "delhi-creches",
+   "section": "india",
+   "time": "Sat, Dec 5",
+   "headline": "Delhi plans 400 new creche-cum-Anganwadi centres in ₹697 crore project",
+   "gist": "About 4,000 existing centres will be upgraded, with Asian Development Bank funding.",
+   "what": "Delhi Chief Minister Rekha Gupta announced a **₹697.10 crore** plan for 400 new creche-cum-Anganwadi centres and upgrades to about 4,000 others.",
+   "bullets": [
+    "₹577.10 crore comes from the ADB, ₹120 crore from the Delhi government",
+    "It runs for five years, July 2028 to June 2033",
+    "It covers about 4 lakh children aged 6 months to 3 years"
+   ],
+   "why": "Creches help more women stay in paid work, one of India's biggest untapped growth levers.",
+   "more": [
+    "The new centres will be on government land; the 4,000 to be upgraded are in rented buildings. About 1.2 lakh pregnant and nursing women are also covered.",
+    "NCVET will certify 10,000 interns after a one-year internship."
+   ],
+   "sources": [
+    {
+     "name": "ThePrint (PTI)",
+     "url": "https://theprint.in/india/delhi-to-get-400-new-creche-cum-anganwadi-centres-4000-others-to-be-upgraded/3118650/"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "india-biennale",
+   "section": "india",
+   "time": "Today, 5:15 pm",
+   "headline": "Modi to open India Biennale '26 at Delhi's Purana Qila today",
+   "gist": "A 108-day art show across 22 Delhi venues, with over 200 artists.",
+   "what": "PM Modi will inaugurate **India Biennale '26** at Purana Qila at about 5:15 pm. It runs until **March 21, 2027** across 22 venues.",
+   "bullets": [
+    "Over 110 exhibition projects and 145 performances and sessions",
+    "Artists from 10 countries; 108 students picked from over 850 entries",
+    "Theme: \"Tat Tvam Asi – You Are That\""
+   ],
+   "why": "A large state-backed cultural event; useful for weekend plans in Delhi through March.",
+   "more": [
+    "The biennale opened on Dec 4 and runs for 108 days, with Purana Qila as its main venue."
+   ],
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346191&reg=48&lang=2"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "states-ratify-quota",
+   "section": "politics",
+   "time": "Today",
+   "headline": "Bihar, Assam and others meet today to ratify the women's quota amendment",
+   "gist": "At least 14 states must ratify before presidential assent; Bihar wants to be first.",
+   "what": "Bihar, Manipur, Assam and Andhra Pradesh hold special assembly sittings today to ratify the **Constitution (132nd Amendment) Bill**, which brings 33% reservation for women. At least **14 states** must ratify it.",
+   "bullets": [
+    "Bihar CM Samrat Choudhary says Bihar will be \"the first to ratify\"",
+    "Chhattisgarh takes it up on Dec 9, Gujarat on Dec 10",
+    "Rajasthan, UP, Odisha and others are expected next week"
+   ],
+   "why": "Ratification by states is one of the last steps before the quota and delimitation changes take effect for the 2029 elections.",
+   "more": [
+    "Manipur's sitting was summoned by Governor Ajay Kumar Bhalla. Maharashtra and Madhya Pradesh also begin winter sessions today, but it is not clear if ratification is on their agenda.",
+    "The Rajya Sabha passed the bill 177–65 after the Lok Sabha vote."
+   ],
+   "sources": [
+    {
+     "name": "The Federal (PTI)",
+     "url": "https://thefederal.com/category/news/womens-reservation-bill-bihar-manipur-among-states-to-hold-special-assembly-sittings-265169"
     },
     {
-     "name": "The Hindu digest",
-     "url": "https://www.beloud.com/news/150999551"
+     "name": "Millennium Post",
+     "url": "https://www.millenniumpost.in/nation/congress-to-hold-cwc-meeting-on-dec-10-685906"
     }
    ],
-   "addedAt": "2026-12-06T23:30:00+05:30"
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "top": true,
+   "rank": 3
   },
   {
-   "id": "funding-week",
-   "section": "startups",
-   "time": "Sat, Dec 5",
-   "headline": "Indian startups raised $219 million this week; Astrobase led with $75 million",
-   "gist": "Funding up 49% week on week across 18 deals; AI drew six deals.",
-   "what": "Indian startups raised about **$219 million across 18 deals**, up 49% from the week before. Space-tech **Astrobase raised $75 million** in a Series A led by Peak XV.",
+   "id": "cwc-india-bloc",
+   "section": "politics",
+   "time": "Sun, Dec 6",
+   "headline": "Congress Working Committee meets Dec 10 as INDIA bloc splits over delimitation",
+   "gist": "DMK has left the bloc; most RJD and NCP(SP) MPs voted for the bill.",
+   "what": "Congress will hold a **Working Committee meeting on Dec 10** at Indira Bhawan, chaired by Mallikarjun Kharge. The INDIA bloc is split after allies backed the delimitation amendment.",
    "bullets": [
-    "FarMart (agritech) raised $35 million, Soket AI $23 million",
-    "Seed and pre-seed rounds jumped to $33.4 million",
-    "AI was the busiest sector with $55.6 million over six deals"
+    "DMK has left the bloc and voted for the bill",
+    "3 of RJD's 4 Lok Sabha MPs and 7 of NCP(SP)'s 8 voted for it",
+    "Congress may decide soon whether RJD and NCP(SP) stay in the bloc"
    ],
-   "why": "Deep tech (space, AI, chips) is now taking the biggest cheques in India.",
+   "why": "A weaker opposition makes it easier for the government to pass the remaining constitutional changes.",
    "more": [
-    "Ixana (semiconductors) raised $16 million led by 10x Founders Fund, and Ambak (lending tech) $15 million led by Z47 and Quona."
+    "The amendment raises the Lok Sabha ceiling from 543 to a maximum of 850 seats (815 for states, 35 for union territories) and state assemblies from 500 to 650, from the 2029 elections.",
+    "Rahul Gandhi and Priyanka Gandhi Vadra are expected at the CWC meeting."
    ],
    "sources": [
     {
-     "name": "Inc42",
-     "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+     "name": "Millennium Post",
+     "url": "https://www.millenniumpost.in/nation/congress-to-hold-cwc-meeting-on-dec-10-685906"
     }
    ],
-   "addedAt": "2026-12-06T23:30:00+05:30"
+   "addedAt": "2026-12-07T06:50:00+05:30"
   },
   {
-   "id": "premji-fund",
-   "section": "startups",
-   "time": "Sat, Dec 5",
-   "headline": "Azim Premji commits $1.5 billion to a new AI and chips fund",
-   "gist": "Premji Invest's fifth fund targets AI, semiconductors, hardware and robotics.",
-   "what": "Azim Premji has committed **$1.5 billion** to Premji Invest's fifth fund, focused on **AI, semiconductors, hardware and robotics**.",
+   "id": "modi-madurai",
+   "section": "politics",
+   "time": "Sun, Dec 6",
+   "headline": "Modi in Madurai: temple visit and BJP rally on women's quota",
+   "gist": "His second Madurai visit this year, with a women's wing event for 20,000-plus.",
+   "what": "PM Modi visited the **Thiruparankundram Subramanya Swamy temple** in Madurai and then joined a BJP women's wing event celebrating the **33% women's reservation** law.",
    "bullets": [
-    "ITC is reportedly in talks to buy Vahdam India for about ₹1,200 crore",
-    "PhysicsWallah plans two small acquisitions",
-    "Capria Ventures got ₹120 crore from the government fund of funds"
+    "Seating for more than 20,000; over 6,000 police from 14 districts deployed",
+    "His previous Madurai visit was on March 1",
+    "A roadshow was planned before the women's event"
    ],
-   "why": "One of India's largest single-family commitments to deep tech.",
-   "more": [],
+   "why": "Tamil Nadu is a key BJP target, and the temple and quota themes are its pitch there.",
+   "more": [
+    "The Karthigai Deepam was lit on the Thiruparankundram hill on Nov 28 after legal proceedings, a local flashpoint. Modi prayed facing the hilltop lamp pillar."
+   ],
    "sources": [
     {
-     "name": "Inc42",
-     "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+     "name": "Nation Press",
+     "url": "https://www.nationpress.com/national/pm-modi-in-madurai-temple-visit-womens-rally"
     }
    ],
-   "addedAt": "2026-12-06T23:30:00+05:30"
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "dehradun-clash",
+   "section": "politics",
+   "time": "Sun, Dec 6",
+   "headline": "BJP accuses Uttarakhand Congress chief of \"hooliganism\" after Dehradun office clash",
+   "gist": "BJP says Congress workers entered its office and defaced posters after an NSUI protest.",
+   "what": "The BJP accused Uttarakhand Congress chief **Ganesh Godiyal** of leading \"political hooliganism\" after Congress workers allegedly entered the BJP office in Dehradun and defaced posters.",
+   "bullets": [
+    "It followed NSUI protests against the delimitation bills",
+    "BJP says its members were assaulted; the report carries no direct Congress statement",
+    "Godiyal reportedly called the incident \"unfortunate\""
+   ],
+   "why": "Delimitation is turning into street-level politics in states where seat counts will change.",
+   "more": [
+    "BJP spokesperson Anukriti Gusain said the incident was \"clearly pre-planned\". Mahila Congress chief Jyoti Rautela reportedly said the workers' behaviour was wrong."
+   ],
+   "sources": [
+    {
+     "name": "ThePrint (PTI)",
+     "url": "https://theprint.in/india/bjp-accuses-uttarakhand-congress-president-godiyal-of-leading-franchise-of-political-hooliganism/3119172/"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "israel-eisenkot",
+   "section": "world",
+   "time": "Sun, Dec 6",
+   "headline": "Israel: Eisenkot says he has formed a government to replace Netanyahu",
+   "gist": "He has a week to win a confidence vote but only 46 confirmed votes of the 61 needed.",
+   "what": "Opposition leader Gadi Eisenkot told President Herzog he has formed an **\"emergency government\"**. He has one week to win a confidence vote in the 120-seat Knesset, where **61 votes** are needed.",
+   "bullets": [
+    "His confirmed support is 46; UTJ's 7 seats are uncertain",
+    "Netanyahu's bloc has 53 seats; he remains caretaker PM",
+    "Netanyahu's rotating-premiership offer was rejected outright"
+   ],
+   "why": "A change in Israel's government could shift the regional conflict that drives oil prices and Gulf shipping risk.",
+   "more": [
+    "Israel voted on Oct 27. Eisenkot's Yashar party has 21 seats in an opposition bloc of 48. It is unclear whether he will need Joint List votes to reach a majority."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "watch": "Knesset confidence vote within a week.",
+   "top": true,
+   "rank": 7
+  },
+  {
+   "id": "houthi-riyadh",
+   "section": "world",
+   "time": "Sun, Dec 6",
+   "headline": "Houthi drone hits Riyadh's landmark Faisaliah Tower",
+   "gist": "Minor damage and no injuries reported; Gulf states call it terrorism.",
+   "what": "A Houthi drone struck the east side of **Riyadh's Faisaliah Tower** on Sunday. Saudi civil defence reported minor damage, and the coalition said early checks found **no injuries**.",
+   "bullets": [
+    "Houthi spokesman Yahya Saree claimed it as a response to Saudi \"aggression\" on Sanaa",
+    "A Dec 3 strike damaged a nearby building and injured four",
+    "The coalition had warned civilians to leave a Sanaa site before a \"military response\""
+   ],
+   "why": "Attacks on Saudi cities raise the risk premium on Gulf oil, India's main supply source.",
+   "more": [
+    "A Reuters reporter saw the drone hit. GCC Secretary-General Jasem Mohamed AlBudaiwi called the attack terrorism."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "ukraine-strikes",
+   "section": "world",
+   "time": "Sat, Dec 5",
+   "headline": "Russian strikes kill at least 12 in Ukraine; Kaniv dam closed",
+   "gist": "Ballistic missiles hit Kyiv and Kaniv; US-led peace efforts remain deadlocked.",
+   "what": "Russian strikes killed **at least 12 people** across Ukraine. Zelenskyy said Russia fired **25 cruise missiles**, all shot down, and 123 long-range drones.",
+   "bullets": [
+    "Ballistic missiles hit Kyiv and Kaniv; the Kaniv dam was closed",
+    "Deaths were reported in Kyiv, Kaniv, Zaporizhzhia, Rivne and Izium",
+    "Russia said it hit military-industrial sites and downed 92 Ukrainian drones"
+   ],
+   "why": "No ceasefire keeps European energy and grain markets on edge.",
+   "more": [
+    "US peace efforts remain deadlocked, Al Jazeera reports. Secretary of State Rubio warned on Dec 3 that the war risks spreading, after missiles and drones landed in Poland."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "schumer-retire",
+   "section": "world",
+   "time": "Sun, Dec 6",
+   "headline": "Chuck Schumer won't seek re-election in 2028",
+   "gist": "The Senate's Democratic leader, 76, will leave in January 2029.",
+   "what": "Senate Democratic leader **Chuck Schumer, 76**, said he will not run in 2028, ending a career of nearly five decades in **January 2029**.",
+   "bullets": [
+    "He was re-elected Senate leader for the 120th Congress days earlier",
+    "\"It's time to pass the torch,\" he told the New York Times",
+    "\"I'm not going to be a lifer\""
+   ],
+   "why": "It opens a long Democratic succession fight that will shape US politics after Trump.",
+   "more": [
+    "Schumer announced the decision in an interview with the New York Times, reported by AP. \"This is where we pass the baton,\" he said."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera (AP)",
+     "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "modi-canada",
+   "section": "world",
+   "time": "Fri, Dec 4",
+   "headline": "Modi to visit Canada Dec 11–12 to push a trade deal",
+   "gist": "First bilateral visit by an Indian PM since 2015; aim is to finalise CEPA.",
+   "what": "PM Modi will visit **Toronto on Dec 11 and Ottawa on Dec 12**, Canada's PM Mark Carney announced. The goal is to finalise a comprehensive economic partnership agreement (**CEPA**).",
+   "bullets": [
+    "First bilateral visit to Canada by an Indian PM since 2015",
+    "Two-way trade target: $70 billion by 2030",
+    "Agenda includes energy, critical minerals, AI, defence and education"
+   ],
+   "why": "A Canada deal would open markets for Indian exporters and secure energy and critical minerals supply.",
+   "more": [
+    "Carney visited India in March 2026. Sikh groups, including the World Sikh Organization, have criticised Modi's visit."
+   ],
+   "sources": [
+    {
+     "name": "Prime Minister of Canada",
+     "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi"
+    },
+    {
+     "name": "CC.News",
+     "url": "https://ccnews.live/en/p/indian-pm-modi-to-visit-toronto-ottawa-dec-11-12-2026"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "ai-crypto-flaws",
+   "section": "tech",
+   "time": "Sat, Dec 5",
+   "headline": "Anthropic and OpenAI say their AI found weaknesses in internet encryption",
+   "gist": "No immediate threat, they say, but both are speeding up post-quantum migration to early 2027.",
+   "what": "Anthropic and OpenAI said researchers at each lab separately found **weaknesses in cryptography** while testing unreleased models. They say it is not an immediate threat and they are not close to breaking modern encryption.",
+   "bullets": [
+    "Findings were reported to the US government",
+    "One finding is unpublished and reportedly affects some standards in use today",
+    "Both are moving their post-quantum migration to the first half of 2027"
+   ],
+   "why": "Banks, payment apps and UPI rely on the same encryption; regulators may push faster upgrades.",
+   "more": [
+    "The labs say the flaws lie in the underlying mathematics and have always existed, and do not affect NIST's post-quantum standards. Anthropic earlier published a paper on theoretical weaknesses in two post-quantum algorithms, including ML-KEM.",
+    "Both companies pushed back against calls to restrict US AI firms from cryptography research."
+   ],
+   "sources": [
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/"
+    },
+    {
+     "name": "Anthropic news",
+     "url": "https://www.anthropic.com/news"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30",
+   "top": true,
+   "rank": 10
+  },
+  {
+   "id": "india-ai-law",
+   "section": "tech",
+   "time": "Sat, Dec 5",
+   "headline": "India weighs a dedicated AI law with rules for foreign firms",
+   "gist": "MeitY's consultation paper is in final review and expected in the coming weeks.",
+   "what": "MeitY is preparing a **consultation paper** on whether India needs a dedicated AI law, Inside AI reports. It is expected in the coming weeks and could affect OpenAI, Anthropic and Google.",
+   "bullets": [
+    "Foreign AI firms may need a designated India representative",
+    "Agencies could get powers to demand near-real-time access to systems and logs",
+    "Some frontier models may need safety tests before release"
+   ],
+   "why": "New compliance rules would shape how global AI products launch in India and what Indian startups must do.",
+   "more": [
+    "No blanket licensing is reportedly planned. Questions include data localisation, whether the IndiaAI Safety Institute gets binding powers, and how liability is shared between developers and deployers. MeitY did not respond before publication."
+   ],
+   "sources": [
+    {
+     "name": "Inside AI",
+     "url": "https://insideai.news/news/ai-policy-and-regulation/india-ai-regulation-foreign-firms/16625/"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "nvidia-huang-testimony",
+   "section": "tech",
+   "time": "Tue, Dec 1",
+   "headline": "Nvidia's Huang admits some chips were diverted to China, in closed-door testimony",
+   "gist": "Lawmakers cite \"willful blindness\"; Reuters says Megaspeed booked $13.3 billion of Nvidia hardware.",
+   "what": "In nearly **12 hours** of closed-door House testimony, Nvidia CEO Jensen Huang admitted some Nvidia chips were diverted to China. In 2025 he had said there was \"no evidence\" of diversion.",
+   "bullets": [
+    "House Foreign Affairs chair Brian Mast cited \"willful blindness\"",
+    "Huang did not say how many chips went to Megaspeed",
+    "Reuters reported Megaspeed booked $13.3 billion in export-controlled Nvidia hardware"
+   ],
+   "why": "Tighter US chip controls affect AI costs everywhere, including India's GPU-hungry data centre plans.",
+   "more": [
+    "The testimony also covered alleged links to a suspected Chinese spy, Alice Huang, and Huang's reinstatement as CEO. Mast noted Huang had 27 days to prepare."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "anything-shutdown",
+   "section": "startups",
+   "time": "Today, 3:12 am",
+   "headline": "Vibe-coding startup Anything shuts its AI app builder",
+   "gist": "Editor goes dark Dec 11; India's Rocket shut down days earlier.",
+   "what": "San Francisco's **Anything**, valued at **$100 million** in 2025, is shutting its AI app builder. The editor closes Dec 11 and hosting ends Jan 4.",
+   "bullets": [
+    "It had raised $11 million from Footwork, Uncork, Bessemer and M13",
+    "It claimed 1.5 million builders; Apple pulled its app twice this year",
+    "Users have until March 4 to export; it recommends Replit"
+   ],
+   "why": "A shake-out in AI app builders, including India's Rocket, shows how thin the moat is when big models add the same features.",
+   "more": [
+    "The company says it is going \"in a new direction\" and gave no reason. Its agent platform Skydive also winds down on Jan 4, with prepaid credits refunded.",
+    "Indian rival Rocket, formerly DhiWise, announced on Nov 30 that it will shut by Dec 31 after a failed $40–50 million round."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
+     "name": "Startupwire",
+     "url": "https://www.startupwire.in/post/rocket-announces-shutdown-of-its-ai-app-building-platform"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "baseten-3b",
+   "section": "startups",
+   "time": "Fri, Dec 4",
+   "headline": "AI infrastructure firm Baseten raises $3 billion at a $30 billion valuation",
+   "gist": "Led by Sands Capital and Altimeter; valuation nearly triples since June.",
+   "what": "Baseten raised a **$3 billion** Series G in two tranches at **$26 billion and $30 billion** valuations, led by Sands Capital and Altimeter.",
+   "bullets": [
+    "In June it raised $1.5 billion at $11–13 billion",
+    "Investors include Nvidia, CapitalG, General Atlantic and Greylock",
+    "It says annual recurring revenue tripled since June"
+   ],
+   "why": "Money is flowing to the companies that run AI models, not just those that build them.",
+   "more": [
+    "Baseten, founded in 2019 by Tuhin Srivastava and Phil Howes, hosts AI models for customers such as Canva, Coinbase, Datadog and HubSpot. It reports net dollar retention above 400%."
+   ],
+   "sources": [
+    {
+     "name": "The American Bazaar",
+     "url": "https://americanbazaaronline.com/2026/12/04/baseten-raises-3-billion-in-series-g-funding-at-30-billion-valuation-493862/"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
+  },
+  {
+   "id": "cognition-78b",
+   "section": "startups",
+   "time": "Fri, Dec 4",
+   "headline": "Cognition raises over $3 billion at a $78 billion valuation",
+   "gist": "AI coding firm's annual revenue run rate passed $1.4 billion.",
+   "what": "AI coding company Cognition raised **more than $3 billion** at a **$78 billion** valuation, up from $48 billion in September.",
+   "bullets": [
+    "Backers include Founders Fund, General Catalyst, Lightspeed and Khosla",
+    "Its revenue run rate rose from nearly $900 million in September to over $1.4 billion",
+    "It has raised over $6 billion in total"
+   ],
+   "why": "AI coding tools are reshaping software work, the core of India's IT services industry.",
+   "more": [
+    "The September round of $2 billion was led by a16z and Accel. In May it raised $1 billion at $26 billion."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+    }
+   ],
+   "addedAt": "2026-12-07T06:50:00+05:30"
   }
  ]
 }
