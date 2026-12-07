@@ -33,7 +33,7 @@
    LAYOUT  phone = masthead + market tape on top, controls in a floating thumb bar; desktop = section
            rail on the left, header aligned to the reading column. */
 :root{color-scheme:light dark;
---bg:light-dark(#f2f3f5,#0a0b0d);--card:light-dark(#ffffff,#141518);--ink:light-dark(#0d0f12,#f2f3f5);--sub:light-dark(#596170,#9199a5);
+--bg:light-dark(#f2f3f5,#0a0b0d);--card:light-dark(#ffffff,#141518);--ink:light-dark(#0d0f12,#f2f3f5);--sub:light-dark(#4b5361,#aab1bc);--ink2:light-dark(#262b33,#d9dde3);
 --line:light-dark(#e1e4ea,#25272c);--soft:light-dark(#eaecf0,#1c1e22);--up:light-dark(#0b7a43,#3fd283);--dn:light-dark(#c42b1f,#ff6f61);
 --upbg:light-dark(#0b7a4314,#3fd2831c);--dnbg:light-dark(#c42b1f12,#ff6f611c);
 --shadow:light-dark(0 0 0 1px #e1e4ea,0 0 0 1px #25272c);--lift:light-dark(0 18px 40px -20px #0b1a3a55,0 18px 40px -18px #000);
@@ -99,9 +99,10 @@ h1{font:600 38px/1 var(--serif);margin:4px 0 0;letter-spacing:-.025em;font-varia
 .row .open{text-align:left;padding:15px 0 15px 16px}
 .row .meta{font-size:12px;color:var(--sub);display:flex;gap:7px;align-items:center;margin-bottom:5px;flex-wrap:wrap}
 .row .hl{font:600 20px/1.2 var(--serif);display:block;letter-spacing:-.012em;text-wrap:pretty}
-.row .gist{font-size:14.5px;color:var(--sub);line-height:1.42;display:block;margin-top:6px}
+.row .gist{font-size:15px;color:var(--ink2);line-height:1.42;display:block;margin-top:6px}
 .row.lead .hl{font-size:25px;line-height:1.14}
-.row.read .in{opacity:.55;box-shadow:none}
+.row.read .in{box-shadow:none;background:var(--soft)}
+.row.read .hl:after{content:"  ✓ read";font:500 12px var(--mono);color:var(--sub);letter-spacing:0}
 .row .open:hover .hl{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .pick{height:100%;min-height:56px;display:grid;place-items:start center;padding-top:16px}
 .pick i{width:24px;height:24px;border:1.5px solid var(--line);border-radius:12px;display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700}
@@ -161,7 +162,7 @@ h1{font:600 38px/1 var(--serif);margin:4px 0 0;letter-spacing:-.025em;font-varia
 .must button{display:grid;grid-template-columns:30px 1fr;gap:8px;width:100%;text-align:left;padding:9px 0}
 .must .n{font:600 16px/1.38 var(--serif);color:var(--cc);font-variant-numeric:tabular-nums}
 .must .l{font-size:15px;line-height:1.38}
-.must li.read{opacity:.5}
+.must li.read .n span{visibility:hidden}.must li.read .n:before{content:"✓";position:absolute;color:var(--up);font-weight:700}.must .n{position:relative}
 .must button:hover .l{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .cta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 0 2px;padding-top:10px;border-top:1px solid var(--line)}
 .cta button{background:var(--ink);color:var(--bg);font-weight:700;font-size:14px;padding:0 18px;min-height:42px;border-radius:999px}
@@ -178,7 +179,7 @@ h1{font:600 38px/1 var(--serif);margin:4px 0 0;letter-spacing:-.025em;font-varia
 .tl li:before{content:"";position:absolute;left:-22px;top:.45em;width:10px;height:10px;border-radius:5px;background:var(--bg);border:2px solid var(--sc)}
 .tl li:last-child:before{background:var(--sc)}
 .tl .when{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--sub)}
-.dek{color:var(--sub);margin:0 0 6px;font-size:15px}
+.dek{color:var(--ink2);margin:0 0 6px;font-size:15px}
 /* what changed */
 .since{font-size:14.5px;line-height:1.45;border-left:3px solid var(--cc);padding:2px 0 2px 10px;margin:0 0 12px}
 .since b{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--cc);margin-right:6px}
