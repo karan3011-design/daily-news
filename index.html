@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Daily News</title>
-<meta name="theme-color" content="#f3efe7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f3f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0b0d" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -15,39 +15,34 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT@9..144,500..700,0..100&display=swap" rel="stylesheet">
-<script>
-(function(){var q=new URLSearchParams(location.search).get('look');var l=q||localStorage.getItem('dn.look')||'';try{l=JSON.parse(l)}catch(e){}
-if(q)localStorage.setItem('dn.look',JSON.stringify(q));if(l&&l!=='classic'){document.documentElement.dataset.look=l;}
-var F={broad:'Source+Serif+4:opsz,wght@8..60,400..700&family=Instrument+Sans:wght@400..700',desk:'Geist:wght@400..800&family=Geist+Mono:wght@400..600'};
-if(F[l])document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family='+F[l]+'&display=swap">');})();
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
 <style>
-/* DESIGN LANGUAGE (keep every change inside these rules)
-   VOICE   a pocket newspaper: warm, exact, calm. No gradients, no emoji, no shouting colour.
-   SURFACE warm paper desk (--bg) with paper cards (--card). Depth = one soft shadow (--shadow) for
-           resting things, one lift (--lift) for things that float (story sheet, thumb bar, pick bar).
-   COLOUR  ink + paper do the work. One brand accent (--sc, coral) for "today / brief" signals.
-           Each section owns one ink colour (--c-*), used only as: dot, kicker, card top bar, bullet,
-           link text. Never as a fill behind text. Up/down are green/red and only for numbers.
-   TYPE    Fraunces = headlines and numerals that rank (h1 40/46, card h2 27-36, row 20, lead row 25).
-           Figtree = everything you read (body 17 default, small 15, meta 13, label 11 caps +.12em).
-   SHAPE   radius 12 inner boxes, 16 tiles, 20 panels and rows, 28 story sheets, pill for controls.
+/* DESIGN LANGUAGE "Desk" (keep every change inside these rules)
+   VOICE   a trader's morning sheet: crisp, exact, a little loud where it counts. No gradients, no emoji.
+   SURFACE cool grey desk (--bg), white / graphite cards (--card) outlined by a 1px hairline (--shadow).
+           One lift (--lift) only for things that float (story sheet, thumb bar, pick bar).
+   COLOUR  ink + grey do the work. ONE brand signal: acid lime. --hl is the lime FILL (active tab, badges,
+           progress, logo) always with near-black text on it. --sc is the accent as TEXT (olive in light,
+           lime in dark). Section colours (--c-*) only as: square chip, kicker, bullet, tinted label.
+           Up/down are green/red and only for numbers.
+   TYPE    Geist 700-800 tight (-.035em) = headlines; Geist 400-600 = everything you read (body 17,
+           small 15, meta 13). Geist Mono = numbers, ranks, dates, times, labels (11 caps +.08em).
+   SHAPE   radius 6 chips, 12 inner boxes, 14 rows and panels, 20 story sheets, pill for controls.
    SPACE   4-pt grid: 4 8 12 16 24 32. Section blocks start with a .lab caption, 24 above, 8 below.
    MOTION  only to explain a change of place (swipe, sheet); off under reduced motion.
-   LAYOUT  phone = content top, controls in a floating thumb bar; desktop = section rail on the left,
-           header aligned to the reading column. */
+   LAYOUT  phone = masthead + market tape on top, controls in a floating thumb bar; desktop = section
+           rail on the left, header aligned to the reading column. */
 :root{color-scheme:light dark;
---bg:light-dark(#f3efe7,#0b0b0c);--card:light-dark(#fffdf8,#161618);--ink:light-dark(#17140f,#f3efe8);--sub:light-dark(#6d665b,#a19b91);
---line:light-dark(#e6e0d4,#26262a);--soft:light-dark(#ece6da,#202024);--up:light-dark(#0b7a43,#3fd283);--dn:light-dark(#c42b1f,#ff6f61);
+--bg:light-dark(#f2f3f5,#0a0b0d);--card:light-dark(#ffffff,#141518);--ink:light-dark(#0d0f12,#f2f3f5);--sub:light-dark(#596170,#9199a5);
+--line:light-dark(#e1e4ea,#25272c);--soft:light-dark(#eaecf0,#1c1e22);--up:light-dark(#0b7a43,#3fd283);--dn:light-dark(#c42b1f,#ff6f61);
 --upbg:light-dark(#0b7a4314,#3fd2831c);--dnbg:light-dark(#c42b1f12,#ff6f611c);
---shadow:light-dark(0 1px 2px #3a2f1a0f,0 0 0 1px #ffffff08);--lift:light-dark(0 10px 30px -12px #3a2f1a40,0 10px 30px -12px #000);
---sc:light-dark(#d9482b,#ff7a5c);
+--shadow:light-dark(0 0 0 1px #e1e4ea,0 0 0 1px #25272c);--lift:light-dark(0 18px 40px -20px #0b1a3a55,0 18px 40px -18px #000);
+--hl:#c6f24e;--onhl:#0a0b0d;--sc:light-dark(#4a6b00,#c6f24e);
 --c-markets:light-dark(#138a4b,#3fcf86);--c-econ-in:light-dark(#a87c00,#e8b923);--c-econ-gl:light-dark(#2f55c9,#7d9bff);
 --c-india:light-dark(#d26f00,#ff9f3a);--c-politics:light-dark(#c0263a,#ff6b7d);--c-world:light-dark(#0f8577,#3fd1bf);
 --c-tech:light-dark(#6d48d6,#a98bff);--c-startups:light-dark(#c03597,#f477cf);--c-etpicks:light-dark(#5f7f1a,#a8cf55);
---c-social:light-dark(#1281c4,#5cb8f0);--c-neutral:light-dark(#8a7f6c,#a49a88);--fs:17px;--top:env(safe-area-inset-top);--bot:env(safe-area-inset-bottom);
---serif:Fraunces,Georgia,serif;--sans:Figtree,system-ui,sans-serif}
+--c-social:light-dark(#1281c4,#5cb8f0);--c-neutral:light-dark(#7a8290,#9199a5);--fs:17px;--top:env(safe-area-inset-top);--bot:env(safe-area-inset-bottom);
+--serif:Geist,system-ui,sans-serif;--sans:Geist,system-ui,sans-serif;--mono:"Geist Mono",ui-monospace,monospace}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.58 var(--sans);overflow:hidden;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
@@ -163,7 +158,7 @@ h1{font:600 38px/1 var(--serif);margin:4px 0 0;letter-spacing:-.025em;font-varia
 /* 5-minute brief */
 .must{margin:0;padding:0;list-style:none}
 .must li{border-bottom:1px solid var(--line)}.must li:last-child{border:0}
-.must button{display:grid;grid-template-columns:24px 1fr;gap:8px;width:100%;text-align:left;padding:9px 0}
+.must button{display:grid;grid-template-columns:30px 1fr;gap:8px;width:100%;text-align:left;padding:9px 0}
 .must .n{font:600 16px/1.38 var(--serif);color:var(--cc);font-variant-numeric:tabular-nums}
 .must .l{font-size:15px;line-height:1.38}
 .must li.read{opacity:.5}
@@ -241,70 +236,68 @@ nav{position:fixed;left:10px;right:10px;bottom:calc(var(--bot) + 10px);z-index:5
  .xs{flex-wrap:wrap;overflow:visible;margin:0;padding:2px 0 4px}
  .xbtn{flex:1 1 190px;width:auto}
 }
-/* LOOKS (trial). Classic = everything above. html[data-look] swaps tokens and a few shapes only. */
-/* Broadsheet: newsprint white, ink black, one red accent, hairline rules instead of cards */
-html[data-look=broad]{
---bg:light-dark(#fbfaf7,#101113);--card:light-dark(#fbfaf7,#101113);--ink:light-dark(#121212,#ededeb);--sub:light-dark(#5e5e5a,#a3a3a0);
---line:light-dark(#dcdad4,#2a2b2e);--soft:light-dark(#f0eee9,#1b1c1f);--sc:light-dark(#c4161c,#ff5a52);
---shadow:none;--lift:light-dark(0 12px 32px -16px #0003,0 12px 32px -16px #000);
---serif:"Source Serif 4",Georgia,serif;--sans:"Instrument Sans",system-ui,sans-serif}
-[data-look=broad] .panel{border-radius:0;padding:0;border-top:2px solid var(--ink);background:none}
-[data-look=broad] .must .n{color:var(--ink);font-weight:700;font-size:18px}
-[data-look=broad] .must .l{font-size:16px}
-[data-look=broad] h1{font-weight:700;font-size:46px;letter-spacing:-.03em;font-variation-settings:normal}
-[data-look=broad] .date b,[data-look=broad] .card h2,[data-look=broad] .row .hl{font-variation-settings:normal}
-[data-look=broad] .date b{font-weight:700}
-[data-look=broad] .row .in{border-radius:0;border-bottom:1px solid var(--line);background:var(--bg)}
-[data-look=broad] .row{border-radius:0;background:none}
-[data-look=broad] .list{gap:0}
-[data-look=broad] .row .hl{font-size:21px;font-weight:600}
-[data-look=broad] .row.lead .hl{font-size:28px}
-[data-look=broad] .q{border-radius:0;background:none;border-left:1px solid var(--line);padding:4px 12px;min-width:112px}
-[data-look=broad] .q i,[data-look=broad] .q i.up,[data-look=broad] .q i.dn{background:none;padding:0}
-[data-look=broad] .xbtn{border-radius:0;background:none;border-left:0;border-top:2px solid var(--cc);padding:10px 2px}
-[data-look=broad] .card>.sheetc{border-radius:6px;box-shadow:0 0 0 1px var(--line),var(--lift)}
-[data-look=broad] .card>.sheetc:before{left:0;right:0;height:3px;border-radius:0}
-[data-look=broad] .card h2{font-weight:700;letter-spacing:-.025em;font-size:clamp(29px,8vw,40px);line-height:1.08}
-[data-look=broad] .why{background:none;border-left:3px solid var(--cc);border-radius:0;padding:2px 0 2px 14px}
-[data-look=broad] .tab[aria-current=true]{background:var(--sc);color:#fff}
-[data-look] .tab[aria-current=true] .dot{display:none}
-[data-look=broad] .seg,[data-look=broad] .seg button{border-radius:6px}
-[data-look=broad] .ib{box-shadow:0 0 0 1px var(--line);background:none}
-@media (min-width:980px){[data-look=broad] .tab{border-radius:4px}}
-/* Desk: crisp neutral grey, one acid-lime accent in dark, numbers in mono, bold grotesque headlines */
-html[data-look=desk]{
---bg:light-dark(#f4f5f7,#0a0b0d);--card:light-dark(#ffffff,#141518);--ink:light-dark(#0d0f12,#f2f3f5);--sub:light-dark(#5b6370,#9199a5);
---line:light-dark(#e3e6eb,#24262b);--soft:light-dark(#eceef2,#1c1e22);--sc:light-dark(#3b5bff,#c6f24e);
---shadow:light-dark(0 0 0 1px #e3e6eb,0 0 0 1px #24262b);--lift:light-dark(0 16px 40px -18px #0b1a3a40,0 16px 40px -18px #000);
---serif:Geist,system-ui,sans-serif;--sans:Geist,system-ui,sans-serif;--mono:"Geist Mono",ui-monospace,monospace}
-[data-look=desk] h1{font-weight:700;letter-spacing:-.04em;font-size:40px}
-[data-look=desk] .date b{font-weight:700;letter-spacing:-.03em;font-size:21px}
-[data-look=desk] .card h2{font-weight:700;letter-spacing:-.035em;font-size:clamp(26px,7vw,36px);line-height:1.08}
-[data-look=desk] .row .hl{font-weight:650;letter-spacing:-.02em;font-size:19px;line-height:1.25}
-[data-look=desk] .row.lead .hl{font-size:23px}
-[data-look=desk] .xbtn b,[data-look=desk] .sheet h3{font-weight:700;letter-spacing:-.03em}
-[data-look=desk] .must .n,[data-look=desk] .rank{font:600 13px/1.6 var(--mono);color:var(--sub)}
-[data-look=desk] .q b,[data-look=desk] .q i,[data-look=desk] .cal li span,[data-look=desk] .deals .amt,[data-look=desk] .figs{font-family:var(--mono);letter-spacing:-.02em}
-[data-look=desk] .q b{font-weight:600;font-size:18px}
-[data-look=desk] .cal li span{color:var(--ink);font-size:13px}
-[data-look=desk] .kick{color:var(--sub)}
-[data-look=desk] .tab[aria-current=true]{background:var(--sc);color:light-dark(#fff,#0a0b0d)}
-[data-look=desk] .row,[data-look=desk] .row .in,[data-look=desk] .panel{border-radius:14px}
-[data-look=desk] .card>.sheetc{border-radius:20px;box-shadow:var(--shadow),var(--lift)}
-[data-look=desk] .card>.sheetc:before{display:none}
-[data-look=desk] .card .meta .secname{background:color-mix(in srgb,var(--cc) 16%,transparent);padding:3px 8px;border-radius:6px}
-[data-look=desk] .card .meta .dot{display:none}
-[data-look=desk] .why{background:none;box-shadow:inset 0 0 0 1px var(--line)}
-[data-look=desk] .xbtn{border-left:0;box-shadow:var(--shadow)}
+/* DESK CHARACTER */
+.logo{width:34px;height:34px;flex:none;border-radius:9px;background:var(--hl);color:var(--onhl);display:grid;place-items:center;font:800 15px/1 var(--sans);letter-spacing:-.06em;margin-right:6px}
+.date b{font:750 21px/1.1 var(--sans);letter-spacing:-.035em}
+.date em{font-family:var(--mono);font-size:11px;letter-spacing:.02em;text-transform:uppercase}
+header{flex-wrap:wrap;row-gap:10px}
+.tape{flex:0 0 100%;order:9;display:flex;gap:16px;overflow-x:auto;scrollbar-width:none;font:500 12px/1 var(--mono);letter-spacing:-.01em;white-space:nowrap;
+ border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 18px;margin:0 -18px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.tape::-webkit-scrollbar{display:none}
+.tape:empty{display:none}
+.tape>span{flex:none;color:var(--sub)}.tape b{font-weight:600;color:var(--ink);margin-left:6px}.tape i{font-style:normal;margin-left:5px}
+.tape i.up{color:var(--up)}.tape i.dn{color:var(--dn)}
+h1{font:800 42px/1 var(--sans);letter-spacing:-.05em;margin-top:6px}
+.kick{font-family:var(--mono);font-weight:500;letter-spacing:.06em;color:var(--sub)}
+.kick:before{content:"";display:inline-block;width:8px;height:8px;background:var(--hl);margin-right:7px;vertical-align:0;border-radius:2px}
+.lab{font-family:var(--mono);font-weight:500;letter-spacing:.08em}
+.lab small{font-family:var(--sans)}
+.dot{border-radius:2px}
+.card h2{font-weight:750;letter-spacing:-.035em;font-size:clamp(26px,7vw,36px);line-height:1.08;font-variation-settings:normal}
+.row .hl{font-weight:650;letter-spacing:-.022em;font-size:19px;line-height:1.25}
+.row.lead .hl{font-size:23px}
+.xbtn b,.sheet h3{font-weight:700;letter-spacing:-.03em}
+.must .n,.rank{font:500 13px/1.75 var(--mono);color:var(--sub)}
+.q b,.q i,.cal li span,.deals .amt,.figs,.pos .cnt,.tab small,.bars em,.tl .when{font-family:var(--mono);letter-spacing:-.02em}
+.q b{font-weight:600;font-size:18px}
+.q>span{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.03em}
+.cal li span{color:var(--ink);font-size:13px}
+.tab[aria-current=true]{background:var(--hl);color:var(--onhl)}
+.tab[aria-current=true] .dot{display:none}
+.row,.row .in,.panel{border-radius:14px}
+.card>.sheetc{border-radius:20px;box-shadow:var(--shadow),var(--lift)}
+.card>.sheetc:before{display:none}
+.card .meta .secname,.row .meta .secname{background:color-mix(in srgb,var(--cc,currentColor) 15%,transparent);padding:3px 7px;border-radius:6px}
+.card .meta .dot{display:none}
+.card .meta,.row .meta{font-family:var(--mono);font-size:11.5px;letter-spacing:-.01em}
+.secname{font-family:var(--sans)}
+.why{background:none;box-shadow:inset 0 0 0 1px var(--line)}
+.why b,.since b{font-family:var(--mono);font-weight:500;letter-spacing:.08em}
+.xbtn{border-left:0;box-shadow:var(--shadow);position:relative;padding-top:16px}
+.xbtn:before{content:"";position:absolute;left:14px;top:0;width:28px;height:3px;background:var(--cc);border-radius:0 0 3px 3px}
+.new{background:var(--hl);color:var(--onhl)}
+.row.picked .pick i{background:var(--hl);border-color:var(--hl);color:var(--onhl)}
+.prog{background:var(--hl);height:3px}
+.cta button,.pickbar button{background:var(--ink);color:var(--bg)}
+.ib{box-shadow:var(--shadow)}
+@media (min-width:980px){
+ nav:before{content:"N";width:34px;height:34px;border-radius:9px;background:var(--hl);color:var(--onhl);display:grid;place-items:center;font:800 15px/1 var(--sans);padding:0;margin:4px 12px 22px}
+ .tab{border-radius:10px}
+ header .logo{display:none}
+ .tape{margin:0;padding:8px 0}
+ h1{font-size:50px}
+}
 </style>
 </head>
 <body>
 <div class="app">
   <header>
+    <div class="logo" aria-hidden="true">N</div>
     <div class="date" id="date"><b>Daily News</b>Loading…</div>
     <button class="ib" id="searchBtn" aria-label="Search">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
     <button class="ib" id="sizeBtn" aria-label="Text size">Aa</button>
+    <div class="tape" id="tape"></div>
   </header>
   <main id="main"><div class="err">Loading today's edition…</div></main>
   <nav><div class="tabs" id="tabs"></div></nav>
@@ -363,7 +356,8 @@ function glossify(html){
 function header(){
   const d=new Date(D.updated);
   const day=d.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',timeZone:'Asia/Kolkata'});
-  $('date').innerHTML='<b>'+esc(day)+'</b><em>'+esc(D.edition||'Edition')+' · updated '+esc(fmtTime(D.updated))+'</em>';
+  $('date').innerHTML='<b>'+esc(day)+'</b><em>'+esc(D.edition||'Edition')+' · '+esc(fmtTime(D.updated))+' IST</em>';
+  $('tape').innerHTML=(D.markets||[]).map(q=>{const p=Number(q.pct),ok=q.pct!=null&&q.pct!==''&&!isNaN(p);return '<span>'+esc(q.name)+'<b>'+esc(q.value)+'</b>'+(ok?'<i class="'+(p>0?'up':p<0?'dn':'')+'">'+(p>0?'+':p<0?'−':'')+Math.abs(p).toFixed(2)+'%</i>':'')+'</span>'}).join('');
 }
 function tabs(){
   $('tabs').innerHTML=visibleSecs().map(s=>{
@@ -388,7 +382,7 @@ function rowHtml(s,showSec,rank){
 const etFrom=id=>{const n=[...new Set((D.etpicks||[]).filter(x=>x.storyId===id).map(x=>x.newsletter))];return n.length?' · in '+esc(n.join(', ')):''};
 function mustHtml(a){
   const n=a.filter(s=>!read.has(s.id)).length;
-  return '<div class="panel"><ol class="must">'+a.map((s,i)=>{const c=secOf(s.section);return '<li class="'+(read.has(s.id)?'read':'')+'" style="--cc:'+c.c+'"><button class="mustgo" data-id="'+esc(s.id)+'"><span class="n">'+(i+1)+'</span><span class="l">'+md(esc(s.must||s.gist||s.headline))+'</span></button></li>'}).join('')+
+  return '<div class="panel"><ol class="must">'+a.map((s,i)=>{const c=secOf(s.section);return '<li class="'+(read.has(s.id)?'read':'')+'" style="--cc:'+c.c+'"><button class="mustgo" data-id="'+esc(s.id)+'"><span class="n"><span>'+String(i+1).padStart(2,'0')+'</span></span><span class="l">'+md(esc(s.must||s.gist||s.headline))+'</span></button></li>'}).join('')+
    '</ol><div class="cta"><span>'+(n?n+' to go · about '+Math.max(1,Math.round(n*0.5))+' min':'All 10 read')+'</span><button id="readTop">'+(n?'Read them as cards':'Read again')+'</button></div></div>'}
 function explHtml(){const x=D.explainers||[];if(!x.length)return '';
   return '<div class="lab">Big running stories <small>how we got here</small></div><div class="xs">'+x.map(e=>{const s=byId((e.storyIds||[])[0]);const c=secOf(s?s.section:'top');
@@ -442,7 +436,7 @@ function cardHtml(s,i,n){
   '<div class="more"><button class="morebtn" data-l="'+mlabel(s)+'">'+mlabel(s)+'</button><div class="ext">'+more+
   (s.figures?'<div class="figs">'+esc(s.figures)+'</div>':'')+(s.watch?'<p><b>What to watch:</b> '+esc(s.watch)+'</p>':'')+
   '<div class="src">'+(s.reportedBy?'Reported by '+esc(s.reportedBy)+'. ':'')+'Sources: '+src+'</div></div></div>'+
-  '<div class="pos"><span>'+(i+1)+' of '+n+'<span class="hint"> · ↑↓ next story · ←→ next section · or drag</span></span>'+saveBtn(saved.has(s.id))+'</div></div></article>'}
+  '<div class="pos"><span><span class="cnt">'+String(i+1).padStart(2,'0')+' / '+String(n).padStart(2,'0')+'</span><span class="hint"> · ↑↓ next story · ←→ next section · or drag</span></span>'+saveBtn(saved.has(s.id))+'</div></div></article>'}
 const BM='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
 const saveBtn=on=>'<button class="save" aria-pressed="'+on+'" title="Keep this story in your Saved tab">'+BM+(on?'Saved':'Save')+'</button>';
 function renderCards(){
@@ -481,8 +475,7 @@ document.addEventListener('click',e=>{
   if(t.id==='cDn')return cardStep(1);
   if(t.classList.contains('term')){const k=t.dataset.t;return sheet('<h3>'+esc(k)+'</h3><p>'+esc((D.glossary||{})[k]||'')+'</p><button class="close">Close</button>')}
   if(t.classList.contains('close'))return $('sheet').classList.remove('on');
-  if(t.id==='sizeBtn'){const f=store.get('fs',17),lk=store.get('look','classic');return sheet('<h3>Text size</h3><div class="sizes">'+[15,17,19,21].map(n=>'<button data-fs="'+n+'" aria-pressed="'+(n===f)+'" style="font-size:'+n+'px">Aa</button>').join('')+'</div><h3 style="margin-top:22px">Look</h3><div class="sizes">'+[['classic','Classic'],['broad','Broadsheet'],['desk','Desk']].map(([k,n])=>'<button data-look="'+k+'" aria-pressed="'+(k===lk)+'">'+n+'</button>').join('')+'</div><button class="close">Done</button>')}
-  if(t.dataset.look){store.set('look',t.dataset.look);location.replace(location.pathname);return}
+  if(t.id==='sizeBtn'){const f=store.get('fs',17);return sheet('<h3>Text size</h3><div class="sizes">'+[15,17,19,21].map(n=>'<button data-fs="'+n+'" aria-pressed="'+(n===f)+'" style="font-size:'+n+'px">Aa</button>').join('')+'</div><button class="close">Done</button>')}
   if(t.dataset.fs){setSize(+t.dataset.fs);document.querySelectorAll('[data-fs]').forEach(b=>b.setAttribute('aria-pressed',b===t));return}
   if(t.id==='searchBtn'){sheet('<h3>Search today</h3><input id="q" type="search" placeholder="Nifty, RBI, Trump, funding…" autocomplete="off"><ul class="list" id="res"></ul><button class="close">Close</button>');const q=$('q');q.focus();
     q.oninput=()=>{const v=q.value.trim().toLowerCase();$('res').innerHTML=v.length<2?'':D.stories.filter(s=>(s.headline+' '+s.gist+' '+s.what).toLowerCase().includes(v)).slice(0,20).map(s=>rowHtml(s,true)).join('')||'<li class="empty">No matches</li>'};return}
