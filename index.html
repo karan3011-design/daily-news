@@ -68,6 +68,15 @@ h1{font:600 38px/1 var(--serif);margin:4px 0 0;letter-spacing:-.025em;font-varia
 .cal{margin:0;padding:0;list-style:none}
 .cal li{display:grid;grid-template-columns:4.6em 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.4}
 .cal li:last-child{border:0}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:1px 6px;border-radius:6px;margin-right:6px;background:var(--line);color:var(--sub);vertical-align:1px}
+.fpc{margin:18px 4px 0;font-size:13px;color:var(--sub)}
+.fpc summary{cursor:pointer;list-style:none}
+.fpc summary::-webkit-details-marker{display:none}
+.fpc summary b{color:var(--ink,inherit)}
+.fpc ul{margin:8px 0 0;padding:0;list-style:none}
+.fpc li{padding:6px 0;border-bottom:1px solid var(--line);line-height:1.4}
+.fpc li i{font-style:normal;font-weight:700}
+.fpc .jump{background:none;border:0;padding:0;font:inherit;color:var(--sc,inherit);text-decoration:underline;cursor:pointer}
 .cal li span{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--sc)}
 .list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .row{position:relative;overflow:hidden;border-radius:20px;touch-action:pan-y;background:var(--soft)}
@@ -240,6 +249,10 @@ function tabs(){
 function strip(items){return items&&items.length?'<div class="strip">'+items.map(q=>{
   const p=Number(q.pct);const cl=p>0?'up':p<0?'dn':'';
   return '<div class="q"><span>'+esc(q.name)+'</span><b>'+esc(q.value)+'</b><i class="'+cl+'">'+(isNaN(p)||q.pct==null?'—':(p>0?'▲ ':p<0?'▼ ':'')+Math.abs(p).toFixed(2)+'%')+'</i></div>'}).join('')+'</div>'+(D.marketsAsOf?'<div class="asof">As of '+esc(D.marketsAsOf)+'</div>':''):''}
+function today(items){return items&&items.length?'<div class="panel"><ul class="cal">'+items.map(c=>'<li><span>'+esc(c.time)+'</span><div>'+(c.where?'<span class="tag">'+esc(c.where)+'</span>':'')+esc(c.what)+'</div></li>').join('')+'</ul></div>':''}
+function frontCheck(c){if(!c||!c.length)return '';const ins=c.filter(x=>x.status==='covered').length,outs=new Set(c.map(x=>x.outlet)).size;
+  return '<details class="fpc"><summary>Front-page check: <b>'+ins+' of '+c.length+'</b> lead stories from '+outs+' papers are in today\'s edition. Tap to see.</summary><ul>'+
+  c.map(x=>'<li><i>'+esc(x.outlet)+':</i> '+esc(x.lead)+' — '+(x.status==='covered'?'<button class="jump" data-id="'+esc(x.storyId||'')+'">in today\'s edition →</button>':'left out: '+esc(x.reason||''))+'</li>').join('')+'</ul></details>'}
 function cal(items){return items&&items.length?'<div class="panel"><ul class="cal">'+items.map(c=>'<li><span>'+esc(c.when)+'</span><div>'+esc(c.what)+'</div></li>').join('')+'</ul></div>':''}
 function rowHtml(s,showSec,rank){
   const sec=secOf(s.section);
@@ -252,6 +265,7 @@ function renderList(){
   const unread=a.filter(s=>!read.has(s.id)).length;
   let h='<div class="pane" id="pane"><div class="wrap"><div class="sechead"><div><div class="kick">'+(cur==='saved'?'Kept on this device':unread?unread+' unread':'All caught up')+'</div><h1>'+esc(sec.name)+'</h1></div>'+seg()+'</div>';
   if(cur==='top'&&D.brief&&D.brief.length)h+='<div class="lab">In 60 seconds</div><div class="panel"><ul class="brief">'+D.brief.map(b=>'<li>'+esc(b)+'</li>').join('')+'</ul></div>';
+  if((cur==='top'||cur==='markets'||cur==='econ-in'||cur==='econ-gl')&&D.today&&D.today.length)h+='<div class="lab">What\'s on today</div>'+today(D.today);
   if(cur==='top'||cur==='markets')h+='<div class="lab">Markets</div>'+strip(D.markets);
   if(cur==='markets'&&D.watchlist&&D.watchlist.length)h+='<div class="lab">Your watchlist</div>'+strip(D.watchlist);
   if(cur==='top'||cur==='econ-in'||cur==='econ-gl'||cur==='markets')h+=D.calendar&&D.calendar.length?'<div class="lab">Coming up</div>'+cal(D.calendar):'';
@@ -259,6 +273,7 @@ function renderList(){
   if(!a.length)h+='<div class="empty">'+(cur==='saved'?'Open any story and tap Save to keep it here. Saved stories stay on this phone or computer even after the next edition replaces today\'s.':'Nothing new here right now.')+'</div>';
   let divided=false,rk=0;
   h+='<ul class="list">'+a.map(s=>{let x='';if(!divided&&read.has(s.id)&&a.some(y=>!read.has(y.id))){divided=true;x='<li class="divider">Already read</li>'}return x+rowHtml(s,cur==='top'||cur==='saved',cur==='top'&&!read.has(s.id)?++rk:0)}).join('')+'</ul>';
+  if(cur==='top')h+=frontCheck(D.coverage);
   if(skip.size&&cur!=='saved'&&cur!=='top')h+='<button class="linkbtn" id="unskip">Show skipped stories</button>';
   h+='<div class="pickbar" id="pickbar"></div></div></div>';
   $('main').innerHTML=h;pickbar();
@@ -302,6 +317,7 @@ document.addEventListener('click',e=>{
   if(t.dataset.m){mode=t.dataset.m;store.set('mode',mode);only=null;return render()}
   if(t.classList.contains('open')){$('sheet').classList.remove('on');startAt=t.closest('.row').dataset.id;only=null;mode='swipe';return renderCards()}
   if(t.classList.contains('pick')){const r=t.closest('.row'),id=r.dataset.id;picked.has(id)?picked.delete(id):picked.add(id);r.classList.toggle('picked');t.querySelector('i').textContent=picked.has(id)?'✓':'';return pickbar()}
+  if(t.classList.contains('jump')){const id=t.dataset.id;if(D.stories.some(x=>x.id===id)){only=[id];return renderCards()}return}
   if(t.id==='readPicked'){only=[...picked];return renderCards()}
   if(t.id==='backList'){only=null;picked.clear();mode=store.get('mode','list');return render()}
   if(t.id==='unskip'){D.stories.filter(s=>s.section===cur).forEach(s=>skip.delete(s.id));save();return render()}
