@@ -31,7 +31,24 @@ Mark the 8 to 10 most important stories with `"top": true` and `"rank"` 1 to 10.
 - Keep cost low: hand bulk reading and shortlisting to a subagent on the cheapest model (Agent tool, `model: "haiku"`), one per two or three sections, asking each to return a shortlist with URLs and key facts. Write the final cards yourself.
 - Find what the top papers are leading with: Economic Times, Mint, Business Standard, WSJ, FT, Bloomberg, Reuters headlines, via WebSearch (`mode: "extended"` for fresh news).
 - **Paywalls:** use paywalled outlets only for their headlines. Write every summary from pages you actually opened with WebFetch: free outlets (Reuters, AP, CNBC, Moneycontrol, Business Standard free stories, Mint, The Hindu, Indian Express, Inc42, Entrackr, TechCrunch, BBC, Al Jazeera) or primary sources (RBI, SEBI, PIB, BLS, Fed, company filings). Never bypass a paywall. When a story is only in a paywalled outlet, set `reportedBy` to that outlet and say in `what` that details are pending.
-- Market numbers: use exchange or wire data from pages you opened. Write `marketsAsOf` exactly ("Friday Dec 4 close", "Today 3:30 pm close").
+- Market numbers: take the strip from the connectors below, not from web pages (web pages are often stale and disagree). Use WebSearch/WebFetch only as a fallback or to cross-check. Write `marketsAsOf` exactly ("Friday Dec 4 close", "Today 3:30 pm close", "GIFT Nifty and gold: Monday 6:45 am").
+
+### Market strip sources (tested 2026-12-07)
+
+Order on the strip: Nifty 50, Sensex, Bank Nifty, GIFT Nifty, ₹ per $, S&P 500, Nasdaq, Dow, US 10Y, Nikkei, Brent $, Gold ₹/10g, Gold $/oz.
+
+| Item | Connector call | Notes |
+| --- | --- | --- |
+| Nifty 50, Sensex, Bank Nifty | Zerodha Kite `market` mode=quote, `NSE:NIFTY 50`, `BSE:SENSEX`, `NSE:NIFTY BANK` | pct = (last_price − ohlc.close) / ohlc.close. Before 9:15 am last_price is the previous close. |
+| GIFT Nifty | Kite `market` mode=quote, `NSEIX:GIFT NIFTY` | Trades from about 6:30 am IST, so the morning run gets a live pre-open read. pct vs ohlc.close. Use the quote `timestamp` as the as-of time. |
+| ₹ per $ | Kite `CDS:USDINR<YY><MON>FUT` (near month, e.g. `CDS:USDINR26DECFUT`), or Alpha Vantage `CURRENCY_EXCHANGE_RATE` USD→INR before 9 am | Futures carry a small premium over spot; label "(fut)" if used. |
+| Gold ₹/10g | Kite `MCX:GOLD<YY><MON>FUT`, the nearest active big contract (Feb, Apr, Jun, Aug, Oct, Dec; e.g. `MCX:GOLD27FEBFUT`). If missing, try the next one. | MCX opens 9 am IST, so the morning run shows Friday/previous close; say so in `marketsAsOf`. Do NOT use `NCO:GOLD` (stale, wrong circuit limits). |
+| Gold $/oz | Alpha Vantage `GOLD_SILVER_SPOT` symbol=GOLD (live spot, has timestamp) | Cross-check with FMP `commodity` commodities-quote `GCUSD` (that is the futures price, a little above spot). Leave pct off unless both agree on the prior close. |
+| Brent $ | FMP `commodity` commodities-quote `BZUSD` | Gives price, change %, timestamp. |
+| S&P 500, Nasdaq, Dow, Nikkei | FMP `indexes` index-quote-short `^GSPC`, `^IXIC`, `^DJI`, `^N225` (one symbol per call; FMP `quote` batch is not on the plan) | pct = change / (price − change). |
+| US 10Y | Alpha Vantage `TREASURY_YIELD` interval=daily maturity=10year | Daily close only. |
+
+Note: MCX gold sits well above dollar spot × rupee rate (about $4,340/oz equivalent vs $3,764 spot on Dec 7) because of import duty and the local premium. Both numbers are right; that gap is why web sources looked like they conflicted. Do not "correct" one from the other.
 
 ## 4. Accuracy rules (non-negotiable)
 

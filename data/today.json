@@ -8,7 +8,7 @@
   "Bank of Japan plans a hike to 1.5% next week; Fed decides early Thursday IST.",
   "Israel's Eisenkot claims a government to replace Netanyahu; confidence vote due within a week."
  ],
- "marketsAsOf": "India and US: Friday Dec 4 close · Nikkei: Monday open · Brent: Monday 5:54 am",
+ "marketsAsOf": "India and US: Friday Dec 4 close · Nikkei: Monday open · Brent: Monday 5:54 am · GIFT Nifty and gold: Monday 10:56 am (Kite, Alpha Vantage)",
  "markets": [
   {
    "name": "Nifty 50",
@@ -24,6 +24,11 @@
    "name": "Bank Nifty",
    "value": "64,118.8",
    "pct": 1.33
+  },
+  {
+   "name": "GIFT Nifty",
+   "value": "25,851.5",
+   "pct": -0.14
   },
   {
    "name": "₹ per $",
@@ -57,6 +62,15 @@
    "name": "Brent $",
    "value": "91.60",
    "pct": -0.03
+  },
+  {
+   "name": "Gold ₹/10g (MCX Feb)",
+   "value": "129,846",
+   "pct": -0.3
+  },
+  {
+   "name": "Gold $/oz (spot)",
+   "value": "3,764"
   }
  ],
  "watchlist": [],
