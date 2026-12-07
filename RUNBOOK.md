@@ -47,8 +47,7 @@ Goal: no story leading the big front pages is missed.
 
 Karan rates ET's selection highly, so log what ET's newsletters and section front pages lead with and make sure we cover it.
 
-- **Path A, ET newsletters in Gmail** (only if Karan has said yes and the Gmail connector is attached to the run): search Gmail with `from:(economictimes.com OR etnewsletters OR indiatimes.com) newer_than:1d`, open only those ET newsletters (e.g. ET Morning Brief, ETtech, ET Markets, ET Startup, ET Wealth, ET Prime). Read no other email. Take each newsletter's top 3 to 5 items.
-- **Path B, no Gmail:** the ET newsletters are email-only. Use ET's section fronts instead, headlines only: ET Markets, ETtech, ET Startups (ET Rise), ET Industry, ET Prime. One WebSearch or Bigdata.com search each (context "search in The Economic Times").
+- ET's newsletters are email-only, and Karan chose (Dec 7) **not** to give Gmail access. Do not read email. Use ET's section fronts instead, headlines only: ET home, ET Markets, ETtech, ET Startups (ET Rise), ET Industry, ET Prime. One WebSearch or Bigdata.com search each (context "search in The Economic Times"). Use the section name as `newsletter` (e.g. "ET Markets").
 - Log every item in `etpicks` as `{newsletter, item, status: "covered", storyId}` or `{..., status: "dropped", reason}` (same rules as `coverage`). Items are written up in their natural section (markets, startups, tech…), never copied from ET. The page builds the "ET picks" tab from this log. Aim for 10 to 15 items.
 
 ### 3b. Bigdata.com news (ranked finance and markets source)
