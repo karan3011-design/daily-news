@@ -280,6 +280,7 @@ function renderList(){
 }
 function seg(){return '<div class="seg" role="group" aria-label="View"><button data-m="list" aria-pressed="'+(mode==='list')+'">Headlines</button><button data-m="swipe" aria-pressed="'+(mode==='swipe')+'">Swipe</button></div>'}
 function pickbar(){const p=$('pickbar');if(p)p.innerHTML=picked.size?'<button id="readPicked">Read '+picked.size+' picked</button>':''}
+function mlabel(s){const w=(s.more||[]).join(' ').split(/\s+/).length;return 'Read more'+(w>100?' · '+Math.max(1,Math.round(w/200))+' min':'')+' ↓'}
 function cardHtml(s,i,n){
   const sec=secOf(s.section);used=new Set();
   const pts=(s.bullets||[]).map(b=>'<li>'+glossify(esc(b))+'</li>').join('');
@@ -289,7 +290,7 @@ function cardHtml(s,i,n){
   '<div class="meta"><span class="dot" style="background:'+sec.c+'"></span><span class="secname">'+esc(sec.name)+'</span>'+esc(s.time||'')+(s.updatedNote?' · '+esc(s.updatedNote):'')+'</div>'+
   '<h2>'+esc(s.headline)+'</h2><p class="what">'+glossify(esc(s.what))+'</p>'+(pts?'<ul class="pts">'+pts+'</ul>':'')+
   (s.why?'<div class="why"><b>Why it matters</b>'+glossify(esc(s.why))+'</div>':'')+
-  '<div class="more"><button class="morebtn">Read more ↓</button><div class="ext">'+more+
+  '<div class="more"><button class="morebtn" data-l="'+mlabel(s)+'">'+mlabel(s)+'</button><div class="ext">'+more+
   (s.figures?'<div class="figs">'+esc(s.figures)+'</div>':'')+(s.watch?'<p><b>What to watch:</b> '+esc(s.watch)+'</p>':'')+
   '<div class="src">'+(s.reportedBy?'Reported by '+esc(s.reportedBy)+'. ':'')+'Sources: '+src+'</div></div></div>'+
   '<div class="pos"><span>'+(i+1)+' of '+n+'<span class="hint"> · ↑↓ next story · ←→ next section · or drag</span></span>'+saveBtn(saved.has(s.id))+'</div></div></article>'}
@@ -321,7 +322,7 @@ document.addEventListener('click',e=>{
   if(t.id==='readPicked'){only=[...picked];return renderCards()}
   if(t.id==='backList'){only=null;picked.clear();mode=store.get('mode','list');return render()}
   if(t.id==='unskip'){D.stories.filter(s=>s.section===cur).forEach(s=>skip.delete(s.id));save();return render()}
-  if(t.classList.contains('morebtn')){const c=t.closest('.card');c.classList.toggle('x');t.textContent=c.classList.contains('x')?'Show less ↑':'Read more ↓';return}
+  if(t.classList.contains('morebtn')){const c=t.closest('.card');c.classList.toggle('x');t.textContent=c.classList.contains('x')?'Show less ↑':t.dataset.l;return}
   if(t.classList.contains('save')){const id=t.closest('.card').dataset.id;saved.has(id)?saved.delete(id):saved.add(id);save();t.outerHTML=saveBtn(saved.has(id));return tabs()}
   if(t.id==='cUp')return cardStep(-1);
   if(t.id==='cDn')return cardStep(1);

@@ -15,16 +15,23 @@ for s in d.get('stories', []):
     if s.get('section') not in SECS: err.append(f'{sid}: bad section {s.get("section")}')
     if len(s.get('headline','').split()) > 16: err.append(f'{sid}: headline too long')
     if len(s.get('bullets', [])) > 3: err.append(f'{sid}: more than 3 bullets')
+    # Read more: 3-4 paragraphs, ~150-250 words; collapsed summary stays crisp
+    more = s.get('more') or []
+    if isinstance(more, str): more = [more]
+    mw = sum(len(p.split()) for p in more)
+    if not 140 <= mw <= 280: err.append(f'{sid}: read-more has {mw} words, want 150-250')
+    if len(more) < 3: err.append(f'{sid}: read-more needs 3-4 paragraphs, has {len(more)}')
+    if len(s.get('what', '').split()) > 60: err.append(f'{sid}: what is too long, keep the summary crisp')
     for x in s.get('sources', []):
         if not x.get('url','').startswith('https://'): err.append(f'{sid}: source without https url')
 tops = [s for s in d.get('stories', []) if s.get('top')]
 if not 6 <= len(tops) <= 10: err.append(f'{len(tops)} top stories, want 6-10')
-# Story count: one morning edition a day (~48 stories, finance-heavy)
-n = len(d.get('stories', []))
+# Story count: one morning edition a day (55-60 stories, about half finance)
+n = sum(1 for s in d.get('stories', []) if s.get('section') != 'review')  # Sunday review is extra
 fin = sum(1 for s in d.get('stories', []) if s.get('section') in ('markets', 'econ-in', 'econ-gl'))
 if 'morning' in d.get('edition', '').lower():
-    if not 44 <= n <= 52: err.append(f'{n} stories, want 44-52 in the morning edition')
-    if fin < 24: err.append(f'{fin} markets/economy stories, want at least 24')
+    if not 53 <= n <= 62: err.append(f'{n} stories, want 55-60 in the morning edition')
+    if fin < 28: err.append(f'{fin} markets/economy stories, want at least 28')
 # What's on today: list of {time, where, what}
 if 'today' not in d: err.append('missing top-level key today (use [] only if nothing is scheduled)')
 for e in d.get('today', []):

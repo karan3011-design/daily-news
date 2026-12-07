@@ -3,7 +3,7 @@
  "edition": "Morning edition",
  "brief": [
   "Asia opens higher; Nifty faces 26,000 resistance after Wall Street's Friday drop.",
-  "Oil eases to $91.60 as Saudi Aramco cuts January prices for Asia.",
+  "Oil rebounds above $93 on tanker attacks, despite Aramco's price cut for Asia.",
   "States begin ratifying the women's quota amendment today, led by Bihar.",
   "Bank of Japan plans a hike to 1.5% next week; Fed decides early Thursday IST.",
   "Israel's Eisenkot claims a government to replace Netanyahu; confidence vote due within a week."
@@ -136,8 +136,10 @@
    ],
    "why": "Indian IT and AI-linked stocks track US tech mood, so a firm Asian start is the first signal for Dalal Street today.",
    "more": [
-    "Friday's US slide was led by AI stocks: the Nasdaq closed at 24,186.78, the S&P 500 at 7,297.07 and the Dow at 50,760.79.",
-    "From today, NSE's closing auction runs 3:30 to 3:40 pm instead of 20 minutes, and stock futures and options trade until 3:45 pm on all days. The final settlement price of derivatives will now be the average price of 3:00 to 3:30 pm."
+    "**The details.** Asia began the week in the green. Japan's Nikkei 225 rose 1.07% to 60,586.68 at the open, and South Korea's KOSPI opened at 5,341.38, up 99.83 points or 1.90%, with SK Hynix and Samsung Electronics each up more than 2% early in Seoul.",
+    "**Background.** The bounce follows a weak Friday in New York, where AI stocks led the selling. The Nasdaq fell 2.37% to 24,186.78, the S&P 500 1.47% to 7,297.07 and the Dow 0.77% to 50,760.79. The US had also unexpectedly reported job losses for November.",
+    "**New rules from today.** NSE's closing auction now runs 3:30 to 3:40 pm, cut from 20 minutes to 10, with order entry closing at a random moment between 3:38 and 3:40 pm. Stock futures and options trade until 3:45 pm on all days, including expiry days, while expiring index contracts stop at 3:30 pm. Derivatives now settle on the volume-weighted average price of 3:00 to 3:30 pm, not the auction close. The changes put into effect a SEBI framework from October 15.",
+    "**What it means.** A firm Asian start usually helps Indian IT and chip-linked names at 9:15 am. Traders should also expect the last half hour to behave differently as funds adjust to the new settlement window."
    ],
    "sources": [
     {
@@ -167,18 +169,20 @@
    "id": "oil-monday-dec7",
    "section": "markets",
    "time": "Today, 5:54 am",
-   "headline": "Oil slips for a third day; Saudi Aramco cuts prices for Asia",
-   "gist": "Brent at $91.60 early Monday; Aramco's January price for Asian buyers is the lowest in decades.",
-   "what": "Brent was down 3 cents at **$91.60 a barrel** early on Monday, after a 1.4% fall on Friday. On Saturday Saudi Aramco cut January crude prices for Asian buyers to their **lowest levels in decades**.",
+   "headline": "Oil rebounds over $1 on tanker attacks after three-day slide",
+   "gist": "Brent up 1.55% to $93.05 on Monday; Aramco cut January prices for Asia.",
+   "what": "Oil rose more than $1 on Monday, with **Brent up 1.55% at $93.05 a barrel**, after three days of losses. Reports of tanker attacks near the UAE outweighed Saudi Aramco's cut in January prices for Asian buyers to the **lowest in decades**.",
    "bullets": [
-    "US benchmark WTI was at $83.10, down 5 cents",
-    "Middle East oil loadings were above 80% of pre-war levels in November",
+    "US crude (WTI) rose 1.53% to $84.42",
+    "Indian-flagged tanker Desh Viraat was hit by a projectile at Fujairah on Dec 5",
     "The IEA expects the market to return to surplus in the fourth quarter"
    ],
    "why": "Cheaper Saudi crude helps Indian refiners and the import bill, which eases pressure on inflation and the rupee.",
    "more": [
-    "Reuters said Aramco cut prices to draw demand amid shipping problems. US crude stocks rose, and refineries ran harder, per the EIA.",
-    "Houthi attacks and strikes on shipping continue, but the report says that Middle East risk is \"already being absorbed into the price\". ANZ said traders are reluctant to take big positions and liquidity has fallen sharply."
+    "**The details.** Oil turned higher on Monday after three days of losses. By 10:43 am IST Brent was up $1.42, or 1.55%, at $93.05 a barrel and US crude (WTI) up $1.27 at $84.42, Reuters reported, as tanker attacks returned to focus. Maritime intelligence firm Marisks counted six possible tanker attacks off the eastern UAE coast in about 48 hours, and shipping minister Sarbananda Sonowal said the Indian-flagged tanker Desh Viraat was hit by an unknown projectile at Fujairah on December 5.",
+    "**Background.** On Saturday Saudi Aramco cut January prices for Asian buyers to their lowest in decades to win back demand disrupted by the US-Israeli war on Iran. Middle East loadings were above 80% of pre-war levels in November, and the IEA expects a return to surplus this quarter.",
+    "**The numbers.** XAnalysts' Mukesh Sahdev said flows west of Hormuz swung between 9 and 13 million barrels a day from September to November; even 9 million in December would be about 50% below pre-conflict levels.",
+    "**What it means.** Cheaper Saudi barrels help Indian refiners, but attacks near Fujairah keep freight and insurance costs high. KCM Trade's Tim Waterer said much of the risk \"is already being absorbed into the price\"."
    ],
    "sources": [
     {
@@ -187,9 +191,10 @@
     }
    ],
    "addedAt": "2026-12-07T06:50:00+05:30",
-   "figures": "Brent $91.60 · WTI $83.10 (Mon, 5:54 am IST)",
+   "figures": "Brent $93.05 (+1.55%) · WTI $84.42 (+1.53%), Mon 10:43 am IST",
    "top": true,
-   "rank": 2
+   "rank": 2,
+   "updatedNote": "Updated 1:45 pm"
   },
   {
    "id": "fpi-dec-inflow",
@@ -205,8 +210,10 @@
    ],
    "why": "Steady foreign buying supports the rupee and large-cap stocks; the Fed decision this week is the next test.",
    "more": [
-    "The buying is concentrated in shares. In debt, foreign investors withdrew ₹3,566 crore through the fully accessible route, ₹2,183 crore through the general route and ₹306 crore through the voluntary retention route.",
-    "Business Standard notes FIIs turned marginal net sellers towards the end of the week."
+    "**The details.** Foreign portfolio investors bought a net ₹12,733 crore of Indian shares from December 1 to 4, according to depository (CDSL) data. Bajaj Broking's Pabitro Mukherjee said Monday alone made up nearly 95% of the week's buying; FPIs then turned marginal net sellers around the RBI policy. Provisional data show FIIs sold a net ₹456 crore in the cash market on Friday while domestic institutions bought ₹743 crore.",
+    "**Background.** November brought a record inflow of ₹1.56 trillion, after outflows of ₹34,843 crore in October and ₹35,861 crore in September. Net 2026 outflows have narrowed to about ₹1.26 trillion, from nearly ₹3 trillion a few weeks ago.",
+    "**Why they are buying.** MIRA Money's Anand K Rathi pointed to strong GDP growth, robust GST collections, attractive large-cap valuations, especially banks, and money moving from South Korea and the US to India. In debt, FPIs pulled out ₹3,566 crore via the fully accessible route, ₹2,183 crore via the general route and ₹306 crore via VRR.",
+    "**What it means.** Trackk's Vedant Gupte said cooling after November is healthy, not a reversal. The next tests are this week's Fed decision and US and China inflation data."
    ],
    "sources": [
     {
@@ -336,8 +343,10 @@
    ],
    "why": "A steady deficit keeps government borrowing in check, which matters for bond yields, the rupee and future rate hikes.",
    "more": [
-    "She said the RBI \"on its own wants to address\" inflation and that growth will continue \"with its momentum intact\". On revenue: \"I am not worried.\"",
-    "Supply steps include releasing rice and wheat from buffer stocks, easing import curbs on pulses and edible oils, and temporarily diverting less sugar to ethanol. Total spending is up about 11% to ₹29.05 trillion, and the fertiliser subsidy has used 77% of its budget."
+    "**The details.** Speaking on Saturday, a day after the RBI raised the repo rate by 50 basis points to 6%, Finance Minister Nirmala Sitharaman said the government will keep using supply-side steps against inflation while the RBI handles monetary policy. She does not see the hike hurting growth, which she said will continue \"with its momentum intact\". On the deficit target: \"On revenue, I am not worried.\"",
+    "**Background.** Retail inflation hit a two-year high of 6.09% in October, above the RBI's 2–6% band. The RBI now sees FY27 inflation at 5.3% and expects it to stay around or above 6% for three quarters, but raised its growth forecast to 7.5% after the September quarter grew 7.9%.",
+    "**The numbers.** In April–October tax collections rose 7% to ₹13.57 trillion, total spending about 11% to ₹29.05 trillion and capex 14% to ₹7.05 trillion. The deficit reached 56% of the full-year target, and the fertiliser subsidy has used 77% of its budget.",
+    "**What it means.** Officials expect supplementary demands for grants in the winter session, including more for fertiliser subsidies. How big that ask is will show whether the deficit target is truly safe, which matters for bond yields."
    ],
    "sources": [
     {
@@ -507,7 +516,10 @@
    ],
    "why": "Higher Japanese rates can pull global money back to Japan, a risk for foreign flows into markets like India.",
    "more": [
-    "People familiar with the matter cited rising producer costs, food inflation, a weak yen and government spending as reasons. The BoJ and the prime minister's office could not be reached for comment."
+    "**The details.** Kyodo News reported on Sunday that the Bank of Japan has told the government it plans to raise its policy rate to 1.5% from 1.25% at next week's meeting. Reuters had reported on Friday that a 25 basis point hike at the December 17–18 meeting was \"all but certain\" after hawkish signals from Governor Kazuo Ueda. The BoJ and the prime minister's office could not be reached for comment.",
+    "**Background.** People familiar with the BoJ's thinking say it expects price pressures to grow next year, driven by stubbornly high producer costs, renewed food inflation, a weak yen and large government spending.",
+    "**The outlook.** Many market players expect the rate to reach 1.75% or 2.0% by June before the bank pauses.",
+    "**What it means.** Higher Japanese rates can draw money back to Japan, a risk for foreign flows into markets such as India. The decision lands the same week as the US Fed meeting, so this is a busy week for global flows."
    ],
    "sources": [
     {
@@ -535,8 +547,10 @@
    ],
    "why": "India was not named, but a factory-linked tariff rule would hit Indian exporters too while trade talks continue.",
    "more": [
-    "The USTR proposal, under Section 301 of US trade law, names China, the EU, Vietnam, Thailand and Brazil and seeks public comment. It gives no tariff rates.",
-    "The reports give no timeline or legal detail for the factory tariff threat."
+    "**The details.** At the Reagan National Defense Forum in Simi Valley, California, President Trump said companies that sell in America without hiring American workers or building US plants would face tariffs of 100%, 200% or 300%, depending on the industry. He claimed China, Japan, Korea, Mexico and Canada had all \"abused\" the US with tariffs. Earlier, at a TSMC groundbreaking in Phoenix, he said firms that produce in the US pay 0%.",
+    "**Background.** At the same event Trump said TSMC \"will probably build one in Texas too\". CEO C.C. Wei described an extra $100 billion of US investment; AP reported TSMC said its total stays at $265 billion. Separately, on December 2 the US Trade Representative, Jamieson Greer, proposed targeted tariffs under Section 301 against countries whose subsidies and policies create \"structural excess capacity\" in manufacturing, and sought public comment.",
+    "**What we don't know.** Neither the speech nor the USTR notice gives rates, a timeline or a full country list for these steps.",
+    "**What it means.** India was not named, but a rule tying tariffs to US factories would also hit Indian exporters that ship to the US rather than build there. Watch the USTR comment process."
    ],
    "sources": [
     {
@@ -618,8 +632,10 @@
    ],
    "why": "It is one of the deadliest hooch tragedies in recent years and puts pressure on the state's excise enforcement.",
    "more": [
-    "About 350 people were admitted. Of those still being treated, 84 are at Bhadrak district hospital and one at AIIMS Bhubaneswar.",
-    "BJD youth and student wings protested outside Chief Minister Mohan Charan Majhi's residence in Bhubaneswar. The Crime Branch, led by IG Sarthak Sarangi, is searching for more accused."
+    "**The details.** Police said on Sunday that the death toll had risen to 41 after four more people died in hospitals in Balasore and Bhadrak. People drank the liquor on Thursday morning at a den in Simulia, on the Balasore–Bhadrak border; 36 of the dead were from Balasore district and five from Bhadrak.",
+    "**Why the counts differ.** The state's information department puts the toll at 35 because it counts only deaths with completed post-mortems, a senior police officer said, while police count every death.",
+    "**The numbers.** About 350 people were admitted to hospital. Of the 146 still being treated, 84 are at Bhadrak district hospital, 61 at SCB Medical College in Cuttack and one at AIIMS Bhubaneswar.",
+    "**What happens next.** The Crime Branch is investigating and has arrested 15 people, with a search on for more, said CID-CB Inspector General Sarthak Sarangi. Youth and student wings of the opposition BJD protested near Chief Minister Mohan Charan Majhi's home in Bhubaneswar on Saturday. Reports so far do not mention compensation or action against excise officials."
    ],
    "sources": [
     {
@@ -718,8 +734,10 @@
    ],
    "why": "Ratification by states is one of the last steps before the quota and delimitation changes take effect for the 2029 elections.",
    "more": [
-    "Manipur's sitting was summoned by Governor Ajay Kumar Bhalla. Maharashtra and Madhya Pradesh also begin winter sessions today, but it is not clear if ratification is on their agenda.",
-    "The Rajya Sabha passed the bill 177–65 after the Lok Sabha vote."
+    "**The details.** Bihar, Manipur, Assam and Andhra Pradesh hold special sittings today to ratify the Constitution (132nd Amendment) Bill, which expands the Lok Sabha and state assemblies and reserves 33% of seats for women. Bihar Chief Minister Samrat Choudhary said on X that Bihar would be \"the first to ratify the bill\". Manipur's sitting was summoned by Governor Ajay Kumar Bhalla. Maharashtra and Madhya Pradesh also open winter sessions today.",
+    "**Background.** The Lok Sabha cleared the bill first and the Rajya Sabha passed it 177–65 on Thursday. At least 14 of the 28 states must ratify it before the President can sign. The NDA governs 20 states, so the threshold looks within reach.",
+    "**The timetable.** Chhattisgarh expects to pass its resolution on December 9 and Gujarat sits on December 10. Meghalaya, Rajasthan, Odisha, Sikkim, Uttar Pradesh and Goa are expected next week.",
+    "**What it means.** The fight has already moved to politics. BJP president Nitin Nabin is pitching the quota ahead of the 2027 UP election, while Congress chief Mallikarjun Kharge said \"the BJP is now trumpeting women's reservation\"."
    ],
    "sources": [
     {
@@ -822,7 +840,10 @@
    ],
    "why": "A change in Israel's government could shift the regional conflict that drives oil prices and Gulf shipping risk.",
    "more": [
-    "Israel voted on Oct 27. Eisenkot's Yashar party has 21 seats in an opposition bloc of 48. It is unclear whether he will need Joint List votes to reach a majority."
+    "**The details.** Just before midnight on Sunday, the deadline to form a government, opposition leader Gadi Eisenkot told President Isaac Herzog he had formed an \"emergency government\". He said he would form it first \"and then continue negotiations to expand it\", and that Likud is still welcome to join before the Knesset vote.",
+    "**Background.** The October 27 election cost Benjamin Netanyahu's bloc its majority: it won 53 of 120 seats, against 48 for the opposition bloc, 21 of them for Eisenkot's Yashar party. Netanyahu, now caretaker prime minister, pushed a unity government with a rotating premiership, which the opposition rejected along with his proposed inquiry into October 7, 2023.",
+    "**The numbers.** A majority needs 61 votes. Eisenkot has 46 confirmed supporters. United Torah Judaism's 7 seats are uncertain, and he may need the Arab-led Joint List. Finance Minister Bezalel Smotrich said that would mean relying on \"Israel's enemies\"; Yair Lapid offered his help.",
+    "**What it means.** Eisenkot has backed the Gaza war and strikes on Iran and rejects a Palestinian state, so a sharp policy turn is unlikely. But a weak minority government in a war that is disrupting Gulf shipping adds to oil-market uncertainty."
    ],
    "sources": [
     {
@@ -949,8 +970,10 @@
    ],
    "why": "Banks, payment apps and UPI rely on the same encryption; regulators may push faster upgrades.",
    "more": [
-    "The labs say the flaws lie in the underlying mathematics and have always existed, and do not affect NIST's post-quantum standards. Anthropic earlier published a paper on theoretical weaknesses in two post-quantum algorithms, including ML-KEM.",
-    "Both companies pushed back against calls to restrict US AI firms from cryptography research."
+    "**The details.** In a joint statement on Saturday, OpenAI and Anthropic said researchers at each lab, testing unreleased models separately, found weaknesses in some of the cryptography that protects the internet, and reported them to the US government. The weaknesses \"are in the underlying mathematics and have always existed\", they said.",
+    "**What was found.** Anthropic has already published a paper on theoretical weaknesses in two post-quantum algorithms planned for future use, one of them ML-KEM. A second finding is unpublished and is said to affect only some standards in use today. Neither the labs nor the government has named them or said whether they are weakened or broken.",
+    "**Background.** Post-quantum cryptography is designed to survive future quantum computers, which do not yet exist at the needed scale. The labs say their findings do not affect NIST's post-quantum standards and pose no immediate threat. Online claims that RSA or banking systems are about to fall are not confirmed.",
+    "**What it means.** Both labs will finish moving their own systems to post-quantum cryptography in the first half of 2027. Indian banks and payment systems rely on similar encryption, so regulators here may push for faster upgrades too."
    ],
    "sources": [
     {

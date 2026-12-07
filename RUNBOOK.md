@@ -13,18 +13,18 @@ Reader: Karan, in India (IST). English only. Finance and economy matter most.
 
 ## 2. Sections and story counts
 
-46 to 50 stories a day, at least 24 of them markets and economy.
+55 to 60 stories a day, at least 28 of them (about half) markets and economy.
 
 | id | Section | Stories |
 | --- | --- | --- |
-| markets | Markets: Nifty, Sensex, Bank Nifty, US indices, bonds, rupee, crude, gold, big movers, FII/DII flows | 8 |
-| econ-in | Economy and finance, India: RBI, inflation, GDP, budget, banks, SEBI, IPOs, earnings | 10 |
-| econ-gl | Economy and finance, global: Fed, ECB, China, US data, trade, oil | 6 |
-| india | India: national news, policy, courts, business | 5 |
-| politics | Indian politics | 4 |
-| world | World and geopolitics: US (incl. Trump administration), China, Russia–Ukraine, Middle East, India's foreign policy | 6 |
-| tech | Tech and AI | 4 |
-| startups | Startups, India and global (funding, IPOs, shutdowns) | 4 |
+| markets | Markets: Nifty, Sensex, Bank Nifty, US indices, bonds, rupee, crude, gold, big movers, FII/DII flows | 10 |
+| econ-in | Economy and finance, India: RBI, inflation, GDP, budget, banks, SEBI, IPOs, earnings | 12 |
+| econ-gl | Economy and finance, global: Fed, ECB, China, US data, trade, oil | 7 |
+| india | India: national news, policy, courts, business | 6 |
+| politics | Indian politics | 5 |
+| world | World and geopolitics: US (incl. Trump administration), China, Russia–Ukraine, Middle East, India's foreign policy | 7 |
+| tech | Tech and AI | 5 |
+| startups | Startups, India and global (funding, IPOs, shutdowns) | 5 |
 
 Mark the 8 to 10 most important stories with `"top": true` and `"rank"` 1 to 10. Each story appears once, in its best section. Any story that leads two or more of the must-cover outlets (step 3a) belongs in the top 10.
 
@@ -72,6 +72,7 @@ Keep 5 to 10 entries, most market-moving first, each `{time, where, what}` with 
 - Sections not covered by Bigdata.com (india, politics, world, tech, startups): one subagent on the cheapest model (Agent tool, `model: "haiku"`) for those five sections. Give it the must-cover list so it does not duplicate, cap it at **20 WebFetches**, and ask for a shortlist with URLs and key facts. Prefer WebSearch (`mode: "standard"`; `"extended"` only when results look stale) over WebFetch.
 - **WebFetch budget is 100 per hour, shared with subagents.** Plan: about 20 for the subagent, up to 6 for front pages if needed, and keep at least 25 for fact checks. Bigdata.com and other connectors do not count against it.
 - The stronger model (the run itself) picks the final stories, writes every card and does the fact check. The cheap model only triages.
+- **Depth without extra spend:** the fuller "Read more" (step 5) must come from text already read for the story, not from extra page opens. Bigdata.com chunks are long and usually enough; ask for 2 to 3 chunks per story topic. Ask the Haiku subagent to return, per shortlisted story, 6 to 10 key facts with numbers, quotes and background lines copied from the article (not just one line), so the writer can build depth without reopening pages. Spend fact-check WebFetches on top-10 stories and any card whose depth rests on a single short source.
 - **Paywalls:** use paywalled outlets only for their headlines. Write every summary from text you actually read: Bigdata.com chunks, free outlets (Reuters, AP, CNBC, Moneycontrol, Business Standard free stories, Mint, The Hindu, Indian Express, Inc42, Entrackr, TechCrunch, BBC, Al Jazeera) or primary sources (RBI, SEBI, PIB, BLS, Fed, company filings). Never bypass a paywall. When a story is only in a paywalled outlet, set `reportedBy` to that outlet and say in `what` that details are pending.
 - Market numbers: take the strip from the connectors below, not from web pages (web pages are often stale and disagree). Use WebSearch/WebFetch only as a fallback or to cross-check. Write `marketsAsOf` exactly ("Friday Dec 4 close", "Today 3:30 pm close", "GIFT Nifty and gold: Monday 6:45 am").
 
@@ -109,7 +110,19 @@ gist: one line for the headline list
 what: two sentences; wrap the key number in **double asterisks**
 bullets: exactly 3 one-line facts
 why: one line on why it matters to an Indian reader interested in markets and economy
-more: 1–3 short paragraphs of background (about 150 words total)
+more: 3 or 4 paragraphs, 150 to 250 words in total (validator: 140 to 280).
+  This is the "Read more" text and must add what the collapsed card does not
+  say. Start each paragraph with a bold lead-in and cover, in this order:
+  "**The details.**" fuller account: who did what, exact figures, quotes;
+  "**Background.**" how we got here: earlier decisions, trend, prior numbers;
+  "**The numbers.**" key figures in context (vs last time, vs estimates,
+  vs peers), skip only for non-numeric stories;
+  "**What it means.**" impact on India, markets, sectors or the reader,
+  and the view of named analysts or officials where sources give one.
+  Do not repeat the bullets. Every fact still follows section 4.
+  The collapsed card (headline, what, bullets, why) stays crisp and short.
+  Stories with only one thin source: either find a second source or keep
+  the story out; do not pad.
 watch (optional): the next date or trigger
 figures (optional, finance): "Nifty −1.2% · 10Y 6.42% · ₹/$ 84.9"
 sources: [{name, url}] of pages opened
