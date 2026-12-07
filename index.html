@@ -16,6 +16,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT@9..144,500..700,0..100&display=swap" rel="stylesheet">
+<script>
+(function(){var q=new URLSearchParams(location.search).get('look');var l=q||localStorage.getItem('dn.look')||'';try{l=JSON.parse(l)}catch(e){}
+if(q)localStorage.setItem('dn.look',JSON.stringify(q));if(l&&l!=='classic'){document.documentElement.dataset.look=l;}
+var F={broad:'Source+Serif+4:opsz,wght@8..60,400..700&family=Instrument+Sans:wght@400..700',desk:'Geist:wght@400..800&family=Geist+Mono:wght@400..600'};
+if(F[l])document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family='+F[l]+'&display=swap">');})();
+</script>
 <style>
 /* DESIGN LANGUAGE (keep every change inside these rules)
    VOICE   a pocket newspaper: warm, exact, calm. No gradients, no emoji, no shouting colour.
@@ -134,7 +140,8 @@ h1{font:600 38px/1 var(--serif);margin:4px 0 0;letter-spacing:-.025em;font-varia
 .why{background:var(--soft);border-radius:14px;padding:12px 14px;font-size:15px;line-height:1.5}
 .why b{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cc);margin-bottom:3px}
 .more{margin-top:10px}
-.morebtn{font-size:14px;font-weight:700;padding:10px 0;min-height:44px;text-align:left;color:var(--cc)}
+.morebtn{font-size:14px;font-weight:700;padding:0 16px;min-height:44px;width:100%;text-align:center;color:var(--cc);border:1.5px solid var(--line);border-radius:999px}
+.card.x .morebtn{border-color:transparent;width:auto;padding:0;text-align:left}
 .ext{display:none;font-size:16px}
 .card.x .ext{display:block}
 .ext p{margin:0 0 12px}
@@ -198,6 +205,7 @@ nav{position:fixed;left:10px;right:10px;bottom:calc(var(--bot) + 10px);z-index:5
  background:light-dark(#fffdf8cc,#1d1d20cc);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);box-shadow:var(--lift),0 0 0 1px var(--line)}
 .tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;border-radius:999px}
 .tabs::-webkit-scrollbar{display:none}
+@media (max-width:979px){.tabs{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}}
 .tab{flex:none;display:flex;align-items:center;gap:7px;padding:0 14px;min-height:44px;border-radius:999px;font-size:14px;font-weight:600;color:var(--sub);white-space:nowrap;scroll-snap-align:center}
 .tab:hover{color:var(--ink)}
 .tab[aria-current=true]{background:var(--ink);color:var(--bg)}
@@ -213,7 +221,7 @@ nav{position:fixed;left:10px;right:10px;bottom:calc(var(--bot) + 10px);z-index:5
 .sheet .close{margin-top:14px;width:100%;min-height:46px;border-radius:14px;background:var(--soft);font-weight:700}
 .err{padding:40px 18px;color:var(--sub);text-align:center}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media (hover:hover) and (pointer:fine){.cnav{display:flex}.pos .hint{display:inline}.cards{cursor:grab}}
+@media (hover:hover) and (pointer:fine) and (min-width:760px){.cnav{display:flex}.pos .hint{display:inline}.cards{cursor:grab}}
 /* desktop: section rail on the left */
 @media (min-width:980px){
  .app{grid-template-columns:232px 1fr;grid-template-areas:"nav head" "nav main"}
@@ -233,6 +241,61 @@ nav{position:fixed;left:10px;right:10px;bottom:calc(var(--bot) + 10px);z-index:5
  .xs{flex-wrap:wrap;overflow:visible;margin:0;padding:2px 0 4px}
  .xbtn{flex:1 1 190px;width:auto}
 }
+/* LOOKS (trial). Classic = everything above. html[data-look] swaps tokens and a few shapes only. */
+/* Broadsheet: newsprint white, ink black, one red accent, hairline rules instead of cards */
+html[data-look=broad]{
+--bg:light-dark(#fbfaf7,#101113);--card:light-dark(#fbfaf7,#101113);--ink:light-dark(#121212,#ededeb);--sub:light-dark(#5e5e5a,#a3a3a0);
+--line:light-dark(#dcdad4,#2a2b2e);--soft:light-dark(#f0eee9,#1b1c1f);--sc:light-dark(#c4161c,#ff5a52);
+--shadow:none;--lift:light-dark(0 12px 32px -16px #0003,0 12px 32px -16px #000);
+--serif:"Source Serif 4",Georgia,serif;--sans:"Instrument Sans",system-ui,sans-serif}
+[data-look=broad] .panel{border-radius:0;padding:0;border-top:2px solid var(--ink);background:none}
+[data-look=broad] .must .n{color:var(--ink);font-weight:700;font-size:18px}
+[data-look=broad] .must .l{font-size:16px}
+[data-look=broad] h1{font-weight:700;font-size:46px;letter-spacing:-.03em;font-variation-settings:normal}
+[data-look=broad] .date b,[data-look=broad] .card h2,[data-look=broad] .row .hl{font-variation-settings:normal}
+[data-look=broad] .date b{font-weight:700}
+[data-look=broad] .row .in{border-radius:0;border-bottom:1px solid var(--line);background:var(--bg)}
+[data-look=broad] .row{border-radius:0;background:none}
+[data-look=broad] .list{gap:0}
+[data-look=broad] .row .hl{font-size:21px;font-weight:600}
+[data-look=broad] .row.lead .hl{font-size:28px}
+[data-look=broad] .q{border-radius:0;background:none;border-left:1px solid var(--line);padding:4px 12px;min-width:112px}
+[data-look=broad] .q i,[data-look=broad] .q i.up,[data-look=broad] .q i.dn{background:none;padding:0}
+[data-look=broad] .xbtn{border-radius:0;background:none;border-left:0;border-top:2px solid var(--cc);padding:10px 2px}
+[data-look=broad] .card>.sheetc{border-radius:6px;box-shadow:0 0 0 1px var(--line),var(--lift)}
+[data-look=broad] .card>.sheetc:before{left:0;right:0;height:3px;border-radius:0}
+[data-look=broad] .card h2{font-weight:700;letter-spacing:-.025em;font-size:clamp(29px,8vw,40px);line-height:1.08}
+[data-look=broad] .why{background:none;border-left:3px solid var(--cc);border-radius:0;padding:2px 0 2px 14px}
+[data-look=broad] .tab[aria-current=true]{background:var(--sc);color:#fff}
+[data-look] .tab[aria-current=true] .dot{display:none}
+[data-look=broad] .seg,[data-look=broad] .seg button{border-radius:6px}
+[data-look=broad] .ib{box-shadow:0 0 0 1px var(--line);background:none}
+@media (min-width:980px){[data-look=broad] .tab{border-radius:4px}}
+/* Desk: crisp neutral grey, one acid-lime accent in dark, numbers in mono, bold grotesque headlines */
+html[data-look=desk]{
+--bg:light-dark(#f4f5f7,#0a0b0d);--card:light-dark(#ffffff,#141518);--ink:light-dark(#0d0f12,#f2f3f5);--sub:light-dark(#5b6370,#9199a5);
+--line:light-dark(#e3e6eb,#24262b);--soft:light-dark(#eceef2,#1c1e22);--sc:light-dark(#3b5bff,#c6f24e);
+--shadow:light-dark(0 0 0 1px #e3e6eb,0 0 0 1px #24262b);--lift:light-dark(0 16px 40px -18px #0b1a3a40,0 16px 40px -18px #000);
+--serif:Geist,system-ui,sans-serif;--sans:Geist,system-ui,sans-serif;--mono:"Geist Mono",ui-monospace,monospace}
+[data-look=desk] h1{font-weight:700;letter-spacing:-.04em;font-size:40px}
+[data-look=desk] .date b{font-weight:700;letter-spacing:-.03em;font-size:21px}
+[data-look=desk] .card h2{font-weight:700;letter-spacing:-.035em;font-size:clamp(26px,7vw,36px);line-height:1.08}
+[data-look=desk] .row .hl{font-weight:650;letter-spacing:-.02em;font-size:19px;line-height:1.25}
+[data-look=desk] .row.lead .hl{font-size:23px}
+[data-look=desk] .xbtn b,[data-look=desk] .sheet h3{font-weight:700;letter-spacing:-.03em}
+[data-look=desk] .must .n,[data-look=desk] .rank{font:600 13px/1.6 var(--mono);color:var(--sub)}
+[data-look=desk] .q b,[data-look=desk] .q i,[data-look=desk] .cal li span,[data-look=desk] .deals .amt,[data-look=desk] .figs{font-family:var(--mono);letter-spacing:-.02em}
+[data-look=desk] .q b{font-weight:600;font-size:18px}
+[data-look=desk] .cal li span{color:var(--ink);font-size:13px}
+[data-look=desk] .kick{color:var(--sub)}
+[data-look=desk] .tab[aria-current=true]{background:var(--sc);color:light-dark(#fff,#0a0b0d)}
+[data-look=desk] .row,[data-look=desk] .row .in,[data-look=desk] .panel{border-radius:14px}
+[data-look=desk] .card>.sheetc{border-radius:20px;box-shadow:var(--shadow),var(--lift)}
+[data-look=desk] .card>.sheetc:before{display:none}
+[data-look=desk] .card .meta .secname{background:color-mix(in srgb,var(--cc) 16%,transparent);padding:3px 8px;border-radius:6px}
+[data-look=desk] .card .meta .dot{display:none}
+[data-look=desk] .why{background:none;box-shadow:inset 0 0 0 1px var(--line)}
+[data-look=desk] .xbtn{border-left:0;box-shadow:var(--shadow)}
 </style>
 </head>
 <body>
@@ -348,14 +411,16 @@ function renderList(){
   if(cur==='top'){h+=a.length?mustHtml(a):(D.brief||[]).length?'<div class="panel"><ul class="brief">'+D.brief.map(b=>'<li>'+esc(b)+'</li>').join('')+'</ul></div>':'';h+=explHtml()}
   if(cur==='startups')h+=fundHtml(D.funding);
   if(cur==='etpicks')h+='<p class="dek">Stories that ET\'s newsletters and section pages led with today, written up from open sources.</p>';
-  if((cur==='top'||cur==='markets'||cur==='econ-in'||cur==='econ-gl')&&D.today&&D.today.length)h+='<div class="lab">What\'s on today</div>'+today(D.today);
+  const fin=cur==='markets'||cur==='econ-in'||cur==='econ-gl';
+  const tail=()=>(D.today&&D.today.length?'<div class="lab">What\'s on today</div>'+today(D.today):'')+(D.calendar&&D.calendar.length?'<div class="lab">Coming up</div>'+cal(D.calendar):'');
   if(cur==='top'||cur==='markets')h+='<div class="lab">Markets</div>'+strip(D.markets);
   if(cur==='markets'&&D.watchlist&&D.watchlist.length)h+='<div class="lab">Your watchlist</div>'+strip(D.watchlist);
-  if(cur==='top'||cur==='econ-in'||cur==='econ-gl'||cur==='markets')h+=D.calendar&&D.calendar.length?'<div class="lab">Coming up</div>'+cal(D.calendar):'';
-  if(cur==='markets'||cur==='econ-in'||cur==='econ-gl'||(cur==='startups'&&D.funding))h+='<div class="lab">Stories</div>';
+  if(cur==='top')h+=tail();
+  if(fin||(cur==='startups'&&D.funding))h+='<div class="lab">Stories</div>';
   if(!a.length)h+='<div class="empty">'+(cur==='saved'?'Open any story and tap Save to keep it here. Saved stories stay on this phone or computer even after the next edition replaces today\'s.':'Nothing new here right now.')+'</div>';
   let divided=false,rk=0;
   if(cur!=='top')h+='<ul class="list">'+a.map(s=>{let x='';if(!divided&&read.has(s.id)&&a.some(y=>!read.has(y.id))){divided=true;x='<li class="divider">Already read</li>'}return x+rowHtml(s,cur==='top'||cur==='saved',cur==='top'&&!read.has(s.id)?++rk:0)}).join('')+'</ul>';
+  if(fin)h+=tail();
   if(cur==='top')h+=frontCheck(D.coverage);
   if(skip.size&&cur!=='saved'&&cur!=='top')h+='<button class="linkbtn" id="unskip">Show skipped stories</button>';
   h+='<div class="pickbar" id="pickbar"></div></div></div>';
@@ -416,7 +481,8 @@ document.addEventListener('click',e=>{
   if(t.id==='cDn')return cardStep(1);
   if(t.classList.contains('term')){const k=t.dataset.t;return sheet('<h3>'+esc(k)+'</h3><p>'+esc((D.glossary||{})[k]||'')+'</p><button class="close">Close</button>')}
   if(t.classList.contains('close'))return $('sheet').classList.remove('on');
-  if(t.id==='sizeBtn'){const f=store.get('fs',17);return sheet('<h3>Text size</h3><div class="sizes">'+[15,17,19,21].map(n=>'<button data-fs="'+n+'" aria-pressed="'+(n===f)+'" style="font-size:'+n+'px">Aa</button>').join('')+'</div><button class="close">Done</button>')}
+  if(t.id==='sizeBtn'){const f=store.get('fs',17),lk=store.get('look','classic');return sheet('<h3>Text size</h3><div class="sizes">'+[15,17,19,21].map(n=>'<button data-fs="'+n+'" aria-pressed="'+(n===f)+'" style="font-size:'+n+'px">Aa</button>').join('')+'</div><h3 style="margin-top:22px">Look</h3><div class="sizes">'+[['classic','Classic'],['broad','Broadsheet'],['desk','Desk']].map(([k,n])=>'<button data-look="'+k+'" aria-pressed="'+(k===lk)+'">'+n+'</button>').join('')+'</div><button class="close">Done</button>')}
+  if(t.dataset.look){store.set('look',t.dataset.look);location.replace(location.pathname);return}
   if(t.dataset.fs){setSize(+t.dataset.fs);document.querySelectorAll('[data-fs]').forEach(b=>b.setAttribute('aria-pressed',b===t));return}
   if(t.id==='searchBtn'){sheet('<h3>Search today</h3><input id="q" type="search" placeholder="Nifty, RBI, Trump, funding…" autocomplete="off"><ul class="list" id="res"></ul><button class="close">Close</button>');const q=$('q');q.focus();
     q.oninput=()=>{const v=q.value.trim().toLowerCase();$('res').innerHTML=v.length<2?'':D.stories.filter(s=>(s.headline+' '+s.gist+' '+s.what).toLowerCase().includes(v)).slice(0,20).map(s=>rowHtml(s,true)).join('')||'<li class="empty">No matches</li>'};return}
