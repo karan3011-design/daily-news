@@ -163,7 +163,8 @@
    "watch": "Indian open at 9:15 am; new closing auction 3:30–3:40 pm.",
    "figures": "Nikkei +1.07% · KOSPI +1.9% · Nasdaq Fri −2.37%",
    "top": true,
-   "rank": 1
+   "rank": 1,
+   "must": "Asia opens higher: **Nikkei +1.07%, KOSPI +1.9%**. NSE's shorter closing auction starts today."
   },
   {
    "id": "oil-monday-dec7",
@@ -194,7 +195,8 @@
    "figures": "Brent $93.05 (+1.55%) · WTI $84.42 (+1.53%), Mon 10:43 am IST",
    "top": true,
    "rank": 2,
-   "updatedNote": "Updated 1:45 pm"
+   "updatedNote": "Updated 1:45 pm",
+   "must": "Oil rebounds to **$93.05 Brent** as tanker attacks outweigh Aramco's price cut for Asia."
   },
   {
    "id": "fpi-dec-inflow",
@@ -228,7 +230,8 @@
    "addedAt": "2026-12-07T06:50:00+05:30",
    "figures": "FPI Dec 1–4 +₹12,733 cr · Fri FII −₹456 cr · DII +₹743 cr",
    "top": true,
-   "rank": 6
+   "rank": 6,
+   "must": "Foreigners bought **₹12,733 crore** of Indian shares in four days, then turned sellers."
   },
   {
    "id": "rupee-93",
@@ -357,7 +360,8 @@
    "addedAt": "2026-12-07T06:50:00+05:30",
    "figures": "Deficit 56% of target · Tax +7% · Capex +14%",
    "top": true,
-   "rank": 4
+   "rank": 4,
+   "must": "Sitharaman: **fiscal deficit target holds**, growth intact after RBI's hike to 6%."
   },
   {
    "id": "rbi-more-hikes",
@@ -531,7 +535,8 @@
    "watch": "BoJ decision Dec 18.",
    "figures": "BoJ 1.25% → 1.5% (planned)",
    "top": true,
-   "rank": 5
+   "rank": 5,
+   "must": "Bank of Japan to **raise rates to 1.5%** on Dec 18, Kyodo reports."
   },
   {
    "id": "trump-factory-tariffs",
@@ -568,7 +573,8 @@
    ],
    "addedAt": "2026-12-07T06:50:00+05:30",
    "top": true,
-   "rank": 8
+   "rank": 8,
+   "must": "Trump threatens **100–300% tariffs** on firms that don't build in the US."
   },
   {
    "id": "lagarde-wef",
@@ -645,7 +651,8 @@
    ],
    "addedAt": "2026-12-07T06:50:00+05:30",
    "top": true,
-   "rank": 9
+   "rank": 9,
+   "must": "Odisha hooch tragedy: **41 dead**, 146 in hospital, 15 arrested."
   },
   {
    "id": "telangana-summit",
@@ -751,7 +758,8 @@
    ],
    "addedAt": "2026-12-07T06:50:00+05:30",
    "top": true,
-   "rank": 3
+   "rank": 3,
+   "must": "Four states ratify the **women's quota amendment** today; 14 are needed."
   },
   {
    "id": "cwc-india-bloc",
@@ -854,7 +862,8 @@
    "addedAt": "2026-12-07T06:50:00+05:30",
    "watch": "Knesset confidence vote within a week.",
    "top": true,
-   "rank": 7
+   "rank": 7,
+   "must": "Eisenkot claims a government to **replace Netanyahu**, with 46 of 61 votes needed."
   },
   {
    "id": "houthi-riyadh",
@@ -987,7 +996,8 @@
    ],
    "addedAt": "2026-12-07T06:50:00+05:30",
    "top": true,
-   "rank": 10
+   "rank": 10,
+   "must": "Anthropic and OpenAI say AI found **flaws in internet encryption**; no immediate threat."
   },
   {
    "id": "india-ai-law",
@@ -1113,6 +1123,104 @@
     }
    ],
    "addedAt": "2026-12-07T06:50:00+05:30"
+  }
+ ],
+ "explainers": [
+  {
+   "id": "x-rbi-inflation",
+   "title": "India's inflation fight",
+   "dek": "Inflation broke the RBI's 6% ceiling, so rates are going up again.",
+   "storyIds": [
+    "fm-inflation-fiscal",
+    "rbi-more-hikes"
+   ],
+   "timeline": [
+    {
+     "when": "Sep quarter",
+     "what": "GDP grows **7.9%**, above expectations."
+    },
+    {
+     "when": "October",
+     "what": "Retail inflation hits a two-year high of **6.09%**, above the RBI's 2–6% band."
+    },
+    {
+     "when": "Fri, Dec 4",
+     "what": "RBI raises the repo rate by **50 bp to 6%**; lifts its FY27 inflation forecast to 5.3% and growth forecast to 7.5%."
+    },
+    {
+     "when": "Sat, Dec 5",
+     "what": "Sitharaman: supply-side steps continue, fiscal deficit target holds. Banks raise repo-linked lending rates by 50 bp."
+    }
+   ],
+   "next": "November CPI on Sat, Dec 12; supplementary spending demands in Parliament's winter session.",
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/govt-to-continue-supply-side-steps-to-curb-inflation-growth-intact-fm-126120500772_1.html"
+    }
+   ]
+  },
+  {
+   "id": "x-womens-quota",
+   "title": "Women's quota: from Parliament to the states",
+   "dek": "A constitutional amendment for 33% reservation now needs 14 state assemblies.",
+   "storyIds": [
+    "states-ratify-quota"
+   ],
+   "timeline": [
+    {
+     "when": "Lok Sabha",
+     "what": "Clears the Constitution (132nd Amendment) Bill, which expands the Lok Sabha and assemblies and reserves 33% of seats for women."
+    },
+    {
+     "when": "Thu, Dec 3",
+     "what": "Rajya Sabha passes it."
+    },
+    {
+     "when": "Mon, Dec 7",
+     "what": "Bihar, Manipur, Assam and Andhra Pradesh hold special sittings to ratify."
+    },
+    {
+     "when": "Dec 9–10",
+     "what": "Chhattisgarh (Dec 9) and Gujarat (Dec 10) take it up; six more states expected next week."
+    }
+   ],
+   "next": "Presidential assent once at least 14 of 28 states ratify.",
+   "sources": [
+    {
+     "name": "The Federal",
+     "url": "https://thefederal.com/category/news/womens-reservation-bill-bihar-manipur-among-states-to-hold-special-assembly-sittings-265169"
+    }
+   ]
+  },
+  {
+   "id": "x-israel-govt",
+   "title": "Israel after Netanyahu?",
+   "dek": "An October election left no majority; the opposition is trying to govern without one.",
+   "storyIds": [
+    "israel-eisenkot"
+   ],
+   "timeline": [
+    {
+     "when": "Oct 27",
+     "what": "Election: Netanyahu's bloc wins 53 of 120 seats, the opposition bloc 48 (Yashar 21)."
+    },
+    {
+     "when": "After the vote",
+     "what": "President Herzog asks Gadi Eisenkot to form a government. Netanyahu, now caretaker, offers a unity government with a rotating premiership; the opposition refuses."
+    },
+    {
+     "when": "Sun, Dec 6",
+     "what": "Just before the deadline, Eisenkot says he has formed an \"emergency government\". He has 46 confirmed votes; 61 are needed."
+    }
+   ],
+   "next": "Knesset confidence vote within a week; watch United Torah Judaism's 7 seats and the Joint List.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+    }
+   ]
   }
  ]
 }

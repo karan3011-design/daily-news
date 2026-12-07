@@ -1,12 +1,14 @@
 """Check data/today.json before publishing. Usage: python3 -I tools/validate.py data/today.json"""
-import json, sys
-SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','review'}
+import json, sys, os, glob
+SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','social','review'}
+FIN = ('markets', 'econ-in', 'econ-gl')
 d = json.load(open(sys.argv[1]))
 err = []
-for k in ('updated','edition','brief','markets','calendar','stories','glossary'):
+for k in ('updated','edition','markets','calendar','stories','glossary'):
     if k not in d: err.append(f'missing top-level key {k}')
+stories = d.get('stories', [])
 ids = set()
-for s in d.get('stories', []):
+for s in stories:
     sid = s.get('id', '?')
     if sid in ids: err.append(f'duplicate id {sid}')
     ids.add(sid)
@@ -22,35 +24,79 @@ for s in d.get('stories', []):
     if not 140 <= mw <= 280: err.append(f'{sid}: read-more has {mw} words, want 150-250')
     if len(more) < 3: err.append(f'{sid}: read-more needs 3-4 paragraphs, has {len(more)}')
     if len(s.get('what', '').split()) > 60: err.append(f'{sid}: what is too long, keep the summary crisp')
+    if s.get('section') == 'social' and not s.get('platform'): err.append(f'{sid}: social story without platform')
     for x in s.get('sources', []):
         if not x.get('url','').startswith('https://'): err.append(f'{sid}: source without https url')
-tops = [s for s in d.get('stories', []) if s.get('top')]
-if not 6 <= len(tops) <= 10: err.append(f'{len(tops)} top stories, want 6-10')
-# Story count: one morning edition a day (55-60 stories, about half finance)
-n = sum(1 for s in d.get('stories', []) if s.get('section') != 'review')  # Sunday review is extra
-fin = sum(1 for s in d.get('stories', []) if s.get('section') in ('markets', 'econ-in', 'econ-gl'))
+# 5-minute brief: exactly 10 ranked top stories with a short must line
+tops = [s for s in stories if s.get('top')]
+if len(tops) != 10: err.append(f'{len(tops)} top stories, want exactly 10')
+if sorted(s.get('rank', 0) for s in tops) != list(range(1, len(tops) + 1)): err.append('top ranks must be 1..10 with no gaps')
+for s in tops:
+    m = s.get('must', '')
+    if not m: err.append(f'{s.get("id")}: top story without must line')
+    elif len(m.replace('**', '').split()) > 16: err.append(f'{s.get("id")}: must line over 16 words')
+# What changed since yesterday: repeated ids need `since`
+here = os.path.dirname(os.path.abspath(sys.argv[1]))
+day = d.get('updated', '')[:10]
+prev = sorted(f for f in glob.glob(os.path.join(here, 'archive', '*.json')) if os.path.basename(f)[:10] < day)
+if prev:
+    old = {s.get('id') for s in json.load(open(prev[-1])).get('stories', [])}
+    for s in stories:
+        if s.get('id') in old and not s.get('since'): err.append(f'{s.get("id")}: was in {os.path.basename(prev[-1])}, needs a since line')
+# Story count: one morning edition a day
+core = [s for s in stories if s.get('section') not in ('review', 'social')]
+n, fin = len(core), sum(1 for s in core if s.get('section') in FIN)
+soc = sum(1 for s in stories if s.get('section') == 'social')
 if 'morning' in d.get('edition', '').lower():
-    if not 53 <= n <= 62: err.append(f'{n} stories, want 55-60 in the morning edition')
-    if fin < 28: err.append(f'{fin} markets/economy stories, want at least 28')
+    if not 58 <= n <= 65: err.append(f'{n} core stories, want 58-65 in the morning edition')
+    if fin < 29: err.append(f'{fin} markets/economy stories, want at least 29')
+    if not 5 <= soc <= 8: err.append(f'{soc} social stories, want 5-8')
 # What's on today: list of {time, where, what}
 if 'today' not in d: err.append('missing top-level key today (use [] only if nothing is scheduled)')
 for e in d.get('today', []):
     if not e.get('time') or not e.get('what'): err.append(f'today entry missing time/what: {e}')
     if e.get('where') not in (None, 'India', 'Global', 'US', 'Europe', 'Asia'): err.append(f'today entry bad where: {e.get("where")}')
-# Must-cover front-page check
-OUTLETS = {'ET', 'Mint', 'Moneycontrol', 'Reuters', 'WSJ', 'Bloomberg'}
-cov = d.get('coverage')
-if not cov: err.append('missing coverage (front-page must-cover log)')
+# Explainers
+ex = d.get('explainers') or []
+if not 3 <= len(ex) <= 6: err.append(f'{len(ex)} explainers, want 3-6')
+for e in ex:
+    eid = e.get('id', '?')
+    for k in ('id', 'title', 'dek', 'timeline', 'storyIds', 'sources'):
+        if not e.get(k): err.append(f'explainer {eid}: missing {k}')
+    if len(e.get('timeline', [])) < 3: err.append(f'explainer {eid}: timeline needs 3+ entries')
+    for t in e.get('timeline', []):
+        if not t.get('when') or not t.get('what'): err.append(f'explainer {eid}: timeline entry missing when/what')
+    for i in e.get('storyIds', []):
+        if i not in ids: err.append(f'explainer {eid}: points to missing story {i}')
+# Startup money
+f = d.get('funding')
+if not f: err.append('missing funding block (startup money)')
 else:
-    seen = {c.get('outlet') for c in cov}
-    if OUTLETS - seen: err.append(f'coverage missing outlets: {sorted(OUTLETS - seen)}')
-    for c in cov:
-        if not c.get('lead'): err.append(f'coverage entry without lead: {c}')
+    if not f.get('period') or not f.get('sources'): err.append('funding: needs period and sources')
+    deals = f.get('deals', [])
+    if not 8 <= len(deals) <= 15: err.append(f'funding: {len(deals)} deals, want 8-15')
+    for x in deals:
+        if not x.get('company') or not x.get('amount') or x.get('where') not in ('India', 'Global'): err.append(f'funding deal incomplete: {x}')
+    if len(f.get('sectors', [])) < 3: err.append('funding: want at least 3 sectors')
+def log_check(name, key, entries, need):
+    if not entries: err.append(f'missing {name}'); return
+    if need:
+        seen = {c.get(key) for c in entries}
+        if need - seen: err.append(f'{name} missing: {sorted(need - seen)}')
+    for c in entries:
+        if not (c.get('lead') or c.get('item')): err.append(f'{name} entry without headline: {c}')
         st = c.get('status')
         if st == 'covered':
-            if c.get('storyId') not in ids: err.append(f'coverage: "{c.get("lead")}" points to missing story {c.get("storyId")}')
+            if c.get('storyId') not in ids: err.append(f'{name}: "{c.get("lead") or c.get("item")}" points to missing story {c.get("storyId")}')
         elif st == 'dropped':
-            if not c.get('reason'): err.append(f'coverage: "{c.get("lead")}" dropped without a reason')
-        else: err.append(f'coverage: bad status {st}')
-print('\n'.join(err) or f'OK: {len(ids)} stories ({fin} finance), {len(tops)} top, {len(d.get("today", []))} today, {len(cov or [])} leads checked')
+            if not c.get('reason'): err.append(f'{name}: "{c.get("lead") or c.get("item")}" dropped without a reason')
+        else: err.append(f'{name}: bad status {st}')
+# Must-cover front-page check
+OUTLETS = {'ET', 'Mint', 'Moneycontrol', 'Reuters', 'WSJ', 'Bloomberg', 'The Hindu', 'Indian Express', 'BBC'}
+log_check('coverage', 'outlet', d.get('coverage'), OUTLETS)
+# ET picks
+etp = d.get('etpicks') or []
+log_check('etpicks', 'newsletter', etp, None)
+if etp and len(etp) < 8: err.append(f'etpicks: {len(etp)} items, want 10-15')
+print('\n'.join(err) or f'OK: {n} core stories ({fin} finance) + {soc} social, 10 top, {len(ex)} explainers, {len(d.get("today", []))} today, {len(d.get("coverage") or [])} leads, {len(etp)} ET picks')
 sys.exit(1 if err else 0)

@@ -8,25 +8,27 @@ Reader: Karan, in India (IST). English only. Finance and economy matter most.
 
 - **One edition a day, the morning edition** (run around 6:40 am IST): full rebuild for the new day. Replace the whole file. There is no 4 pm top-up any more; its share is folded into the morning.
 - **Sunday morning:** also add 6 to 8 `review` section stories covering the week's most important events and what changed (on top of the counts below).
-- Read `data/today.json` first. Use the previous file only to avoid repeating yesterday's stories unless there is real news on them (then write the new development, same `id`).
+- Read `data/today.json` first. Use the previous file only to avoid repeating yesterday's stories unless there is real news on them (then write the new development, same `id`, and fill `since`: one line on what is new since yesterday's edition; the page shows it as "Since yesterday" and tags the story "Developing"). The validator checks every repeated id against the previous archive file.
+- Carry `explainers` forward from the previous file: keep the ones still running, add today's development as the newest timeline entry, drop ones that ended (step 3h).
 - If a one-off afternoon run is ever asked for: keep the morning's stories, add 8 to 10 new ones, set `updatedNote` on stories that moved, refresh `markets`, `today` and `brief`.
 
 ## 2. Sections and story counts
 
-55 to 60 stories a day, at least 28 of them (about half) markets and economy.
+58 to 65 core stories a day, at least 29 of them (about half) markets and economy, plus 5 to 8 `social` stories (not counted in the core).
 
 | id | Section | Stories |
 | --- | --- | --- |
 | markets | Markets: Nifty, Sensex, Bank Nifty, US indices, bonds, rupee, crude, gold, big movers, FII/DII flows | 10 |
 | econ-in | Economy and finance, India: RBI, inflation, GDP, budget, banks, SEBI, IPOs, earnings | 12 |
 | econ-gl | Economy and finance, global: Fed, ECB, China, US data, trade, oil | 7 |
-| india | India: national news, policy, courts, business | 6 |
+| india | India: national news, policy, courts, business, states | 7 |
 | politics | Indian politics | 5 |
-| world | World and geopolitics: US (incl. Trump administration), China, Russia–Ukraine, Middle East, India's foreign policy | 7 |
-| tech | Tech and AI | 5 |
-| startups | Startups, India and global (funding, IPOs, shutdowns) | 5 |
+| world | World and geopolitics: US (incl. Trump administration), China, Russia–Ukraine, Middle East, India's foreign policy | 8 |
+| tech | Tech and AI, India and global: launches, AI models, chips, policy | 5 |
+| startups | Startups, India and global: big rounds, IPOs, shutdowns, layoffs, new funds (plus the `funding` block, step 3f) | 7 |
+| social | Trending online: what India and the world are talking about on X, Reddit, YouTube, LinkedIn (step 3g) | 5 to 8 |
 
-Mark the 8 to 10 most important stories with `"top": true` and `"rank"` 1 to 10. Each story appears once, in its best section. Any story that leads two or more of the must-cover outlets (step 3a) belongs in the top 10.
+Mark exactly 10 stories with `"top": true` and `"rank"` 1 to 10. These are the **5-minute brief** (the first screen of the app), so give each a `must` line: one self-contained sentence of at most 16 words that tells the news with its key number in **bold** (e.g. "Bank of Japan to **raise rates to 1.5%** on Dec 18, Kyodo reports."). Pick the 10 for importance to Karan, not section balance; at least 4 should be markets or economy. Each story appears once, in its best section. Any story that leads two or more of the must-cover outlets (step 3a) belongs in the top 10.
 
 ## 3. Research (keep credits low)
 
@@ -36,10 +38,18 @@ Order of work, cheapest first. Do not open a web page for something a connector 
 
 Goal: no story leading the big front pages is missed.
 
-1. For each outlet, list its **top 5 lead stories right now** (headlines only): **ET** (economictimes.indiatimes.com), **Mint** (livemint.com), **Moneycontrol**, **Reuters** (India + world), **WSJ**, **Bloomberg**.
+1. For each outlet, list its **top 5 lead stories right now** (headlines only): **ET** (economictimes.indiatimes.com), **Mint** (livemint.com), **Moneycontrol**, **Reuters** (India + world), **WSJ**, **Bloomberg**, and for India and geopolitics **The Hindu**, **Indian Express** and **BBC** (World + India pages).
 2. How, cheapest first: Bigdata.com `bigdata_search` smart mode with the outlet named in `context` (e.g. "search in The Economic Times") and "top stories in the last 12 hours" as text; then one WebSearch per outlet (e.g. `site:livemint.com` latest); one WebFetch of the outlet's home page only if both fail. Never bypass a paywall: for WSJ and Bloomberg take headlines only.
 3. Also note trending items: one WebSearch for "top news India today" and one for "top world news today", to catch big breaking stories none of the six lead with.
 4. Merge duplicates across outlets. Each distinct lead must end up either as a story (same event) or consciously left out with a short reason (e.g. "opinion piece", "already covered yesterday, no new facts", "no open source to confirm"). Record every lead in `coverage` (format in step 5). The validator fails if any outlet is missing or a lead has no story and no reason.
+
+### 3a-2. ET picks (`etpicks`)
+
+Karan rates ET's selection highly, so log what ET's newsletters and section front pages lead with and make sure we cover it.
+
+- **Path A, ET newsletters in Gmail** (only if Karan has said yes and the Gmail connector is attached to the run): search Gmail with `from:(economictimes.com OR etnewsletters OR indiatimes.com) newer_than:1d`, open only those ET newsletters (e.g. ET Morning Brief, ETtech, ET Markets, ET Startup, ET Wealth, ET Prime). Read no other email. Take each newsletter's top 3 to 5 items.
+- **Path B, no Gmail:** the ET newsletters are email-only. Use ET's section fronts instead, headlines only: ET Markets, ETtech, ET Startups (ET Rise), ET Industry, ET Prime. One WebSearch or Bigdata.com search each (context "search in The Economic Times").
+- Log every item in `etpicks` as `{newsletter, item, status: "covered", storyId}` or `{..., status: "dropped", reason}` (same rules as `coverage`). Items are written up in their natural section (markets, startups, tech…), never copied from ET. The page builds the "ET picks" tab from this log. Aim for 10 to 15 items.
 
 ### 3b. Bigdata.com news (ranked finance and markets source)
 
@@ -67,10 +77,31 @@ Build from connectors, no web pages needed:
 
 Keep 5 to 10 entries, most market-moving first, each `{time, where, what}` with `time` in IST ("10:00 am", "All day", "After market"), `where` one of India, Global, US, Europe, Asia, and `what` one plain line saying why it matters if not obvious ("US CPI for November: decides whether the Fed hikes again"). `calendar` stays the next 7 days, excluding today.
 
+### 3f. Startup money (`funding`)
+
+Karan wants to see who raised money and which sectors are getting it, India and global.
+
+- India: the latest daily or weekly funding roundup from Entrackr, Inc42 or YourStory (one WebSearch, one WebFetch). **Check the year on the page**: Entrackr URLs carry no year and search often returns last year's report.
+- Global: Crunchbase News "biggest funding rounds this week" (one WebFetch) or Bigdata.com search "largest venture funding rounds in the last week".
+- Output `funding`: `{period: "Week to Dec 6", summary: "one or two lines with totals and change vs last week", sectors: [{sector, usdM, deals}] (4 to 8, India), deals: [{company, amount, where: "India"|"Global", sector, stage, investors, url}] (8 to 15, biggest first, about two-thirds India), sources: [{name, url}]}`. Amounts as the source gives them ("$45M", "₹212 crore ($24M)").
+- Big individual rounds, new funds, shutdowns and layoffs also get normal `startups` stories.
+
+### 3g. Trending online (`social` section)
+
+What India and the world are talking about. Never log in or bypass anything; Reddit pages are blocked by the proxy.
+
+- One WebFetch each of getdaytrends.com/india/ and getdaytrends.com/ (worldwide X trends). These are often cached copies, so check the date on the page and skip stale trends.
+- One WebSearch for "trending on social media India today" and one for "viral today" world; news "trending" desks (Hindustan Times, Indian Express, BBC) explain what a trend is about.
+- Pick 5 to 8 trends that are news, culture, business or tech, not fan-war hashtags or spam. Each becomes a `social` story with `platform` ("X, India", "Reddit, global", "YouTube"…), explaining what people are saying and why, from a news source that reported on it. Same accuracy rules: no claims from a trend name alone.
+
+### 3h. Explainers (`explainers`)
+
+3 to 6 short "how we got here" cards for long-running stories (e.g. RBI and inflation, Iran war and oil, India–US trade talks, women's quota). Carry them forward from the previous file and add today's step; only write a new one when a story has run three days or more. Format: `{id, title (max 6 words), dek (one line), storyIds: [today's related story ids], timeline: [{when, what}] (3 to 8 entries, oldest first), next (optional), sources: [{name, url}]}`. Every timeline fact must come from a source opened this run or one already cited in an earlier edition's explainer. A story linked in `storyIds` shows a "How we got here" button.
+
 ### 3d. Fill the rest and write
 
 - Sections not covered by Bigdata.com (india, politics, world, tech, startups): one subagent on the cheapest model (Agent tool, `model: "haiku"`) for those five sections. Give it the must-cover list so it does not duplicate, cap it at **20 WebFetches**, and ask for a shortlist with URLs and key facts. Prefer WebSearch (`mode: "standard"`; `"extended"` only when results look stale) over WebFetch.
-- **WebFetch budget is 100 per hour, shared with subagents.** Plan: about 20 for the subagent, up to 6 for front pages if needed, and keep at least 25 for fact checks. Bigdata.com and other connectors do not count against it.
+- **WebFetch budget is 100 per hour, shared with subagents.** Plan: about 20 for the subagent, up to 6 for front pages if needed, about 4 for funding, about 4 for trending, and keep at least 25 for fact checks. WebSearch and connector calls do not count against it. ET picks via Gmail cost no web calls. Bigdata.com and other connectors do not count against it.
 - The stronger model (the run itself) picks the final stories, writes every card and does the fact check. The cheap model only triages.
 - **Depth without extra spend:** the fuller "Read more" (step 5) must come from text already read for the story, not from extra page opens. Bigdata.com chunks are long and usually enough; ask for 2 to 3 chunks per story topic. Ask the Haiku subagent to return, per shortlisted story, 6 to 10 key facts with numbers, quotes and background lines copied from the article (not just one line), so the writer can build depth without reopening pages. Spend fact-check WebFetches on top-10 stories and any card whose depth rests on a single short source.
 - **Paywalls:** use paywalled outlets only for their headlines. Write every summary from text you actually read: Bigdata.com chunks, free outlets (Reuters, AP, CNBC, Moneycontrol, Business Standard free stories, Mint, The Hindu, Indian Express, Inc42, Entrackr, TechCrunch, BBC, Al Jazeera) or primary sources (RBI, SEBI, PIB, BLS, Fed, company filings). Never bypass a paywall. When a story is only in a paywalled outlet, set `reportedBy` to that outlet and say in `what` that details are pending.
@@ -127,21 +158,24 @@ watch (optional): the next date or trigger
 figures (optional, finance): "Nifty −1.2% · 10Y 6.42% · ₹/$ 84.9"
 sources: [{name, url}] of pages opened
 reportedBy (optional): paywalled outlet that broke it
-top/rank (optional), updatedNote (optional), addedAt: ISO time of this run in +05:30
+top/rank (exactly 10 stories), must (top stories only: max 16 words, see section 2)
+since (required when the same id was in yesterday's edition): what is new since then, one line
+platform (social stories only): where it is trending, e.g. "X, India"
+updatedNote (optional), addedAt: ISO time of this run in +05:30
 ```
 
-Top level: `updated` (ISO +05:30), `edition` ("Morning edition"), `brief` (5 one-line bullets of the day), `marketsAsOf`, `markets` [{name, value, pct}], `watchlist` [], `today` [{time, where, what}] (step 3c), `calendar` [{when, what}] for the next 7 days after today, `glossary` {term: two-line plain explanation} for jargon used in today's cards (10 to 15 terms), and `coverage` (step 3a):
+Top level: `updated` (ISO +05:30), `edition` ("Morning edition"), `brief` (5 one-line bullets of the day), `marketsAsOf`, `markets` [{name, value, pct}], `watchlist` [], `today` [{time, where, what}] (step 3c), `calendar` [{when, what}] for the next 7 days after today, `glossary` {term: two-line plain explanation} for jargon used in today's cards (10 to 15 terms), `explainers` (step 3h), `funding` (step 3f), `etpicks` (step 3a-2), and `coverage` (step 3a). `brief` (5 lines) is now optional; the brief screen uses the `must` lines.
 
 ```
 coverage: [
-  {outlet: "ET" | "Mint" | "Moneycontrol" | "Reuters" | "WSJ" | "Bloomberg",
+  {outlet: "ET" | "Mint" | "Moneycontrol" | "Reuters" | "WSJ" | "Bloomberg" | "The Hindu" | "Indian Express" | "BBC",
    lead: "the outlet's headline, shortened",
    status: "covered", storyId: "id-of-our-story"}
   or {..., status: "dropped", reason: "one short line"}
 ]
 ```
 
-The page shows `today` as "What's on today" (Top, Markets, Economy tabs) and `coverage` as a tappable "Front-page check" line at the bottom of Top.
+The page shows the 10 `must` lines as the 5-minute brief (first screen, "Brief" tab), then explainers, the market strip, `today` as "What's on today" (also on Markets and Economy tabs) and `coverage` as a tappable "Front-page check" line. `funding` shows at the top of Startups; `etpicks` builds the "ET picks" tab; `social` is the "Trending" tab.
 
 ## 6. Publish
 
