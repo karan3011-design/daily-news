@@ -93,6 +93,7 @@ def log_check(name, key, entries, need):
         else: err.append(f'{name}: bad status {st}')
 # Must-cover front-page check
 OUTLETS = {'ET', 'Mint', 'Moneycontrol', 'Reuters', 'WSJ', 'Bloomberg', 'The Hindu', 'Indian Express', 'BBC'}
+OUTLETS |= {'ET Startups', 'Mint Startups', 'Moneycontrol Startups', 'Inc42', 'Entrackr', 'TechCrunch'}  # startups must-cover
 log_check('coverage', 'outlet', d.get('coverage'), OUTLETS)
 # ET picks
 etp = d.get('etpicks') or []
