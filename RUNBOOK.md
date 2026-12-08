@@ -46,10 +46,14 @@ Goal: no story leading the big front pages is missed.
 
 ### 3a-2. ET picks (`etpicks`)
 
-Karan rates ET's selection highly, so log what ET's newsletters and section front pages lead with and make sure we cover it.
+Karan rates ET's selection highly, so log what ET leads with, make sure we cover it, and also bring in ET's best reads that are not market or economy news.
 
-- ET's newsletters are email-only, and Karan chose (Dec 7) **not** to give Gmail access. Do not read email. Use ET's section fronts instead, headlines only: ET home, ET Markets, ETtech, ET Startups (ET Rise), ET Industry, ET Prime. One WebSearch or Bigdata.com search each (context "search in The Economic Times"). Use the section name as `newsletter` (e.g. "ET Markets").
-- Log every item in `etpicks` as `{newsletter, item, status: "covered", storyId}` or `{..., status: "dropped", reason}` (same rules as `coverage`). Items are written up in their natural section (markets, startups, tech…), never copied from ET. The page builds the "ET picks" tab from this log. Aim for 10 to 15 items.
+- ET's newsletters are email-only, and Karan chose (Dec 7) **not** to give Gmail access. Do not read email. ET's site is blocked for WebFetch from the sandbox, so use **Bigdata.com** `bigdata_search` smart mode with context "search in The Economic Times" (add "search the open web" if the indexed ET results come back empty), plus WebSearch. Headlines only from ET Prime (paywalled).
+- **News fronts (as before):** ET home, ET Markets, ETtech, ET Startups (ET Rise), ET Industry, ET Prime. One search each.
+- **Wider ET (new, Karan Dec 8):** also check ET Panache (people, lifestyle, trends), ET Magazine / Sunday ET (long reads), ET Opinion and ET Editorial, ET Wealth (personal finance ideas), ET Luxury and ET Sports. One or two searches in total, last 48 hours only. Pick what a curious, finance-minded reader would enjoy: a founder or family-business profile, a smart explainer, a sharp column, a culture or consumer trend, a big sports-business story. Skip horoscopes, sponsored "Spotlight"/"brand" content, listicles, and anything older than 48 hours.
+- **Use the section name as `newsletter`** (e.g. "ET Markets", "ET Panache", "ET Opinion").
+- Log every item in `etpicks` as `{newsletter, item, status: "covered", storyId}` or `{..., status: "dropped", reason}` (same rules as `coverage`). News items are written up in their natural section (markets, startups, tech…), never copied from ET. Aim for 12 to 18 items.
+- **ET reads:** write 2 to 6 of the wider pieces as stories with `section: "etpicks"` (same card format; `more` 140 to 280 words; for an opinion column say whose view it is in `what`, e.g. "In an ET column, X argues…"). They show at the top of the ET picks tab and are not counted in the core story total. Every fact still follows section 4: write only from text you actually read (Bigdata.com chunks count). If nothing good turns up, write none rather than pad: the validator allows 0.
 
 ### 3b. Bigdata.com news (ranked finance and markets source)
 
@@ -156,7 +160,12 @@ more: 3 or 4 paragraphs, 150 to 250 words in total (validator: 140 to 280).
   the story out; do not pad.
 watch (optional): the next date or trigger
 figures (optional, finance): "Nifty −1.2% · 10Y 6.42% · ₹/$ 84.9"
-sources: [{name, url}] of pages opened
+sources: [{name, url}] of pages opened. `name` is the real publication
+  ("Reuters", "Mint", "The Economic Times"), taken from the Bigdata.com result's
+  source name; add " via Bigdata.com" when the link is a Bigdata.com document.
+  Never a generic name like "News report via Bigdata.com" (validator rejects it).
+  One entry per distinct article; do not list the same outlet four times for four
+  chunks of one article.
 reportedBy (optional): paywalled outlet that broke it
 top/rank (exactly 10 stories), must (top stories only: max 16 words, see section 2)
 since (required when the same id was in yesterday's edition): what is new since then, one line

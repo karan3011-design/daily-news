@@ -375,7 +375,8 @@ const save=()=>{store.set('read',[...read].slice(-800));store.set('skip',[...ski
 let savedStories=store.get('savedStories',{});
 const secOf=id=>SECTIONS.find(s=>s.id===id)||SECTIONS[0];
 const byId=id=>D.stories.find(s=>s.id===id)||savedStories[id];
-const etIds=()=>[...new Set((D.etpicks||[]).filter(x=>x.status==='covered'&&D.stories.some(s=>s.id===x.storyId)).map(x=>x.storyId))];
+const etIds=()=>[...new Set(D.stories.filter(s=>s.section==='etpicks').map(s=>s.id).concat((D.etpicks||[]).filter(x=>x.status==='covered'&&D.stories.some(s=>s.id===x.storyId)).map(x=>x.storyId)))];
+const etSec=id=>((D.etpicks||[]).find(x=>x.storyId===id)||{}).newsletter||'ET';
 const hasSec=id=>id==='top'||id==='saved'||(id==='etpicks'?etIds().length>0:D.stories.some(x=>x.section===id));
 function orderedSecs(){const v=SECTIONS.filter(s=>hasSec(s.id));const p=pins.filter(id=>v.some(s=>s.id===id));
   const top=v.filter(s=>s.id==='top'),rest=v.filter(s=>s.id!=='top'&&s.id!=='saved');
@@ -414,6 +415,8 @@ function glossify(html,lead){
     const re=new RegExp('(^|[^\\w>])('+esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?![\\w<])','i');
     if(used.size<2&&!used.has(t)&&re.test(html)){html=html.replace(re,(m,a,b)=>a+'<button class="term" data-t="'+esc(t)+'" aria-haspopup="true">'+b+'</button>');used.add(t)}
   });return html}
+function srcList(a){const g=new Map();(a||[]).forEach(x=>{const k=x.name||'Source';if(!g.has(k))g.set(k,[]);if(x.url&&!g.get(k).includes(x.url))g.get(k).push(x.url)});
+  return [...g].map(([n,u])=>u.length<=1?(u[0]?'<a href="'+esc(u[0])+'" target="_blank" rel="noopener">'+esc(n)+'</a>':esc(n)):esc(n)+' '+u.map((x,i)=>'<a href="'+esc(x)+'" target="_blank" rel="noopener" aria-label="'+esc(n)+' '+(i+1)+'">'+(i+1)+'</a>').join(' ')).join(' · ')}
 const srcName=s=>((s.sources||[])[0]||{}).name||s.reportedBy||'';
 const srcUrl=s=>((s.sources||[]).find(x=>x.url)||{}).url||'';
 // header
@@ -461,7 +464,7 @@ function rowHtml(s,mixed,rank,first){
   return '<li class="row'+(first?' first':'')+(read.has(s.id)?' read':'')+(picked.has(s.id)?' picked':'')+'" data-id="'+esc(s.id)+'"><div class="skip">Not interested</div><div class="in">'+
    '<button class="open"><span class="meta">'+(rank?'<span class="rank">'+String(rank).padStart(2,'0')+'</span>':'')+(mixed?'<span class="dot" style="background:'+sec.c+'"></span><span class="lbl">'+esc(sec.name)+'</span><span class="sep"></span>':'')+
    '<span>'+esc(s.time||'')+'</span>'+(srcName(s)?'<span class="sep"></span><span>'+esc(srcName(s))+'</span>':'')+'<span class="sep"></span><span>'+fullMin(s)+' min</span>'+(s.platform?'<span class="sep"></span><span>'+esc(s.platform)+'</span>':'')+
-   (nw?' <span class="new">New</span>':'')+(s.since?' <span class="dev">Developing</span>':'')+(s.updatedNote?'<span class="sep"></span><span>'+esc(s.updatedNote)+'</span>':'')+(cur==='etpicks'?etFrom(s.id):'')+'<span class="rd"></span></span>'+
+   (nw?' <span class="new">New</span>':'')+(s.since?' <span class="dev">Developing</span>':'')+(s.updatedNote?'<span class="sep"></span><span>'+esc(s.updatedNote)+'</span>':'')+(cur==='etpicks'&&s.section==='etpicks'?'<span class="sep"></span><span>'+esc(etSec(s.id))+'</span>':'')+'<span class="rd"></span></span>'+
    '<span class="hl">'+esc(s.headline)+'</span><span class="gist">'+esc(s.gist)+'</span></button>'+
    '<button class="pick" aria-label="Pick to read" aria-pressed="'+picked.has(s.id)+'"><i>'+(picked.has(s.id)?'✓':'')+'</i></button></div></li>'}
 const etFrom=id=>{const n=[...new Set((D.etpicks||[]).filter(x=>x.storyId===id).map(x=>x.newsletter))];return n.length?'<span class="sep"></span><span>in '+esc(n.join(', '))+'</span>':''};
@@ -489,7 +492,7 @@ function fundHtml(f){if(!f||!(f.deals||[]).length)return '';const mx=Math.max(..
   (f.sources&&f.sources.length?'<div class="src">Sources: '+f.sources.map(x=>'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+'</a>').join(' · ')+'</div>':'')+'</div>'}
 const AI='<p class="ai">Summaries are written by AI from the linked sources each morning. Every number is checked against an opened source; tap Original to read the reporting.</p>';
 function renderList(){
-  const sec=secOf(cur),a=storiesFor(cur);
+  const sec=secOf(cur);let a=storiesFor(cur);
   const unread=a.filter(s=>!read.has(s.id)).length;
   let h='<div class="pane" id="pane"><div class="wrap"><div class="sechead"><div><span class="lbl">'+(cur==='top'?esc(fmtDay(D.updated,{weekday:'long'})):cur==='saved'?'Kept on this device':unread?unread+' unread · '+a.length+' stories':'All read')+'</span><h1 tabindex="-1" id="h1">'+esc(cur==='top'?'Today':sec.name)+'</h1></div>'+(cur==='top'||cur==='saved'?'':seg())+'</div>';
   const fin=cur==='markets'||cur==='econ-in'||cur==='econ-gl';
@@ -497,10 +500,15 @@ function renderList(){
   if(cur==='top'){h+=leadLine()+(a.length?mustHtml(a):'')+explHtml()+'<div class="lab"><span class="lbl">Markets</span><button class="chip" id="shareBrief" style="min-height:34px">Share brief</button></div>'+strip(D.markets)+tail()+frontCheck(D.coverage)+AI}
   else{
     if(cur==='startups')h+=fundHtml(D.funding);
-    if(cur==='etpicks')h+='<p class="dek">Stories that ET\'s section pages led with today, written up from open sources.</p>';
+    if(cur==='etpicks')h+='<p class="dek">What ET led with today across its sections, plus its best reads beyond markets. Written up from open sources.</p>';
     if(cur==='markets')h+=strip(D.markets)+(D.watchlist&&D.watchlist.length?'<div class="lab"><span class="lbl">Your watchlist</span></div>'+strip(D.watchlist):'');
     if(fin||(cur==='startups'&&D.funding))h+='<div class="lab"><span class="lbl">Stories</span></div>';
     if(!a.length)h+=cur==='saved'?'<div class="empty"><b>Nothing saved yet</b>Open any story and tap Save. Saved stories stay on this device after the next edition replaces today\'s.</div>':'<div class="empty"><b>Nothing here today</b>This section has no stories in this edition.</div>';
+    if(cur==='etpicks'){const reads=a.filter(s=>s.section==='etpicks'),news=a.filter(s=>s.section!=='etpicks');const g=new Map();news.forEach(s=>{const k=etSec(s.id);if(!g.has(k))g.set(k,[]);g.get(k).push(s)});
+      if(reads.length)h+='<div class="lab"><span class="lbl">ET reads</span><small>beyond the markets</small></div><ul class="list">'+reads.map((s,i)=>rowHtml(s,false,0,i===0&&!read.has(s.id))).join('')+'</ul>';
+      h+=[...g].map(([k,v])=>'<div class="lab"><span class="lbl">'+esc(k)+'</span><small>'+v.length+'</small></div><ul class="list">'+v.map(s=>rowHtml(s,true)).join('')+'</ul>').join('');
+      const dr=(D.etpicks||[]).filter(x=>x.status==='dropped');if(dr.length)h+='<details class="fpc"><summary><span>Also on ET, left out: <b>'+dr.length+'</b></span></summary><ul>'+dr.map(x=>'<li><i>'+esc(x.newsletter)+':</i> '+esc(x.item)+' — '+esc(x.reason||'')+'</li>').join('')+'</ul></details>';
+      a=[]}
     let divided=false;
     h+='<ul class="list">'+a.map((s,i)=>{let x='';if(!divided&&read.has(s.id)&&cur!=='saved'&&a.some(y=>!read.has(y.id))){divided=true;x='<li class="divider"><span class="lbl">Already read</span></li>'}return x+rowHtml(s,cur==='saved'||cur==='etpicks',0,i===0&&!read.has(s.id))}).join('')+'</ul>';
     if(a.length&&!unread&&cur!=='saved')h+=caughtUp();
@@ -522,7 +530,7 @@ function cardHtml(s,i,n){
   const sec=secOf(s.section);used=new Set();
   const pts=(s.bullets||[]).map(b=>'<li>'+glossify(esc(b))+'</li>').join('');
   const more=(s.more||[]).map(p=>'<p>'+glossify(esc(p),true)+'</p>').join('');
-  const src=(s.sources||[]).map(x=>x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+'</a>':esc(x.name)).join(' · ');
+  const src=srcList(s.sources);
   const x=explOf(s.id),u=srcUrl(s);
   return '<article class="card" data-id="'+esc(s.id)+'" style="--cc:'+sec.c+'" aria-label="'+esc(s.headline)+'"><div class="sheetc">'+
   '<div class="meta"><span class="dot" style="background:'+sec.c+'"></span><span class="lbl">'+esc(sec.name)+'</span><span class="sep"></span><span>'+esc(s.time||'')+'</span>'+(srcName(s)?'<span class="sep"></span><span>'+esc(srcName(s))+'</span>':'')+(newIds.has(s.id)?' <span class="new">New</span>':'')+(s.updatedNote?'<span class="sep"></span><span>'+esc(s.updatedNote)+'</span>':'')+'</div>'+
