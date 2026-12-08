@@ -1,6 +1,6 @@
 """Check data/today.json before publishing. Usage: python3 -I tools/validate.py data/today.json"""
-import json, sys, os, glob
-SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','social','review'}
+import json, sys, os, glob, re
+SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','social','review','etpicks'}
 FIN = ('markets', 'econ-in', 'econ-gl')
 d = json.load(open(sys.argv[1]))
 err = []
@@ -27,6 +27,7 @@ for s in stories:
     if s.get('section') == 'social' and not s.get('platform'): err.append(f'{sid}: social story without platform')
     for x in s.get('sources', []):
         if not x.get('url','').startswith('https://'): err.append(f'{sid}: source without https url')
+        if re.match(r'\s*(news report|news|article|report|source)\b', x.get('name',''), re.I): err.append(f'{sid}: generic source name "{x.get("name")}", use the publication name')
 # 5-minute brief: exactly 10 ranked top stories with a short must line
 tops = [s for s in stories if s.get('top')]
 if len(tops) != 10: err.append(f'{len(tops)} top stories, want exactly 10')
@@ -44,7 +45,9 @@ if prev:
     for s in stories:
         if s.get('id') in old and not s.get('since'): err.append(f'{s.get("id")}: was in {os.path.basename(prev[-1])}, needs a since line')
 # Story count: one morning edition a day
-core = [s for s in stories if s.get('section') not in ('review', 'social')]
+core = [s for s in stories if s.get('section') not in ('review', 'social', 'etpicks')]
+etr = [s for s in stories if s.get('section') == 'etpicks']
+if len(etr) > 6: err.append(f'{len(etr)} ET reads, want 0-6')
 n, fin = len(core), sum(1 for s in core if s.get('section') in FIN)
 soc = sum(1 for s in stories if s.get('section') == 'social')
 if 'morning' in d.get('edition', '').lower():
@@ -98,6 +101,8 @@ log_check('coverage', 'outlet', d.get('coverage'), OUTLETS)
 # ET picks
 etp = d.get('etpicks') or []
 log_check('etpicks', 'newsletter', etp, None)
-if etp and len(etp) < 8: err.append(f'etpicks: {len(etp)} items, want 10-15')
-print('\n'.join(err) or f'OK: {n} core stories ({fin} finance) + {soc} social, 10 top, {len(ex)} explainers, {len(d.get("today", []))} today, {len(d.get("coverage") or [])} leads, {len(etp)} ET picks')
+if etp and len(etp) < 8: err.append(f'etpicks: {len(etp)} items, want 12-18')
+for s in etr:
+    if not any(e.get('storyId') == s.get('id') for e in etp): err.append(f'{s.get("id")}: ET read not logged in etpicks')
+print('\n'.join(err) or f'OK: {n} core stories ({fin} finance) + {soc} social, 10 top, {len(ex)} explainers, {len(d.get("today", []))} today, {len(d.get("coverage") or [])} leads, {len(etp)} ET picks, {len(etr)} ET reads')
 sys.exit(1 if err else 0)

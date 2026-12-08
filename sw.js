@@ -1,5 +1,5 @@
 // Network first, so a new edition shows as soon as it is online; falls back to the last copy offline.
-const C='dn-v3';
+const C='dn-v4';
 self.addEventListener('install',e=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{
