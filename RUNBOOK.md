@@ -192,3 +192,7 @@ The page shows the 10 `must` lines as the 5-minute brief (first screen, "Brief" 
 2. Copy to `data/archive/YYYY-MM-DD.json` (IST date).
 3. Commit to `main` with message "Edition: <edition> <date>" and push.
 4. If anything fails, leave the previous `today.json` in place; never publish a half-built file.
+
+## Hosting (private, Railway)
+
+The app is also served privately by `server.js` on Railway (password in the Railway variable `APP_PASSWORD`, never in this repo). Railway redeploys automatically on every push to `main`, so a run only needs to commit `data/` to `main` as usual. Do not rename or remove `server.js` or `package.json`.
