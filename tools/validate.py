@@ -1,6 +1,6 @@
 """Check data/today.json before publishing. Usage: python3 -I tools/validate.py data/today.json"""
 import json, sys, os, glob, re
-SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','social','review','etpicks'}
+SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','social','review','etpicks','deep'}
 FIN = ('markets', 'econ-in', 'econ-gl')
 d = json.load(open(sys.argv[1]))
 err = []
@@ -21,8 +21,14 @@ for s in stories:
     more = s.get('more') or []
     if isinstance(more, str): more = [more]
     mw = sum(len(p.split()) for p in more)
-    if not 140 <= mw <= 280: err.append(f'{sid}: read-more has {mw} words, want 150-250')
-    if len(more) < 3: err.append(f'{sid}: read-more needs 3-4 paragraphs, has {len(more)}')
+    if s.get('section') == 'deep':
+        # deep dives: summary of a long read; paywalled ones only have a free preview, so read-more is optional
+        if mw > 250: err.append(f'{sid}: deep-dive read-more has {mw} words, max 250')
+        if not isinstance(s.get('paywall'), bool): err.append(f'{sid}: deep dive needs paywall true/false')
+        if len(s.get('bullets', [])) < 2: err.append(f'{sid}: deep dive needs 2-3 bullets')
+    else:
+        if not 140 <= mw <= 280: err.append(f'{sid}: read-more has {mw} words, want 150-250')
+        if len(more) < 3: err.append(f'{sid}: read-more needs 3-4 paragraphs, has {len(more)}')
     if len(s.get('what', '').split()) > 60: err.append(f'{sid}: what is too long, keep the summary crisp')
     if s.get('section') == 'social' and not s.get('platform'): err.append(f'{sid}: social story without platform')
     for x in s.get('sources', []):
@@ -54,8 +60,42 @@ if prev:
     old = {s.get('id') for s in json.load(open(prev[-1])).get('stories', [])}
     for s in stories:
         if s.get('id') in old and not s.get('since'): err.append(f'{s.get("id")}: was in {os.path.basename(prev[-1])}, needs a since line')
+# Deep dives: 0-3 a day, never one already run in the last 7 editions (same id or same link)
+deep = [s for s in stories if s.get('section') == 'deep']
+if len(deep) > 3: err.append(f'{len(deep)} deep dives, want 0-3')
+for f in prev[-7:]:
+    for o in json.load(open(f)).get('stories', []):
+        if o.get('section') != 'deep': continue
+        ou = {x.get('url') for x in o.get('sources', [])}
+        for s in deep:
+            if s.get('id') == o.get('id') or ou & {x.get('url') for x in s.get('sources', [])}:
+                err.append(f'{s.get("id")}: deep dive already ran in {os.path.basename(f)}')
+# Trend of the week (written Mondays, carried forward the rest of the week)
+t = d.get('trend')
+if 'morning' in d.get('edition', '').lower() and not t: err.append('missing trend (trend of the week; carry it forward if not Monday)')
+if t:
+    for k in ('week', 'title', 'dek', 'numbers', 'body', 'sources'):
+        if not t.get(k): err.append(f'trend: missing {k}')
+    if len(t.get('title', '').split()) > 8: err.append('trend: title over 8 words')
+    if not 3 <= len(t.get('numbers', [])) <= 5: err.append('trend: want 3-5 numbers')
+    for n in t.get('numbers', []):
+        if not n.get('label') or not n.get('value'): err.append(f'trend number missing label/value: {n}')
+    tw = sum(len(p.split()) for p in t.get('body', []))
+    if not 2 <= len(t.get('body', [])) <= 4 or not 80 <= tw <= 250: err.append(f'trend: body wants 2-4 paragraphs, 80-250 words (has {len(t.get("body", []))}, {tw})')
+    if len(t.get('sources', [])) < 2: err.append('trend: want at least 2 sources')
+    for i in t.get('storyIds', []):
+        if i not in ids: err.append(f'trend: points to missing story {i}')
+# Big moves (startups: IPO filings, shutdowns, layoffs, down rounds), 0-6 one-liners
+mv = d.get('moves') or []
+if len(mv) > 6: err.append(f'{len(mv)} big moves, want 0-6')
+for m in mv:
+    if m.get('kind') not in ('IPO filing', 'Shutdown', 'Layoffs', 'Down round', 'Acquisition'): err.append(f'move: bad kind {m.get("kind")}')
+    if m.get('where') not in ('India', 'Global'): err.append(f'move: bad where {m.get("where")}')
+    if not m.get('what') or len(m.get('what', '').replace('**', '').split()) > 20: err.append(f'move: what missing or over 20 words: {m.get("what")}')
+    if m.get('storyId') and m['storyId'] not in ids: err.append(f'move: points to missing story {m["storyId"]}')
+    if not m.get('storyId') and not str(m.get('url', '')).startswith('https://'): err.append(f'move: needs storyId or https url: {m.get("what")}')
 # Story count: one morning edition a day
-core = [s for s in stories if s.get('section') not in ('review', 'social', 'etpicks')]
+core = [s for s in stories if s.get('section') not in ('review', 'social', 'etpicks', 'deep')]
 etr = [s for s in stories if s.get('section') == 'etpicks']
 if len(etr) > 6: err.append(f'{len(etr)} ET reads, want 0-6')
 n, fin = len(core), sum(1 for s in core if s.get('section') in FIN)
@@ -114,5 +154,5 @@ log_check('etpicks', 'newsletter', etp, None)
 if etp and len(etp) < 8: err.append(f'etpicks: {len(etp)} items, want 12-18')
 for s in etr:
     if not any(e.get('storyId') == s.get('id') for e in etp): err.append(f'{s.get("id")}: ET read not logged in etpicks')
-print('\n'.join(err) or f'OK: {n} core stories ({fin} finance) + {soc} social, 10 top, {len(ex)} explainers, {len(d.get("today", []))} today, {len(d.get("coverage") or [])} leads, {len(etp)} ET picks, {len(etr)} ET reads')
+print('\n'.join(err) or f'OK: {n} core stories ({fin} finance) + {soc} social, 10 top, {len(ex)} explainers, {len(d.get("today", []))} today, {len(d.get("coverage") or [])} leads, {len(etp)} ET picks, {len(etr)} ET reads, {len(deep)} deep dives, trend {"yes" if t else "no"}, {len(mv)} big moves')
 sys.exit(1 if err else 0)

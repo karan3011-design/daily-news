@@ -45,7 +45,7 @@
 --c-markets:light-dark(#138a4b,#4cc98a);--c-econ-in:light-dark(#a87c00,#e0b43a);--c-econ-gl:light-dark(#2f55c9,#8aa5ff);
 --c-india:light-dark(#d26f00,#f5a04a);--c-politics:light-dark(#c0263a,#ff7d8c);--c-world:light-dark(#0f8577,#4fcdbd);
 --c-tech:light-dark(#6d48d6,#ad93ff);--c-startups:light-dark(#c03597,#f08ad0);--c-etpicks:light-dark(#5f7f1a,#a8cf55);
---c-social:light-dark(#1281c4,#6bbcef);--c-neutral:light-dark(#7a8290,#9199a5);
+--c-social:light-dark(#1281c4,#6bbcef);--c-deep:light-dark(#8a5a36,#d9a77c);--c-neutral:light-dark(#7a8290,#9199a5);
 --k:1;--base:17.5px;--fs:calc(var(--base)*var(--k));--top:env(safe-area-inset-top);--bot:env(safe-area-inset-bottom);
 --disp:Archivo,"Arial Narrow",system-ui,sans-serif;--sans:Geist,system-ui,sans-serif;--body:var(--sans);--mono:"Geist Mono",ui-monospace,monospace}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -197,7 +197,7 @@ h1{font:800 44px/.95 var(--disp);font-stretch:75%;letter-spacing:-.01em;margin:v
 .ext{display:none}
 .card.x .ext{display:block}
 .ext p{margin:0 0 14px}
-.ext .li{font:600 calc(var(--fs)*.82)/1 var(--sans);font-variant-caps:all-small-caps;letter-spacing:.07em;color:var(--sub);margin-right:6px}
+.ext .li,.trend .li{font:600 calc(var(--fs)*.82)/1 var(--sans);font-variant-caps:all-small-caps;letter-spacing:.07em;color:var(--sub);margin-right:6px}
 .figs{font:500 13.5px/1.5 var(--mono);border:1px solid var(--line);padding:10px 12px;border-radius:var(--r1);margin:0 0 12px;color:var(--ink)}
 .src{font-size:13px;color:var(--sub);margin-top:var(--s2);line-height:1.5}
 .src a{color:var(--ink);text-underline-offset:3px}
@@ -233,6 +233,14 @@ h1{font:800 44px/.95 var(--disp);font-stretch:75%;letter-spacing:-.01em;margin:v
 .tl li:last-child:before{background:var(--sc)}
 .tl .when{display:block;font:500 12px var(--mono);color:var(--sub)}
 .dek{color:var(--text);margin:0 0 6px;font-size:15px}
+.trend{--cc:var(--c-deep);border-top:2px solid var(--cc);padding-top:12px;margin-bottom:var(--s4)}
+.trend h3{font:800 calc(var(--fs)*1.35)/1.08 var(--disp);font-stretch:85%;margin:0 0 6px;color:var(--ink)}
+.trend>p{font-size:var(--fs);line-height:1.55;color:var(--text);margin:0 0 10px}
+.tn{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0 14px}
+.tn div{background:var(--card);border:1px solid var(--line);border-radius:var(--r1);padding:10px 12px}
+.tn b{display:block;font:600 20px var(--mono);color:var(--ink)}
+.tn span{display:block;font-size:12.5px;color:var(--sub);line-height:1.3;margin-top:2px}
+.moves a,.moves .jump{color:inherit;text-align:left;text-decoration:none}
 /* startup money */
 .fund{font-size:14px;--cc:var(--c-startups)}
 .fund .sum{font-size:15px;margin:10px 0 6px;line-height:1.45;color:var(--text)}
@@ -355,6 +363,7 @@ const SECTIONS=[
  {id:'tech',name:'Tech',c:'var(--c-tech)'},
  {id:'startups',name:'Startups',c:'var(--c-startups)'},
  {id:'etpicks',name:'ET picks',c:'var(--c-etpicks)'},
+ {id:'deep',name:'Deep dives',c:'var(--c-deep)'},
  {id:'social',name:'Trending',c:'var(--c-social)'},
  {id:'review',name:'Week in review',c:'var(--c-neutral)'},
  {id:'saved',name:'Saved',c:'var(--c-neutral)'}];
@@ -377,7 +386,7 @@ const secOf=id=>SECTIONS.find(s=>s.id===id)||SECTIONS[0];
 const byId=id=>D.stories.find(s=>s.id===id)||savedStories[id];
 const etIds=()=>[...new Set(D.stories.filter(s=>s.section==='etpicks').map(s=>s.id).concat((D.etpicks||[]).filter(x=>x.status==='covered'&&D.stories.some(s=>s.id===x.storyId)).map(x=>x.storyId)))];
 const etSec=id=>((D.etpicks||[]).find(x=>x.storyId===id)||{}).newsletter||'ET';
-const hasSec=id=>id==='top'||id==='saved'||(id==='etpicks'?etIds().length>0:D.stories.some(x=>x.section===id));
+const hasSec=id=>id==='top'||id==='saved'||(id==='etpicks'?etIds().length>0:id==='deep'?!!(D.trend||(D.moves||[]).length||D.stories.some(x=>x.section==='deep')):D.stories.some(x=>x.section===id));
 function orderedSecs(){const v=SECTIONS.filter(s=>hasSec(s.id));const p=pins.filter(id=>v.some(s=>s.id===id));
   const top=v.filter(s=>s.id==='top'),rest=v.filter(s=>s.id!=='top'&&s.id!=='saved');
   return top.concat(p.map(secOf),rest.filter(s=>!p.includes(s.id)),v.filter(s=>s.id==='saved'))}
@@ -463,7 +472,7 @@ function rowHtml(s,mixed,rank,first){
   const sec=secOf(s.section);const nw=newIds.has(s.id);
   return '<li class="row'+(first?' first':'')+(read.has(s.id)?' read':'')+(picked.has(s.id)?' picked':'')+'" data-id="'+esc(s.id)+'"><div class="skip">Not interested</div><div class="in">'+
    '<button class="open"><span class="meta">'+(rank?'<span class="rank">'+String(rank).padStart(2,'0')+'</span>':'')+(mixed?'<span class="dot" style="background:'+sec.c+'"></span><span class="lbl">'+esc(sec.name)+'</span><span class="sep"></span>':'')+
-   '<span>'+esc(s.time||'')+'</span>'+(srcName(s)?'<span class="sep"></span><span>'+esc(srcName(s))+'</span>':'')+'<span class="sep"></span><span>'+fullMin(s)+' min</span>'+(s.platform?'<span class="sep"></span><span>'+esc(s.platform)+'</span>':'')+
+   '<span>'+esc(s.time||'')+'</span>'+(srcName(s)?'<span class="sep"></span><span>'+esc(srcName(s))+'</span>':'')+(s.section==='deep'?'':'<span class="sep"></span><span>'+fullMin(s)+' min</span>')+(s.platform?'<span class="sep"></span><span>'+esc(s.platform)+'</span>':'')+(s.section==='deep'&&s.paywall?'<span class="sep"></span><span>Paywalled</span>':'')+
    (nw?' <span class="new">New</span>':'')+(s.since?' <span class="dev">Developing</span>':'')+(s.updatedNote?'<span class="sep"></span><span>'+esc(s.updatedNote)+'</span>':'')+(cur==='etpicks'&&s.section==='etpicks'?'<span class="sep"></span><span>'+esc(etSec(s.id))+'</span>':'')+'<span class="rd"></span></span>'+
    '<span class="hl">'+esc(s.headline)+'</span><span class="gist">'+esc(s.gist)+'</span></button>'+
    '<button class="pick" aria-label="Pick to read" aria-pressed="'+picked.has(s.id)+'"><i>'+(picked.has(s.id)?'✓':'')+'</i></button></div></li>'}
@@ -490,6 +499,15 @@ function fundHtml(f){if(!f||!(f.deals||[]).length)return '';const mx=Math.max(..
   ((f.sectors||[]).length?'<ul class="bars">'+f.sectors.map(s=>'<li><span>'+esc(s.sector)+'</span><i style="width:'+Math.max(4,(+s.usdM||0)/mx*100)+'%"></i><em>'+(s.usdM!=null?'$'+esc(s.usdM)+'M':'')+(s.deals?' · '+esc(s.deals):'')+'</em></li>').join('')+'</ul>':'')+
   '<ul class="deals">'+f.deals.map(d=>'<li><b>'+(d.url?'<a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+esc(d.company)+'</a>':esc(d.company))+'</b><span class="amt">'+esc(d.amount||'')+'</span><small>'+[d.where,d.sector,d.stage,d.investors].filter(Boolean).map(esc).join(' · ')+'</small></li>').join('')+'</ul>'+
   (f.sources&&f.sources.length?'<div class="src">Sources: '+f.sources.map(x=>'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+'</a>').join(' · ')+'</div>':'')+'</div>'}
+function trendHtml(t){if(!t||!t.title)return '';
+  return '<div class="lab"><span class="lbl">Trend of the week</span><small>'+esc(t.week||'')+'</small></div><div class="trend"><h3>'+esc(t.title)+'</h3>'+(t.dek?'<p class="dek">'+md(esc(t.dek))+'</p>':'')+
+  ((t.numbers||[]).length?'<div class="tn">'+t.numbers.map(n=>'<div><b>'+esc(n.value)+'</b><span>'+esc(n.label)+'</span></div>').join('')+'</div>':'')+
+  (t.body||[]).map(p=>'<p>'+md(esc(p),true)+'</p>').join('')+
+  ((t.storyIds||[]).filter(byId).length?'<ul class="list">'+t.storyIds.map(byId).filter(Boolean).map(s=>rowHtml(s,true)).join('')+'</ul>':'')+
+  (t.sources&&t.sources.length?'<div class="src">Sources: '+srcList(t.sources)+'</div>':'')+'</div>'}
+function movesHtml(m){if(!m||!m.length)return '';
+  return '<div class="lab"><span class="lbl">Big moves</span><small>IPO filings, shutdowns, layoffs, down rounds</small></div><div class="panel"><ul class="cal moves">'+m.map(x=>{const s=x.storyId&&byId(x.storyId);
+   return '<li><span>'+esc(x.kind||'')+'</span><div>'+(x.where?'<span class="tag">'+esc(x.where)+'</span>':'')+(s?'<button class="jump" data-id="'+esc(s.id)+'">'+md(esc(x.what))+' →</button>':x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+md(esc(x.what))+'</a>':md(esc(x.what)))+'</div></li>'}).join('')+'</ul></div>'}
 const AI='<p class="ai">Summaries are written by AI from the linked sources each morning. Every number is checked against an opened source; tap Original to read the reporting.</p>';
 function renderList(){
   const sec=secOf(cur);let a=storiesFor(cur);
@@ -500,10 +518,12 @@ function renderList(){
   if(cur==='top'){h+=leadLine()+(a.length?mustHtml(a):'')+explHtml()+'<div class="lab"><span class="lbl">Markets</span><button class="chip" id="shareBrief" style="min-height:34px">Share brief</button></div>'+strip(D.markets)+tail()+frontCheck(D.coverage)+AI}
   else{
     if(cur==='startups')h+=fundHtml(D.funding);
+    if(cur==='deep'){h+='<p class="dek">The week\'s best long reads on business, economy and tech, picked from quality outlets. Paywalled pieces are summarised from their free preview only.</p>'+(a.length?'<div class="lab"><span class="lbl">Today\'s deep dives</span><small>'+a.length+'</small></div>':'')}
     if(cur==='etpicks')h+='<p class="dek">What ET led with today across its sections, plus its best reads beyond markets. Written up from open sources.</p>';
     if(cur==='markets')h+=strip(D.markets)+(D.watchlist&&D.watchlist.length?'<div class="lab"><span class="lbl">Your watchlist</span></div>'+strip(D.watchlist):'');
     if(fin||(cur==='startups'&&D.funding))h+='<div class="lab"><span class="lbl">Stories</span></div>';
-    if(!a.length)h+=cur==='saved'?'<div class="empty"><b>Nothing saved yet</b>Open any story and tap Save. Saved stories stay on this device after the next edition replaces today\'s.</div>':'<div class="empty"><b>Nothing here today</b>This section has no stories in this edition.</div>';
+    if(!a.length&&cur==='deep')h+='<div class="empty"><b>No new deep dive today</b>Nothing good enough came out since yesterday. We skip rather than pad.</div>';
+    else if(!a.length)h+=cur==='saved'?'<div class="empty"><b>Nothing saved yet</b>Open any story and tap Save. Saved stories stay on this device after the next edition replaces today\'s.</div>':'<div class="empty"><b>Nothing here today</b>This section has no stories in this edition.</div>';
     if(cur==='etpicks'){const reads=a.filter(s=>s.section==='etpicks'),news=a.filter(s=>s.section!=='etpicks');const g=new Map();news.forEach(s=>{const k=etSec(s.id);if(!g.has(k))g.set(k,[]);g.get(k).push(s)});
       if(reads.length)h+='<div class="lab"><span class="lbl">ET reads</span><small>beyond the markets</small></div><ul class="list">'+reads.map((s,i)=>rowHtml(s,false,0,i===0&&!read.has(s.id))).join('')+'</ul>';
       h+=[...g].map(([k,v])=>'<div class="lab"><span class="lbl">'+esc(k)+'</span><small>'+v.length+'</small></div><ul class="list">'+v.map(s=>rowHtml(s,true)).join('')+'</ul>').join('');
@@ -511,6 +531,7 @@ function renderList(){
       a=[]}
     let divided=false;
     h+='<ul class="list">'+a.map((s,i)=>{let x='';if(!divided&&read.has(s.id)&&cur!=='saved'&&a.some(y=>!read.has(y.id))){divided=true;x='<li class="divider"><span class="lbl">Already read</span></li>'}return x+rowHtml(s,cur==='saved'||cur==='etpicks',0,i===0&&!read.has(s.id))}).join('')+'</ul>';
+    if(cur==='deep')h+=trendHtml(D.trend)+movesHtml(D.moves);
     if(a.length&&!unread&&cur!=='saved')h+=caughtUp();
     if(fin)h+=tail();
     if(skip.size&&cur!=='saved'&&D.stories.some(s=>s.section===cur&&skip.has(s.id)))h+='<button class="linkbtn" id="unskip">Show skipped stories</button>';
@@ -538,9 +559,9 @@ function cardHtml(s,i,n){
   (s.why?'<div class="why"><span class="lbl">Why it matters</span>'+glossify(esc(s.why))+'</div>':'')+
   (more?'<div class="more"><button class="morebtn" aria-expanded="false" data-l="'+mlabel(s)+'">'+mlabel(s)+'</button><div class="ext">'+more+
   (s.figures?'<div class="figs">'+esc(s.figures)+'</div>':'')+(s.watch?'<p><b>What to watch:</b> '+esc(s.watch)+'</p>':'')+'</div></div>':'')+
-  '<div class="src">'+(s.reportedBy?'Reported by '+esc(s.reportedBy)+'. ':'')+'Sources: '+src+'</div></div>'+
+  '<div class="src">'+(s.section==='deep'&&s.paywall?'Paywalled at '+esc(srcName(s))+': summary from its free headline and preview. ':'')+(s.reportedBy?'Reported by '+esc(s.reportedBy)+'. ':'')+'Sources: '+src+'</div></div>'+
   (x?'<button class="rs" data-x="'+esc(x.id)+'"><span class="lbl">Running story</span><b>'+esc(x.title)+'</b><span>→</span></button>':'')+
-  '<div class="acts">'+saveBtn(saved.has(s.id))+'<button class="btn2 share">'+SH+'Share</button>'+(u?'<a class="btn2" href="'+esc(u)+'" target="_blank" rel="noopener">Original ↗</a>':'')+'</div>'+
+  '<div class="acts">'+saveBtn(saved.has(s.id))+'<button class="btn2 share">'+SH+'Share</button>'+(u?'<a class="btn2" href="'+esc(u)+'" target="_blank" rel="noopener">'+(s.section==='deep'?'Read at '+esc(srcName(s)):'Original')+' ↗</a>':'')+'</div>'+
   '<div class="pos"><span><span class="num">'+String(i+1).padStart(2,'0')+' / '+String(n).padStart(2,'0')+'</span><span class="hint"> · J/K next story · S save · ? shortcuts</span></span><span>'+fullMin(s)+' min</span></div></div></article>'}
 function renderCards(){
   const a=only?only.map(byId).filter(Boolean):storiesFor(cur);
