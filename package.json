@@ -1,0 +1,7 @@
+{
+  "name": "daily-news",
+  "private": true,
+  "description": "Karan's daily news app. server.js serves it behind a password (Railway).",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
