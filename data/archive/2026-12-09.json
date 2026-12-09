@@ -1,0 +1,3128 @@
+{
+ "updated": "2026-12-09T06:55:00+05:30",
+ "edition": "Morning edition",
+ "brief": [
+  "The Fed is expected to raise rates to 4–4.25%; decision at 12:30 am IST Thursday.",
+  "Nifty ended flat at 25,935 as GQG sold ₹10,000 crore of Adani Power; GIFT Nifty points higher.",
+  "Tata Sons asks group companies to sell stakes in its IPO; InCred's IPO opens today.",
+  "India–US trade deal is mostly done, says Misri; Modi's tour starts Thursday.",
+  "US sanctions an Iranian oil network as Brent holds near $90."
+ ],
+ "marketsAsOf": "Nifty, Sensex, Bank Nifty: Tue Dec 8 close (Kite) · GIFT Nifty: Wed 6:40 am (Kite) · ₹: Tue spot close (Reuters) · US indices: Tue close · Nikkei: Wed Asian session (FMP) · Brent: Wed early (FMP) · Gold ₹: MCX Feb fut, Tue close · Gold $: spot Wed 6:41 am IST (Alpha Vantage) · US 10Y: Mon Dec 7 close (Alpha Vantage)",
+ "markets": [
+  {
+   "name": "Nifty 50",
+   "value": "25,935.4",
+   "pct": 0.05
+  },
+  {
+   "name": "Sensex",
+   "value": "84,406.9",
+   "pct": -0.08
+  },
+  {
+   "name": "Bank Nifty",
+   "value": "64,155.7",
+   "pct": -0.17
+  },
+  {
+   "name": "GIFT Nifty",
+   "value": "26,106.5",
+   "pct": 0.39
+  },
+  {
+   "name": "₹ per $",
+   "value": "92.54",
+   "pct": -0.19
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,257.1",
+   "pct": 0.48
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,026.1",
+   "pct": 0.84
+  },
+  {
+   "name": "Dow",
+   "value": "50,738.8",
+   "pct": 0.63
+  },
+  {
+   "name": "US 10Y",
+   "value": "5.01%",
+   "pct": null
+  },
+  {
+   "name": "Nikkei",
+   "value": "59,479.2",
+   "pct": -0.89
+  },
+  {
+   "name": "Brent $",
+   "value": "90.56",
+   "pct": -0.21
+  },
+  {
+   "name": "Gold ₹/10g",
+   "value": "1,29,757 (MCX fut)",
+   "pct": null
+  },
+  {
+   "name": "Gold $/oz",
+   "value": "3,752.7",
+   "pct": null
+  }
+ ],
+ "watchlist": [],
+ "today": [
+  {
+   "time": "7:00 am",
+   "where": "Asia",
+   "what": "China November CPI (forecast 0.6%) and PPI (5.2%)"
+  },
+  {
+   "time": "All day",
+   "where": "India",
+   "what": "InCred Holdings IPO opens (₹123–130); SML Mahindra rights issue closes"
+  },
+  {
+   "time": "2:40 pm",
+   "where": "Europe",
+   "what": "ECB President Lagarde speaks"
+  },
+  {
+   "time": "8:15 pm",
+   "where": "Global",
+   "what": "Bank of Canada rate decision"
+  },
+  {
+   "time": "8:30 pm",
+   "where": "US",
+   "what": "Existing home sales"
+  },
+  {
+   "time": "Today",
+   "where": "US",
+   "what": "Nvidia's deadline to file its delayed 10-Q"
+  },
+  {
+   "time": "After US close",
+   "where": "US",
+   "what": "Adobe and Broadcom results"
+  },
+  {
+   "time": "12:30 am Thu",
+   "where": "US",
+   "what": "Fed decision and dot plot; Warsh press conference at 1 am"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Thu 10",
+   "what": "US CPI 7 pm IST; Huang at House Intelligence; Modi in Prague; anchor books for Prism (Oyo) and Atomberg"
+  },
+  {
+   "when": "Fri 11",
+   "what": "Prism and Atomberg IPOs open; InCred closes; ₹34,000 cr 10-year auction; TMC, Integris, Travelstack list; FTSE Russell adds Anthropic after close; US funding deadline; Modi in Canada; UK GDP"
+  },
+  {
+   "when": "Sat 12",
+   "what": "India November CPI; India–Bangladesh Ganga treaty lapses"
+  },
+  {
+   "when": "Sun 13",
+   "what": "India v Sri Lanka, 1st ODI, Visakhapatnam"
+  },
+  {
+   "when": "Mon 14",
+   "what": "G20 summit in Miami (to Dec 15); Japan Tankan survey"
+  },
+  {
+   "when": "Tue 15",
+   "what": "Advance tax due; Prism and Atomberg IPOs close; China activity data"
+  },
+  {
+   "when": "Wed 16",
+   "what": "InCred lists; India flash PMI; UK CPI; US retail sales; SC hears Sena symbol case; Modi in Brussels for EU trade deal (16–17)"
+  }
+ ],
+ "glossary": {
+  "repo rate": "The rate at which the RBI lends to banks. When it rises, loan rates linked to it rise too.",
+  "basis points": "One basis point is 0.01%. 25 basis points (bp) is 0.25%.",
+  "VRR": "Variable rate repo: an RBI auction that lends banks cash for a set period at a rate decided by bids. Used to add liquidity.",
+  "OMO": "Open market operations: the RBI buys or sells government bonds to add or drain cash in the banking system.",
+  "open offer": "When someone buys a big stake in a listed company, takeover rules require them to offer to buy more shares from the public at a set price.",
+  "anchor investors": "Large institutions that commit money a day before an IPO opens, at the issue price. Their shares are locked in for a period.",
+  "OFS": "Offer for sale: existing shareholders sell their shares in an IPO; the company gets no new money from that part.",
+  "QIP": "Qualified institutional placement: a listed company sells new shares directly to large investors such as mutual funds.",
+  "dot plot": "A Fed chart where each official marks where they expect interest rates to be in coming years.",
+  "10-Q": "A US company's quarterly report filed with the SEC. Missing the deadline can signal accounting or control problems.",
+  "FII/DII": "Foreign institutional investors and domestic institutional investors (mutual funds, insurers). Their daily buying and selling is tracked closely.",
+  "block deal": "A single large trade of shares, usually at least ₹10 crore, done in a special window between big investors.",
+  "OIS": "Overnight index swap: a contract that shows where traders expect short-term interest rates to be over a period.",
+  "PPI": "Producer price index: the change in prices that factories and producers charge, an early signal for consumer inflation.",
+  "NDF": "Non-deliverable forward: an offshore currency contract settled in dollars, used to bet on or hedge the rupee outside India."
+ },
+ "stories": [
+  {
+   "id": "nifty-dec8-live",
+   "section": "markets",
+   "time": "Tue, Dec 8 close",
+   "headline": "Nifty ends flat at 25,935 after giving up a 26,100 peak",
+   "gist": "Nifty +0.05% to 25,935; Sensex −0.08% to 84,407. GIFT Nifty points higher.",
+   "what": "Indian shares gave up a strong morning. The **Nifty closed up 14.15 points at 25,935.35** after touching 26,142.05, while the Sensex slipped 71.19 points to 84,406.94, ending a two-day winning run.",
+   "bullets": [
+    "Consumer durables rose 2.3%, realty 1.2% and IT 0.6%; banks and media fell",
+    "Titan, Infosys and Bajaj Finserv led; BEL, Max Healthcare and Adani Enterprises lagged",
+    "GIFT Nifty was at 26,106.5 at 6:40 am, about 0.4% above its previous close"
+   ],
+   "why": "The index failed again near 26,100, the level analysts call resistance, as a ₹10,000 crore block sale in Adani Power pulled foreign flows negative.",
+   "more": [
+    "**The details.** The Sensex rose as much as 752.84 points to 85,230.97 in the morning before selling set in. The Nifty managed a third straight gain, while Bank Nifty fell about 110 points to 64,156. Midcaps held up better: the Nifty Midcap index added 518 points to 62,913, and broader indices rose 0.8% (midcap) and 0.2% (smallcap). Tuesday was also the first weekly expiry under NSE's revised closing auction rules.",
+    "**Background.** Advancing stocks outnumbered decliners 1,792 to 1,486. Titan, Infosys, Bajaj Finserv, HCL Tech and Tata Steel were the top Nifty gainers. BEL, Max Healthcare, Adani Enterprises, NTPC and Axis Bank were the main drags.",
+    "**The numbers.** ET's technical analysts see resistance at 26,100, with support at 25,885–25,800 and then 25,670. Mint expected a flat to negative start before GIFT Nifty firmed overnight; the MSCI Asia Pacific index was down 0.7% and Nasdaq 100 futures 0.5% lower in early trade.",
+    "**What it means.** The US Fed decision lands at 12:30 am IST Thursday, and traders are likely to stay cautious until then. A close above 26,100 would be the first clean break of the range."
+   ],
+   "sources": [
+    {
+     "name": "Mint via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/FEEDAB71D6D07BFDB0388F9674C9A588"
+    },
+    {
+     "name": "Business Today via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/7B6BA1FA210E0BAD2611ED5BA6216FD4"
+    },
+    {
+     "name": "HDFC Sky via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/373E38C761869F141DDB4F5424B311C5"
+    },
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/4EBB138B903B412E8D2C7F369DB65F62"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "figures": "Nifty 25,935 (+0.05%) · Sensex 84,407 (−0.08%) · GIFT Nifty 26,107",
+   "watch": "Fed decision, Thu 12:30 am IST",
+   "since": "Yesterday: Nifty above 26,100 by late morning. Now: it gave up the gains to close nearly flat.",
+   "top": true,
+   "rank": 4,
+   "must": "Nifty ends flat at **25,935**; GIFT Nifty points to a firmer open near 26,107."
+  },
+  {
+   "id": "fii-dii-dec8",
+   "section": "markets",
+   "time": "Tue, Dec 8",
+   "headline": "Foreign investors sell ₹10,230 crore, the most this month",
+   "gist": "FIIs net sellers of ₹10,230 crore; domestic funds net buyers of ₹14,879 crore.",
+   "what": "Foreign institutional investors were **net sellers of ₹10,230.39 crore** on Tuesday, their biggest daily sale of December. Domestic institutions bought a net ₹14,879.40 crore, also their largest of the month.",
+   "bullets": [
+    "FIIs bought ₹18,907.62 crore and sold ₹29,138.01 crore",
+    "DIIs bought ₹30,565.22 crore and sold ₹15,685.82 crore",
+    "The swing came mostly from GQG's Adani Power block deal"
+   ],
+   "why": "Big block deals can make one day's flow data look dramatic; the size here reflects one seller rather than a broad foreign exit.",
+   "more": [
+    "**The details.** Provisional exchange data show foreign investors bought ₹18,907.62 crore of shares and sold ₹29,138.01 crore. Domestic institutions, mainly mutual funds and insurers, bought ₹30,565.22 crore and sold ₹15,685.82 crore. CNBC-TV18, citing sources, said mutual funds were the likely buyers of the Adani Power stake that GQG Partners sold.",
+    "**Background.** On Monday both groups were buyers: FIIs added ₹683.64 crore and DIIs ₹3,344.60 crore, according to The Hindu. Foreign portfolio investors pulled a record ₹2.95 trillion out of Indian shares between January and October, as the Iran war, rate hikes and lofty valuations weighed.",
+    "**The numbers.** Tuesday's ₹10,230 crore net sale is almost exactly the size of the GQG block, which was worth just over ₹10,000 crore. Without it, foreign flows would have been close to flat.",
+    "**What it means.** Domestic money keeps absorbing foreign selling, which has limited the damage to the index. Watch whether foreign selling continues after the Fed decision early Thursday."
+   ],
+   "sources": [
+    {
+     "name": "Eqmint",
+     "url": "https://eqmint.com/fii-dii-data-8-december-2026/"
+    },
+    {
+     "name": "Marketdly",
+     "url": "https://marketdly.com/india/"
+    },
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/E545CA147972D7FDCE4C25E0CFEFF97D"
+    },
+    {
+     "name": "The Business Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/7D2668D3D1975073FD57EC14CCB127C9"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "figures": "FII −₹10,230 cr · DII +₹14,879 cr",
+   "top": true,
+   "rank": 2,
+   "must": "FIIs sold a net **₹10,230 crore** on Tuesday; domestic funds bought ₹14,879 crore."
+  },
+  {
+   "id": "gqg-adani-power",
+   "section": "markets",
+   "time": "Tue, Dec 8",
+   "headline": "GQG sells ₹10,000 crore of Adani Power; shares slide 5.5%",
+   "gist": "Block of 56 crore shares at ₹181 each; stock closes at ₹186.94.",
+   "what": "GQG Partners sold **56.06 crore Adani Power shares at ₹181 each**, a deal worth just over ₹10,000 crore. The stock fell 5.5% to ₹186.94, its steepest drop in more than three months, and was the most traded share by value.",
+   "bullets": [
+    "CNBC-TV18 put the stake at 2.91% and the deal at about ₹10,153 crore",
+    "GQG had already sold about ₹13,200 crore of Adani stocks in the first half of 2026",
+    "Mutual funds were the likely buyers, CNBC-TV18 reported"
+   ],
+   "why": "GQG was the Adani group's best-known foreign backer after the 2023 Hindenburg selloff; its steady exits remove a key vote of confidence.",
+   "more": [
+    "**The details.** The block was struck at ₹181, below Monday's close, and the stock fell through the session to end at ₹186.94. Exchange data showed the trade dominated Tuesday's foreign selling, which reached ₹10,230 crore across the market.",
+    "**Background.** Rajiv Jain's GQG Partners bought into Adani companies in 2023, when the group was under pressure after the Hindenburg short-seller report. It has been trimming for months: about ₹8,000 crore of Adani stocks in the September quarter and ₹13,200 crore in the first half of 2026, according to ET.",
+    "**The numbers.** 56.06 crore shares × ₹181 comes to roughly ₹10,150 crore. Adani Power was the top stock by traded value on both exchanges. In other Adani news on the same day, Adani Atomic Energy set up a new unit, Progressive-Odisha Atomic Energy.",
+    "**What it means.** Large holders exiting through blocks tends to cap a stock for a while, even when domestic funds absorb the supply. The question for Adani watchers is whether GQG keeps selling its remaining stakes."
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/871E64088EBF699CB08CE785EF831CC9"
+    },
+    {
+     "name": "Eqmint",
+     "url": "https://eqmint.com/fii-dii-data-8-december-2026/"
+    },
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/939B934A4F4AD2D4106920D3300C5123"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "figures": "56.06 cr shares @ ₹181 · stock −5.5% to ₹186.94",
+   "top": true,
+   "rank": 3,
+   "must": "GQG sold **56 crore Adani Power shares** for over ₹10,000 crore; stock fell 5.5%."
+  },
+  {
+   "id": "rupee-dec8",
+   "section": "markets",
+   "time": "Tue, Dec 8",
+   "headline": "Rupee rises to a one-week high of 92.54 per dollar",
+   "gist": "Rupee up 18 paise as the RBI cuts its offshore dollar bets.",
+   "what": "The rupee closed at **92.5350 per dollar**, up 0.2% and its strongest in a week, trading between 92.68 and 92.46. Softer oil and steady RBI management helped.",
+   "bullets": [
+    "The RBI has shrunk its offshore short-dollar positions by $15–20 billion since November",
+    "Those positions are now about $5 billion, Reuters reported",
+    "The rupee gained about 3% in November, the best in Asia"
+   ],
+   "why": "A steadier rupee eases imported inflation, which matters after the RBI raised rates to fight prices above 6%.",
+   "more": [
+    "**The details.** The Hindu reported the rupee rose 18 paise to 92.54. Reuters, carried by Business Recorder, said it ended at 92.5350, a one-week high, as traders noted the central bank had been unwinding its short-dollar bets in the offshore non-deliverable forwards (NDF) market rather than adding fresh support.",
+    "**Background.** The rupee had come under heavy pressure during the Iran war, as oil spiked and foreign investors sold Indian shares. The RBI defended it aggressively, and India's foreign exchange reserves have fallen by more than $85 billion since early September.",
+    "**The numbers.** The offshore short-dollar book has fallen to about $5 billion after a $15–20 billion reduction since November. Brent crude has slipped to around $90 a barrel, down sharply from its wartime highs.",
+    "**What it means.** A smaller offshore book gives the RBI more room to act if the rupee weakens again. The Fed decision and US inflation data on Thursday are the next tests."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/markets/rupee-rises-18-paise-to-9254-against-us-dollar/article71791103.ece"
+    },
+    {
+     "name": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40452621"
+    },
+    {
+     "name": "Business Standard via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/A29D0E503AFD6890973ACC1EB7849CAC"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "figures": "₹/$ 92.535 (+0.2%)"
+  },
+  {
+   "id": "india-bonds-dec8",
+   "section": "markets",
+   "time": "Tue, Dec 8",
+   "headline": "Bond yields ease to near two-week low before new 10-year sale",
+   "gist": "10-year yield down about 4 bp to 7.2465%; new ₹34,000 crore bond on Friday.",
+   "what": "Indian government bond yields fell as oil cooled and traders bet the RBI will buy bonds early next year. The **6.94% 2036 bond yielded 7.2465%**, down about 4 basis points and near a two-week low, by mid-morning.",
+   "bullets": [
+    "A new 10-year bond worth ₹34,000 crore will be auctioned on Friday, Dec 11",
+    "States sold about ₹32,000 crore of bonds on Tuesday",
+    "Swap rates fell 2.5–3 basis points across tenors"
+   ],
+   "why": "Lower yields cut the government's borrowing costs and signal that markets expect the RBI's hiking cycle to be short.",
+   "more": [
+    "**The details.** One-year overnight index swap (OIS) rates fell 2.5 basis points to 6.66%, the two-year to 6.54% and the five-year to 6.52%, each down about 3 basis points. States raised ₹31,960 crore, with Tamil Nadu alone selling ₹10,500 crore.",
+    "**Background.** The RBI raised its repo rate by 50 basis points to 6% on December 4. Several banks, including BofA and Axis, expect rates to peak at 6.50%. The 10-year yield was about 7.21% at the start of October.",
+    "**The numbers.** The new 10-year paper, GS 2036, matures on December 14, 2036 and will be sold in a yield-based, multiple-price auction. The last such sale raised ₹36,000 crore, but its cost rose to 7.67% from 7.46%. ICICI Securities sees the 10-year in a 7.20–7.40% range, with banking liquidity in surplus by about ₹1.4 lakh crore.",
+    "**What it means.** Friday's auction is a test of demand at these levels. A strong result would support the view that the worst of the bond selloff is over."
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times (Reuters) via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/92AF4E4C5723B066C183776A0FD82F21"
+    },
+    {
+     "name": "NewKerala via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/C240AB15B9BF1DF11BEADAAE1188621F"
+    },
+    {
+     "name": "Yahoo Finance via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/1900166ACA04BDFFC66E66414CC6CD4A"
+    },
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/31C2CE01F9ED937D9A693BE96D091184"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "figures": "10Y 7.2465% (−4 bp) · 1Y OIS 6.66%",
+   "watch": "₹34,000 cr 10-year auction, Fri Dec 11"
+  },
+  {
+   "id": "oil-below-90",
+   "section": "markets",
+   "time": "Tue, Dec 8",
+   "headline": "Brent hovers near $90 after a four-day slide",
+   "gist": "Brent touched $89.49, lowest since Nov 24, then closed near $90.7.",
+   "what": "Oil fell for a fourth session before steadying. **Brent dipped to $89.49** on Tuesday morning, its lowest since November 24, and later closed up 0.94% at $90.73. It was at $90.56 early Wednesday.",
+   "bullets": [
+    "OPEC output fell 610,000 barrels a day in November to 23.24 million",
+    "US strategic reserves dropped to 267.1 million barrels, the lowest since 1982",
+    "China imported 12.24 million barrels a day in November, back to prewar levels"
+   ],
+   "why": "Cheaper oil is the single biggest relief for India's inflation, rupee and import bill; every dollar matters.",
+   "more": [
+    "**The details.** Reuters reported Brent at $89.49 and US WTI at $81.09 at 0700 GMT, as traders weighed weaker demand against fresh risks in the Gulf. An LNG tanker was hit near Khasab, close to the Strait of Hormuz. The US EIA also cut its price forecasts.",
+    "**Background.** Oil spiked after the Iran war began on February 28 and the US imposed a blockade. Prices fell about 20% in November. OPEC+ has kept its output quotas into 2027, according to Russia's Alexander Novak, and Saudi Aramco cut its January selling price for Asia to a decades low.",
+    "**The numbers.** Bloomberg data showed OPEC output down 610,000 barrels a day to 23.24 million in November. The US Strategic Petroleum Reserve fell 3.4 million barrels to 267.1 million. Tim Waterer of KCM Trade said markets are balancing supply risk against slowing demand; ANZ flagged risk around Fujairah.",
+    "**What it means.** Oil near $90 is still high by historical standards. Mines and attacks around Hormuz can push it up again quickly."
+   ],
+   "sources": [
+    {
+     "name": "Reuters via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/75D9A87EB32309086378B6005B365D89"
+    },
+    {
+     "name": "Reuters via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/CA1F3BE0591034D2F84FC49CCAAA5EFD"
+    },
+    {
+     "name": "MT Newswires via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/60510133FA6890E88A346B96F97DCEAD"
+    },
+    {
+     "name": "Anadolu Agency via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/E04C10FEA02CD55E0F1CE42E5DB28AF5"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "figures": "Brent $90.56 · WTI $81.09 (Tue 0700 GMT)",
+   "since": "Yesterday: Brent slipped below $90. Now: it touched $89.49, then closed back near $90.7."
+  },
+  {
+   "id": "wall-st-dec8",
+   "section": "markets",
+   "time": "Tue, Dec 8",
+   "headline": "Wall Street rebounds; Microsoft jumps 4.2%",
+   "gist": "S&P 500 +0.48%, Nasdaq +0.84%, Dow +0.63% after Monday's drop.",
+   "what": "US stocks recovered part of Monday's losses. The **S&P 500 rose 34.54 points to 7,257.08**, the Nasdaq 200.07 points to 24,026.11 and the Dow 318.19 points to 50,738.80.",
+   "bullets": [
+    "Microsoft rose 4.2% and Meta 1.7%",
+    "Chip stocks lagged: the Philadelphia semiconductor index fell 0.65%",
+    "The S&P 500 is still 7.2% below its October 6 record"
+   ],
+   "why": "US moves set the tone for Indian IT and global risk appetite, and markets are on hold for the Fed tonight.",
+   "more": [
+    "**The details.** Buyers returned to big software and platform names while chipmakers stayed weak. The SOX semiconductor index ended at 8,933.82. Natixis strategist Garrett Melson said investors are rotating within tech rather than leaving it.",
+    "**Background.** On Monday the S&P 500 fell 1% to 7,222.54 and the Nasdaq 1.5% to 23,826.04 as Nvidia, Oracle and Tesla slid on AI worries. In Europe on Tuesday, the STOXX 600 slipped 0.27% after weak German factory data. Monday's selloff had been driven by doubts about AI spending, after reports that OpenAI's revenue was running below target and Nvidia's delayed filing.",
+    "**The numbers.** S&P 500 7,257.08 (+0.48%), Nasdaq 24,026.11 (+0.84%), Dow 50,738.80 (+0.63%). The S&P remains about 7.2% below its October high.",
+    "**What it means.** Adobe and Broadcom report results on Wednesday, followed by the Fed decision at 2 pm in Washington, which is 12:30 am IST on Thursday. Broadcom's outlook will be read as a test of AI chip demand after Nvidia's troubles."
+   ],
+   "sources": [
+    {
+     "name": "Reuters via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/7F00194EC26FC42D45FAF3727B08E4AC"
+    },
+    {
+     "name": "CNA via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/E5D650BF77DA533EB6542B658C9C2E42"
+    },
+    {
+     "name": "Benzinga via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/DC7DCDD950F9B99B6B25DC52180E25FF"
+    },
+    {
+     "name": "MT Newswires via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/BB67DBF9164965D8BF47F15F34013CC2"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "figures": "S&P 7,257 (+0.48%) · Nasdaq 24,026 (+0.84%) · Dow 50,739 (+0.63%)",
+   "watch": "Adobe, Broadcom results after US close"
+  },
+  {
+   "id": "nvidia-10q-deadline",
+   "section": "markets",
+   "time": "Wed, Dec 9",
+   "headline": "Nvidia faces Wednesday deadline to file its delayed 10-Q",
+   "gist": "Filing due after a 5-day extension; stock has lost over $2.6 trillion since October.",
+   "what": "Nvidia must file its quarterly report, the **10-Q, by Wednesday** after taking a five-day extension and citing \"material weaknesses\" in controls. The stock slipped 0.8% on Tuesday after losing more than 16% over four sessions.",
+   "bullets": [
+    "Nvidia has lost more than $2.6 trillion in value since its October peak",
+    "Argus cut its price target to $175 from $220",
+    "Jensen Huang testifies to the House Intelligence Committee on Thursday"
+   ],
+   "why": "Nvidia is the bellwether for the AI trade; its governance problems are driving money out of AI hardware and into IT services, including Indian IT.",
+   "more": [
+    "**The details.** Semafor reported that some board members are wary of rushing the filing. StoneX's Matt Acree said the worry now is \"governance and controls, not revenue\". The Wall Street Journal has reported differences between Huang's account and that of a company executive, Teter, on the same matter.",
+    "**Background.** Nvidia missed its original 10-Q deadline last week, and the stock fell 7.8% that day. It then dropped 5.76% on Monday. A separate US case against people linked to Megaspeed, accused of diverting Nvidia chips to China, adds to the pressure.",
+    "**The numbers.** Over $2.6 trillion of market value has been lost since the October high. Argus now sees $175 a share, down from $220.",
+    "**What it means.** A clean filing could steady the stock. Another delay, or a restatement, would deepen the selloff and hit chip suppliers worldwide. In India, the rotation out of AI hardware has so far helped IT services stocks such as Infosys and HCL Tech."
+   ],
+   "sources": [
+    {
+     "name": "Reuters via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/C165354049938D1CC4F800FB1788220A"
+    },
+    {
+     "name": "Morningstar via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/E10831E9152F7A3FC7F9998B170B7F90"
+    },
+    {
+     "name": "The Fly via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/8412307A322F18E9839CD0D68DC8EA45"
+    },
+    {
+     "name": "Alliance News via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/5F705BB829EF420C57556F0DAD1AF01F"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "10-Q filing due Wed (US); Huang testimony Thu"
+  },
+  {
+   "id": "gold-fed-week",
+   "section": "markets",
+   "time": "Wed, Dec 9",
+   "headline": "Gold holds near $3,750 as traders wait for the Fed",
+   "gist": "Spot gold about $3,753; MCX February gold ₹1,29,757 per 10 g.",
+   "what": "Gold was steady at around **$3,750 an ounce** in early Asian trade, with traders almost certain the Fed will raise rates by 25 basis points. In India, MCX February gold closed Tuesday at ₹1,29,757 per 10 grams.",
+   "bullets": [
+    "Gold has fallen from about $5,600 in late January to a low of $3,435 in late November",
+    "CME futures price a 95% chance of a 25 bp Fed hike and 5% of 50 bp",
+    "Central banks bought 40 tonnes in October"
+   ],
+   "why": "Higher US rates make non-yielding gold less attractive, so the Fed's signal on further hikes will set gold's next move.",
+   "more": [
+    "**The details.** FXStreet put gold near $3,750 early Wednesday. Comex February futures rose 0.32% to $3,797.10 on Tuesday, while spot slipped 0.63% to $3,756.99. Saxo sees resistance at $3,800 and then $3,870–3,880.",
+    "**Background.** Gold crashed this year as the Fed turned to rate hikes to fight war-driven inflation. TD Securities still expects a gradual climb back toward $5,000 by late 2027. Kotak Mutual Fund said it is overweight gold.",
+    "**The numbers.** Alpha Vantage showed spot at $3,752.7 at 6:41 am IST. Central-bank buying of 40 tonnes in October, reported by BusinessLine, shows official demand remains steady. MCX gold trades about 15% above the dollar price converted at the rupee rate because of import duty and taxes.",
+    "**What it means.** A hike with a softer outlook could lift gold; a hawkish dot plot would likely push it back toward its November low."
+   ],
+   "sources": [
+    {
+     "name": "FXStreet via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/D1E0706D251D449085BD25767D84F41D"
+    },
+    {
+     "name": "Agência Estado via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/A8A4283CA6889AD63D2B0F0371B1C496"
+    },
+    {
+     "name": "BusinessLine via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/E42D5214AA7F93D32E9BC609A209701D"
+    },
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/1FD355B3FE339277E7C4EFB4F599B3C3"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "figures": "Gold $3,753 spot · MCX ₹1,29,757 (Feb fut)",
+   "since": "Yesterday: gold eased before Fed week. Now: steady near $3,750 with a 25 bp hike nearly certain."
+  },
+  {
+   "id": "asia-dec9",
+   "section": "markets",
+   "time": "Wed, Dec 9",
+   "headline": "Asian shares slip; Nikkei down 0.9% after weak Japan GDP",
+   "gist": "MSCI Asia Pacific −0.7%; Nikkei near 59,479; yen around 160 per dollar.",
+   "what": "Asian markets opened lower on Wednesday. The **MSCI Asia Pacific index fell 0.7%** and the Nikkei was down about 0.9% at 59,479 as Japan's economy shrank in the third quarter.",
+   "bullets": [
+    "Japan's Q3 GDP fell 0.2% on the quarter, or 0.8% annualised",
+    "Japan's 30-year bond yield eased 5 bp to 3.930% after touching 4.020%",
+    "China's stocks rallied on Tuesday after a Politburo pledge"
+   ],
+   "why": "Asian sentiment shapes the early hours of Indian trading, and a yen near 160 adds pressure on the Bank of Japan to hike.",
+   "more": [
+    "**The details.** Mint reported MSCI's broad Asia-Pacific index down 0.7% and Nasdaq 100 futures 0.5% lower in early trade, as caution set in before the US Fed decision. The dollar bought about 160.2 yen, a level that has drawn warnings from Tokyo in the past. FMP data showed the Nikkei at 59,479 in Wednesday's session.",
+    "**Background.** On Tuesday, China's Shanghai Composite rose 1.1% to 3,639.59, Shenzhen 1.6% and Hong Kong's Hang Seng 0.9%, after China's Politburo promised to stabilise the stock market and keep policy moderately loose. The Nikkei gained 0.7% that day.",
+    "**The numbers.** Japan's GDP contracted 0.2% from the previous quarter. The 30-year government bond yield fell to 3.930% from a high of 4.020%. Economists expect the Bank of Japan to raise its rate to 1.5% at its December 17–18 meeting despite the weak growth figure.",
+    "**What it means.** China's November inflation data at 7 am IST and the Fed decision overnight are the next drivers for the region."
+   ],
+   "sources": [
+    {
+     "name": "Mint via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/FEEDAB71D6D07BFDB0388F9674C9A588"
+    },
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/7A82B230F6C039C30460EACC5475FA69"
+    },
+    {
+     "name": "FXStreet via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/88A6B61D13F5668BA09DD876E5EED17D"
+    },
+    {
+     "name": "MT Newswires via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/560210AEE7A7978D11F01FA26734F588"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "figures": "Nikkei 59,479 (−0.89%) · USD/JPY ~160.2"
+  },
+  {
+   "id": "tata-sons-ipo",
+   "section": "econ-in",
+   "time": "Tue, Dec 8",
+   "headline": "Tata Sons asks group firms to sell stakes in its IPO",
+   "gist": "Tata Steel, Tata Motors PV, Tata Power and IHCL approached; banks to be picked this month.",
+   "what": "Tata Sons is in talks with **Tata Steel, Tata Motors' passenger vehicle arm, Tata Power and IHCL** to sell part of their holdings in its planned IPO, Bloomberg reported. Each company's board will decide on its own.",
+   "bullets": [
+    "The IPO will mix new shares with an offer for sale by existing holders",
+    "The Shapoorji Pallonji group, which owns 18.37%, will also be approached",
+    "12–15 banks are expected to be picked by the end of December"
+   ],
+   "why": "A Tata Sons listing could be one of India's largest IPOs and would, for the first time, put a market price on the group's holding company.",
+   "more": [
+    "**The details.** Citi, JPMorgan and Bank of America are among banks that have pitched for roles, Business Today reported. Tata Sons may send its listing roadmap to the RBI as soon as this week. The listing push comes from RBI rules for large non-bank finance companies, which Tata Sons falls under.",
+    "**Background.** The Tata Sons board approved the IPO plan on November 30 with chairman N. Chandrasekaran's casting vote; Noel Tata, who heads Tata Trusts, opposed it. Tata Trusts has also gone to court over the matter, so the process may face legal hurdles.",
+    "**The numbers.** The Shapoorji Pallonji group holds 18.37% of Tata Sons and has long wanted a listing to unlock value. Indian companies raised about $19.6 billion through IPOs in the year to November.",
+    "**What it means.** Group companies selling into the IPO would reduce cross-holdings and could release cash for them. Shareholders of Tata Steel, Tata Power and the others will want to know how much they sell and at what price."
+   ],
+   "sources": [
+    {
+     "name": "Business Today via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/9380C38CCF9048E7047976090D913EBD"
+    },
+    {
+     "name": "NewsPim via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/B19DF1B9EE02E194C4E185D5A811E6F2"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "since": "Yesterday: Tata Sons lining up banks. Now: group companies asked to sell stakes in the IPO.",
+   "top": true,
+   "rank": 5,
+   "must": "Tata Sons asks **Tata Steel, Tata Power** and others to sell stakes in its IPO."
+  },
+  {
+   "id": "oyo-prism-ipo",
+   "section": "econ-in",
+   "time": "Tue, Dec 8",
+   "headline": "GIC and LIC to anchor Oyo parent Prism's IPO",
+   "gist": "Anchor book about ₹1,507 crore; ₹12–13 band; IPO opens Friday.",
+   "what": "Singapore's **GIC and LIC will lead the anchor book** for Prism, Oyo's parent, Reuters reported. Anchors will put in about ₹15.07 billion of the roughly $360 million IPO, which values the company at up to $2.5 billion.",
+   "bullets": [
+    "Price band ₹12–13; opens Dec 11, closes Dec 15, lists Dec 18",
+    "Anchor bidding is on Thursday, Dec 10",
+    "Valuation is far below the $12 billion Oyo sought in 2021"
+   ],
+   "why": "Oyo is one of India's best-known startups; strong anchor demand would signal investors are willing to back loss-to-profit turnarounds again.",
+   "more": [
+    "**The details.** Inc42 said the IPO is a fully fresh issue of ₹3,350 crore, so all the money goes to the company, with a post-issue valuation of about ₹23,000 crore. Founder Ritesh Agarwal's company now reports a profit, which was not the case at its first attempt to list.",
+    "**Background.** Oyo first filed for an IPO in 2021 seeking a valuation of about $12 billion, then pulled back as losses mounted. It has since cut costs and grown its business abroad, and it raised money privately at much lower valuations.",
+    "**The numbers.** About 86.5% of revenue now comes from outside India. First-quarter revenue rose 35.4% to ₹28.14 billion and profit rose 17.2% to ₹3.53 billion, according to Reuters. The anchor book is about $162.86 million.",
+    "**What it means.** Prism lands in a crowded IPO week alongside Atomberg and InCred. Its price band of ₹12–13 makes it a low-priced share that retail investors often chase."
+   ],
+   "sources": [
+    {
+     "name": "DealStreetAsia (Reuters) via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/A90ABE08AACC6A28072C8B427698B754"
+    },
+    {
+     "name": "Inc42 via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/D9933E5141F18075B2D6B000EDD7D104"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "Anchor bids Thu Dec 10; opens Fri Dec 11",
+   "since": "Yesterday: Prism set its ₹12–13 price band. Now: GIC and LIC named lead anchors.",
+   "top": true,
+   "rank": 9,
+   "must": "**GIC and LIC** to anchor Oyo parent's IPO, which opens Friday at ₹12–13."
+  },
+  {
+   "id": "atomberg-ipo",
+   "section": "econ-in",
+   "time": "Tue, Dec 8",
+   "headline": "Fan maker Atomberg sets ₹120–127 band for ₹1,330 crore IPO",
+   "gist": "Values the company at up to ₹6,969 crore; opens Friday with Prism.",
+   "what": "Atomberg Technologies, known for energy-saving fans, set a **price band of ₹120–127** for its ₹1,330 crore IPO, valuing it at up to ₹69.69 billion ($751.6 million). It opens on December 11.",
+   "bullets": [
+    "New shares worth ₹425 crore plus an offer for sale of 71.2 million shares",
+    "FY26 revenue rose to ₹1,294 crore from ₹960 crore",
+    "Investor A91 Partners holds 21% and is set to make about 13 times its money"
+   ],
+   "why": "Atomberg is a test of whether investors will pay up for a consumer-hardware startup in a heavy IPO week.",
+   "more": [
+    "**The details.** The issue runs December 11–15, with anchor bids on December 10. Of the fresh money, ₹130 crore goes to brand building, ₹100 crore to research and ₹90 crore to repaying debt, ETtech reported.",
+    "**Background.** Atomberg sells BLDC (brushless) fans and other appliances through about 47,000 retail touchpoints. It also makes motors for brands such as Voltas, Godrej and Blue Star.",
+    "**The numbers.** Revenue grew about 35% in FY26 to ₹1,294 crore. A91 Partners is the largest investor at 21%; other backers stand to make between 2 and 13 times their money, depending on when they invested.",
+    "**What it means.** With Prism, InCred and others raising money in the same week, investors will be choosy. Atomberg's valuation will be compared with listed appliance makers. At the top of the band it is priced at roughly 5.4 times FY26 revenue, so investors are paying for growth rather than current size."
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times (Reuters) via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/4D16F15411B59D1FB6FCB6CDF49F3C3B"
+    },
+    {
+     "name": "ETtech via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/551AFE5CE9A952AA490FC0DC3AA11098"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "Opens Fri Dec 11"
+  },
+  {
+   "id": "incred-ipo",
+   "section": "econ-in",
+   "time": "Wed, Dec 9",
+   "headline": "InCred's ₹1,494 crore IPO opens today after ₹445 crore anchor round",
+   "gist": "Band ₹123–130; KKR-backed lender values itself at about ₹9,475 crore.",
+   "what": "InCred Holdings' **₹1,494 crore IPO opens today** and closes on Friday, December 11. It raised ₹445 crore from 19 anchor investors at ₹130 a share, the top of its ₹123–130 band.",
+   "bullets": [
+    "Anchors include BlackRock, Norway's wealth fund, ADIA and SBI Mutual Fund",
+    "New shares were cut to ₹750 crore from ₹1,250 crore; the rest is an offer for sale",
+    "Shares are due to list on December 16"
+   ],
+   "why": "InCred is the first lender to list since the RBI began raising rates, so its reception will show how investors value non-bank lenders now.",
+   "more": [
+    "**The details.** Mutual funds took 38.79% of the anchor book, ET reported. The offer for sale is worth about ₹744 crore. The company is backed by KKR and was founded by Bhupinder Singh.",
+    "**Background.** InCred is a non-bank lender that offers personal, education and small-business loans. It trimmed the fresh issue size before launch, a common move when companies want to price attractively.",
+    "**The numbers.** First-half profit rose 65% to ₹321 crore and revenue 33% to ₹1,607 crore. At the top of the band the company is valued at about ₹9,475 crore, about 1.7 times book value, which ET noted is below some listed peers.",
+    "**What it means.** A cheaper price than peers may draw demand, and the strong anchor list, with global funds such as BlackRock and Norway's GPFG, gives retail investors some comfort. Rising rates could squeeze lenders' margins, which is the main risk investors will weigh."
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/516816522034296737622612AFA31DE8"
+    },
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/0181964277FE4E9A618AFFE7ECC3CD05"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "Closes Fri Dec 11; lists Wed Dec 16",
+   "top": true,
+   "rank": 10,
+   "must": "InCred's **₹1,494 crore IPO opens today** after ₹445 crore from anchors."
+  },
+  {
+   "id": "encube-ipo",
+   "section": "econ-in",
+   "time": "Tue, Dec 8",
+   "headline": "Damani-backed Encube's IPO is subscribed 82 times",
+   "gist": "Pure offer for sale at ₹657; founder's cost was 8 paise a share.",
+   "what": "Encube Ethicals' IPO, backed by D-Mart founder Radhakishan Damani, was **subscribed 82 times**. The issue was entirely an offer for sale, so the company raised no new money.",
+   "bullets": [
+    "Founder Shah sold up to ₹1,830 crore; Quadria's Frontier fund up to ₹1,000 crore",
+    "Shah's cost was ₹0.08 a share against the ₹657 issue price",
+    "TMC Transformers was fully subscribed; Integris and Travelstack saw weak demand"
+   ],
+   "why": "Huge demand for a profitable pharma maker shows investors are still hungry for quality IPOs, even as weaker issues struggle.",
+   "more": [
+    "**The details.** Encube raised ₹846.6 crore from anchors for 12,885,843 shares. Because it was a pure offer for sale, all the proceeds go to selling shareholders, not the company.",
+    "**Background.** Encube makes creams, gels and other topical medicines for global drug companies. Damani's backing and its profit track record drew strong interest from institutions and wealthy investors. Quadria Capital, a healthcare-focused private equity firm, invested through its Frontier fund and is now cashing out part of its holding.",
+    "**The numbers.** Subscription of 82 times compares with weak demand for Travelstack, which sought ₹662.65 crore at ₹166–175 a share, according to BusinessLine. TMC Transformers, Integris and Travelstack are all due to list on December 11.",
+    "**What it means.** The gap between hot and cold issues is widening. Investors are backing profitable firms with clear earnings and avoiding pricier ones. Listing gains for Encube will show whether that 82-times demand was real appetite or leveraged bidding for allotment."
+   ],
+   "sources": [
+    {
+     "name": "Billionaires via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/2D5ED23C4E0342DECC9BB97A870FA9EF"
+    },
+    {
+     "name": "BusinessLine via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/FEDA6732CEB5591AF73B9E7163FF622B"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "tata-steel-apl-apollo",
+   "section": "econ-in",
+   "time": "Tue, Dec 8",
+   "headline": "Tata Steel sets ₹16,756 crore open offer for APL Apollo",
+   "gist": "Offer for 26% at ₹2,301.40 a share runs January 15–29, 2027.",
+   "what": "Tata Steel will make an **open offer worth ₹16,755.66 crore** to buy 26% of APL Apollo Tubes from public shareholders, at ₹2,301.40 a share. The offer runs from January 15 to 29, 2027.",
+   "bullets": [
+    "The offer covers 7,28,06,387 shares",
+    "A Dec 1 correction cut the shares bought from the seller to 4.61 crore from 7.39 crore",
+    "Tata Steel closed at ₹165.60; APL Apollo at ₹1,568.20"
+   ],
+   "why": "This is Tata Steel's biggest move into value-added steel products, and the offer price is far above APL Apollo's market price.",
+   "more": [
+    "**The details.** Under India's takeover rules, buying a large stake in a listed company triggers an offer to buy more from public shareholders. Tata Steel's corrigendum on December 1 cut the second tranche of shares from the seller to 1,83,83,912 from 3,33,19,009 and dropped the third tranche. Two agreements signed on November 22 were terminated.",
+    "**Background.** APL Apollo is India's largest maker of structural steel tubes, used in buildings and infrastructure. Tata Steel wants more of its sales in higher-margin finished products.",
+    "**The numbers.** The offer price of ₹2,301.40 is about 47% above APL Apollo's close of ₹1,568.20, which rose 0.53% on Tuesday. Tata Steel gained about 2%, suggesting investors were comfortable with the smaller cash outlay after the revised terms.",
+    "**What it means.** The wide gap suggests the market doubts how many shares will be accepted or whether the deal will complete as first planned. Public shareholders will have to decide in January whether to tender at the offer price or keep their shares."
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/ECC661E0EC9E422C5867D20C7D04BDD1"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "figures": "Offer ₹2,301.40 vs APL close ₹1,568.20"
+  },
+  {
+   "id": "india-growth-forecasts",
+   "section": "econ-in",
+   "time": "Tue, Dec 8",
+   "headline": "S&P and UBS raise India growth forecasts; one broker is sceptical",
+   "gist": "S&P lifts FY28 to 7.2%; UBS sees 7.5% in FY27.",
+   "what": "S&P Global raised its India **growth forecast for FY28 to 7.2%** from 7%, keeping FY27 at 7%. UBS lifted its FY27 estimate to 7.5% from 7.2%, citing a private investment cycle.",
+   "bullets": [
+    "GDP grew 7.9% in the September quarter and the first half",
+    "Exports rose 16.66% to $568.84 billion in April–October",
+    "October industrial output rose 13.2%, manufacturing 14.3%"
+   ],
+   "why": "Faster growth gives the RBI room to keep raising rates to fight inflation without fearing a slump.",
+   "more": [
+    "**The details.** UBS economist Tanvee Gupta Jain said companies are starting to invest more, which should keep growth strong into FY28, where UBS sees 7.2%. S&P said solid domestic demand and exports support its upgrade, but it kept its FY27 forecast unchanged at 7%.",
+    "**Background.** India's economy has beaten expectations despite high oil prices from the Iran war. The RBI raised rates on December 4 as inflation broke above 6%.",
+    "**The numbers.** Brokerage Systematix argues the headline is flattering: by its estimate, domestic demand grew 6.6%, not 7.9%, while price adjustments inflated real net exports. It also pointed to $143 billion borrowed through dollar swaps, BusinessLine reported.",
+    "**What it means.** Most forecasters now see India growing 7% or more. The debate is about quality: whether consumers and companies are really spending, or exports and statistics are doing the work. November inflation data on Saturday, December 12 will shape how the RBI weighs strong growth against prices."
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/9B63932C5FBCA60333569A6AA43901F8"
+    },
+    {
+     "name": "BusinessLine via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/6BF0CF2A0477E77DE23776FC337DE4ED"
+    },
+    {
+     "name": "BusinessLine via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/0A398F0BF29012A7628E4301B5043713"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "since": "Yesterday: S&P's upgrade. Now: UBS raises too, and Systematix questions the numbers."
+  },
+  {
+   "id": "rbi-liquidity-gsec",
+   "section": "econ-in",
+   "time": "Tue, Dec 8",
+   "headline": "Economists expect RBI bond purchases early next year",
+   "gist": "IDFC First sees OMOs in Q4 so the 50 bp hike doesn't act like 75 bp.",
+   "what": "The RBI is likely to **buy government bonds in January–March** to keep banking cash ample, IDFC First Bank's Gaura Sengupta told ET. Otherwise tight liquidity would make the recent 50 bp hike feel like a 75 bp one.",
+   "bullets": [
+    "Banking liquidity averaged ₹96,778 crore in November but just ₹46,205 crore so far in December",
+    "The RBI ran a ₹1 lakh crore 14-day variable rate repo on Tuesday",
+    "Its forward dollar book is about $231 billion"
+   ],
+   "why": "When cash is tight, banks' borrowing costs rise faster than the repo rate, which feeds into loan rates for companies and home buyers.",
+   "more": [
+    "**The details.** Sengupta said open market operations (OMOs), in which the RBI buys bonds from banks, would offset the cash drained by its dollar sales. ICICI Securities Primary Dealership's Abhishek Upadhyay doubts the RBI will commit to long-term measures soon.",
+    "**Background.** The RBI sold dollars heavily to defend the rupee, which pulls rupees out of the banking system. In January–March 2026 it injected ₹3.5 lakh crore through OMOs in a similar situation.",
+    "**The numbers.** The surplus has roughly halved from November's average. The marginal standing facility, the RBI's emergency lending window, is at 6.25%. The forward book of about $231 billion will drain more cash as contracts mature.",
+    "**What it means.** Bond buyers are betting on RBI purchases, which helps explain the drop in yields this week. A formal OMO plan would push yields lower still. Without it, short-term rates could drift towards the 6.25% ceiling, making the hike bite harder than intended."
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/B80F96BAF24F7C9F9476422917DB0454"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "since": "Yesterday: RBI added cash via a 14-day repo. Now: economists expect bond purchases in Q4."
+  },
+  {
+   "id": "rbi-bank-bonds",
+   "section": "econ-in",
+   "time": "Fri, Dec 4",
+   "headline": "RBI drafts rules for banks' long-term bonds",
+   "gist": "Unsecured bonds for big investors only; comments by Dec 25; effective April 2027.",
+   "what": "The RBI has issued **draft rules on long-term bonds** that banks can sell to fund infrastructure and affordable housing. The bonds would be sold only to qualified institutional buyers, with a minimum ticket of ₹1 crore. Comments are due by December 25.",
+   "bullets": [
+    "The rules would take effect on April 1, 2027",
+    "They apply to commercial banks and small finance banks",
+    "The bonds are unsecured and not covered by deposit insurance"
+   ],
+   "why": "Long-term bonds let banks fund 15–20-year projects without relying on short-term deposits, a mismatch the RBI wants to reduce.",
+   "more": [
+    "**The details.** Business Standard reported that the draft limits these bonds to institutional investors such as insurers and pension funds, not retail savers. Because they are unsecured and not insured, buyers bear the bank's credit risk.",
+    "**Background.** India needs large sums for roads, power and housing. Banks fund most of it, but their deposits are mostly short-term. Infrastructure bonds have been allowed before; the new framework sets common rules.",
+    "**The numbers.** Minimum investment: ₹1 crore. Comment deadline: December 25. Start date: April 1, 2027. The rules would cover both commercial banks and small finance banks, which have so far relied heavily on retail deposits for funding.",
+    "**What it means.** For depositors nothing changes, since the bonds sit outside deposit insurance and cannot be sold to them. For banks, the rules open a steadier source of long-term money, and for insurers and pension funds a new kind of bond to hold."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/F34840196A731DCE79B77BC93FEBC559"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "india-dealmaking-nov",
+   "section": "econ-in",
+   "time": "Tue, Dec 8",
+   "headline": "India saw 193 deals worth $16.5 billion in November",
+   "gist": "Nine IPOs raised $4.6 billion, the year's best month; UPL buys out Upswing PE.",
+   "what": "Indian companies struck **193 deals worth $16.5 billion** in November, Business Standard reported. Public markets supplied $6.6 billion, led by nine IPOs worth $4.6 billion, the most in any month of 2026.",
+   "bullets": [
+    "Jio raised $3.2 billion; seven QIPs raised $2 billion, including Bajaj Finance's $1.2 billion",
+    "UPL will buy private equity stakes in its Upswing unit for about ₹6,085 crore",
+    "Sky Gold raised ₹1,701 crore through a QIP at ₹846 a share"
+   ],
+   "why": "Busy markets for deals and listings show companies can still raise money cheaply in India despite rate hikes and foreign selling.",
+   "more": [
+    "**The details.** QIPs, or qualified institutional placements, let listed companies sell new shares to big investors quickly. Bajaj Finance's $1.2 billion QIP was the largest. Jewellery maker Sky Gold priced its ₹1,701 crore QIP at ₹846 a share, ET reported.",
+    "**Background.** UPL said it would pay about ₹60.85 billion ($656.28 million) in shares and cash to buy out private equity investors in Upswing, its seeds and crop-protection arm, and drop a planned restructuring, according to Boursorama.",
+    "**The numbers.** $16.5 billion across 193 deals; $6.6 billion from public markets; $4.6 billion from nine IPOs; $3.2 billion from Jio; $2 billion from seven QIPs. The nine IPOs were the busiest month for listings in 2026 by value.",
+    "**What it means.** December's pipeline, including InCred, Prism and Atomberg, suggests the pace will continue into year-end. Heavy supply can weigh on secondary-market shares as investors switch money into new issues."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/2C231F9EDFE2FF7447EC52613FB08827"
+    },
+    {
+     "name": "Boursorama via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/FDA6DF8BD9281A4ADD7AEB13227C5E80"
+    },
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/939B934A4F4AD2D4106920D3300C5123"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "india-ipo-pipeline-2027",
+   "section": "econ-in",
+   "time": "Tue, Dec 8",
+   "headline": "India lines up a $43 billion IPO pipeline for 2027",
+   "gist": "Proceeds up about 25% this year; Jio and NSE took 32%.",
+   "what": "Indian IPO proceeds have risen about **25% this year**, and bankers see a $43 billion pipeline for 2027, The Business Times reported. Jio and NSE accounted for 32% of the money raised.",
+   "bullets": [
+    "Jio raised ₹301.9 billion and rose 21.4% on debut",
+    "NSE raised ₹225.6 billion and gained 0.8% on listing",
+    "Nifty fell 11.8% in the first 10 months even as IPOs boomed"
+   ],
+   "why": "A strong IPO market gives startups and family companies a way to raise money and lets investors exit, even when the index is weak.",
+   "more": [
+    "**The details.** NSE chief Ashish Chauhan told BQ Prime that India had about 220 IPOs last year against 260 the year before, with 60–70 on the main board. He also cited $144 billion raised in the first half.",
+    "**Background.** Foreign investors pulled a record ₹2.95 trillion from Indian shares in January–October, but domestic mutual funds and other local investors kept buying IPOs. That local demand has let large issues such as Jio and NSE list even in a falling market.",
+    "**The numbers.** Jio ₹301.9 billion; NSE ₹225.6 billion; together 32% of proceeds. Pipeline for 2027: about $43 billion, which would include the planned Tata Sons listing.",
+    "**What it means.** The supply of new shares will remain heavy. That can drain money from listed stocks, but it also gives investors more choice beyond the big index names. Tata Sons, Prism and other large issues are expected to keep the pace up into 2027."
+   ],
+   "sources": [
+    {
+     "name": "The Business Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/7D2668D3D1975073FD57EC14CCB127C9"
+    },
+    {
+     "name": "BQ Prime via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/6390AFA7ECA693FCED5B66006C10816C"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "india-us-trade-deal",
+   "section": "econ-in",
+   "time": "Tue, Dec 8",
+   "headline": "India–US trade deal mostly done, says Foreign Secretary Misri",
+   "gist": "Talks \"round-the-clock\"; announcement may come at the G20 in Miami.",
+   "what": "Foreign Secretary Vikram Misri said **most of the India–US trade deal is done** and talks are running \"round-the-clock\". US Ambassador Sergio Gor hinted at \"big things\" at the G20 summit in Miami next week.",
+   "bullets": [
+    "GTRI expects a headline deal at the G20, with details phased in to mid-2027",
+    "February's framework cut tariffs from 50% to 18% before a court struck it down",
+    "A new 25% tariff threat still hangs over Indian goods"
+   ],
+   "why": "US tariffs hit Indian exporters of textiles, jewellery and engineering goods; a deal would remove a major uncertainty for them.",
+   "more": [
+    "**The details.** Misri said US Section 301 investigations into Indian trade practices have a bearing on the talks. Think tank GTRI said details may be released in phases, keeping sensitive items away from state elections in Uttar Pradesh and Punjab.",
+    "**Background.** In February the two sides agreed a framework that cut US tariffs on Indian goods to 18% from 50%, with India pledging $500 billion of purchases over five years. The US Supreme Court then struck down the tariff powers used, leaving the deal in limbo.",
+    "**The numbers.** Commerce Minister Piyush Goyal says India aims to have trade agreements covering economies worth $85 trillion of GDP within 18 months. India signs its EU deal in Brussels on December 16.",
+    "**What it means.** A G20 announcement would clear the way for Modi's visit and steady sentiment towards Indian exporters. Watch for which sectors get lower tariffs first."
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/BBB1E8FA2FF82DAA64285904FDA55CBE"
+    },
+    {
+     "name": "Fox Business via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/89C7F0FB29E53AEEC41657AB515F30F0"
+    },
+    {
+     "name": "NewKerala via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/D713E6A5049C1F06DF2D983EC3B2EC12"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "G20 Miami, Dec 14–15",
+   "top": true,
+   "rank": 6,
+   "must": "India–US trade deal **mostly done**, says Misri; announcement eyed at G20 next week."
+  },
+  {
+   "id": "fed-hike-week",
+   "section": "econ-gl",
+   "time": "Wed, Dec 9",
+   "headline": "Fed set to raise rates to 4–4.25% tonight",
+   "gist": "A 25 bp hike is near-certain; the decision lands at 12:30 am IST Thursday.",
+   "what": "The US Federal Reserve is expected to **raise its key rate by 25 basis points to 4–4.25%** at the end of its two-day meeting. The statement comes at 12:30 am IST on Thursday, and Chair Kevin Warsh speaks at 1 am.",
+   "bullets": [
+    "Futures price a 95% chance of 25 bp and 5% of 50 bp",
+    "Core PCE inflation is 3.3%; the US lost 6,000 jobs in November",
+    "US consumer prices follow on Thursday at 7 pm IST"
+   ],
+   "why": "Higher US rates pull money out of emerging markets like India and strengthen the dollar against the rupee.",
+   "more": [
+    "**The details.** Traders will focus on the \"dot plot\", where officials map their rate expectations. AllianceBernstein's Eric Winograd said more than two further hikes in the dots would be hawkish. In September, the median official expected rates to end 2026 at 4.1%.",
+    "**Background.** The Fed has been raising rates as the Iran war pushed up oil and inflation. Two officials, Lisa Cook and Beth Hammack, dissented at the October meeting, which passed 10–2. Unemployment is 4%.",
+    "**The numbers.** Core PCE, the Fed's preferred inflation gauge, is at 3.3%. Economists expect Thursday's CPI at 3.7% year on year, with core at 2.9%. The dollar index is near 104.6. RBC's Lori Calvasina is among strategists watching how stocks react to the new projections.",
+    "**What it means.** A hike with a softer message would help Indian stocks and the rupee. A promise of several more hikes would likely bring more foreign selling."
+   ],
+   "sources": [
+    {
+     "name": "Benzinga via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/DC7DCDD950F9B99B6B25DC52180E25FF"
+    },
+    {
+     "name": "FXStreet via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/69D6A25CBEDBCBEEB28AAEACEB65862A"
+    },
+    {
+     "name": "FXStreet via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/59FD51FA14C67E9D07999B160836AB0E"
+    },
+    {
+     "name": "MT Newswires via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/7A8AD2C775BF830531C7AE4727986BF1"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "Statement Thu 12:30 am IST; Warsh at 1 am",
+   "since": "Yesterday: Fed meeting began. Now: decision due tonight, with markets almost certain of a 25 bp hike.",
+   "top": true,
+   "rank": 1,
+   "must": "Fed expected to **raise rates 25 bp to 4–4.25%**; decision 12:30 am IST Thursday."
+  },
+  {
+   "id": "china-politburo-cpi",
+   "section": "econ-gl",
+   "time": "Wed, Dec 9",
+   "headline": "China pledges stock support as exports surge 30%",
+   "gist": "Politburo vows to stabilise markets; November surplus hits $117.5 billion.",
+   "what": "China's Politburo promised to **stabilise the stock market** and keep policy \"moderately loose\". It came a day after data showed November exports jumped 30.2% to $429.7 billion.",
+   "bullets": [
+    "Imports rose 41.8% to $312.2 billion, leaving a $117.5 billion surplus",
+    "November CPI and PPI were due at 7 am IST today",
+    "The US–China trade truce expires on January 10"
+   ],
+   "why": "China's export surge and price trends affect global goods prices, and its stimulus affects demand for oil and metals.",
+   "more": [
+    "**The details.** Economists expected consumer inflation of 0.6% in November, down from 0.7%, and producer price inflation of 5.2%, down from 5.7%. The offshore yuan traded near 6.6763 per dollar, and the central bank set its daily fix at 6.7062.",
+    "**Background.** China's exports have boomed this year as factories shipped goods worldwide. Its surplus for the first 11 months was $1.16 trillion, just short of last year's $1.19 trillion record. Xi Jinping and Donald Trump are expected to meet at the G20 in Miami, where the expiring truce will be on the agenda.",
+    "**The numbers.** Exports +30.2%; imports +41.8%; surplus $117.5 billion. The OECD expects China to grow 4.6% this year and 4.3% in 2027.",
+    "**What it means.** A big surplus fuels trade tensions just as the truce nears its end. Indian makers of steel, chemicals and electronics face stiff Chinese competition at home and abroad."
+   ],
+   "sources": [
+    {
+     "name": "MT Newswires via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/560210AEE7A7978D11F01FA26734F588"
+    },
+    {
+     "name": "CNBC via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/F2C960ED6BEAC6E55D7BC3D6A6FF017F"
+    },
+    {
+     "name": "The Fly via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/902654496F7FA07D1D70A6B95AD80896"
+    },
+    {
+     "name": "The Globe and Mail via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/C0F557F50CFAA6FA3F1AD11C66B3E199"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "figures": "Exports +30.2% · surplus $117.5 bn (Nov)"
+  },
+  {
+   "id": "japan-gdp-boj",
+   "section": "econ-gl",
+   "time": "Tue, Dec 8",
+   "headline": "Japan's economy shrinks, but a December rate hike still looks likely",
+   "gist": "Q3 GDP −0.2%; BoJ expected to lift rates to 1.5% on Dec 18.",
+   "what": "Japan's economy **shrank 0.2% in the July–September quarter**, or 0.8% at an annual rate. Even so, economists expect the Bank of Japan to raise its policy rate to 1.5% at its December 17–18 meeting.",
+   "bullets": [
+    "Q2 growth was revised to 0.6%; the GDP deflator rose 2.5%",
+    "Kyodo and Mainichi said the government has been told of the hike",
+    "The 30-year bond yield topped 4% this week"
+   ],
+   "why": "A Japanese rate hike can pull money back to Japan from global markets, including emerging markets like India.",
+   "more": [
+    "**The details.** Standard Chartered expects the BoJ to move to 1.5% this month. Crédit Agricole sees hikes in December and March followed by a year-long pause. Reports said no January move is expected.",
+    "**Background.** The yen is near 160 per dollar, a weak level that raises import costs and keeps inflation up. Tokyo is also working on a defence plan worth about ¥70 trillion over five years, which adds to worries about government borrowing and has pushed long-term yields up.",
+    "**The numbers.** GDP −0.2% q/q (−0.8% annualised); the second quarter was revised to 0.6% growth; deflator +2.5%; policy rate expected at 1.5%. The 30-year government bond yield touched 4.020% before easing to 3.930% on Wednesday.",
+    "**What it means.** A hike despite weak growth shows the BoJ is more worried about inflation and the yen. Higher Japanese yields can unwind the \"carry trade\", where investors borrow cheaply in yen to buy assets elsewhere."
+   ],
+   "sources": [
+    {
+     "name": "FXStreet via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/88A6B61D13F5668BA09DD876E5EED17D"
+    },
+    {
+     "name": "FXStreet via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/6334F5D550ECBF024A53B5E9C1BB820D"
+    },
+    {
+     "name": "Europe Says via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/03B9842D98C7338DA90CC551A58E1E1A"
+    },
+    {
+     "name": "FXStreet via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/8534E202FC3BE9093EE6D679EA12C327"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "BoJ decision Dec 18"
+  },
+  {
+   "id": "anthropic-index",
+   "section": "econ-gl",
+   "time": "Tue, Dec 8",
+   "headline": "US state treasurers urge index providers to delay adding Anthropic",
+   "gist": "Five states and New York City object; FTSE Russell adds it after Dec 11.",
+   "what": "Treasurers from **five US states and New York City** asked index providers to delay adding Anthropic, which listed in November, Reuters reported. FTSE Russell plans to add it after the close on December 11 and Nasdaq-100 before December 21.",
+   "bullets": [
+    "Anthropic's November 19 IPO raised $81.3 billion at a $1.5 trillion valuation",
+    "Index funds would be forced buyers as soon as it is added",
+    "S&P 500 rules require 12 months of trading, profits and a 10% float"
+   ],
+   "why": "Fast-track index inclusion forces pension and index funds to buy newly listed giants quickly, at whatever the price is.",
+   "more": [
+    "**The details.** The letter was signed by officials from Massachusetts, New Mexico, Maryland, Illinois and Washington, along with New York City Comptroller Mark Levine. They urged index providers to slow down before adding such a large, newly listed company, since index funds holding public pension savings would have to buy it at once.",
+    "**Background.** Anthropic, the AI company that makes Claude, raised $81.3 billion in its IPO on November 19. SpaceX, another recent mega listing, listed on June 12 at $135 a share and has since swung between $225.64 and $104.83.",
+    "**The numbers.** IPO size $81.3 billion; valuation $1.5 trillion. FTSE Russell inclusion: after December 11. Nasdaq-100: before December 21.",
+    "**What it means.** The debate is about whether index rules should change for mega IPOs. Indian investors in US index funds would end up owning these shares through their funds. The S&P 500, with stricter rules on profits and trading history, is not expected to add Anthropic soon."
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times (Reuters) via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/8E3F62650290F3D1762337440124C664"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "FTSE Russell adds after Fri Dec 11 close"
+  },
+  {
+   "id": "samsung-modexus",
+   "section": "econ-gl",
+   "time": "Tue, Dec 8",
+   "headline": "Samsung agrees its biggest ever deal: $14.5 billion for Modexus",
+   "gist": "Buys the cooling-equipment maker; Modexus shares jump 23% after hours.",
+   "what": "Samsung Electronics agreed to buy Modexus, a maker of heating and cooling equipment, for **$14.5 billion in equity value**, its largest acquisition ever. Modexus shares rose 23.18% after hours; Samsung slipped 2.14%.",
+   "bullets": [
+    "It tops Samsung's $8 billion purchase of Harman in 2017",
+    "Modexus has 29 plants in 10 countries",
+    "The deal needs two-thirds shareholder approval and should close by mid-2027"
+   ],
+   "why": "It is the largest deal in Samsung's history and a big push into heating and cooling, a business far from its core of chips and phones.",
+   "more": [
+    "**The details.** Samsung plans to pair Modexus with FläktGroup, the ventilation company it already owns, to build a larger climate and cooling business. CNBC said Modexus's market value before the deal was about $10.88 billion.",
+    "**Background.** Samsung has made few large acquisitions; its last big one was the $8 billion purchase of car-electronics maker Harman in 2017. Modexus runs 29 plants across 10 countries, giving Samsung a global manufacturing base in climate equipment. Modexus shareholders must approve the deal by a two-thirds vote.",
+    "**The numbers.** Equity value $14.5 billion against a pre-deal market value of $10.88 billion, a premium of about a third. Samsung's previous record was Harman at $8 billion.",
+    "**What it means.** Samsung is diversifying beyond memory chips and phones. Samsung shares fell 2.14%, a sign that its investors are wary of the price. The deal is expected to close by mid-2027."
+   ],
+   "sources": [
+    {
+     "name": "CNBC via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/11A5337D64226D3DFABD58B092B65674"
+    },
+    {
+     "name": "PubT via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/9DE5EC64B235AD19F9120CC0776E60F7"
+    },
+    {
+     "name": "MT Newswires via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/449241694A7FC72B10EABE1FFFEA9C95"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "europe-germany-data",
+   "section": "econ-gl",
+   "time": "Tue, Dec 8",
+   "headline": "German factory output plunges 2.8%; European shares slip",
+   "gist": "October production fell far more than the 0.2% expected.",
+   "what": "German industrial production **fell 2.8% in October** from September, far worse than the 0.2% drop economists expected. Europe's STOXX 600 index slipped 0.27% to 653.23.",
+   "bullets": [
+    "Thyssenkrupp shares fell 10.9%",
+    "UK retail sales grew only 0.6% in November, the BRC said",
+    "ECB President Christine Lagarde speaks today"
+   ],
+   "why": "Weak German industry drags on Europe, a big market for Indian exports of engineering goods, chemicals and textiles.",
+   "more": [
+    "**The details.** The FTSE 100 ended at 10,951.74 and Germany's DAX at 25,758.99. ING said political risk is rising after the far-right AfD won the premiership in Saxony-Anhalt, raising the chance of snap elections.",
+    "**Background.** Germany's industrial base has struggled for several years with high energy costs and strong Chinese competition. The British Retail Consortium's survey showed sales growth in the UK slowing to 0.6% in November. Lagarde's speech today will be watched for her view on growth and prices.",
+    "**The numbers.** German output −2.8% m/m vs −0.2% expected. STOXX 600 653.23 (−0.27%). Thyssenkrupp −10.9%. UK retail sales +0.6% in November.",
+    "**What it means.** A deep fall in factory output raises recession worries for Europe's largest economy, and political risk is rising too. India's trade deal with the EU, due to be signed on December 16, comes as Europe looks for new growth."
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/E04C10FEA02CD55E0F1CE42E5DB28AF5"
+    },
+    {
+     "name": "FXStreet via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/59FD51FA14C67E9D07999B160836AB0E"
+    },
+    {
+     "name": "Alliance News via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/F9CB997AF7200ACCAD05B4BDA15F6C52"
+    },
+    {
+     "name": "ING via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/08475065E8EB77DE01C11A70FC8CB640"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "us-economy-softening",
+   "section": "econ-gl",
+   "time": "Tue, Dec 8",
+   "headline": "US small-business optimism falls to its lowest since 2024",
+   "gist": "NFIB index drops to 95.2 as job losses add to worries.",
+   "what": "The NFIB small-business optimism index **fell 2.6 points to 95.2** in November, its lowest since October 2024 and well below the 98.4 economists expected.",
+   "bullets": [
+    "The index's 53-year average is 98.0",
+    "The US lost 6,000 jobs in November; unemployment is 4%",
+    "The Fed is still expected to raise rates tonight"
+   ],
+   "why": "A weakening US economy alongside rate hikes raises recession risk, which would hit Indian IT and export demand.",
+   "more": [
+    "**The details.** The National Federation of Independent Business survey is a monthly gauge of how small US firms see sales, hiring and prices. The drop to 95.2 left it well below its 53-year average of 98.0, Benzinga reported. Analysts at D.A. Davidson have flagged the tension of raising rates as job growth turns negative.",
+    "**Background.** The Iran war and high oil prices pushed US inflation up this year, and the Fed has been raising rates even as growth cooled. Payrolls fell by 6,000 in November and unemployment is 4%. Core PCE inflation is still 3.3%, well above the Fed's 2% goal.",
+    "**The numbers.** NFIB index 95.2 (−2.6); forecast 98.4; long-run average 98.0. Payrolls −6,000; unemployment 4%.",
+    "**What it means.** If the data keep weakening, the Fed may signal fewer hikes ahead. That would be good news for emerging-market stocks and bonds."
+   ],
+   "sources": [
+    {
+     "name": "Benzinga via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/9E523E757755BCC53ED7B0807298A80D"
+    },
+    {
+     "name": "Benzinga via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/DC7DCDD950F9B99B6B25DC52180E25FF"
+    },
+    {
+     "name": "MT Newswires via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/7A8AD2C775BF830531C7AE4727986BF1"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "cec-appointments-sc",
+   "section": "india",
+   "time": "Tue, Dec 8",
+   "headline": "Supreme Court to hear election commissioner appointment cases in January",
+   "gist": "Constitution Bench closes recall pleas; full hearing from January 2027.",
+   "what": "A Supreme Court Constitution Bench led by **Justice M.M. Sundresh** closed pleas to recall an earlier order on how election commissioners are appointed, saying \"let bygones be bygones\". It will hear the main challenge from the third week of January 2027.",
+   "bullets": [
+    "The case follows a split verdict on September 23 by Justices Datta and Sharma",
+    "Petitioners raised a conflict claim over a judge's son appearing as ECI counsel",
+    "CEC Gyanesh Kumar and commissioners Sandhu and Joshi were appointed under the 2023 law"
+   ],
+   "why": "The case decides who picks India's election officials, a central question before seven state elections in 2027.",
+   "more": [
+    "**The details.** The bench declined to reopen earlier proceedings and set the case for hearing in January. The Hindu's morning digest put the start date at January 19. The petitions challenge the law that removed the Chief Justice from the panel that selects election commissioners.",
+    "**Background.** In 2023, the Supreme Court said a panel including the Chief Justice should pick election commissioners until Parliament passed a law. Parliament then passed a law replacing the Chief Justice with a Union minister. A two-judge bench split on the challenge on September 23, sending it to a larger bench.",
+    "**The numbers.** The current commission, led by CEC Gyanesh Kumar with commissioners Sandhu and Joshi, has a role in the delimitation process proposed in the Delimitation (Second) Bill.",
+    "**What it means.** No change before January. A ruling against the law could force a new selection process for future appointments."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/4FAD732D1637563C89A021FA22F503DC"
+    },
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/AF4F03C793BBAAF7E5ED534947199491"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "Hearing from third week of January"
+  },
+  {
+   "id": "ganga-water-treaty",
+   "section": "india",
+   "time": "Tue, Dec 8",
+   "headline": "India–Bangladesh Ganga water treaty lapses on December 12",
+   "gist": "India wants its new needs counted and may hold the treaty in abeyance.",
+   "what": "The **30-year Ganga water-sharing treaty** between India and Bangladesh expires on Saturday, December 12. India wants its revised water needs considered in any new pact and may hold the treaty in abeyance, The Hindu reported.",
+   "bullets": [
+    "India has held the Indus treaty with Pakistan in abeyance since 2025",
+    "Bangladesh has been governed by the BNP under Tarique Rahman since February",
+    "Dhaka's water minister wrote to C.R. Patil in November"
+   ],
+   "why": "The Ganga is a lifeline for farming in West Bengal and Bangladesh; how India handles the expiry will shape ties with Dhaka's new government.",
+   "more": [
+    "**The details.** The treaty, signed in 1996, sets how the Ganga's lean-season flow at the Farakka barrage is shared. India's position is that its own needs have grown and should be reflected in any renewal.",
+    "**Background.** Bangladesh's Water Resources Minister Shahid Uddin Chowdhury Annie wrote to India's Jal Shakti Minister C.R. Patil in November seeking talks. Relations have been tense since the fall of Sheikh Hasina's government in 2024.",
+    "**The numbers.** The treaty ran for 30 years. India has kept the 1960 Indus Waters Treaty with Pakistan in abeyance since 2025.",
+    "**What it means.** If no renewal is agreed, water releases would depend on India's discretion. That would be a major issue in Bangladesh, where the dry-season flow matters for farming and drinking water in the southwest. It could also affect cooperation on trade, power and border matters with Dhaka's new government, which is still settling its approach to New Delhi."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/3DC0B80C98B49A635EE5C6E37F99452A"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "Treaty lapses Sat Dec 12"
+  },
+  {
+   "id": "zubeen-bail-sc",
+   "section": "india",
+   "time": "Tue, Dec 8",
+   "headline": "Supreme Court denies bail to two accused in Zubeen Garg death case",
+   "gist": "Organiser Shyamkanu Mahanta and manager Siddharth Sharma stay in jail.",
+   "what": "The Supreme Court **refused bail to Shyamkanu Mahanta and Siddharth Sharma**, two of the accused in the death of Assamese singer Zubeen Garg. They may go back to the trial court if the trial runs beyond six months.",
+   "bullets": [
+    "The bench was Justices Nagarathna, Mahadevan and Upadhyaya",
+    "An appeal against bail for two other accused was dismissed",
+    "Garg drowned on September 19, 2025, off Singapore's Lazarus Island"
+   ],
+   "why": "Garg was hugely popular in Assam, and his death has become a major political and emotional issue in the state.",
+   "more": [
+    "**The details.** The court also dismissed the state's appeal against bail granted to Amritprava Mahanta and Sandipon Garg. Shyamkanu Mahanta organised the event Garg was attending in Singapore; Siddharth Sharma was his manager.",
+    "**Background.** Assam police filed a chargesheet naming seven people, four of them on murder charges. Singapore police, who investigated the death there, found no foul play.",
+    "**The numbers.** Seven accused; four face murder charges. The trial court may hear fresh bail pleas if the trial goes past six months.",
+    "**What it means.** The ruling keeps the two main accused in custody while the trial proceeds. The gap between the Assam and Singapore findings will be central to the defence. For Garg's fans, who held large public memorials across Assam after his death, the case remains an emotional issue, and the state government has made a speedy trial a public promise. The six-month marker gives the trial court a clear timeline to watch."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/D2C9EFE5657C098C03BD27F56507E042"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "asci-food-ads",
+   "section": "india",
+   "time": "Tue, Dec 8",
+   "headline": "Ad watchdog ASCI plans tougher rules on food health claims",
+   "gist": "Brands may have to show the whole product, not one ingredient, is healthy.",
+   "what": "The Advertising Standards Council of India plans **stricter norms on health claims in food ads**, ET reported. It wants to stop brands implying a whole product is healthy because of one ingredient.",
+   "bullets": [
+    "Food ads are among ASCI's top five violating categories",
+    "CEO Manisha Kapoor cited a biscuit ad that compares itself to milk",
+    "The rules would cover packaged food and drinks"
+   ],
+   "why": "Families buy packaged food on the strength of health claims; clearer rules would make ads more honest.",
+   "more": [
+    "**The details.** ASCI chief executive Manisha Kapoor gave the example of a biscuit marketed as being as nourishing as a glass of milk because it contains milk solids. Under the planned norms, such a claim would need to hold for the product as a whole.",
+    "**Background.** ASCI is a self-regulatory body funded by advertisers. Its rulings are not law, but most advertisers comply, and complaints can be passed on to government regulators. Food and beverage ads regularly feature among the most complained-about categories.",
+    "**The numbers.** Food ads rank in ASCI's top five sources of violations.",
+    "**What it means.** Big packaged-food brands may have to rework campaigns built on \"goodness of\" claims. For shoppers, the change should make it easier to judge what is actually healthy. The draft norms are expected to be opened for comments from industry before they are finalised, so the final wording could still change. Kapoor said ingredient-led claims are the main problem area ASCI wants to fix."
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/AC9998DC7C93D817F25263BA92483175"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "godrej-telangana",
+   "section": "india",
+   "time": "Tue, Dec 8",
+   "headline": "Godrej Properties pledges ₹10,000 crore for Telangana projects",
+   "gist": "MoU signed at Invest Telangana summit; promises 4,000-plus jobs over six years.",
+   "what": "Godrej Properties signed an agreement to invest **₹10,000 crore in four Telangana projects**, including ₹2,500 crore already invested, at the Invest Telangana Global Summit, ET reported. It expects to create more than 4,000 jobs over six years.",
+   "bullets": [
+    "The summit was held at Bharat Future City near Hyderabad",
+    "HUDCO separately agreed a ₹5,000 crore loan for Dharavi Phase I in Mumbai",
+    "Aster is building a 454-bed hospital in Thiruvananthapuram"
+   ],
+   "why": "Large housing and commercial investments bring jobs and show where developers see demand.",
+   "more": [
+    "**The details.** The projects will use Telangana's TG-iPASS single-window approval system. Godrej Properties is one of India's largest listed developers. ET listed the deal among a string of state investment pledges signed at the summit, which Telangana is using to draw private capital to its new city project.",
+    "**Background.** Telangana is pitching Bharat Future City, a planned area south of Hyderabad, to investors. In other business news on the same day, Vedanta's BALCO raised its billet capacity to 12.5 lakh tonnes a year.",
+    "**The numbers.** ₹10,000 crore across four projects; ₹2,500 crore already in. HUDCO's Dharavi loan: ₹5,000 crore. Aster's hospital: ₹555 crore, due in February 2027.",
+    "**What it means.** Hyderabad remains one of the strongest housing markets. The Dharavi loan helps Mumbai's slum redevelopment, led by the Adani group, move ahead. Such MoUs are pledges, not final investments, so the real test is how much is spent over the six-year period."
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/939B934A4F4AD2D4106920D3300C5123"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "india-biennale",
+   "section": "india",
+   "time": "Mon, Dec 7",
+   "headline": "Modi opens 108-day art biennale at Delhi's Purana Qila",
+   "gist": "108-day show includes a 72-metre Mahabharata scroll and repatriated artefacts.",
+   "what": "Prime Minister Narendra Modi inaugurated a **108-day art biennale at Delhi's Purana Qila** on Monday, themed \"Tat Tvam Asi\".",
+   "bullets": [
+    "A 72-metre Mahabharata scroll is on show",
+    "Chola-era copper plates are among the exhibits",
+    "More than 150 artefacts returned from abroad are displayed"
+   ],
+   "why": "The show is part of a push to use culture and returned heritage as soft power.",
+   "more": [
+    "**The details.** The exhibition runs inside the Purana Qila complex for 108 days. Its theme, \"Tat Tvam Asi\" (\"That thou art\"), comes from the Upanishads. The exhibits mix ancient objects with modern and contemporary art. Among the highlights are a 72-metre scroll of the Mahabharata and copper plates from the Chola period, which recorded land grants and royal orders.",
+    "**Background.** India has secured the return of hundreds of antiquities from the US, UK and Australia in recent years. More than 150 such repatriated objects are part of this show, and many are being displayed together for the first time. The government has made the return of stolen heritage a regular item in the Prime Minister's foreign visits.",
+    "**The numbers.** 108 days; a 72-metre scroll; 150-plus repatriated pieces.",
+    "**What it means.** For Delhi residents and visitors, it is a major cultural event running into early 2027, set inside one of the city's oldest forts. Expect heavy weekend crowds and school visits through the winter."
+   ],
+   "sources": [
+    {
+     "name": "SocialNews.xyz via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/573CB9115740D7D92AD486202BE2E378"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "pak-troops-yemen-mea",
+   "section": "india",
+   "time": "Tue, Dec 8",
+   "headline": "MEA tells MPs Pakistani military experts are in Yemen",
+   "gist": "Briefing to Tharoor-led panel also notes Saudi–Turkiye–Pakistan pact.",
+   "what": "The External Affairs Ministry told a parliamentary panel chaired by **Shashi Tharoor** that Pakistani military experts, and possibly troops, are in Yemen, The Hindu reported.",
+   "bullets": [
+    "The Makkah Joint Defence Agreement of Saudi Arabia, Turkiye and Pakistan has been ratified",
+    "It was signed in August",
+    "Saudi forces are fighting the Houthis in Yemen"
+   ],
+   "why": "Pakistan's deepening military role in the Gulf, where millions of Indians work, is a strategic concern for New Delhi.",
+   "more": [
+    "**The details.** The ministry briefed the standing committee on external affairs on the Gulf situation. It said the three-nation defence pact signed in August, known as the Makkah Joint Defence Agreement, has now been ratified. The ministry said Pakistani military experts are in Yemen and that troops may also be present.",
+    "**Background.** Saudi Arabia has stepped up air strikes on Houthi rebels in Yemen. Pakistan has a long military relationship with Saudi Arabia, and the new pact formalises it with Turkiye as a third partner. China Daily reported Saudi strikes this week that killed one person and wounded ten, according to Houthi figures.",
+    "**The numbers.** Three countries in the pact; signed in August, now ratified. The briefing came as Houthi fighters claimed strikes on a power plant on Saudi Arabia's Farasan Island and a tower in Riyadh.",
+    "**What it means.** India will watch for whether the pact draws Pakistan into wider regional fighting, and what it means for India's own ties with Riyadh."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/AF4F03C793BBAAF7E5ED534947199491"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "states-ratify-quota",
+   "section": "politics",
+   "time": "Tue, Dec 8",
+   "headline": "Maharashtra ratifies women's quota amendment; six states done",
+   "gist": "Voice vote in the Assembly; 14 of 28 states are needed.",
+   "what": "**Maharashtra's Assembly ratified** the constitutional amendment on women's reservation by voice vote on Tuesday. It follows five NDA-ruled states that ratified on Monday.",
+   "bullets": [
+    "Sunetra Pawar tabled it; Chief Minister Devendra Fadnavis spoke",
+    "Half the states, 14 of 28, must ratify",
+    "Jharkhand's session runs December 17–23 and is unlikely to ratify"
+   ],
+   "why": "Ratification is the last big step before seats can be reserved for women in the Lok Sabha and Assemblies.",
+   "more": [
+    "**The details.** Bihar, Assam, Andhra Pradesh, Madhya Pradesh and Manipur ratified on Monday. With the BJP and allies running 20 states, the 14-state threshold is expected to be crossed easily.",
+    "**Background.** The Lok Sabha passed the amendment 363–166 and the Rajya Sabha last Thursday. Three RJD MPs cross-voted, causing a rift in the opposition. Suspended AAP MP Kang has written to Speaker Om Birla about threats he says he received. Maharashtra's vote was quick, with Fadnavis speaking in support before the voice vote.",
+    "**The numbers.** Six states have now ratified; 14 are needed. The BJP-led alliance runs 20.",
+    "**What it means.** More states are due to vote this week, and the 14-state mark should be reached soon. Jharkhand, run by the JMM-led alliance, holds its session from December 17 to 23 but is not expected to ratify. Once ratified, the focus moves to the delimitation process that decides which seats are reserved for women, which is where the real political fight lies."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/AF4F03C793BBAAF7E5ED534947199491"
+    },
+    {
+     "name": "The Times of India via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/E31C06E1E53378AAE61BFD1CCA7AC494"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "since": "Yesterday: five NDA states ratified. Now: Maharashtra makes six."
+  },
+  {
+   "id": "modi-moga-punjab",
+   "section": "politics",
+   "time": "Tue, Dec 8",
+   "headline": "Modi holds first rally in poll-bound Punjab at Moga",
+   "gist": "Targets drugs, gangsters and the AAP and Congress governments.",
+   "what": "Prime Minister Modi addressed his **first rally in Punjab** ahead of the 2027 election, at Moga, attacking AAP and Congress over drugs and gang crime.",
+   "bullets": [
+    "He said investment is not coming to Punjab",
+    "Moga trended on X in India",
+    "Punjab votes in 2027 with six other states"
+   ],
+   "why": "Punjab has been a weak state for the BJP; Modi opening the campaign early signals a serious push.",
+   "more": [
+    "**The details.** Modi said drugs and gangsters had damaged Punjab's youth and economy and blamed the AAP government and earlier Congress governments. He argued industry was avoiding the state because of poor law and order. The rally drew heavy attention online, with Moga among the top trending topics on X in India on Tuesday.",
+    "**Background.** AAP won Punjab in 2022 in a landslide. The BJP ended its long alliance with the Akali Dal in 2020 over the farm laws and has struggled to grow on its own.",
+    "**The numbers.** Seven states, covering 940 Assembly seats, vote in 2027.",
+    "**What it means.** Expect a three- or four-way fight in Punjab between AAP, Congress, the Akali Dal and the BJP. The BJP's campaign will centre on law and order, drugs and investment. Modi's early start suggests the party hopes to build a base in a state where it has never led a government on its own."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/AF4F03C793BBAAF7E5ED534947199491"
+    },
+    {
+     "name": "getdaytrends (X trends, India)",
+     "url": "https://getdaytrends.com/india/"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "akhilesh-ayodhya",
+   "section": "politics",
+   "time": "Tue, Dec 8",
+   "headline": "Akhilesh Yadav visits Ayodhya's Ram Temple ahead of UP polls",
+   "gist": "SP chief prays with Dimple Yadav; BJP calls it political compulsion.",
+   "what": "Samajwadi Party chief **Akhilesh Yadav visited the Ram Temple** and Hanumangarhi in Ayodhya with MP Dimple Yadav. He had earlier said he would go \"when the lord calls\", with a December 12 visit planned.",
+   "bullets": [
+    "The BJP called the visit a political compulsion",
+    "#Ayodhya and Akhilesh Yadav trended on X",
+    "In 2022, the BJP won 255 seats in UP to the SP's 111"
+   ],
+   "why": "Uttar Pradesh votes in 2027, and the SP is trying to win back Hindu voters without losing its core base.",
+   "more": [
+    "**The details.** The visit came earlier than the December 12 date the party had indicated. The BJP said Akhilesh was only going because elections are near. The visit trended widely on X in India, with #Ayodhya and his name among the top topics on Tuesday.",
+    "**Background.** The SP won Ayodhya's Faizabad Lok Sabha seat in 2024, a major upset for the BJP. Akhilesh had kept away from the temple after its consecration in January 2024.",
+    "**The numbers.** UP Assembly 2022: BJP 255 seats, SP 111, out of 403. Seven state elections in 2027 cover 940 seats.",
+    "**What it means.** Both parties are fighting over the same symbols. Expect more temple visits and religious outreach as the UP campaign heats up. For the SP, the challenge is to widen its appeal while keeping the Muslim and Yadav voters who form its core base."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/AF4F03C793BBAAF7E5ED534947199491"
+    },
+    {
+     "name": "MSN via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/F1A532FB4EE2E1C09CBF7C9F7A6BB49C"
+    },
+    {
+     "name": "ABP Live via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/C689F82C6148BA8226E3EB02E0F2D79D"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "national-herald-swamy",
+   "section": "politics",
+   "time": "Tue, Dec 8",
+   "headline": "Swamy withdraws High Court plea in National Herald case",
+   "gist": "Clears the way for the trial court to proceed against the Gandhis.",
+   "what": "BJP leader **Subramanian Swamy withdrew his Delhi High Court petition** in the National Herald case, clearing the way for the trial court to proceed.",
+   "bullets": [
+    "The plea was before Justice Sachin Datta",
+    "The case involves Sonia and Rahul Gandhi",
+    "Separately, the Supreme Court hears the Shiv Sena symbol case on December 16"
+   ],
+   "why": "The case has dragged on for over a decade and is a recurring flashpoint between the BJP and Congress.",
+   "more": [
+    "**The details.** Swamy, who filed the original private complaint, withdrew his pending High Court plea, The Hindu reported. That removes a hurdle for proceedings in the trial court, which had been waiting on the outcome of the High Court petition. The Enforcement Directorate is pursuing a separate money-laundering case linked to the same companies.",
+    "**Background.** The case alleges that Young Indian, a company in which Sonia and Rahul Gandhi hold a majority stake, improperly took over Associated Journals, publisher of the National Herald. The Gandhis deny wrongdoing.",
+    "**The numbers.** The Supreme Court will hear Uddhav Thackeray's Sena faction pleas on the party symbol on Wednesday, December 16.",
+    "**What it means.** The trial court can now move ahead with the case. Expect it to feature in political attacks as state elections near, with the BJP pointing to the trial and Congress calling it political vendetta. The Sena symbol hearing next week is another long-running case with big political stakes in Maharashtra."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/AF4F03C793BBAAF7E5ED534947199491"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "congress-rjd-rift",
+   "section": "politics",
+   "time": "Tue, Dec 8",
+   "headline": "Bihar Congress wants to end its RJD alliance after cross-voting",
+   "gist": "Opposition bloc frays further; DMK and NCP(SP) have already quit.",
+   "what": "The **Bihar Congress unit wants to end its three-decade alliance with the RJD** after three RJD MPs cross-voted on the women's quota amendment, reports said.",
+   "bullets": [
+    "The DMK and NCP(SP) have already left the INDIA bloc",
+    "Congress leader Kanhaiya Kumar weighed in on the split",
+    "Congress is also in seat talks with the SP in Uttar Pradesh"
+   ],
+   "why": "Fresh cracks in the opposition make it easier for the BJP heading into seven state elections in 2027.",
+   "more": [
+    "**The details.** The Asian Age reported that Bihar Congress leaders see the cross-voting as a breach of trust and want to go it alone. Kanhaiya Kumar, a prominent Congress face in Bihar, also weighed in publicly. No formal decision has been announced by the party's national leadership.",
+    "**Background.** Congress and the RJD have been allies in Bihar since the 1990s, though Congress has often been the junior partner. The opposition bloc has lost the DMK and NCP(SP) in recent weeks.",
+    "**The numbers.** Three RJD MPs cross-voted. Two major parties have now quit the bloc.",
+    "**What it means.** A Congress–RJD split would reshape Bihar politics and leave the opposition weaker against the BJP and Nitish Kumar's JD(U). In Uttar Pradesh, Congress is still talking to the SP about seat sharing, so the party is not abandoning alliances altogether. Watch for any decision from the party leadership this week."
+   ],
+   "sources": [
+    {
+     "name": "The Asian Age via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/E7D52334083BE0E3E6E12BA41B043801"
+    },
+    {
+     "name": "MSN via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/D3EEBE52C1419E70C855B1FA4183126E"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "iran-war-strategy",
+   "section": "world",
+   "time": "Tue, Dec 8",
+   "headline": "US sanctions Iran oil network; Bessent says income will hit zero",
+   "gist": "Treasury targets a shipping network; WSJ says the blockade aims to halt all exports.",
+   "what": "The US Treasury sanctioned a **network run by Viktor Baranskyi** that it says ships Iranian oil through shell firms in Hong Kong, Moldova and the UK. Treasury Secretary Scott Bessent said Iran \"will lose ALL oil income by the end of the month\".",
+   "bullets": [
+    "The sanctions name the tanker BELLA 1 and Allied Chartering",
+    "WSJ: the US plans 100 days of pressure, with strikes possible after New Year",
+    "Iran's foreign minister says Hormuz could reopen on conditions"
+   ],
+   "why": "The war and blockade drive oil prices, and oil is India's biggest import; any escalation or deal moves petrol, the rupee and inflation.",
+   "more": [
+    "**The details.** Bessent called Iran's leadership \"rabid\" and \"cornered\". The Wall Street Journal reported the blockade is meant to stop Iranian exports completely, with military strikes possible after New Year if Tehran does not yield. CNN reported US Central Command has drawn up scenarios for victory.",
+    "**Background.** The war began on February 28. A framework for talks in June stalled. Iran's nuclear chief Mohammad Eslami said no nuclear talks have been authorised by Supreme Leader Mojtaba Khamenei, while Foreign Minister Abbas Araghchi said Iran would reopen the Strait of Hormuz on certain conditions.",
+    "**The numbers.** The sanctions hit shell companies in three jurisdictions plus at least one tanker. Bessent's target is zero Iranian oil income by the end of December. Brent is near $90 a barrel, down from wartime highs.",
+    "**What it means.** Tougher US pressure could bring Iran to talks or provoke attacks on shipping. Four tankers hit mines near Hormuz this week, a reminder of how quickly the risk can return."
+   ],
+   "sources": [
+    {
+     "name": "Alliance News via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/B065B41ED6922579EC12BEBB3D38FEA4"
+    },
+    {
+     "name": "MT Newswires via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/E19495169003F7CB7A94E7EC799298C9"
+    },
+    {
+     "name": "Finwire (WSJ) via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/AC8EAFB8013D9020335E71870EF5EE33"
+    },
+    {
+     "name": "Anadolu Agency via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/0FC7A9828992AF48D1E1C139046C2643"
+    },
+    {
+     "name": "Ynet via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/A00F7F6E6482ED4E98070B7FE71561F8"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "since": "Yesterday: US weighing strategy after mine strikes. Now: new sanctions and a pledge to cut oil income to zero.",
+   "top": true,
+   "rank": 7,
+   "must": "US sanctions Iran oil network; Bessent says Iran's **oil income will hit zero** this month."
+  },
+  {
+   "id": "ukraine-talks-stuck",
+   "section": "world",
+   "time": "Tue, Dec 8",
+   "headline": "Ukraine war talks move to Brussels; prisoner swap eyed by Christmas",
+   "gist": "Military talks with US and Europe; NATO rules out eastern-flank concessions.",
+   "what": "Jared Kushner said **military-level talks on Ukraine** are taking place in Brussels with the US, Ukraine, the UK, France, Germany, Italy, Poland, the EU and NATO. US envoys also discussed a large prisoner swap with the Kremlin.",
+   "bullets": [
+    "Witkoff and Kushner called Kremlin aide Yuri Ushakov about a swap before Christmas",
+    "The swap was agreed in principle at talks in Abu Dhabi",
+    "NATO chief Mark Rutte said eastern-flank forces are not up for negotiation"
+   ],
+   "why": "A ceasefire would lower energy and food prices worldwide; continued stalemate keeps sanctions and risks high.",
+   "more": [
+    "**The details.** Steve Witkoff and Kushner spoke to Ushakov about exchanging a large number of prisoners before Christmas, Alliance News reported. Ukraine's military intelligence chief Kyrylo Budanov said he expects a meeting this week.",
+    "**Background.** Peace efforts have stalled for months over territory and security guarantees. Russia wants NATO to pull back forces from its eastern members; NATO has refused. Rutte's comment this week made clear that position has not changed, even as Washington pushes for a deal.",
+    "**The numbers.** Nine parties are at the Brussels table, counting the EU and NATO. The swap was first agreed in principle in Abu Dhabi and is being described as large.",
+    "**What it means.** A prisoner exchange would be a humanitarian step but not a breakthrough. The big issues, borders and guarantees, remain unresolved. The Pentagon memo reported by the WSJ, which would stop Ukraine aid, adds pressure on Kyiv."
+   ],
+   "sources": [
+    {
+     "name": "Alliance News via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/D8CD3525217D7614A522AE6FCC7CCCF0"
+    },
+    {
+     "name": "Anadolu Agency via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/DFFEE8C18793097BC681346DC698FAA4"
+    },
+    {
+     "name": "The Defense Post via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/CBDEE5AF4D06C30799B5EC7A370AC06D"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "since": "Yesterday: talks stuck. Now: military talks in Brussels and a planned prisoner swap."
+  },
+  {
+   "id": "trump-shutdown-troops",
+   "section": "world",
+   "time": "Tue, Dec 8",
+   "headline": "US shutdown deadline Friday; Pentagon memo would pull troops from Europe",
+   "gist": "WSJ: memo would withdraw thousands of troops and end Ukraine aid.",
+   "what": "US government funding runs out at **midnight on Friday**, and a dispute over the Iran blockade is complicating a stopgap bill. The Wall Street Journal reported a Pentagon memo that would pull thousands of troops from Europe and stop aid to Ukraine.",
+   "bullets": [
+    "A continuing resolution (CR) is needed to keep the government open",
+    "White House communications director Steven Cheung is leaving in the new year",
+    "The memo was reported by the Wall Street Journal"
+   ],
+   "why": "A US shutdown would delay economic data and hit confidence; a troop pullback would reshape Europe's security.",
+   "more": [
+    "**The details.** Vox reported that the fight over the Iran blockade has become entangled with the stopgap funding bill, making a quick deal harder. The Pentagon memo, reported by the Wall Street Journal, would withdraw thousands of US troops stationed in Europe and halt military aid to Ukraine. Separately, Alhurra reported that White House communications director Steven Cheung will leave in the new year.",
+    "**Background.** Congress has repeatedly passed short-term funding bills this year. Trump has pushed Europe to pay more for its own defence and has questioned aid to Ukraine.",
+    "**The numbers.** Deadline: midnight Friday, December 11 (Washington time). The memo covers thousands of troops, according to the WSJ.",
+    "**What it means.** A shutdown could delay US economic data and slow government services. For markets, it adds uncertainty in a week already crowded by the Fed and inflation figures. For Europe, the memo raises the urgency of its own rearmament plans."
+   ],
+   "sources": [
+    {
+     "name": "Vox via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/51C19C332718A2A9E131952FA7B77E2A"
+    },
+    {
+     "name": "Alhurra via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/B70D987E748038970837EA9CA626227D"
+    },
+    {
+     "name": "AOL via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/78D3938A3EB049D605F097470387B563"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "Funding deadline Fri midnight (US)",
+   "since": "Yesterday: shutdown risk and troop dispute. Now: WSJ details a Pentagon memo on Europe pullback."
+  },
+  {
+   "id": "afd-saxony-anhalt",
+   "section": "world",
+   "time": "Tue, Dec 8",
+   "headline": "Germany gets its first far-right state premier since 1945",
+   "gist": "AfD's Ulrich Siegmund elected in Saxony-Anhalt in a second-round vote.",
+   "what": "The AfD's **Ulrich Siegmund was elected premier of Saxony-Anhalt** in a second-round vote, making him the first far-right head of a German state government since 1945.",
+   "bullets": [
+    "He does not have an absolute majority in the state parliament",
+    "Protests followed; migrant and Jewish groups appealed to Chancellor Merz",
+    "ING sees a higher risk of snap elections"
+   ],
+   "why": "Far-right gains in Germany, Europe's largest economy, unsettle investors and could slow EU decisions, including on trade deals like India's.",
+   "more": [
+    "**The details.** Siegmund won in a second round of voting in the state parliament. Migrant and Jewish community groups asked Friedrich Merz to respond before Thursday's meeting of state leaders, NBC reported.",
+    "**Background.** The AfD has been strongest in former East German states. Mainstream parties had kept it out of power through a \"firewall\" of refusing to cooperate; this vote breaks that pattern at state level. The result has set off protests and a debate in Berlin over how the national government should deal with an AfD-led state, which takes part in the Bundesrat, the upper house.",
+    "**The numbers.** First far-right premier since 1945. No absolute majority, so governing will require ad hoc support from other parties.",
+    "**What it means.** ING said political risk in Germany has risen and snap elections are more likely. A minority AfD government may struggle to pass budgets, which could lead to a new state election. For investors, the result came on the same day as a 2.8% plunge in German factory output, adding to worries about Europe's largest economy."
+   ],
+   "sources": [
+    {
+     "name": "Alliance News via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/F9CB997AF7200ACCAD05B4BDA15F6C52"
+    },
+    {
+     "name": "NBC News via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/9B0ACE4DE4528A85089EE0AC16439A52"
+    },
+    {
+     "name": "ING via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/08475065E8EB77DE01C11A70FC8CB640"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "china-russia-security",
+   "section": "world",
+   "time": "Tue, Dec 8",
+   "headline": "China and Russia pledge to counter Japan's \"remilitarisation\"",
+   "gist": "Wang Yi and Sergei Shoigu meet in Beijing; security ties deepen.",
+   "what": "China's top diplomat **Wang Yi and Russia's Sergei Shoigu** agreed in Beijing to deepen security coordination and to counter what they called Japan's \"remilitarisation\".",
+   "bullets": [
+    "Shoigu is secretary of Russia's Security Council",
+    "The two sides also held an 11th law-enforcement security meeting",
+    "Japan is planning a defence build-up worth about ¥70 trillion over five years"
+   ],
+   "why": "Closer China–Russia ties matter for India, which buys Russian oil and arms while competing with China.",
+   "more": [
+    "**The details.** China Daily said the two sides would strengthen strategic coordination. Shoigu also met China's public security chief Chen Wenqing for the 11th meeting of their law-enforcement cooperation mechanism.",
+    "**Background.** Beijing and Moscow have grown closer since the Ukraine war began. Both have criticised Japan's growing defence budget and its closer military ties with the US. The meeting follows joint Chinese and Russian military exercises in the region over the past few years, which Tokyo has protested.",
+    "**The numbers.** This was the 11th session of the law-enforcement and security mechanism, a regular channel between the two countries' police and security services. Japan's planned defence spending: about ¥70 trillion over five years.",
+    "**What it means.** A firmer China–Russia front adds to tension in East Asia. For India, it complicates its balancing act between Moscow and Washington, especially as Modi heads to the G20 in Miami where Xi and Trump are also expected."
+   ],
+   "sources": [
+    {
+     "name": "Finwire via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/0A6705C9F822183A046A17EFCFCCCCC5"
+    },
+    {
+     "name": "China Daily via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/036D342CC757D3CFE771719C7C777F00"
+    },
+    {
+     "name": "FXStreet via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/8534E202FC3BE9093EE6D679EA12C327"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "modi-canada",
+   "section": "world",
+   "time": "Tue, Dec 8",
+   "headline": "Modi's tour: Prague, Canada, G20 Miami and Brussels",
+   "gist": "First Indian PM visit to Prague since 1993; Canada trade pact \"99%\" ready.",
+   "what": "Prime Minister Modi starts an **eight-day tour on December 10**, visiting Prague, Canada, the G20 summit in Miami and Brussels, where India signs its trade deal with the EU.",
+   "bullets": [
+    "Prague Dec 10–11: first Indian PM visit since 1993",
+    "Canada Dec 11–12: first bilateral visit since 2015; trade pact said to be \"99%\" done",
+    "G20 Miami Dec 14–15, then Brussels Dec 16–17"
+   ],
+   "why": "The tour packs three trade deals (EU, Canada, possibly the US) into one week, a big moment for Indian exporters.",
+   "more": [
+    "**The details.** In Prague, Modi meets Prime Minister Andrej Babiš and President Petr Pavel. In Canada he meets Prime Minister Mark Carney. Officials say the Canada CEPA is about 99% ready but some last-minute issues remain. Modi is due to give three speeches at the G20.",
+    "**Background.** India–Canada ties broke down in 2023 over the killing of a Sikh separatist and have been rebuilt under Carney. Politico reported Carney was non-committal about Modi addressing a diaspora rally in Toronto. The Indian Express ran an editorial on the reset.",
+    "**The numbers.** Tour runs December 10–17 across four stops on two continents. Last Indian PM visit to Prague: 1993. Last bilateral visit to Canada: 2015.",
+    "**What it means.** If the Canada and US deals land alongside the EU signing, India will have reshaped its trade map in a single week. The Canada leg is the most sensitive, since Sikh separatist activism there remains a live issue for New Delhi."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/AF4F03C793BBAAF7E5ED534947199491"
+    },
+    {
+     "name": "Yonhap via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/53CDC6AE91E7B9A8E41AC14348F2FC5B"
+    },
+    {
+     "name": "Foreign Policy via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/7A24414FEFCD06C2DE277E4E8795A506"
+    },
+    {
+     "name": "The Indian Express via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/343D8C881DFAF4502D9907D56FD8CB6D"
+    },
+    {
+     "name": "Politico via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/B747ACA66D5CD7155170634AEA3BCFCA"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "Modi in Prague from Thu Dec 10",
+   "since": "Yesterday: Canada leg in focus. Now: full itinerary, including Prague and Brussels."
+  },
+  {
+   "id": "reko-diq-pak-afghan",
+   "section": "world",
+   "time": "Tue, Dec 8",
+   "headline": "Pakistan strikes Afghanistan's Nimroz after Reko Diq attack",
+   "gist": "Taliban say three officers killed, four wounded in overnight strike.",
+   "what": "A Pakistani air strike in Afghanistan's **Nimroz province killed three officers** and wounded four, a Taliban spokesman said. It followed last week's attack on the Reko Diq mine area in Pakistan's Chagai district.",
+   "bullets": [
+    "Spokesman Molawi Gul Mohammad Qudrat gave the casualty figures",
+    "Reko Diq is one of the world's largest untapped copper and gold deposits",
+    "A Pakistani minister shared a dog meme as attack footage, drawing ridicule"
+   ],
+   "why": "Pakistan–Afghanistan clashes destabilise India's western neighbourhood and threaten a major mining project backed by Gulf and Western money.",
+   "more": [
+    "**The details.** The strike hit Nimroz, which borders Pakistan's Balochistan and Iran. The Sunday Guardian reported the strike followed the attack on the Reko Diq area, which Islamabad has linked to militants operating across the border.",
+    "**Background.** Barrick Gold runs Reko Diq with Pakistan's federal and Balochistan governments. Baloch separatist groups have repeatedly attacked projects they say exploit local resources. Relations between Islamabad and the Taliban government have worsened sharply over cross-border militancy.",
+    "**The numbers.** Three dead, four wounded in Nimroz, according to the Taliban. The Sunday Guardian also reported that a Pakistani minister presented a dog meme as footage of the Reko Diq attack, which was widely mocked online.",
+    "**What it means.** More strikes are likely if attacks continue. Investors in Reko Diq will want stronger security guarantees before committing more money, and the border crisis adds to regional instability."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/AF4F03C793BBAAF7E5ED534947199491"
+    },
+    {
+     "name": "The Sunday Guardian via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/3E80E5E70793265CA9A771EAD94D9DA5"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "since": "Yesterday: attack at Reko Diq. Now: Pakistan strikes across the Afghan border."
+  },
+  {
+   "id": "yemen-saudi-houthi",
+   "section": "world",
+   "time": "Tue, Dec 8",
+   "headline": "Saudi strikes hit Yemen as Houthis target Saudi power plant",
+   "gist": "Fighting escalates; a ship is fired on off Yemen's coast.",
+   "what": "Saudi air strikes **killed one person and wounded ten** in Yemen, according to Houthi figures, as fighting escalated. The Houthis claimed attacks on a power plant on Saudi Arabia's Farasan Island and a tower in Riyadh.",
+   "bullets": [
+    "Government forces' strikes killed at least 107 Houthi fighters, Al Jazeera reported",
+    "A ship was fired on 103 nautical miles southeast of Nishtun",
+    "India's MEA says Pakistani military experts are in Yemen"
+   ],
+   "why": "Attacks on shipping near Yemen raise freight and insurance costs on routes that carry Indian trade to Europe.",
+   "more": [
+    "**The details.** The Saudi strikes hit areas around Taiz and Mocha, China Daily reported. Yemeni government forces said 23 strikes killed at least 107 Houthi fighters. Maritime authorities reported a vessel fired on far off Nishtun, in eastern Yemen.",
+    "**Background.** Saudi Arabia has fought the Houthis since 2015, when it led a coalition to restore Yemen's government. The conflict has flared again alongside the wider Iran war, and the Houthis have used drones and missiles against Saudi targets.",
+    "**The numbers.** 1 killed, 10 wounded (Houthi figures); at least 107 Houthi fighters killed; ship fired on 103 nm southeast of Nishtun.",
+    "**What it means.** A wider Saudi–Houthi war would threaten Red Sea shipping again. Pakistan's presence, disclosed by India's foreign ministry, shows how regional alliances are hardening. India's navy has escorted merchant ships in the region during past flare-ups, and shipping firms will watch the area closely."
+   ],
+   "sources": [
+    {
+     "name": "China Daily via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/F034BB5C28A1A95CDEA3EF1F2F3A280F"
+    },
+    {
+     "name": "Chron via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/1BFB9FB0E7896FC8E52BF9374F0D62A2"
+    },
+    {
+     "name": "PubT via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/54B358797C4F15E11FF90281F8831EAD"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "microsoft-ai-safety",
+   "section": "tech",
+   "time": "Tue, Dec 8",
+   "headline": "Microsoft's Brad Smith warns AI is \"slipping beyond our control\"",
+   "gist": "Calls for a US law by mid-2027 and government power to halt risky releases.",
+   "what": "Microsoft president **Brad Smith said AI \"is slipping beyond our control\"** and set out five steps, including a bipartisan US law in the first half of 2027 and government power to stop dangerous model releases.",
+   "bullets": [
+    "He proposed \"know your customer\" checks for cloud computing",
+    "He called for a ban on \"neuralese\", AI reasoning humans cannot read",
+    "Microsoft shares rose 4.2% on the day"
+   ],
+   "why": "When a company that sells AI at huge scale calls for limits, it shifts the policy debate in Washington and beyond.",
+   "more": [
+    "**The details.** Smith said governments should have the power to halt the release of models that pose serious risks. He warned that AI could weaken encryption that protects banking and communications. Microsoft AI chief Mustafa Suleyman said companies should treat advanced models like potential insider threats inside their own systems.",
+    "**Background.** The call follows growing worry over AI-found software flaws and warnings from security agencies. Anthropic's chief Dario Amodei has also floated the idea of a pause. Smith compared the needed rules to basic product labelling, using the example of a carton of milk.",
+    "**The numbers.** Five proposed steps; a target of a bipartisan federal law in the first half of 2027. Microsoft stock gained 4.2% on Tuesday.",
+    "**What it means.** If big US firms back binding rules, regulation could come faster. Indian IT firms building on Microsoft and other AI platforms would need to follow any new checks on who uses cloud computing and for what."
+   ],
+   "sources": [
+    {
+     "name": "CNBC via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/4543E8D7FB260C0B55166395EA17F53A"
+    },
+    {
+     "name": "AOL via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/37DD0634B125CDDDADB046C9FEA01E87"
+    },
+    {
+     "name": "RTTNews (Nasdaq) via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/2BE9E30E4B308937E4FA670212EC8E15"
+    },
+    {
+     "name": "ETtech via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/551AFE5CE9A952AA490FC0DC3AA11098"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "megaspeed-indictment",
+   "section": "tech",
+   "time": "Tue, Dec 8",
+   "headline": "US charges Chinese executive over Nvidia chip diversion scheme",
+   "gist": "First Nvidia-linked prosecution; Megaspeed accused of $2.5 billion diversion.",
+   "what": "US prosecutors in New York charged **Shuwei \"Sam\" Shao**, head of a Chinese maker of missile and radar parts, and two others in a case linked to Megaspeed, which was accused in March of **diverting $2.5 billion** of Nvidia chips to China.",
+   "bullets": [
+    "Reports describe it as the first Nvidia-related prosecution",
+    "The case was filed in the Southern District of New York",
+    "Bloomberg also reported on the case"
+   ],
+   "why": "AI chips are at the centre of the US–China tech fight; this case raises compliance pressure on Nvidia just as it faces governance questions.",
+   "more": [
+    "**The details.** CNBC and the AP reported the charges against Shao and two co-defendants. Prosecutors allege a network moved advanced Nvidia processors to China despite US export controls. Shao's company makes components for missiles and radar systems.",
+    "**Background.** In March, Megaspeed was accused of diverting about $2.5 billion worth of chips. Alliance News described it as the first Nvidia-related prosecution. US law bars the export of the most advanced AI chips to China without a licence, and Washington has been tightening enforcement. Nvidia chief Jensen Huang testifies to the House Intelligence Committee on Thursday.",
+    "**The numbers.** Three people charged; $2.5 billion in alleged diversion; testimony on December 10.",
+    "**What it means.** Expect tighter checks on where Nvidia chips end up, including in Asia. The case adds to the questions Huang will face from lawmakers this week and to investor worries already reflected in Nvidia's share price."
+   ],
+   "sources": [
+    {
+     "name": "CNBC via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/DCF6A68C1C5483FCCFB9E3FF6B829DF0"
+    },
+    {
+     "name": "Alliance News via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/8F2D4DE4CCB6D2B1754071419B74012D"
+    },
+    {
+     "name": "The Fly (AP) via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/60F7BD8FED60FC05AAC11C4D788E57C0"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "watch": "Huang at House Intelligence, Thu Dec 10",
+   "top": true,
+   "rank": 8,
+   "must": "US charges Megaspeed-linked CEO with **diverting Nvidia chips** to China."
+  },
+  {
+   "id": "nyt-sues-spacexai",
+   "section": "tech",
+   "time": "Tue, Dec 8",
+   "headline": "New York Times sues SpaceXAI over Grok training",
+   "gist": "Says the chatbot was trained on its copyrighted journalism without permission.",
+   "what": "The New York Times **sued SpaceXAI**, alleging its Grok chatbot was trained on the newspaper's copyrighted work without permission, TechCrunch reported.",
+   "bullets": [
+    "The Times has already sued OpenAI, Microsoft and Perplexity",
+    "Anthropic paid $1.5 billion to settle a book authors' case",
+    "SpaceXAI is Elon Musk's combined space and AI company"
+   ],
+   "why": "Copyright cases will decide what AI firms owe publishers, which could change the cost of building chatbots.",
+   "more": [
+    "**The details.** The Times alleges that SpaceXAI used its articles to train Grok, the chatbot that runs on X and in Musk's other products, without a licence. The case adds SpaceXAI to a growing list of AI companies the newspaper is fighting in court over how they gathered training data.",
+    "**Background.** Publishers are split between suing AI firms and signing licensing deals with them. Anthropic's $1.5 billion settlement with authors set a benchmark for what training on copyrighted works can cost.",
+    "**The numbers.** The Times has now gone to court against OpenAI, Microsoft, Perplexity and SpaceXAI. The Anthropic settlement with book authors was $1.5 billion, the figure publishers now point to.",
+    "**What it means.** More lawsuits push AI companies towards paying for content. Indian publishers, some of which have sued OpenAI in Delhi, will watch the outcome closely. A ruling that training needs permission would raise costs for every AI developer, including Indian ones building local-language models."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "openai-tumbler-ridge",
+   "section": "tech",
+   "time": "Mon, Dec 7",
+   "headline": "OpenAI seeks dismissal of suits over Canadian school shooting",
+   "gist": "Families say ChatGPT failed to act; OpenAI says it refused over 1,800 times.",
+   "what": "OpenAI asked a US court to **dismiss lawsuits over the Tumbler Ridge school shooting** in Canada, after a judge refused its request to seal the shooter's ChatGPT conversations, TechCrunch reported.",
+   "bullets": [
+    "Eight people were killed in the February 10 attack",
+    "OpenAI says ChatGPT refused the shooter's requests more than 1,800 times",
+    "Sam Altman has said he is \"deeply sorry\""
+   ],
+   "why": "The case tests whether AI companies can be held liable for how people use chatbots, a question with huge legal stakes.",
+   "more": [
+    "**The details.** Judge Jacqueline Corley rejected OpenAI's bid to keep the chat logs sealed. OpenAI argues it is not responsible for the attack and that its system repeatedly refused harmful requests. It also says it banned the account in June 2025.",
+    "**Background.** Families of victims sued OpenAI over how it handled the shooter's account and conversations. The case has fuelled a wider debate over whether AI firms should report dangerous users to police, and how much they should read private chats to spot them. Altman has publicly apologised to the community.",
+    "**The numbers.** 8 killed on February 10; more than 1,800 refusals, according to OpenAI; account banned in June 2025.",
+    "**What it means.** If the suits proceed, AI companies could face pressure to monitor and report users, raising privacy concerns. A dismissal would strengthen their legal protection. The judge's refusal to seal the chats means more of the conversations may become public as the case goes on."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "wing-doordash-drones",
+   "section": "tech",
+   "time": "Mon, Dec 7",
+   "headline": "Wing and DoorDash expand drone delivery to 50 US communities",
+   "gist": "Seven new metros in 2027; Uber and Zipline target a million drops a day.",
+   "what": "Alphabet's Wing and DoorDash will expand drone delivery to **50 communities in 10 US metro areas** in 2027, adding cities such as Houston, Phoenix and Philadelphia, TechCrunch reported.",
+   "bullets": [
+    "New metros: Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix and Philadelphia",
+    "DoorDash's own drone arm holds an FAA Part 135 certificate",
+    "Amazon dropped plans for a drone hub in Westborough, Massachusetts"
+   ],
+   "why": "Drone delivery is moving from trials to daily use in the US; Indian firms testing drones for medicine and groceries are watching the model.",
+   "more": [
+    "**The details.** The expansion builds on existing Wing–DoorDash services in a few US suburbs, where customers order small items such as food and pharmacy goods. DoorDash also runs its own drone operation, DoorDash Air, certified under the FAA's Part 135 rules for air carriers.",
+    "**Background.** Uber and Zipline have set a goal of one million drone deliveries a day by the end of 2029. Amazon, an early mover with its Prime Air service, has scaled back some plans, including the Westborough hub. That leaves Wing, Zipline and DoorDash pushing hardest in the US.",
+    "**The numbers.** 50 communities, 10 metros, 7 new cities in 2027; Uber–Zipline target of 1 million deliveries a day by end-2029.",
+    "**What it means.** Competition is shifting from technology to regulation and local approvals. Noise and safety rules will decide how fast drones reach more neighbourhoods. In India, drone rules were eased in 2021, and companies are testing deliveries of medicines in hilly and rural areas."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "blue-origin-10b",
+   "section": "startups",
+   "time": "Mon, Dec 7",
+   "headline": "Blue Origin raises over $10 billion at a $140 billion-plus valuation",
+   "gist": "Coatue and Bezos lead; Amazon, Nvidia and OpenAI join.",
+   "what": "Jeff Bezos's Blue Origin raised **more than $10 billion in its first outside round**, valuing it at over $140 billion. Coatue and Bezos led the oversubscribed Series A, with Amazon, Nvidia and OpenAI investing.",
+   "bullets": [
+    "It plans several New Glenn launches a week by the end of the decade",
+    "TeraWave is a planned 5,408-satellite network",
+    "Project Sunrise envisages 51,600 satellites"
+   ],
+   "why": "It is one of the largest private funding rounds ever and sets up Blue Origin as a serious rival to SpaceX.",
+   "more": [
+    "**The details.** CEO Dave Limp said the money will speed up New Glenn rocket production and satellite projects. Fox Business reported the round was oversubscribed. The investor list mixes Silicon Valley and Wall Street names, and includes two of the biggest AI companies, Nvidia and OpenAI, as well as Bezos's own Amazon.",
+    "**Background.** Bezos has funded Blue Origin largely on his own for over two decades. SpaceX listed on June 12 and has set a high bar for space valuations. Blue Origin has lagged SpaceX in launch numbers, and the new money is aimed at closing that gap with its heavy New Glenn rocket.",
+    "**The numbers.** $10 billion-plus raised; valuation above $140 billion. TeraWave: 5,408 satellites. Project Sunrise: 51,600 satellites.",
+    "**What it means.** More capital in space launch and satellite networks means more competition and lower costs, which matters for Indian space startups such as Skyroot and Agnikul that sell launch services."
+   ],
+   "sources": [
+    {
+     "name": "Fox Business via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/DD3FF363F874567303585672BF7FE0C0"
+    },
+    {
+     "name": "The Fly via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/D619A839768775B3CF05837B454E7ACF"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "navi-100m",
+   "section": "startups",
+   "time": "Tue, Dec 8",
+   "headline": "Sachin Bansal's Navi raises another $100 million",
+   "gist": "Elevation and Prosus invest again; IPO pushed back a few quarters.",
+   "what": "Navi, the fintech founded by Sachin Bansal, raised **another $100 million from Elevation Capital and Prosus**, taking this year's total to $200 million, ETtech reported. Its valuation is now around $1.4–1.5 billion.",
+   "bullets": [
+    "Prosus invested $100 million at about $1.3 billion less than four months ago",
+    "Navi's planned ₹3,000 crore IPO has been pushed back a few quarters",
+    "Navi wants to cross-sell loans and insurance to its UPI app users"
+   ],
+   "why": "Navi is one of the few large Indian fintechs still raising big rounds, and its delayed IPO shows how cautious lenders are as rates rise.",
+   "more": [
+    "**The details.** The fresh money will support lending growth and Navi's plan to sell more products, such as loans and insurance, to users of its UPI payments app. ETtech said the valuation has edged up from the round led by Prosus less than four months ago. Elevation Capital is an early backer returning with more money.",
+    "**Background.** Bansal co-founded Flipkart and started Navi after selling his stake to Walmart. Navi has prepared for an IPO of about ₹3,000 crore, but ETtech reported that the listing has been pushed back by a few quarters as it builds scale.",
+    "**The numbers.** $100 million now; $200 million this year; valuation about $1.4–1.5 billion versus $1.3 billion in the previous round.",
+    "**What it means.** Steady private funding lets Navi wait for better IPO conditions. Its UPI user base is the key asset it is trying to monetise. Rising interest rates make lending riskier, so investors will watch its loan quality closely."
+   ],
+   "sources": [
+    {
+     "name": "ETtech via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/551AFE5CE9A952AA490FC0DC3AA11098"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "slice-sfb-570m",
+   "section": "startups",
+   "time": "Tue, Dec 8",
+   "headline": "Slice small finance bank raises funds at a $570 million valuation",
+   "gist": "Second close of a $100 million round; valuation up about 25% since September.",
+   "what": "slice Small Finance Bank closed the second tranche of a **$100 million round at a $570 million post-money valuation** (about ₹5,300 crore), up about 25% from September, ETtech reported. Goodwater Capital joined.",
+   "bullets": [
+    "First close in September raised about $41 million at $450 million",
+    "First-half FY27 profit rose to ₹63.98 crore from ₹6.55 crore",
+    "Income grew 36% to ₹861.83 crore; net worth is ₹1,275 crore"
+   ],
+   "why": "slice is the first fintech to turn into a bank; investors are paying up as profits rise.",
+   "more": [
+    "**The details.** The new money strengthens slice's capital as it grows deposits and loans. Goodwater Capital is a new investor in this round. The first close in September brought in about $41 million at a $450 million valuation, ETtech reported, so the second tranche makes up the rest of the $100 million.",
+    "**Background.** slice started as a credit-card-like app for young users and merged with North East Small Finance Bank to get a banking licence. Fintechs owning a bank gain cheaper deposits and fewer partnership risks.",
+    "**The numbers.** Post-money valuation $570 million vs $450 million in September. H1 FY27 profit ₹63.98 crore; income ₹861.83 crore; net worth ₹1,275 crore.",
+    "**What it means.** A rising valuation shows investors back the fintech-to-bank route. Rate hikes could raise deposit costs, which slice will need to manage. Its profit jump in the first half, from ₹6.55 crore to ₹63.98 crore, is the main reason investors are paying more."
+   ],
+   "sources": [
+    {
+     "name": "ETtech via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/551AFE5CE9A952AA490FC0DC3AA11098"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "firstclub-talks",
+   "section": "startups",
+   "time": "Tue, Dec 8",
+   "headline": "Quick-commerce startup FirstClub in talks to raise up to $120 million",
+   "gist": "Naver and Venturi in talks at about $500 million post-money.",
+   "what": "FirstClub, a quick-commerce startup launched in 2025, is in talks to raise **$100–120 million from Naver and Venturi** at about $375 million before the money, or about $500 million after, ETtech reported.",
+   "bullets": [
+    "It burns about ₹44 crore a month against ₹40 crore in sales",
+    "Founder Ayyappan R started it in 2025",
+    "The deal is not yet final"
+   ],
+   "why": "Investors are still backing quick commerce despite heavy losses, betting on premium urban shoppers.",
+   "more": [
+    "**The details.** South Korea's Naver and Venturi Partners are leading the talks, ETtech reported, and terms could still change. FirstClub focuses on curated, premium groceries delivered quickly, aimed at higher-income city shoppers. Founder Ayyappan R launched it only in 2025, so the round would value it at about $500 million within roughly a year.",
+    "**Background.** Quick commerce in India is dominated by Blinkit, Swiggy Instamart and Zepto, which have spent heavily on dark stores. Newer entrants are trying niche, higher-margin offerings.",
+    "**The numbers.** Burn of about ₹44 crore a month against monthly sales of about ₹40 crore. Round size $100–120 million; post-money about $500 million.",
+    "**What it means.** A large round would give FirstClub runway to expand, but it must show it can cut losses as it grows. Spending more each month than it earns in sales is common in quick commerce, but investors have become stricter about the path to profit."
+   ],
+   "sources": [
+    {
+     "name": "ETtech via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/551AFE5CE9A952AA490FC0DC3AA11098"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "startup-ipos-2026",
+   "section": "startups",
+   "time": "Tue, Dec 8",
+   "headline": "14 startup IPOs raised about ₹23,000 crore this year",
+   "gist": "Shadowfax up 156%; Turtlemint down 59% from issue price.",
+   "what": "Fourteen new-age companies raised about **₹23,000 crore through IPOs in 2026**, ETtech reported. Results have been mixed: some doubled, others lost more than half their value.",
+   "bullets": [
+    "Shadowfax is up 156% from its ₹124 issue price; SEDEMAC up 149%",
+    "Turtlemint is down 59% and AceVector 42%",
+    "Fractal raised ₹2,834 crore and Amagi ₹1,789 crore"
+   ],
+   "why": "Listing performance decides whether more startups file for IPOs and how much investors will pay.",
+   "more": [
+    "**The details.** OnEMI gained 88%. Fibe, a lending startup, has set a price band of ₹170–179 for a ₹1,418 crore IPO, valuing it at ₹6,800.8 crore, Inc42 reported.",
+    "**Background.** India's IPO market has become a key exit for venture investors, who once relied mainly on selling to larger funds or rivals. Logistics firm Shadowfax and auto-electronics maker SEDEMAC have more than doubled from their issue prices, while insurance platform Turtlemint and AceVector have fallen sharply.",
+    "**The numbers.** 14 IPOs; about ₹23,000 crore. Best: Shadowfax +156%, SEDEMAC +149%, OnEMI +88%. Worst: Turtlemint −59%, AceVector −42%.",
+    "**What it means.** Investors are rewarding clear business models and punishing high valuations. Upcoming issues such as Prism, Atomberg and Fibe will be judged on that basis. Large listings such as Fractal's ₹2,834 crore and Amagi's ₹1,789 crore show that big tech companies can still raise serious money in India."
+   ],
+   "sources": [
+    {
+     "name": "ETtech via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/551AFE5CE9A952AA490FC0DC3AA11098"
+    },
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/C0415C06DF9AB82EFCEAD38B9CA121F1"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "anything-shutdown",
+   "section": "startups",
+   "time": "Tue, Dec 8",
+   "headline": "Vibe-coding startup Anything shuts down after 15 months",
+   "gist": "Once valued at $100 million; spent $2 million on its domain name.",
+   "what": "Anything, a \"vibe-coding\" startup that let people build apps by describing them, **shut down after 15 months**, 36Kr reported. It was once valued at $100 million and spent $2 million buying its domain name.",
+   "bullets": [
+    "It said 1.5 million developers used its tools",
+    "Rocket, another app-builder, is also closing",
+    "Rivals Replit and Emergent are adding Google Ads features"
+   ],
+   "why": "The shake-out in AI app-builders shows how fast competition and AI model costs can wipe out startups.",
+   "more": [
+    "**The details.** 36Kr reported the closure after 15 months of operation. The company had paid $2 million for its short, catchy domain name, a large sum for a young startup, and had built a sizeable user base of about 1.5 million developers. Rocket, another app-building startup, is also shutting down, as TechCrunch reported last week.",
+    "**Background.** \"Vibe coding\" means using AI to write software from plain-language prompts. Dozens of startups launched in the space, but big AI labs now offer similar tools directly.",
+    "**The numbers.** 15 months in business; $100 million peak valuation; $2 million domain; 1.5 million developers.",
+    "**What it means.** Survivors such as Replit and India's Emergent are adding features, including ad tools, to keep users paying. Expect more consolidation in the sector, as investors back fewer players and the big AI labs add app-building tools of their own."
+   ],
+   "sources": [
+    {
+     "name": "36Kr via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/1210D2F008E4F475BD6A028EA2EE0F17"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "since": "Yesterday: Rocket and Anything closures noted. Now: the numbers behind Anything's rise and fall."
+  },
+  {
+   "id": "iitm-deeptech-fund",
+   "section": "startups",
+   "time": "Tue, Dec 8",
+   "headline": "IIT Madras deep-tech fund nears ₹450 crore first close",
+   "gist": "Unicorn India Ventures targets ₹1,000 crore plus a ₹200 crore greenshoe.",
+   "what": "Unicorn India Ventures' IIT Madras-linked deep-tech fund has a **first close of about ₹450 crore** towards a ₹1,000 crore target, plus a ₹200 crore greenshoe, Business Today reported. Final close is expected in December.",
+   "bullets": [
+    "80% of the fund is reserved for follow-on investments",
+    "Unicorn India's third fund is ₹1,200 crore",
+    "India Accelerator separately set up a ₹100 crore North-East fund"
+   ],
+   "why": "Deep-tech startups need patient money; a fund tied to IIT Madras's research base could help more lab ideas become companies.",
+   "more": [
+    "**The details.** Managing partner Bhaskar Majumdar said the fund will back startups linked to IIT Madras and reserve most of its money for later rounds, so it can keep supporting winners. The final close is expected this month. Unicorn India Ventures' third fund is ₹1,200 crore.",
+    "**Background.** IIT Madras runs one of India's largest university incubators. Deep tech, from chips to space and materials, takes longer to commercialise than software, so investors keep more cash for follow-ons.",
+    "**The numbers.** Target corpus ₹1,000 crore, plus a ₹200 crore greenshoe option to accept extra money if demand is strong; first close about ₹450 crore; 80% for follow-ons.",
+    "**What it means.** More dedicated deep-tech funds reduce reliance on foreign capital for hard-science startups. Entrackr also reported India Accelerator's ₹100 crore pool for North-East startups, part of a wider push to spread startup capital beyond Bengaluru, Delhi and Mumbai."
+   ],
+   "sources": [
+    {
+     "name": "Business Today via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/D17A89A54243CE9123CA0C0038311F8C"
+    },
+    {
+     "name": "Entrackr via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/7C270467F77B66F2B00BB485FA6B75D9"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30"
+  },
+  {
+   "id": "neymar-vantara",
+   "section": "social",
+   "time": "Dec 7–8",
+   "headline": "Neymar's Vantara visit and \"Har Har Mahadev\" video go viral",
+   "gist": "Brazilian star tours Anant Ambani's Jamnagar wildlife centre.",
+   "what": "Brazilian footballer **Neymar visited Vantara**, Anant Ambani's animal rescue centre in Jamnagar, on December 7–8. A clip of him saying \"Har Har Mahadev\" spread widely on X and Instagram.",
+   "bullets": [
+    "He signed the Vantara Pledge for the Wild",
+    "Vantara, Anant Ambani and Jeet Adani all trended on X in India",
+    "Lionel Messi visited Vantara in December 2025"
+   ],
+   "why": "Celebrity visits have become a big part of Vantara's public profile, and Indian fans love a global star embracing local culture.",
+   "more": [
+    "**The details.** Neymar toured the centre, rode in an animal ambulance and met rescued animals, Moneycontrol and NewKerala reported. Videos of the visit circulated widely, with fans sharing the \"Har Har Mahadev\" clip most.",
+    "**Background.** Vantara, run by the Reliance Foundation, spreads over about 3,500 acres in Jamnagar, Gujarat. It has drawn praise for its scale and criticism from some animal-welfare groups over how animals are sourced, which it denies.",
+    "**The numbers.** Vantara covers about 3,500 acres. Lionel Messi's visit in December 2025 drew similar attention, and the centre has become a regular stop for celebrities visiting the Ambanis. Vantara, Anant Ambani and Jeet Adani were all among India's top X trends around December 8.",
+    "**What it means.** The visit was a social-media win for Vantara. Not everything shared about Neymar was accurate: some posts exaggerated his career honours, so check claims before you share."
+   ],
+   "sources": [
+    {
+     "name": "Moneycontrol via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/CEDF33CEFA06633029F13A1AE6A5012E"
+    },
+    {
+     "name": "NewKerala via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/7E5EB4935CC9058F04B613ECEFBEB275"
+    },
+    {
+     "name": "Dainik Jagran via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/EC73B2C26A16BB14703B322D474093E6"
+    },
+    {
+     "name": "getdaytrends (X trends, India)",
+     "url": "https://getdaytrends.com/india/"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "platform": "X"
+  },
+  {
+   "id": "noida-parachute",
+   "section": "social",
+   "time": "Tue, Dec 8",
+   "headline": "Man parachutes off NCR's tallest building in Noida; police probe video",
+   "gist": "BASE jump from Supernova tower in Sector 126 spreads online.",
+   "what": "A video of a man **jumping with a parachute from Supernova**, the tallest building in the NCR, in Noida's Sector 126, went viral on X. Police said they are examining the clip, PTI reported.",
+   "bullets": [
+    "Supernova is a mixed-use high-rise in Noida",
+    "BASE jumping from buildings is not permitted without approvals",
+    "The clip spread quickly on X on Tuesday"
+   ],
+   "why": "Stunts like this risk lives below as well as the jumper's, and police are under pressure to act after the clip spread.",
+   "more": [
+    "**The details.** The video shows the man leaping from near the top of the tower and opening a parachute. Noida police said they had taken note and were checking when and how it was filmed, PTI reported.",
+    "**Background.** BASE jumping, parachuting from fixed structures, is extremely risky and needs permissions in cities. Viral stunt videos regularly lead to police action in India, especially when they involve public buildings or roads. Jumping from a crowded urban tower also puts people on the ground at risk if the parachute fails or drifts into traffic or power lines.",
+    "**The numbers.** Supernova, in Noida's Sector 126, is often described as the tallest building in the National Capital Region, which makes any jump from it highly visible.",
+    "**What it means.** If police identify the jumper, charges for endangering public safety are possible. The clip is a reminder that viral stunts can carry legal consequences, and building managers may face questions about how the jumper reached the roof."
+   ],
+   "sources": [
+    {
+     "name": "MSN (PTI) via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/E3C2DC1578898829377AB10CB947245C"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "platform": "X"
+  },
+  {
+   "id": "diljit-bride",
+   "section": "social",
+   "time": "Fri, Dec 5",
+   "headline": "Bride goes to Diljit Dosanjh concert hours before her wedding",
+   "gist": "Clip from the Aura India Tour wins hearts on Instagram.",
+   "what": "A bride attended **Diljit Dosanjh's Aura India Tour concert** on December 5, just hours before her midnight wedding rituals. The video has become a hit on Instagram, The Times of India reported.",
+   "bullets": [
+    "She went to the show before her late-night pheras",
+    "Diljit's Aura India Tour is playing several cities",
+    "The clip spread widely on Instagram reels"
+   ],
+   "why": "It is a feel-good moment that shows how big Diljit's live shows have become in India.",
+   "more": [
+    "**The details.** The Times of India reported that the bride attended the Aura India Tour show on December 5 and then went on to her wedding, with the pheras, the ritual circling of the sacred fire, held at midnight. Clips of her at the concert were shared widely, with many users calling it the ultimate fan moment.",
+    "**Background.** Diljit Dosanjh is one of India's biggest live performers. His earlier Dil-Luminati tour sold out stadiums, and the Aura tour has drawn similar crowds.",
+    "**The numbers.** The concert was on December 5; the wedding rituals followed at midnight, just hours later. The Aura tour is playing several Indian cities this season.",
+    "**What it means.** Light relief online in a heavy news week. Expect more such fan moments as the tour moves on, since Diljit often responds to viral fan clips on his own social accounts."
+   ],
+   "sources": [
+    {
+     "name": "The Times of India via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/5F1C0ABA5557EE15C4B5CBE266B73E14"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "platform": "Instagram"
+  },
+  {
+   "id": "pak-minister-dog-meme",
+   "section": "social",
+   "time": "Tue, Dec 8",
+   "headline": "Pakistani minister shares a dog meme as attack footage",
+   "gist": "Clip was passed off as Reko Diq attack video and widely mocked.",
+   "what": "A Pakistani minister presented a **dog meme as footage of the Reko Diq attack**, The Sunday Guardian reported, drawing ridicule on X in India and Pakistan.",
+   "bullets": [
+    "The attack hit the Reko Diq mining area in Balochistan",
+    "Pakistan then struck Afghanistan's Nimroz province",
+    "Users pointed out the clip was a meme, not attack footage"
+   ],
+   "why": "It shows how misinformation spreads even from official accounts during a crisis.",
+   "more": [
+    "**The details.** The Sunday Guardian reported that the minister shared the clip as footage of the attack on the Reko Diq mining area in Balochistan. Users on X quickly pointed out that it was a dog meme rather than real video, and the post was widely mocked, including by Indian accounts. The episode came as Pakistan carried out a strike in Afghanistan's Nimroz province.",
+    "**Background.** The Reko Diq attack and Pakistan's cross-border strike on Afghanistan have raised tension between the two neighbours. Both sides have traded claims online, and the information war around the conflict has been intense.",
+    "**The numbers.** The Taliban said Pakistan's Nimroz strike killed three officers and wounded four.",
+    "**What it means.** Fact-check official claims during conflicts, especially videos. Old or unrelated clips are often recycled as \"fresh\" footage. A quick reverse image search usually reveals the original source of a viral video."
+   ],
+   "sources": [
+    {
+     "name": "The Sunday Guardian via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/3E80E5E70793265CA9A771EAD94D9DA5"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "platform": "X"
+  },
+  {
+   "id": "train-engine-dance",
+   "section": "social",
+   "time": "Tue, Dec 8",
+   "headline": "Woman filmed dancing on a train engine; Railways says action will follow",
+   "gist": "RPF Samastipur responds to viral clip.",
+   "what": "A video of a woman **dancing on top of a train engine** went viral on X. The Railway Protection Force in Samastipur, Bihar, said the matter had been reported for action, NDTV reported.",
+   "bullets": [
+    "Climbing on engines is illegal and dangerous",
+    "Overhead lines carry 25,000 volts on electrified routes",
+    "The RPF responded to users who tagged it"
+   ],
+   "why": "Climbing on trains near overhead power lines can kill instantly; officials want to discourage copycats.",
+   "more": [
+    "**The details.** The clip shows the woman dancing on the roof of a locomotive while others film. NDTV reported that the Railway Protection Force in Samastipur, Bihar, responded to the viral post, saying the matter had been reported to the officials concerned for action. It was not clear when the video was shot.",
+    "**Background.** Reel-making on tracks and trains has led to several deaths in India. Railways has repeatedly warned against it and booked people under the Railways Act, which bars trespassing on trains and tracks.",
+    "**The numbers.** Overhead electric lines on Indian Railways' electrified routes carry 25 kilovolts.",
+    "**What it means.** Expect penalties if the woman is identified. Railways is likely to use the case to warn against risky reels. The main danger is the overhead wire: people can be electrocuted without even touching it, because the current can jump across a short gap."
+   ],
+   "sources": [
+    {
+     "name": "NDTV via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/062EF8E0AED1E6805806482131A35F0D"
+    }
+   ],
+   "addedAt": "2026-12-09T06:55:00+05:30",
+   "platform": "X"
+  }
+ ],
+ "explainers": [
+  {
+   "id": "x-rbi-inflation",
+   "title": "India's inflation fight",
+   "dek": "Inflation broke the RBI's 6% ceiling, so rates are going up again.",
+   "storyIds": [
+    "rbi-liquidity-gsec",
+    "india-bonds-dec8",
+    "india-growth-forecasts",
+    "rupee-dec8"
+   ],
+   "timeline": [
+    {
+     "when": "Sep quarter",
+     "what": "GDP grows **7.9%**, above expectations."
+    },
+    {
+     "when": "October",
+     "what": "Retail inflation hits **6.09%**, food 8.94%; wholesale inflation 12.2%."
+    },
+    {
+     "when": "Fri, Dec 4",
+     "what": "RBI raises the repo rate by **50 bp to 6%**."
+    },
+    {
+     "when": "Mon–Tue, Dec 7–8",
+     "what": "RBI adds cash with a **₹1 lakh crore** 14-day repo; S&P and UBS raise growth forecasts."
+    },
+    {
+     "when": "Tue, Dec 8",
+     "what": "Economists expect RBI bond purchases in Jan–Mar; 10-year yield eases to **7.2465%**."
+    }
+   ],
+   "next": "₹34,000 crore 10-year auction Fri Dec 11; November CPI Sat Dec 12; next policy Feb 3–5.",
+   "sources": [
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/B80F96BAF24F7C9F9476422917DB0454"
+    },
+    {
+     "name": "The Economic Times (Reuters) via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/92AF4E4C5723B066C183776A0FD82F21"
+    }
+   ]
+  },
+  {
+   "id": "x-womens-quota",
+   "title": "Women's quota: from Parliament to the states",
+   "dek": "A constitutional amendment for 33% reservation needs half the state assemblies to ratify.",
+   "storyIds": [
+    "states-ratify-quota",
+    "congress-rjd-rift"
+   ],
+   "timeline": [
+    {
+     "when": "Lok Sabha",
+     "what": "Passes the amendment **363–166–1** after several opposition MPs cross-vote."
+    },
+    {
+     "when": "Thu, Dec 3",
+     "what": "Rajya Sabha passes it."
+    },
+    {
+     "when": "Mon, Dec 7",
+     "what": "Bihar, Assam, Andhra Pradesh, Madhya Pradesh and Manipur ratify."
+    },
+    {
+     "when": "Tue, Dec 8",
+     "what": "Maharashtra ratifies by voice vote: **6 of 14** states needed; Bihar Congress turns on the RJD over cross-voting."
+    }
+   ],
+   "next": "More states vote this week; Jharkhand session Dec 17–23; then presidential assent and the delimitation fight.",
+   "sources": [
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/AF4F03C793BBAAF7E5ED534947199491"
+    },
+    {
+     "name": "The Times of India via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/E31C06E1E53378AAE61BFD1CCA7AC494"
+    }
+   ]
+  },
+  {
+   "id": "x-ai-selloff",
+   "title": "Why AI stocks are falling",
+   "dek": "A run of bad news for AI hardware has sent money toward software and services.",
+   "storyIds": [
+    "nvidia-10q-deadline",
+    "megaspeed-indictment",
+    "microsoft-ai-safety",
+    "wall-st-dec8"
+   ],
+   "timeline": [
+    {
+     "when": "Fri, Dec 4",
+     "what": "Nvidia misses its 10-Q deadline and falls **7.8%**."
+    },
+    {
+     "when": "Mon, Dec 7",
+     "what": "Nvidia −5.76%; Nasdaq −1.5%; Nifty IT +4.6% as funds rotate."
+    },
+    {
+     "when": "Tue, Dec 8",
+     "what": "US charges a Megaspeed-linked executive over Nvidia chip diversion; Brad Smith warns AI is \"slipping beyond our control\"; Microsoft **+4.2%**."
+    },
+    {
+     "when": "Wed, Dec 9",
+     "what": "Nvidia's extended 10-Q deadline; it has lost over **$2.6 trillion** since October."
+    }
+   ],
+   "next": "Broadcom results tonight; Huang at House Intelligence Thu Dec 10.",
+   "sources": [
+    {
+     "name": "Reuters via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/C165354049938D1CC4F800FB1788220A"
+    },
+    {
+     "name": "CNBC via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/DCF6A68C1C5483FCCFB9E3FF6B829DF0"
+    }
+   ]
+  },
+  {
+   "id": "x-iran-oil",
+   "title": "War in the Gulf, yet oil keeps falling",
+   "dek": "Attacks near Hormuz have not stopped weaker demand and ample supply from pulling Brent toward $90.",
+   "storyIds": [
+    "oil-below-90",
+    "iran-war-strategy",
+    "yemen-saudi-houthi"
+   ],
+   "timeline": [
+    {
+     "when": "Feb 28",
+     "what": "US-Iran war begins; a US naval blockade follows."
+    },
+    {
+     "when": "November",
+     "what": "Oil falls about **20%**; OPEC output drops 610,000 barrels a day."
+    },
+    {
+     "when": "Dec 5–6",
+     "what": "OPEC+ keeps quotas into 2027; Aramco cuts January prices for Asia."
+    },
+    {
+     "when": "Mon, Dec 7",
+     "what": "Four tankers hit mines near Hormuz."
+    },
+    {
+     "when": "Tue, Dec 8",
+     "what": "Brent touches **$89.49**; US sanctions an Iranian oil network and vows to cut Iran's oil income to zero."
+    }
+   ],
+   "next": "US funding deadline Fri Dec 11; WSJ says strikes possible after New Year.",
+   "sources": [
+    {
+     "name": "Reuters via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/75D9A87EB32309086378B6005B365D89"
+    },
+    {
+     "name": "Alliance News via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/B065B41ED6922579EC12BEBB3D38FEA4"
+    }
+   ]
+  }
+ ],
+ "funding": {
+  "period": "Week to Dec 5 (Nov 30–Dec 5), plus Dec 7–8 deals",
+  "summary": "Indian startups raised $208.81 million in 17 deals in the week to December 5 (Entrackr), up from $190.18 million; Inc42 counts about $219 million in 18 deals, up 49%. Spacetech, AI and agritech led. Since then, Navi and slice have each announced $100 million, and Blue Origin raised over $10 billion globally.",
+  "sectors": [
+   {
+    "sector": "Spacetech & hardware",
+    "usdM": 91,
+    "deals": 2
+   },
+   {
+    "sector": "AI",
+    "usdM": 55.6,
+    "deals": 6
+   },
+   {
+    "sector": "Agritech",
+    "usdM": 35,
+    "deals": 1
+   },
+   {
+    "sector": "Fintech",
+    "usdM": 15.2,
+    "deals": 2
+   },
+   {
+    "sector": "Cleantech",
+    "usdM": 7.6,
+    "deals": 2
+   }
+  ],
+  "deals": [
+   {
+    "company": "Navi",
+    "amount": "$100M",
+    "where": "India",
+    "sector": "Fintech",
+    "stage": "—",
+    "investors": "Elevation, Prosus",
+    "url": "https://app.bigdata.com/documents/551AFE5CE9A952AA490FC0DC3AA11098"
+   },
+   {
+    "company": "slice SFB",
+    "amount": "$100M round (2nd close)",
+    "where": "India",
+    "sector": "Banking",
+    "stage": "—",
+    "investors": "Goodwater and others",
+    "url": "https://app.bigdata.com/documents/551AFE5CE9A952AA490FC0DC3AA11098"
+   },
+   {
+    "company": "Astrobase",
+    "amount": "$75M",
+    "where": "India",
+    "sector": "Spacetech",
+    "stage": "Series A",
+    "investors": "Peak XV",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+   },
+   {
+    "company": "FarMart",
+    "amount": "$35M",
+    "where": "India",
+    "sector": "Agritech",
+    "stage": "Series C",
+    "investors": "IFDK, Orios, BIO",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+   },
+   {
+    "company": "Soket AI",
+    "amount": "$27M",
+    "where": "India",
+    "sector": "AI",
+    "stage": "Seed",
+    "investors": "IndiaAI Mission, Bajaj Finance, Pennant, Finvolve",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+   },
+   {
+    "company": "Rangsons Aerospace",
+    "amount": "₹170 crore",
+    "where": "India",
+    "sector": "Aerospace",
+    "stage": "—",
+    "investors": "ValueQuest",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+   },
+   {
+    "company": "Ixana",
+    "amount": "$16M",
+    "where": "India",
+    "sector": "Hardware",
+    "stage": "—",
+    "investors": "—",
+    "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+   },
+   {
+    "company": "Ambak",
+    "amount": "$15M",
+    "where": "India",
+    "sector": "Fintech",
+    "stage": "—",
+    "investors": "Z47, Quona, Peak XV, AdvantEdge, DeVC",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+   },
+   {
+    "company": "Ripik.ai",
+    "amount": "$14M",
+    "where": "India",
+    "sector": "AI",
+    "stage": "Series B",
+    "investors": "Gaja Capital, Accel, Force Ventures",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+   },
+   {
+    "company": "Secret Alchemist",
+    "amount": "$6M",
+    "where": "India",
+    "sector": "D2C",
+    "stage": "—",
+    "investors": "Unilever Ventures, DSG",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+   },
+   {
+    "company": "Baaz",
+    "amount": "$5M",
+    "where": "India",
+    "sector": "Mobility",
+    "stage": "Series B",
+    "investors": "BIG Capital, Kalaari, Aravind Sanka",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+   },
+   {
+    "company": "Blue Origin",
+    "amount": "$10B+",
+    "where": "Global",
+    "sector": "Space",
+    "stage": "Series A",
+    "investors": "Coatue, Jeff Bezos, Amazon, Nvidia, OpenAI",
+    "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Entrackr weekly funding report",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+   },
+   {
+    "name": "Inc42 weekly funding report",
+    "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+   },
+   {
+    "name": "ETtech via Bigdata.com",
+    "url": "https://app.bigdata.com/documents/551AFE5CE9A952AA490FC0DC3AA11098"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+   }
+  ]
+ },
+ "coverage": [
+  {
+   "outlet": "ET",
+   "lead": "GQG sells ₹10,000 crore Adani Power block",
+   "status": "covered",
+   "storyId": "gqg-adani-power"
+  },
+  {
+   "outlet": "ET",
+   "lead": "Tata Steel open offer for APL Apollo",
+   "status": "covered",
+   "storyId": "tata-steel-apl-apollo"
+  },
+  {
+   "outlet": "ET",
+   "lead": "InCred raises ₹445 crore from anchors",
+   "status": "covered",
+   "storyId": "incred-ipo"
+  },
+  {
+   "outlet": "ET",
+   "lead": "RBI likely to buy bonds in Q4: economists",
+   "status": "covered",
+   "storyId": "rbi-liquidity-gsec"
+  },
+  {
+   "outlet": "ET",
+   "lead": "Micropack stock pick",
+   "status": "dropped",
+   "reason": "Single-stock tip, not news"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "Market outlook for Dec 9: flat-to-negative open seen",
+   "status": "covered",
+   "storyId": "nifty-dec8-live"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "Stocks to buy: Venkatraman's picks",
+   "status": "dropped",
+   "reason": "Stock tips, not news"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "Asian markets slip before Fed",
+   "status": "covered",
+   "storyId": "asia-dec9"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "Neymar at Vantara",
+   "status": "covered",
+   "storyId": "neymar-vantara"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "Market close: Sensex ends two-day run; breadth positive",
+   "status": "covered",
+   "storyId": "nifty-dec8-live"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "Trade Spotlight: how to trade stocks",
+   "status": "dropped",
+   "reason": "Stock tips, not news"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Wall St rebounds; Microsoft gains",
+   "status": "covered",
+   "storyId": "wall-st-dec8"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Oil falls for fourth day",
+   "status": "covered",
+   "storyId": "oil-below-90"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "China exports jump 30%",
+   "status": "covered",
+   "storyId": "china-politburo-cpi"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "GIC, LIC to anchor Oyo parent IPO",
+   "status": "covered",
+   "storyId": "oyo-prism-ipo"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "States urge index firms to delay Anthropic",
+   "status": "covered",
+   "storyId": "anthropic-index"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Rupee hits one-week high",
+   "status": "covered",
+   "storyId": "rupee-dec8"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Pentagon memo would pull troops from Europe",
+   "status": "covered",
+   "storyId": "trump-shutdown-troops"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "US plans to halt Iran oil exports",
+   "status": "covered",
+   "storyId": "iran-war-strategy"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Huang and Teter accounts differ",
+   "status": "covered",
+   "storyId": "nvidia-10q-deadline"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "US charges executive in Nvidia chip case",
+   "status": "covered",
+   "storyId": "megaspeed-indictment"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "Samsung agrees $14.5 billion Modexus deal",
+   "status": "covered",
+   "storyId": "samsung-modexus"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "Tata Sons asks group firms to sell in IPO",
+   "status": "covered",
+   "storyId": "tata-sons-ipo"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "Memory chip supercycle",
+   "status": "dropped",
+   "reason": "Paywalled; no free source opened"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "CEOs' AI task force",
+   "status": "dropped",
+   "reason": "Paywalled; no free source opened"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "SC closes recall pleas in CEC appointments case",
+   "status": "covered",
+   "storyId": "cec-appointments-sc"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Maharashtra ratifies women's quota",
+   "status": "covered",
+   "storyId": "states-ratify-quota"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Akhilesh visits Ayodhya",
+   "status": "covered",
+   "storyId": "akhilesh-ayodhya"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Ganga treaty set to lapse",
+   "status": "covered",
+   "storyId": "ganga-water-treaty"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Modi rally at Moga",
+   "status": "covered",
+   "storyId": "modi-moga-punjab"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "SC denies bail in Zubeen Garg case",
+   "status": "covered",
+   "storyId": "zubeen-bail-sc"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Editorial: the reset with Canada",
+   "status": "covered",
+   "storyId": "modi-canada"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Opinion on Ukraine peace talks",
+   "status": "dropped",
+   "reason": "Opinion piece; news covered in Ukraine story"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Front page not reachable this run",
+   "status": "dropped",
+   "reason": "Front page not reachable this run (site blocks our fetcher; no indexed copy found)"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "Navi raises another $100 million",
+   "status": "covered",
+   "storyId": "navi-100m"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "slice SFB valued at $570 million",
+   "status": "covered",
+   "storyId": "slice-sfb-570m"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "FirstClub in talks with Naver",
+   "status": "covered",
+   "storyId": "firstclub-talks"
+  },
+  {
+   "outlet": "Mint Startups",
+   "lead": "Front page not reachable this run",
+   "status": "dropped",
+   "reason": "Front page not reachable this run (site blocks our fetcher; no indexed copy found)"
+  },
+  {
+   "outlet": "Moneycontrol Startups",
+   "lead": "Front page not reachable this run",
+   "status": "dropped",
+   "reason": "Front page not reachable this run (site blocks our fetcher; no indexed copy found)"
+  },
+  {
+   "outlet": "Inc42",
+   "lead": "Oyo parent IPO: anchors and valuation",
+   "status": "covered",
+   "storyId": "oyo-prism-ipo"
+  },
+  {
+   "outlet": "Inc42",
+   "lead": "Fibe IPO price band",
+   "status": "covered",
+   "storyId": "startup-ipos-2026"
+  },
+  {
+   "outlet": "Inc42",
+   "lead": "Startup layoffs in 2026",
+   "status": "dropped",
+   "reason": "Covered yesterday; no new numbers"
+  },
+  {
+   "outlet": "Entrackr",
+   "lead": "Weekly funding report, Nov 30–Dec 5",
+   "status": "dropped",
+   "reason": "Used in the Startup money block"
+  },
+  {
+   "outlet": "Entrackr",
+   "lead": "India Accelerator ₹100 crore North-East fund",
+   "status": "covered",
+   "storyId": "iitm-deeptech-fund"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "Blue Origin raises $10 billion",
+   "status": "covered",
+   "storyId": "blue-origin-10b"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "Wing and DoorDash expand drones",
+   "status": "covered",
+   "storyId": "wing-doordash-drones"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "NYT sues SpaceXAI",
+   "status": "covered",
+   "storyId": "nyt-sues-spacexai"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "OpenAI moves to dismiss Tumbler Ridge suits",
+   "status": "covered",
+   "storyId": "openai-tumbler-ridge"
+  }
+ ],
+ "etpicks": [
+  {
+   "newsletter": "ET Markets",
+   "item": "GQG sells Adani Power stake in ₹10,000 crore block",
+   "status": "covered",
+   "storyId": "gqg-adani-power"
+  },
+  {
+   "newsletter": "ET Markets",
+   "item": "Nifty outlook: 26,100 resistance, support at 25,800",
+   "status": "covered",
+   "storyId": "nifty-dec8-live"
+  },
+  {
+   "newsletter": "ET Markets",
+   "item": "Can InCred's IPO deliver?",
+   "status": "covered",
+   "storyId": "incred-ipo"
+  },
+  {
+   "newsletter": "ET Markets",
+   "item": "InCred mops up ₹445 crore from anchors",
+   "status": "covered",
+   "storyId": "incred-ipo"
+  },
+  {
+   "newsletter": "ET Markets",
+   "item": "Kotak MF overweight on gold",
+   "status": "covered",
+   "storyId": "gold-fed-week"
+  },
+  {
+   "newsletter": "ET Markets",
+   "item": "Bond yields ease before 10-year auction",
+   "status": "covered",
+   "storyId": "india-bonds-dec8"
+  },
+  {
+   "newsletter": "ET Markets",
+   "item": "Micropack: stock to watch",
+   "status": "dropped",
+   "reason": "Single-stock tip"
+  },
+  {
+   "newsletter": "ET Economy",
+   "item": "RBI may need OMOs so the 50 bp hike isn't a 75 bp one",
+   "status": "covered",
+   "storyId": "rbi-liquidity-gsec"
+  },
+  {
+   "newsletter": "ET Economy",
+   "item": "S&P raises India FY28 growth forecast",
+   "status": "covered",
+   "storyId": "india-growth-forecasts"
+  },
+  {
+   "newsletter": "ET Economy",
+   "item": "India–US trade deal mostly done: Misri",
+   "status": "covered",
+   "storyId": "india-us-trade-deal"
+  },
+  {
+   "newsletter": "ET Industry",
+   "item": "Tata Steel open offer for APL Apollo",
+   "status": "covered",
+   "storyId": "tata-steel-apl-apollo"
+  },
+  {
+   "newsletter": "ET Industry",
+   "item": "Godrej Properties ₹10,000 crore Telangana MoU",
+   "status": "covered",
+   "storyId": "godrej-telangana"
+  },
+  {
+   "newsletter": "ET Industry",
+   "item": "Atomberg IPO price band",
+   "status": "covered",
+   "storyId": "atomberg-ipo"
+  },
+  {
+   "newsletter": "ET Brand Equity",
+   "item": "ASCI to tighten food health-claim rules",
+   "status": "covered",
+   "storyId": "asci-food-ads"
+  },
+  {
+   "newsletter": "ETtech",
+   "item": "Navi raises $100 million more",
+   "status": "covered",
+   "storyId": "navi-100m"
+  },
+  {
+   "newsletter": "ETtech",
+   "item": "slice SFB valuation rises to $570 million",
+   "status": "covered",
+   "storyId": "slice-sfb-570m"
+  },
+  {
+   "newsletter": "ETtech",
+   "item": "FirstClub in talks to raise up to $120 million",
+   "status": "covered",
+   "storyId": "firstclub-talks"
+  },
+  {
+   "newsletter": "ET Panache",
+   "item": "Food and travel feature",
+   "status": "dropped",
+   "reason": "Lifestyle feature with no news value"
+  }
+ ]
+}
