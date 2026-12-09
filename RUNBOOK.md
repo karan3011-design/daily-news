@@ -27,6 +27,7 @@ Reader: Karan, in India (IST). English only. Finance and economy matter most.
 | tech | Tech and AI, India and global: launches, AI models, chips, policy | 5 |
 | startups | Startups, India and global: big rounds, IPOs, shutdowns, layoffs, new funds (plus the `funding` block, step 3f) | 7 |
 | social | Trending online: what India and the world are talking about on X, Reddit, YouTube, LinkedIn (step 3g) | 5 to 8 |
+| deep | Deep dives: the best long reads of the week from The Ken, The Arc, ET Prime, Stratechery and similar, plus `trend` and `moves` (step 3i). Not counted in the core | 0 to 3 |
 
 Mark exactly 10 stories with `"top": true` and `"rank"` 1 to 10. These are the **5-minute brief** (the first screen of the app), so give each a `must` line: one self-contained sentence of at most 16 words that tells the news with its key number in **bold** (e.g. "Bank of Japan to **raise rates to 1.5%** on Dec 18, Kyodo reports."). Pick the 10 for importance to Karan, not section balance; at least 4 should be markets or economy. Each story appears once, in its best section. Any story that leads two or more of the must-cover outlets (step 3a) belongs in the top 10. **No outlet bias (Karan, Dec 9):** the 10 are the best picks across *all* sources, not ET's (or any one outlet's) list. Rank candidates by (1) how many must-cover outlets lead with it, (2) real impact on India, markets, money or geopolitics, (3) freshness. A lead from only one outlet earns a top-10 slot only on its merits, and no more than 3 of the 10 may come from any one outlet's leads. Back each top story with a second independent outlet where one exists; at most 2 top stories may rest on one outlet alone (validator enforces). Aim for a spread: markets/economy (≥4), plus India/politics and world/geopolitics when they have a big story.
 
@@ -109,6 +110,21 @@ What India and the world are talking about. Never log in or bypass anything; Red
 
 3 to 6 short "how we got here" cards for long-running stories (e.g. RBI and inflation, Iran war and oil, India–US trade talks, women's quota). Carry them forward from the previous file and add today's step; only write a new one when a story has run three days or more. Format: `{id, title (max 6 words), dek (one line), storyIds: [today's related story ids], timeline: [{when, what}] (3 to 8 entries, oldest first), next (optional), sources: [{name, url}]}`. Every timeline fact must come from a source opened this run or one already cited in an earlier edition's explainer. A story linked in `storyIds` shows a "How we got here" button.
 
+### 3i. Deep dives (`deep` section, `trend`, `moves`)
+
+Karan asked (Dec 9) where The Ken and similar long reads are covered, and wants them in **their own section**, not inside Startups. Keep it small and high quality: skip rather than pad. Budget: about 3 WebFetches and 2 WebSearches a day (6 more on Mondays for the trend).
+
+**Deep dives (stories with `section: "deep"`), 0 to 3 a day.** Business, economy, markets, tech and startup long reads, India first, global welcome.
+- Where to look (all tested Dec 9; WebFetch works on each home page, most cards show headline + one-line dek but no date): **The Ken** (the-ken.com, paywalled; "Popular Free Reads" are free), **The Arc** (thearcweb.com, company reports and founder pivots), **The Morning Context** (themorningcontext.com, mostly paywalled), **Stratechery** (stratechery.com; weekly articles are free, "Daily Update" is subscriber-only), **Rest of World** (restofworld.org, free). Also **ET Prime** headlines (from the ET picks searches in step 3a-2, never repeat one already used as an ET read), and Mint long reads / Bloomberg Big Take / FT Big Read headlines when Bigdata.com surfaces them.
+- Fetch 2 or 3 of these home pages a day (rotate; The Ken and one other every day). Because pages often show no date, use the previous 7 archives to skip anything already run (validator fails on a repeat id or link) and skip anything that reads older than about a week.
+- Pick for: a non-obvious idea, real numbers, relevance to Karan (Indian business, markets, money, big tech shifts). Skip newsy pieces already covered elsewhere today, listicles, personal-finance "where to invest" pieces, and sponsored content.
+- **Paywalls: never bypass.** For a paywalled piece set `paywall: true` and write only from what is free: the headline, the dek and any free preview text on the page or in search results. Then `what` says what the piece argues and that the full read is paid, `bullets` are 2 to 3 points from that free text, `why` says why it is worth reading, and leave `more` out unless the free preview is long. For a free piece set `paywall: false` and you may write `more` (up to 250 words) from the text you read. Every claim still follows section 4.
+- `sources[0]` is the piece itself (name = the outlet, e.g. "The Ken"); the page shows "Read at The Ken ↗" and a "Paywalled" tag. Add `kind` if helpful ("Long read", "Company report", "Essay").
+
+**Trend of the week (`trend`).** One theme explained with numbers, written on **Monday** (or on the first run of a week if missing) and carried forward unchanged Tuesday to Sunday. Pick the theme the week's news keeps circling (e.g. quick-commerce cash burn, AI capex, rupee and FII outflows). Format: `{week: "Week of Dec 7", title (max 8 words), dek (one line), numbers: [{label, value}] (3 to 5, each from a source opened that run), body: [2 to 4 paragraphs, 80 to 250 words, bold-led like read-mores], storyIds (optional, today's related stories), sources: [{name, url}] (2 or more)}`. Build it from Bigdata.com chunks already gathered where you can; about 4 to 6 extra calls on Monday.
+
+**Big moves (`moves`), 0 to 6 a day.** One-line log of the day's startup turning points, India and global: `{kind: "IPO filing" | "Shutdown" | "Layoffs" | "Down round" | "Acquisition", where: "India" | "Global", what (max 20 words, key number in bold), storyId (if it is a story today) or url}`. These come from the startup research you already did (steps 3a 2b and 3f); no extra searches. Leave the list empty on a quiet day.
+
 ### 3d. Fill the rest and write
 
 - Sections not covered by Bigdata.com (india, politics, world, tech, startups): one subagent on the cheapest model (Agent tool, `model: "haiku"`) for those five sections. Give it the must-cover list so it does not duplicate, cap it at **20 WebFetches**, and ask for a shortlist with URLs and key facts. Prefer WebSearch (`mode: "standard"`; `"extended"` only when results look stale) over WebFetch.
@@ -180,7 +196,7 @@ platform (social stories only): where it is trending, e.g. "X, India"
 updatedNote (optional), addedAt: ISO time of this run in +05:30
 ```
 
-Top level: `updated` (ISO +05:30), `edition` ("Morning edition"), `brief` (5 one-line bullets of the day), `marketsAsOf`, `markets` [{name, value, pct}], `watchlist` [], `today` [{time, where, what}] (step 3c), `calendar` [{when, what}] for the next 7 days after today, `glossary` {term: two-line plain explanation} for jargon used in today's cards (10 to 15 terms), `explainers` (step 3h), `funding` (step 3f), `etpicks` (step 3a-2), and `coverage` (step 3a). `brief` (5 lines) is now optional; the brief screen uses the `must` lines.
+Top level: `updated` (ISO +05:30), `edition` ("Morning edition"), `brief` (5 one-line bullets of the day), `marketsAsOf`, `markets` [{name, value, pct}], `watchlist` [], `today` [{time, where, what}] (step 3c), `calendar` [{when, what}] for the next 7 days after today, `glossary` {term: two-line plain explanation} for jargon used in today's cards (10 to 15 terms), `explainers` (step 3h), `funding` (step 3f), `etpicks` (step 3a-2), `trend` and `moves` (step 3i), and `coverage` (step 3a). `brief` (5 lines) is now optional; the brief screen uses the `must` lines.
 
 ```
 coverage: [
@@ -191,7 +207,7 @@ coverage: [
 ]
 ```
 
-The page shows the 10 `must` lines as the 5-minute brief (first screen, "Brief" tab), then explainers, the market strip, `today` as "What's on today" (also on Markets and Economy tabs) and `coverage` as a tappable "Front-page check" line. `funding` shows at the top of Startups; `etpicks` builds the "ET picks" tab; `social` is the "Trending" tab.
+The page shows the 10 `must` lines as the 5-minute brief (first screen, "Brief" tab), then explainers, the market strip, `today` as "What's on today" (also on Markets and Economy tabs) and `coverage` as a tappable "Front-page check" line. `funding` shows at the top of Startups; `etpicks` builds the "ET picks" tab; `social` is the "Trending" tab. The "Deep dives" tab shows `trend` (Trend of the week), then today's `deep` stories, then `moves` (Big moves); it is hidden when all three are empty.
 
 ## 6. Publish
 
