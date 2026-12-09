@@ -36,6 +36,16 @@ for s in tops:
     m = s.get('must', '')
     if not m: err.append(f'{s.get("id")}: top story without must line')
     elif len(m.replace('**', '').split()) > 16: err.append(f'{s.get("id")}: must line over 16 words')
+# Top 10 must not lean on one outlet: a story counts toward an outlet when that
+# outlet is its only source; at most 2 such single-outlet top stories per outlet.
+import re as _re
+def _outlet(n): return _re.sub(r'\s*\(.*?\)|\s+via Bigdata\.com', '', n).strip().lower()
+_solo = {}
+for s in tops:
+    outs = {_outlet(x.get('name', '')) for x in s.get('sources', [])}
+    if len(outs) == 1: _solo.setdefault(outs.pop(), []).append(s.get('id'))
+for _o, _ids in _solo.items():
+    if len(_ids) > 2: err.append(f"top 10 leans on {_o}: {len(_ids)} top stories sourced only from it ({', '.join(_ids)}); max 2")
 # What changed since yesterday: repeated ids need `since`
 here = os.path.dirname(os.path.abspath(sys.argv[1]))
 day = d.get('updated', '')[:10]
