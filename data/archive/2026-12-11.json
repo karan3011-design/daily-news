@@ -1,0 +1,2922 @@
+{
+ "updated": "2026-12-11T07:30:00+05:30",
+ "edition": "Morning edition",
+ "brief": [
+  "Wall Street's worst day in months: S&P 500 −2.9% after US inflation held at 3.7%; Asia follows.",
+  "Nifty closed at 25,719 (−0.94%); GIFT Nifty points lower. ₹34,000 crore bond auction today.",
+  "Eisenkot sworn in as Israel's PM, ending Netanyahu's 19 years; Trump to extend China truce.",
+  "Women's quota amendment clears 14 states and goes to the President; Kerala rejects delimitation.",
+  "US funding runs out at 10:30 am IST Saturday unless the Senate acts."
+ ],
+ "marketsAsOf": "Nifty, Sensex, Bank Nifty: Thu Dec 10 close (Kite) · GIFT Nifty: Fri 6:41 am (Kite) · ₹: Dec futures Thu close (Kite) · US indices: Thu close (FMP) · Nikkei: Fri early (FMP) · Brent: Fri early (FMP) · Gold ₹: MCX Feb fut Thu close (Kite) · Gold $: spot Fri 6:52 am (Alpha Vantage) · US 10Y: Wed Dec 9 daily (Alpha Vantage)",
+ "markets": [
+  {
+   "name": "Nifty 50",
+   "value": "25,719.5",
+   "pct": -0.94
+  },
+  {
+   "name": "Sensex",
+   "value": "83,839.8",
+   "pct": -0.8
+  },
+  {
+   "name": "Bank Nifty",
+   "value": "63,869.6",
+   "pct": -0.66
+  },
+  {
+   "name": "GIFT Nifty",
+   "value": "25,638.5",
+   "pct": -0.16
+  },
+  {
+   "name": "₹ per $",
+   "value": "92.97 (fut)",
+   "pct": null
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,048.4",
+   "pct": -2.89
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,334.3",
+   "pct": -3.03
+  },
+  {
+   "name": "Dow",
+   "value": "49,148.6",
+   "pct": -3.13
+  },
+  {
+   "name": "US 10Y",
+   "value": "4.92%",
+   "pct": null
+  },
+  {
+   "name": "Nikkei",
+   "value": "58,279.4",
+   "pct": -2.57
+  },
+  {
+   "name": "Brent $",
+   "value": "89.19",
+   "pct": -1.1
+  },
+  {
+   "name": "Gold ₹/10g",
+   "value": "1,28,367 (MCX fut)",
+   "pct": -1.32
+  },
+  {
+   "name": "Gold $/oz",
+   "value": "3,662.3 (spot)",
+   "pct": null
+  }
+ ],
+ "watchlist": [],
+ "today": [
+  {
+   "time": "All day",
+   "where": "India",
+   "what": "InCred and Veritas Finance IPOs close; Prism (Oyo) and Atomberg IPOs open"
+  },
+  {
+   "time": "All day",
+   "where": "India",
+   "what": "₹34,000 crore 10-year government bond auction"
+  },
+  {
+   "time": "All day",
+   "where": "India",
+   "what": "Rahul Gandhi's Mathura rally starts Congress's UP campaign"
+  },
+  {
+   "time": "Evening",
+   "where": "India",
+   "what": "Khelo India Youth Games open in Hyderabad (to Dec 22)"
+  },
+  {
+   "time": "All day",
+   "where": "Global",
+   "what": "Modi in Toronto; talks with Carney in Ottawa Sat"
+  },
+  {
+   "time": "Morning",
+   "where": "Asia",
+   "what": "Asian markets open sharply lower after Wall Street's rout"
+  },
+  {
+   "time": "Sat 10:30 am",
+   "where": "US",
+   "what": "US government funding deadline (midnight ET Fri)"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Sat 12",
+   "what": "US shutdown starts if no funding deal; Modi–Carney talks in Ottawa"
+  },
+  {
+   "when": "Mon 14",
+   "what": "India November CPI; G20 summit in Miami (to Dec 15); Oracle results (US)"
+  },
+  {
+   "when": "Tue 15",
+   "what": "Prism (Oyo) and Atomberg IPOs close; advance tax deadline; Patna HC hears Khan Sir's security plea"
+  },
+  {
+   "when": "Wed 16",
+   "what": "InCred listing (tentative); Modi in Belgium (Dec 16–17)"
+  },
+  {
+   "when": "Thu 17",
+   "what": "SpiceJet's target to resume flights; BoJ meeting (Dec 17–18); Rahul Gandhi rally in Saharanpur"
+  },
+  {
+   "when": "Fri 18",
+   "what": "Prism (Oyo) listing (tentative)"
+  },
+  {
+   "when": "Dec 21–30",
+   "what": "Parliament winter session (seven sittings)"
+  }
+ ],
+ "glossary": {
+  "GIFT Nifty": "Nifty futures traded at GIFT City in Gujarat almost round the clock. It hints at how Indian stocks will open.",
+  "core inflation": "Inflation without food and fuel, which swing a lot. Central banks watch it to judge underlying price pressure.",
+  "basis points": "One basis point is 0.01%. 25 basis points (bp) is 0.25%.",
+  "10-Q": "A US company's quarterly report filed with the SEC. Missing the deadline can signal accounting or control problems.",
+  "stopgap bill": "A short-term US funding law (continuing resolution) that keeps the government open at current spending levels until a set date.",
+  "OFS": "Offer for sale: existing shareholders sell their shares in an IPO; the company gets no new money from that part.",
+  "ARR": "Annual recurring revenue: the yearly value of subscriptions or contracts a company expects to keep earning.",
+  "anchor investors": "Big institutions that buy IPO shares a day before the issue opens, at the same price, to signal confidence.",
+  "gold ETF": "A fund traded on the stock exchange that holds physical gold, so you can buy gold like a share.",
+  "NBFC": "Non-banking financial company: a lender regulated by the RBI that cannot take normal deposits like a bank.",
+  "delimitation": "Redrawing the boundaries and number of election seats based on new population data.",
+  "ratification": "Approval by state assemblies. Some constitution amendments need at least half the states to agree.",
+  "APK": "An Android app file. Apps installed from APK links outside the Play Store skip Google's safety checks.",
+  "Series A / seed": "Funding stages. Seed is early money to build the product; Series A, B and C are larger later rounds."
+ },
+ "stories": [
+  {
+   "id": "wall-st-cpi-rout",
+   "section": "markets",
+   "time": "Thu, Dec 10 (US)",
+   "headline": "Wall Street's worst day in weeks: Dow drops 1,587 points",
+   "gist": "US stocks sank about 3% as inflation held at 3.7% and more Fed hikes loomed.",
+   "what": "The S&P 500 fell **2.9%** to 7,046.57 and the Dow lost 1,586.58 points, or 3.1%, after US inflation held at 3.7% in November. Nearly 95% of S&P 500 stocks fell.",
+   "bullets": [
+    "Nasdaq fell 729.04 points, about 3%, to 23,334.34",
+    "The S&P 500 is now 9.9% below its all-time high",
+    "10-year Treasury yield touched 4.99%, then eased to 4.92%"
+   ],
+   "why": "A US rout usually spills into Asian and Indian trading the next morning.",
+   "more": [
+    "**The details.** It was the S&P 500's worst day in nearly three weeks, AP reported. The index briefly rose early in the day, helped by Broadcom, before selling spread. Nvidia fell 5.5% and network-equipment maker Ciena 11.6%. Housing stocks slid on fears that higher rates will keep mortgage rates high: Builders FirstSource lost 6.7% and Lennar 4.3%.",
+    "**Background.** The Fed raised its key rate on Wednesday to 4–4.25% and signalled two more hikes in 2027. CME Group data showed traders first bet on three hikes next year, then scaled those bets back as stocks fell. AI stocks have been under pressure since summer on worries about high valuations and slowing growth.",
+    "**The numbers.** Consumer prices were 3.7% higher than a year earlier, roughly as forecast, CBS News reported. Prices fell 0.1% from October, helped by a near 9% drop in gasoline, while core inflation rose to 2.9%. Brent crude settled at $90.18.",
+    "**What it means.** President Trump again attacked the Fed and wants rate cuts. Franklin Templeton's Jeff Schulze sees a January hike as the most likely outcome. Indian markets open after this selloff today."
+   ],
+   "sources": [
+    {
+     "name": "Associated Press (via WSVN)",
+     "url": "https://wsvn.com/news/us-world/us-stocks-tumble-inflation-worries/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "top": true,
+   "rank": 1,
+   "must": "US stocks plunge: S&P 500 **−2.9%**, Dow −1,587 points as inflation stays at 3.7%.",
+   "figures": "S&P −2.9% · Dow −3.1% · Nasdaq −3.0% · US 10Y 4.92%"
+  },
+  {
+   "id": "nifty-dec11-open",
+   "section": "markets",
+   "time": "Thu, Dec 10",
+   "headline": "Nifty slides 0.94%; GIFT Nifty points to a weaker start",
+   "gist": "Sensex lost 673 points as IT and Reliance fell; the US rout adds pressure today.",
+   "what": "The Nifty 50 fell **243.9 points (0.94%)** to 25,719.45 and the Sensex lost 672.68 points to 83,839.77 on Thursday. GIFT Nifty traded at 25,638.5 at 6:41 am today, below the Nifty's close.",
+   "bullets": [
+    "All 16 sectoral indices ended lower; Nifty IT fell 1.85%",
+    "37 of 50 Nifty stocks fell; midcaps and smallcaps lost 0.9%",
+    "BEL (+1.85%) and M&M (+1.19%) led the few gainers"
+   ],
+   "why": "Wall Street's 3% fall and a weak Asian open point to more selling in Indian stocks today.",
+   "more": [
+    "**The details.** The Nifty touched 26,008.25 early but could not hold it, Angel One data show. Reliance Industries (−3.48%), JSW Steel (−3.21%) and HCL Technologies (−3.00%) were the biggest Nifty losers. On the NSE, 2,297 stocks fell and 1,306 rose, with 84 hitting lower circuits.",
+    "**Background.** HDFC Sky said investors were unsettled by the US Fed's 25 basis point hike to 4–4.25% and its forecast of at least 50 basis points more in 2027. Kotak Neo also blamed weak global markets, selling in IT shares and higher crude prices.",
+    "**The numbers.** Nifty Media fell 1.91%, Nifty IT 1.85% and Nifty Metal 1.62%. Nifty Auto and PSU Bank barely moved, down 0.08% and 0.09%. Maruti (+1.18%), Eternal (+1.07%) and Grasim (+1.02%) also rose.",
+    "**What it means.** Overnight the S&P 500 fell 2.9%, and Tokyo and Seoul opened sharply lower. GIFT Nifty at 6:41 am was about 0.3% below Thursday's Nifty close, pointing to a lower open."
+   ],
+   "sources": [
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets"
+    },
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade/"
+    },
+    {
+     "name": "Angel One",
+     "url": "https://angelone.in/news/market-updates/top-gainers-and-losers-on-december-10-2026-bel-and-m-m-gain-while-reliance-drops-over-3"
+    },
+    {
+     "name": "Zerodha Kite (exchange data)",
+     "url": "https://kite.zerodha.com/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "top": true,
+   "rank": 2,
+   "must": "Nifty fell **0.94%** to 25,719; Wall Street's rout points to a weaker open today.",
+   "figures": "Nifty −0.94% · Sensex −0.80% · GIFT Nifty 25,638.5"
+  },
+  {
+   "id": "reliance-four-day-slide",
+   "section": "markets",
+   "time": "Thu, Dec 10",
+   "headline": "Reliance falls 3.5%, its fourth losing day in a row",
+   "gist": "India's most valuable company has given back much of November's rally.",
+   "what": "Reliance Industries fell about **3.5%** on Thursday to ₹1,278.80, the biggest drag on the Nifty. It has lost 4.7% over four sessions and 7.6% so far in December.",
+   "bullets": [
+    "Shares had rallied nearly 19% in November, HDFC Sky said",
+    "Free Press Journal put the day's loss of market value at ₹64,820 crore",
+    "JSW Steel and HCL Tech were the next-biggest Nifty losers"
+   ],
+   "why": "Reliance is one of the heaviest Nifty stocks, so its fall drags the index and many portfolios.",
+   "more": [
+    "**The details.** Reliance closed at ₹1,278.80, down 3.48%, Angel One data show, the worst performer in the Nifty 50. HDFC Sky said the stock extended its losing streak to four sessions. Free Press Journal reported that about ₹64,820 crore of market value was wiped out in the day's selling.",
+    "**Background.** The stock had a strong November, rising nearly 19%, according to HDFC Sky. December has reversed much of that, with the stock down 7.6% this month. Neither report gave a company-specific trigger for Thursday's fall, which came on a weak day for the whole market.",
+    "**The numbers.** Reliance was one of five big Nifty drags with JSW Steel (−3.21%), HCL Technologies (−3.00%), Infosys (−1.98%) and Hindalco (−1.92%). The Nifty lost 0.94% and all 16 sectoral indices ended lower.",
+    "**What it means.** With no clear trigger named, watch whether the stock steadies today or keeps sliding with a weak global market after Wall Street's 3% fall."
+   ],
+   "sources": [
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets"
+    },
+    {
+     "name": "Angel One",
+     "url": "https://angelone.in/news/market-updates/top-gainers-and-losers-on-december-10-2026-bel-and-m-m-gain-while-reliance-drops-over-3"
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/reliance-shares-tumble-over-3-64820-crore-in-market-wealth-vanishes-as-sell-off-deepens"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "figures": "Reliance −3.48% · 4-day −4.7% · Dec −7.6%"
+  },
+  {
+   "id": "it-stocks-reverse",
+   "section": "markets",
+   "time": "Thu, Dec 10",
+   "headline": "IT stocks give back gains as the AI trade swings again",
+   "gist": "Nifty IT fell 1.85% with all 10 stocks down, after an 8.8% run in four days.",
+   "what": "The Nifty IT index fell **1.85%** to 34,495.10 on Thursday, with all 10 of its stocks lower. HCL Tech lost 3% and Infosys about 2%.",
+   "bullets": [
+    "IT had rallied 8.8% in the previous four sessions, HDFC Sky said",
+    "Infosys led Sensex losers in early trade, down 1.53%",
+    "Nifty Midsmall IT & Telecom fell 1.81%"
+   ],
+   "why": "Indian IT has turned into a swing trade against US AI stocks, so it reacts to every turn on Wall Street.",
+   "more": [
+    "**The details.** Angel One data show the IT index had no gainers among its 10 stocks. HCL Technologies closed at ₹1,556.50, down 3.00%, and Infosys at ₹1,228, down 1.98%. India TV reported that Infosys, HCL Tech, Tech Mahindra and TCS were the top Sensex losers soon after the open.",
+    "**Background.** HDFC Sky said IT stocks had climbed 8.8% over the previous four sessions, \"partly benefiting from the global unwinding of AI-related trades ahead of the Fed's policy decision.\" Funds had been moving money out of AI chipmakers and into software and services.",
+    "**The numbers.** The IT index was the second-weakest sector after media (−1.91%). Accenture, a global rival of Indian IT firms, closed on Monday 32.25% below its February 2025 level, FMP reported, as investors weigh whether AI tools cut demand for billable services.",
+    "**What it means.** Thursday night's US selloff hit AI and chip stocks hardest, so Indian IT may swing again today in either direction."
+   ],
+   "sources": [
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets"
+    },
+    {
+     "name": "Angel One",
+     "url": "https://angelone.in/news/market-updates/top-gainers-and-losers-on-december-10-2026-bel-and-m-m-gain-while-reliance-drops-over-3"
+    },
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/business/markets/10-december-2026-stock-market-updates-sensex-nifty-open-mixed-post-fed-rate-hike-it-stocks-drag-2026-12-10-1061475"
+    },
+    {
+     "name": "FMP",
+     "url": "https://financialmodelingprep.com/market-news/td-cowen-raises-price-target-for-accenture-amidst-financial-performance"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "figures": "Nifty IT −1.85% · HCL Tech −3.0% · Infosys −1.98%"
+  },
+  {
+   "id": "india-bonds-auction-dec11",
+   "section": "markets",
+   "time": "Thu, Dec 10",
+   "headline": "Bond yields edge up before today's ₹34,000 crore auction",
+   "gist": "The 10-year yield rose back above 7.25% as traders made room for new supply.",
+   "what": "India's benchmark 10-year yield ended Thursday at **7.2548%**, up from 7.2443%, ahead of a ₹34,000 crore auction of a new 10-year bond today. Traders called the market rangebound with thin volumes.",
+   "bullets": [
+    "The yield opened at 7.2308% before giving up early gains",
+    "The RBI offered no duration support, which weighed on mood",
+    "Lower US Treasury yields overnight were largely ignored"
+   ],
+   "why": "The auction sets the government's borrowing cost and the tone for loan and deposit rates.",
+   "more": [
+    "**The details.** The benchmark 6.94% 2036 bond's yield rose about 1.5 basis points to 7.259% during the day, an Economic Times report carried by News Minimalist said, as concern over the 340 billion rupee ($3.68 billion) auction pulled it back above the key 7.25% mark. SquawkNews reported the close at 7.2548%.",
+    "**Background.** On Wednesday the yield had closed at 7.2443%, a near two-week low. Traders were also waiting for US and Indian inflation data for policy cues, and noted liquidity challenges in the market.",
+    "**The numbers.** Economists polled by Reuters expect India's November inflation at 6.3%, up from 6.09%, after the RBI's first 50 basis point hike in over four years. They expect another 25 basis points in February.",
+    "**What it means.** A weak auction would push yields higher just as the Fed signals more hikes. A well-covered one would steady the market before the inflation data."
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times (via News Minimalist)",
+     "url": "https://www.newsminimalist.com/articles/indian-bonds-give-up-early-gains-ahead-of-10-year-auction-40d4dc34"
+    },
+    {
+     "name": "SquawkNews",
+     "url": "https://squawknews.com/news/1041967-india-10-yr-benchmark-govt-bond-yield-ends-at-7-2548-previous-close-7-2443"
+    },
+    {
+     "name": "Reuters (via News Minimalist)",
+     "url": "https://www.newsminimalist.com/articles/indias-inflation-likely-hit-630percent-in-november-on-high-food-prices-reuters-poll-7747f243"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "figures": "10Y 7.2548% · auction ₹34,000 crore"
+  },
+  {
+   "id": "rupee-dec10",
+   "section": "markets",
+   "time": "Thu, Dec 10",
+   "headline": "Rupee weakens as the dollar firms after the Fed hike",
+   "gist": "Dollar-rupee futures ended near 92.97; HDFC Securities sees 93 as resistance.",
+   "what": "The rupee weakened on Thursday as the dollar index rose after the Fed's hike, with importer demand and falling stocks adding pressure. December dollar-rupee futures ended at **92.965**, after opening at 92.76.",
+   "bullets": [
+    "HDFC Securities sees support near 92.20 and resistance at 93.00",
+    "Dollar inflows and softer crude may cap the dollar's gains",
+    "RBI liquidity support is expected to limit swings"
+   ],
+   "why": "A weaker rupee raises import costs, including oil, and feeds into inflation.",
+   "more": [
+    "**The details.** HDFC Sky said the rupee came under pressure from a stronger dollar after the Fed decision, persistent importer demand and weakness in local shares. Dilip Parmar, research analyst at HDFC Securities, said \"spot USD/INR is expected to find support around 92.20, while 93.00 remains a key resistance level.\"",
+    "**Background.** The Fed raised rates by 25 basis points to 4–4.25% on Wednesday and pencilled in more hikes for 2027. AP said the US 10-year Treasury yield touched 4.99% after Thursday's inflation report before easing to 4.92%.",
+    "**The numbers.** Dollar-rupee December futures traded between 92.66 and 93.05 on Thursday, according to Kite exchange data. Brent crude ended near $90 a barrel.",
+    "**What it means.** Parmar expects the pair to consolidate in a narrow range, with strong dollar inflows and softer crude capping the dollar's gains and RBI liquidity steps limiting the downside. Thursday's US selloff will test that range today."
+   ],
+   "sources": [
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets"
+    },
+    {
+     "name": "Zerodha Kite (exchange data)",
+     "url": "https://kite.zerodha.com/"
+    },
+    {
+     "name": "Associated Press (via WSVN)",
+     "url": "https://wsvn.com/news/us-world/us-stocks-tumble-inflation-worries/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "figures": "USD/INR Dec fut 92.965"
+  },
+  {
+   "id": "asia-rout-dec11",
+   "section": "markets",
+   "time": "Today, Fri Dec 11",
+   "headline": "Asian markets tumble at the open; Kospi sinks almost 4%",
+   "gist": "Seoul and Tokyo led losses as Wall Street's selloff hit chip stocks.",
+   "what": "Seoul's Kospi fell **3.81%** and Tokyo's Nikkei 2.72% in early Friday trade, following Wall Street's selloff. Australia's ASX 200 lost 1.69%.",
+   "bullets": [
+    "Kospi erased Thursday's 1.71% chip-led gain",
+    "Japan's Topix fell 2.24% to 3,807.20",
+    "In the US, AMD lost 6.9%, Intel 7.4% and CoreWeave 6.4%"
+   ],
+   "why": "Asia's open is the best early guide to how Indian stocks will start the day.",
+   "more": [
+    "**The details.** The Kospi fell 203.78 points to 5,147.31 by 9:19 am Seoul time after touching 5,109.02, MLQ.ai reported, citing CNBC, Investing.com and Yahoo Finance. The Nikkei opened 1.67% lower and was down 1,625.62 points at 58,188.42 by 9:04 am. New Zealand's NZX 50 slipped 0.66%.",
+    "**Background.** CNBC linked the US selloff to fears about the AI buildout and sticky inflation, a day after the Fed raised its target range to 4–4.25%. In Seoul, Thursday's gain had come from a rally in chip stocks, which made Friday's reversal sharper.",
+    "**The numbers.** On Thursday the Dow fell 3.13%, its worst day since November 5, while the S&P 500 lost 2.91% and the Nasdaq 3.03%. Nvidia fell 5.5%.",
+    "**What it means.** Chip-heavy Korea and Japan are falling most. Hong Kong, Taiwan and mainland China had not opened when these readings were taken, and their moves will shape India's first hour."
+   ],
+   "sources": [
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/"
+    },
+    {
+     "name": "Associated Press (via WSVN)",
+     "url": "https://wsvn.com/news/us-world/us-stocks-tumble-inflation-worries/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "top": true,
+   "rank": 3,
+   "must": "Asia follows Wall Street down: Kospi **−3.8%**, Nikkei −2.7% in early Friday trade.",
+   "figures": "Kospi −3.81% · Nikkei −2.72% · ASX −1.69%"
+  },
+  {
+   "id": "gold-dec11",
+   "section": "markets",
+   "time": "Today, Fri Dec 11",
+   "headline": "Gold slides to about $3,660 as the Fed outlook lifts the dollar",
+   "gist": "Spot gold fell sharply after the Fed signalled more hikes; silver dropped 3%.",
+   "what": "Spot gold was at about **$3,662** an ounce early Friday, Alpha Vantage data show, after a sharp fall on Thursday. On MCX, February gold futures ended Thursday at ₹1,28,367 per 10 grams.",
+   "bullets": [
+    "Gold hit a three-week high of $3,853.67 on Wednesday",
+    "Spot silver fell 3% to $45.61 and platinum 3.2% on Thursday",
+    "US gold futures were at $3,693.3 early Friday, down 1.4% (FMP)"
+   ],
+   "why": "Indians hold gold widely, and gold ETFs just drew more money than equity funds, so these swings reach many savers.",
+   "more": [
+    "**The details.** Spot gold fell 1.4% to $3,781.97 by 7:47 am New York time on Thursday, Reuters reported via Kitco, and was heading for its biggest daily drop since November 24. It kept falling after US stocks slid. MCX February gold ended Thursday at ₹1,28,367 per 10 grams, Kite data show.",
+    "**Background.** The Fed raised rates on Wednesday and signalled more increases next year. Higher rates raise returns on interest-bearing assets and reduce the appeal of gold, which pays no interest. The dollar edged back toward multi-month highs, making gold dearer for other buyers.",
+    "**The numbers.** Platinum fell 3.2% to $1,353.25 and palladium 1% to $939.75 on Thursday. MCX silver March futures were at ₹1,58,679 per kg around 3:30 pm, down 1.29%, Kotak Neo reported.",
+    "**What it means.** WisdomTree's Nitesh Shah said gold is under pressure because the Fed remains vigilant on inflation. Capital Economics' Hamad Hussain said a fast rise in core inflation would weigh on gold; November's core rate came in at 2.9%."
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via Kitco)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-10/gold-falls-fed-signals-higher-rate-outlook-cpi-data-focus"
+    },
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade/"
+    },
+    {
+     "name": "Alpha Vantage (spot data)",
+     "url": "https://www.alphavantage.co/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "figures": "Gold $3,662 · MCX ₹1,28,367/10g"
+  },
+  {
+   "id": "ciena-chip-selloff",
+   "section": "markets",
+   "time": "Thu, Dec 10 (US)",
+   "headline": "Ciena sinks 11.6% as chip and AI stocks lead the selloff",
+   "gist": "A profit miss at the network-gear maker added to a rough day for AI names.",
+   "what": "Ciena fell **11.6%** after quarterly profit missed forecasts, even as it announced a $5 billion buyback. Nvidia fell 5.5%, AMD 6.9% and Intel 7.4%.",
+   "bullets": [
+    "Ciena earned $1.89 a share against $2.08 expected",
+    "Revenue of $1.80 billion beat the $1.76 billion estimate",
+    "Broadcom rose 2% after strong AI chip sales"
+   ],
+   "why": "AI hardware stocks set the tone for global tech, including the Indian IT and electronics trade.",
+   "more": [
+    "**The details.** Ciena, which sells networking hardware, software and services to network operators, reported results for the year to October 31. Earnings per share of $1.89 missed the $2.08 estimate, FMP reported, while revenue of $1.80 billion beat forecasts. Barron's said the shares fell even though guidance and the buyback signal strong demand tied to the AI buildout.",
+    "**Background.** AI-related stocks have been under pressure since summer on worries that valuations got too high and growth will slow, AP said. Nvidia, Broadcom and other AI stocks are big enough to move the whole market.",
+    "**The numbers.** CoreWeave fell 6.4%, MLQ.ai reported. Broadcom gained 2% after its AI chip revenue rose 245% from a year earlier to $22.3 billion; it expects $26 billion this quarter. Ciena traded at about 44 times earnings before Thursday's drop.",
+    "**What it means.** Strong AI demand did not protect richly valued stocks on a day when rates and inflation dominated. The mood carried into Asia, where chip-heavy Seoul and Tokyo fell most."
+   ],
+   "sources": [
+    {
+     "name": "FMP",
+     "url": "https://financialmodelingprep.com/market-news/ciena-nyse-cien-reports-mixed-q4-results-shares-decline-despite-strong-guidance"
+    },
+    {
+     "name": "Associated Press (via WSVN)",
+     "url": "https://wsvn.com/news/us-world/us-stocks-tumble-inflation-worries/"
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "figures": "Ciena −11.6% · Nvidia −5.5% · AMD −6.9%"
+  },
+  {
+   "id": "bitcoin-47k",
+   "section": "markets",
+   "time": "Thu, Dec 10 (US)",
+   "headline": "Bitcoin slips back toward $47,000 in the selloff",
+   "gist": "The token fell with stocks a day after topping $50,000.",
+   "what": "Bitcoin fell toward **$47,000** on Thursday after topping $50,000 a day earlier, AP reported. It was trading near $97,000 early this year.",
+   "bullets": [
+    "It plunged toward $40,000–41,000 last weekend, AP reports differ",
+    "Worry: AI could one day break bitcoin's encryption",
+    "The NSA warned AI threatens firewalls protecting such assets"
+   ],
+   "why": "Crypto is a popular risk bet among young Indian investors, and it is now moving with tech stocks.",
+   "more": [
+    "**The details.** AP said bitcoin fell toward $47,000 during Thursday's broad selloff on Wall Street, when nearly 95% of S&P 500 stocks fell. On Wednesday it had climbed back above $50,000.",
+    "**Background.** The token plunged last weekend on concerns that AI could eventually break the encryption that secures it. AP's Monday report put the weekend low at around $40,000 and said the US National Security Agency had warned that AI developments threaten the firewalls protecting such assets; Thursday's report said it fell nearly to $41,000.",
+    "**The numbers.** At about $47,000, bitcoin is less than half its level early this year, when it traded near $97,000. Within a week it has swung between roughly $40,000 and $50,000.",
+    "**What it means.** Bitcoin fell alongside stocks on Thursday as rate worries returned, and the AI-encryption fear adds a risk specific to crypto. Expect sharp moves while both worries last."
+   ],
+   "sources": [
+    {
+     "name": "Associated Press (via WSVN)",
+     "url": "https://wsvn.com/news/us-world/us-stocks-tumble-inflation-worries/"
+    },
+    {
+     "name": "Associated Press (via AJC)",
+     "url": "https://www.ajc.com/news/2026/12/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "figures": "Bitcoin ~$47,000"
+  },
+  {
+   "id": "nvidia-10q-deadline",
+   "section": "markets",
+   "time": "Thu, Dec 10 (US)",
+   "headline": "Nvidia falls 5.5% as Huang faces Congress and US probes",
+   "gist": "Its delayed filing disclosed SEC, Justice and Commerce investigations.",
+   "what": "Nvidia fell **5.5%** on Thursday as CEO Jensen Huang gave a classified interview to the House Intelligence Committee, his third appearance before Congress in a week. Its delayed quarterly filing says the SEC, Justice Department and Commerce Department are investigating matters tied to Megaspeed.",
+   "bullets": [
+    "The filing did not restate past results, CNBC reported",
+    "Huang's base salary is cut to $1, with no bonuses until 2028",
+    "Rubio said US agencies differ on limiting Nvidia's chip exports"
+   ],
+   "why": "Nvidia sets the tone for AI stocks worldwide, and the China chip probe could change where its chips can be sold.",
+   "more": [
+    "**The details.** Concern persists that Nvidia and Huang may have put US national security at risk after some advanced AI chips reached China, AP said. D.A. Davidson analyst Gil Luria said the filing \"removes a couple of the worst-case outcomes,\" and Cantor Fitzgerald kept an Overweight rating, FMP reported. The shares had risen over 2% after hours on Wednesday.",
+    "**Background.** Huang resigned on November 12 and was reinstated by the board 11 days later. The BBC reported he forfeited $189 million in share awards when he quit. Bills to restrict Nvidia and AMD chip sales to China have stalled in the House, CNBC reported.",
+    "**The numbers.** The 10-Q lists new risks around export compliance, China sales and problems with neocloud providers, TechCrunch said. A former Supermicro sales director has sued, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
+    "**What it means.** Rubio said the Commerce Department focuses on trade while State and the National Security Council focus on security. Until Washington settles that split, Nvidia's China risk stays open."
+   ],
+   "sources": [
+    {
+     "name": "FMP",
+     "url": "https://financialmodelingprep.com/market-news/nvidia-nasdaq-nvda-reiterated-overweight-financial-report-filed-ceo-testify"
+    },
+    {
+     "name": "Associated Press (via WSVN)",
+     "url": "https://wsvn.com/news/us-world/us-stocks-tumble-inflation-worries/"
+    },
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/178053/early-edition-december-10-2026/"
+    },
+    {
+     "name": "The World in Summary",
+     "url": "https://www.worldinsummary.com/editions/2026-12-10/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "since": "Nvidia fell 5.5% as Huang testified to House Intelligence; the filing disclosed SEC, Justice and Commerce probes.",
+   "figures": "Nvidia −5.5%"
+  },
+  {
+   "id": "mf-equity-inflows-plunge",
+   "section": "econ-in",
+   "time": "Thu, Dec 10",
+   "headline": "Equity fund inflows crash 79% in November",
+   "gist": "Savers put less than ₹7,000 crore into equity funds, the lowest in months.",
+   "what": "Net inflows into equity mutual funds fell **79%** to ₹6,929 crore in November from ₹32,994 crore in October, AMFI data show. It was still the 69th straight month of net inflows.",
+   "bullets": [
+    "Gold ETFs drew ₹9,077 crore, more than all equity funds",
+    "Debt funds saw ₹28,667 crore of net outflows",
+    "Hybrid fund inflows fell about 21% to ₹2,783 crore"
+   ],
+   "why": "Domestic fund flows are a key source of buying for Indian stocks, so a sharp drop matters for the market's support.",
+   "more": [
+    "**The details.** AMFI released the data on December 10. Equity inflows were below ₹7,000 crore, down from ₹38,307 crore in September, Outlook Money reported. Kotak Neo put the month-on-month fall at nearly 79% and the year-on-year fall at about 77%.",
+    "**Background.** Money moved sharply toward gold. Gold ETF inflows jumped 161% to ₹9,077 crore from ₹3,474 crore in October, so gold ETFs drew more money than the entire equity category.",
+    "**The numbers.** Debt funds swung to net outflows of ₹28,667 crore after inflows of ₹1.13 lakh crore in October. Hybrid funds took in ₹2,783 crore, down from ₹3,514 crore. The reports did not give SIP figures or category-wise equity flows.",
+    "**What it means.** November's numbers show savers turning cautious on shares while still adding money. December's data will show whether this is a blip or a lasting shift toward gold and away from equity funds."
+   ],
+   "sources": [
+    {
+     "name": "Outlook Money",
+     "url": "https://www.outlookmoney.com/invest/amfi-mutual-funds-november-data-release-equity-inflows-fell-gold-etfs-surges"
+    },
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "top": true,
+   "rank": 6,
+   "must": "Equity fund inflows fell **79%** to ₹6,929 crore in November; gold ETFs drew more."
+  },
+  {
+   "id": "gold-etf-inflows",
+   "section": "econ-in",
+   "time": "Thu, Dec 10",
+   "headline": "Gold ETFs pull in ₹9,077 crore, more than all equity funds",
+   "gist": "Gold ETF inflows jumped 161% in November as investors sought safety.",
+   "what": "Gold ETFs drew net inflows of **₹9,077 crore** in November, up 161% from ₹3,474 crore in October, AMFI data show. That was more than the entire equity fund category took in.",
+   "bullets": [
+    "September gold ETF inflows were ₹4,451 crore",
+    "Equity funds drew just ₹6,929 crore in November",
+    "Gold prices have fallen sharply since the Fed's hike"
+   ],
+   "why": "It shows Indian savers hedging with gold as stocks wobble and rates rise.",
+   "more": [
+    "**The details.** AMFI released the November figures on December 10. Outlook Money reported that gold ETF inflows rose to ₹9,077 crore from ₹3,474 crore in October and ₹4,451 crore in September, while equity fund inflows fell 79%.",
+    "**Background.** The swing came as debt funds also saw ₹28,667 crore of outflows, so the shift was not only out of shares. Gold itself has turned lower this week: spot gold fell 1.4% to $3,781.97 on Thursday morning, Reuters reported, after hitting a three-week high of $3,853.67 on Wednesday.",
+    "**The numbers.** By early Friday spot gold was near $3,662 an ounce, Alpha Vantage data show. MCX February gold futures were at ₹1,29,440 per 10 grams around 3:30 pm on Thursday, Kotak Neo reported, and ended the day at ₹1,28,367.",
+    "**What it means.** WisdomTree's Nitesh Shah said gold is under some pressure because the Fed remains vigilant on inflation. Investors who bought ETFs in November are now sitting on a pullback."
+   ],
+   "sources": [
+    {
+     "name": "Outlook Money",
+     "url": "https://www.outlookmoney.com/invest/amfi-mutual-funds-november-data-release-equity-inflows-fell-gold-etfs-surges"
+    },
+    {
+     "name": "Reuters (via Kitco)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-10/gold-falls-fed-signals-higher-rate-outlook-cpi-data-focus"
+    },
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "prism-oyo-ipo",
+   "section": "econ-in",
+   "time": "Today, Fri Dec 11",
+   "headline": "OYO parent PRISM opens its ₹3,350 crore IPO today",
+   "gist": "The hotel group raised ₹1,507 crore from anchors led by GIC and LIC.",
+   "what": "PRISM, which runs OYO, opens its **₹3,350 crore** IPO today at ₹12–13 a share, all new shares. It raised ₹1,507 crore from anchor investors led by GIC and LIC.",
+   "bullets": [
+    "The issue closes Dec 15; listing is due Dec 18",
+    "₹2,250 crore will go to repay or prepay debt",
+    "Valuation about ₹22,957 crore at the top of the band"
+   ],
+   "why": "It is one of the year's biggest consumer-tech listings and a test of investor appetite in a falling market.",
+   "more": [
+    "**The details.** GIC and LIC took ₹250 crore each in the anchor book, Khazanah ₹122 crore, and MetLife (PineBridge) and Authum ₹100 crore each, Entrackr reported, citing sources. Anchors were allotted shares at ₹13. Lead managers include Axis, Citi, Goldman Sachs, ICICI Securities and JM.",
+    "**Background.** The fresh issue was cut by about half from ₹6,650 crore in an earlier draft. PRISM runs OYO, Townhouse, Sunday, Motel 6 and Belvilla across more than 35 countries, and about 84% of its revenue comes from outside India, The Week said.",
+    "**The numbers.** In FY26 operating revenue rose 49.7% to ₹9,358 crore, Ebitda more than doubled to ₹2,594 crore, and net profit was ₹994 crore. That profit includes a ₹678 crore deferred tax credit.",
+    "**What it means.** Business Today explained why the low ₹12–13 price band does not make it a penny stock. Investors will weigh fast growth against a profit lifted by a one-off tax credit, and today's weak market will not help."
+   ],
+   "sources": [
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/news/lic-gic-and-khazanah-lead-oyo-parent-prisms-rs-1507-cr-ipo-anchor-book-12896881"
+    },
+    {
+     "name": "The Week",
+     "url": "https://www.theweek.in/news/biz-tech/2026/12/07/india-ipo-season-prism-atomberg-fibe.html"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/markets/ipo-corner/story/bt-explainer-prism-ipo-why-oyo-parents-rs-12-13-price-band-does-not-make-it-a-penny-stock-571904-2026-12-08"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "watch": "Closes Tue Dec 15; listing Fri Dec 18"
+  },
+  {
+   "id": "atomberg-ipo",
+   "section": "econ-in",
+   "time": "Today, Fri Dec 11",
+   "headline": "Atomberg opens its ₹1,330 crore IPO after a ₹596 crore anchor book",
+   "gist": "Big funds including Fidelity, SBI MF and BlackRock took anchor shares.",
+   "what": "Atomberg Technologies' IPO opens today at ₹120–127 a share, after it raised **₹596.41 crore** from anchor investors on Thursday. The ₹1,329.56 crore issue has ₹425 crore of new shares; the rest is a sale by investors.",
+   "bullets": [
+    "Anchors include Fidelity, SBI MF, HDFC MF, BlackRock and T. Rowe Price",
+    "A91 Partners is the biggest seller, reportedly at about 14 times its money",
+    "FY26 revenue rose 34.8%; the loss widened to ₹148.88 crore"
+   ],
+   "why": "It is a test of whether investors will pay for a growing but loss-making consumer brand.",
+   "more": [
+    "**The details.** Anchors bought 4.69 crore shares at ₹127 each, Entrackr reported. Sellers in the ₹904.56 crore offer for sale include A91 Partners, Temasek-backed V-Sciences, Jungle, Inflexor, Steadview and Survam.",
+    "**Background.** Atomberg was founded in 2012 by Manoj Meena and Sibabrata Das. Before opening, it trimmed the fresh issue to ₹425 crore from ₹450 crore and the share sale to 71.2 million shares from 76.5 million, The Week reported.",
+    "**The numbers.** Revenue from operations rose 34.8% to ₹1,293.77 crore in FY26, while the net loss widened to ₹148.88 crore from ₹117.4 crore. Of the new money, ₹130 crore goes to brand building, ₹100 crore to research and ₹90 crore to repaying debt.",
+    "**What it means.** A long list of big mutual funds and global investors in the anchor book shows institutional interest. Retail buyers will weigh strong growth against a widening loss, on a day when markets look weak."
+   ],
+   "sources": [
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/news/atomberg-raises-rs-596-cr-from-anchor-investors-ahead-of-ipo-12896916"
+    },
+    {
+     "name": "The Week",
+     "url": "https://www.theweek.in/news/biz-tech/2026/12/07/india-ipo-season-prism-atomberg-fibe.html"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "ipo-day1-incred-veritas",
+   "section": "econ-in",
+   "time": "Today, Fri Dec 11",
+   "headline": "InCred and Veritas IPOs close today; institutions carry InCred",
+   "gist": "InCred was 67% subscribed on day two, with retail bidding for just 10%.",
+   "what": "InCred Holdings' ₹1,494 crore IPO was **67% subscribed** by 2:06 pm on day two, with qualified institutions bidding for 2.19 times their share but retail only 10%. Both InCred and Veritas Finance close today.",
+   "bullets": [
+    "Veritas Finance was 0.32 times subscribed on day two, HDFC Sky reported",
+    "InCred's ₹123–130 band values it near ₹9,475 crore",
+    "Fintech lender Fibe's IPO opened on Dec 10"
+   ],
+   "why": "Three lenders are raising about ₹4,100 crore this week, so demand shows how investors view NBFC growth.",
+   "more": [
+    "**The details.** By 2:06 pm on Thursday InCred had bids for 5.50 crore shares against 8.21 crore on offer, Inc42 reported. Non-institutional investors bid for 8% of their quota and employees 24%. Anchors including BlackRock, ADIA and SBI Mutual Fund put in about ₹445.2 crore.",
+    "**Background.** InCred's issue has ₹750 crore of new shares, to fund its lending arm InCred Finance, and a ₹744 crore sale by holders including KKR and Moore Strategic Ventures. Veritas Finance is raising ₹1,184 crore and Fibe's parent Social Worth Technologies ₹1,418 crore, The Week said; Entrackr reported Fibe raised ₹424 crore from anchors.",
+    "**The numbers.** InCred's net profit rose 65% to ₹320.5 crore in the first half of FY27, and operating revenue rose 33.4% to ₹1,607.4 crore. Listing is tentatively set for December 16.",
+    "**What it means.** With retail demand weak, institutions will decide how these issues close, and today's market fall makes the last day harder."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/incred-ipo-subscribed-67-on-day-2-till-now-qibs-lead-demand/"
+    },
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/veritas-finance-ipo-subscription-status-day-2"
+    },
+    {
+     "name": "The Week",
+     "url": "https://www.theweek.in/news/biz-tech/2026/12/07/india-ipo-season-prism-atomberg-fibe.html"
+    },
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/news/fibe-raises-rs-424-cr-from-anchor-investors-12882625"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "since": "Day two: InCred reached 67% subscription with institutions at 2.19 times; Veritas stood at 0.32 times."
+  },
+  {
+   "id": "india-cpi-preview",
+   "section": "econ-in",
+   "time": "Thu, Dec 10",
+   "headline": "India's November inflation seen at 6.3%, a 39-month high",
+   "gist": "Economists expect food prices to push retail inflation further above the RBI's range.",
+   "what": "Economists polled by Reuters expect retail inflation rose to **6.30%** in November from 6.09% in October, above the RBI's target range. Food inflation is seen at 9.20%.",
+   "bullets": [
+    "Milk, eggs and onions drove prices up",
+    "Core inflation is seen steady at 4.50%",
+    "Data due December 14, the Reuters report said"
+   ],
+   "why": "Higher inflation keeps the RBI on course to raise rates again, which lifts loan costs.",
+   "more": [
+    "**The details.** The Reuters poll, carried by News Minimalist, blamed higher prices for milk, eggs and onions, adverse weather and global energy prices. Wholesale inflation is likely to have moderated to 11.95%. Business Standard also reported the 6.3% forecast.",
+    "**Background.** The RBI recently delivered its first 50 basis point rate hike in more than four years after inflation broke above its target range. A reading of 6.3% would be the highest in 39 months, India Press Agency reported.",
+    "**The numbers.** Food inflation at a forecast 9.20% is running far above the headline rate, while core inflation, which strips out food and fuel, is seen holding at 4.50%. That gap shows the problem is mainly food.",
+    "**What it means.** Economists expect a further 25 basis point increase in February. A higher-than-forecast number would add pressure on bond yields, which already rose on Thursday ahead of a big government auction."
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via News Minimalist)",
+     "url": "https://www.newsminimalist.com/articles/indias-inflation-likely-hit-630percent-in-november-on-high-food-prices-reuters-poll-7747f243"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/economy/news/india-s-retail-inflation-likely-rose-to-6-3-in-nov-above-rbi-target-poll-126120900305_1.html"
+    },
+    {
+     "name": "India Press Agency",
+     "url": "https://ipanewspack.com/cpi-inflation-likely-hit-39-month-high-of-6-3-per-cent-in-november-poll/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "watch": "November CPI due Mon Dec 14"
+  },
+  {
+   "id": "spicejet-grounded-dec17",
+   "section": "econ-in",
+   "time": "Thu, Dec 10",
+   "headline": "SpiceJet stays grounded until Dec 17 as cash runs dry",
+   "gist": "The DGCA is probing maintenance, and the BSE has suspended its shares.",
+   "what": "SpiceJet has pushed the restart of its flights to **December 17** from December 11 as it waits for funds, Business Today reported. The BSE also suspended trading in its shares for failing to file results for two quarters.",
+   "bullets": [
+    "DGCA reportedly told it not to take fresh bookings",
+    "Salaries unpaid for nearly six months; dues near ₹450 crore",
+    "Its appeal against the share suspension is heard today"
+   ],
+   "why": "A collapse would hit staff, passengers awaiting refunds, lessors and shareholders.",
+   "more": [
+    "**The details.** The aviation regulator is investigating SpiceJet's maintenance and has sought records for its six operating planes, two Bombardier Q400s and four Boeings, Business Today said. Bloomberg reported the DGCA asked it not to accept fresh bookings. A restart needs approval of the schedule and proof of enough money to fly without further disruption.",
+    "**Background.** The airline has not deposited withholding taxes for 21 months and its workforce has shrunk over 40% to about 3,500. Its statutory auditor resigned earlier this month. It lost ₹705 crore in the March 2026 quarter, and fuel costs rose with the US-Iran conflict.",
+    "**The numbers.** Once India's third-largest airline, SpiceJet had about 1% of domestic traffic in October. Its appeal to the Securities Appellate Tribunal is due today.",
+    "**What it means.** Civil Aviation Minister Ram Mohan Naidu said the government is giving the airline time and that it \"can revamp themselves\". The ministry has set up a cell for refunds and complaints."
+   ],
+   "sources": [
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-extends-flight-suspension-till-dec-17-as-cash-crunch-dgca-probe-threaten-revival-plans-572329-2026-12-10"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/latest/corporate/story/want-spicejet-back-on-its-feet-says-aviation-minister-after-shares-suspended-by-bse-572330-2026-12-10"
+    },
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "phonepe-flipkart-finance",
+   "section": "econ-in",
+   "time": "Wed, Dec 9",
+   "headline": "PhonePe to buy Flipkart's lending arm ahead of its IPO",
+   "gist": "The ₹56.7 crore deal gives PhonePe its own RBI-registered NBFC.",
+   "what": "PhonePe will buy all of Flipkart Finance, an RBI-registered NBFC, for an initial **₹56.7 crore**, Entrackr reported from filings. The deal needs RBI approval.",
+   "bullets": [
+    "PhonePe's lending revenue jumped 143% to ₹902 crore in H1 FY27",
+    "It posted its first consolidated profit, ₹201 crore, in H1",
+    "Its IPO is a pure share sale by Walmart, Tiger Global and Microsoft"
+   ],
+   "why": "Lending is PhonePe's fastest-growing business, so owning a lender matters for its IPO story.",
+   "more": [
+    "**The details.** PhonePe will issue 2.72 crore shares to Flipkart Internet and Instakart Services, the sellers, under an agreement dated December 3, and applied to the RBI for approval on December 4, Entrackr reported. The price will rise if more capital is put into Flipkart Finance before the deal closes.",
+    "**Background.** Lending has become PhonePe's fastest-growing line. Lending revenue rose to ₹902 crore in the first half of FY27 from ₹372 crore a year earlier and made up 18.45% of operating revenue.",
+    "**The numbers.** Revenue from operations rose 24.89% to ₹4,889 crore in the half year, and PhonePe swung to a ₹201 crore profit from a ₹1,444 crore loss a year earlier. Its planned IPO is entirely an offer for sale by existing investors, including Walmart's WM Digital Commerce, Tiger Global and Microsoft.",
+    "**What it means.** Buying a licensed lender adds to PhonePe's credit business just as it prepares to list. The RBI's approval is the next step."
+   ],
+   "sources": [
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/news/phonepe-to-acquire-flipkarts-lending-arm-for-rs-567-cr-ahead-of-ipo-12879645"
+    },
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/fintrackr/phonepe-posts-rs-201-cr-net-profit-in-h1-fy27-revenue-grows-25-12879242"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "sagarmala-2",
+   "section": "econ-in",
+   "time": "Wed, Dec 9",
+   "headline": "Cabinet clears ₹8,872 crore Sagarmala 2.0 for ports and islands",
+   "gist": "The ten-year plan aims to add 160 million tonnes a year of port capacity.",
+   "what": "The Union Cabinet approved Sagarmala 2.0 with an outlay of **₹8,872 crore** over ten years to FY36. It aims to add 160 million tonnes a year of cargo capacity at India's ports.",
+   "bullets": [
+    "18 projects planned in Andaman & Nicobar and Lakshadweep",
+    "Centre pays up to 50% of a project, and up to 100% for islands",
+    "Five port-linked industrial clusters and five RoRo/RoPax facilities"
+   ],
+   "why": "More port capacity matters for India's exports and for coastal states competing for investment.",
+   "more": [
+    "**The details.** Projects will be picked through a competitive challenge, and funding is tied to reforms that each state or union territory signs up to in an MoU with the ports ministry, The Week reported. The five pillars are port-led development, island development, coastal communities and shipping, port modernisation and port connectivity.",
+    "**Background.** Island development is a new focus area. The scheme is linked to Maritime India Vision 2030 and Maritime Amrit Kaal 2047. India TV noted the approval in its market report on Thursday morning.",
+    "**The numbers.** Fishing infrastructure is expected to benefit 35,000 to 50,000 fisherfolk. A Maritime Research Institute will be set up at the National Maritime Heritage Complex in Lothal, Gujarat, and road and rail links inside major ports will be improved.",
+    "**What it means.** Ports minister Sarbananda Sonowal said the scheme will empower fishermen and coastal communities and create jobs and enterprise. States that agree to reforms get access to central money."
+   ],
+   "sources": [
+    {
+     "name": "The Week",
+     "url": "https://www.theweek.in/news/maritime/2026/12/09/sagarmala-2-scheme-approved.html"
+    },
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleasepage.aspx?PRID=2347430&reg=48&lang=1"
+    },
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/business/markets/10-december-2026-stock-market-updates-sensex-nifty-open-mixed-post-fed-rate-hike-it-stocks-drag-2026-12-10-1061475"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "us-cpi-nov",
+   "section": "econ-gl",
+   "time": "Thu, Dec 10 (US)",
+   "headline": "US inflation holds at 3.7% as gasoline prices fall",
+   "gist": "Prices dipped 0.1% in the month, but core inflation rose to 2.9%.",
+   "what": "US consumer prices rose **3.7%** in the year to November, in line with forecasts, and fell 0.1% from October as gasoline dropped almost 9%. Core inflation was 2.9%, up from 2.6% in September.",
+   "bullets": [
+    "Food prices rose 0.5% in the month",
+    "Wages grew 3%, slower than prices for an eighth month",
+    "Franklin Templeton sees a January Fed hike as most likely"
+   ],
+   "why": "US inflation decides how far the Fed hikes, which drives the dollar, the rupee and foreign flows into India.",
+   "more": [
+    "**The details.** The Bureau of Labor Statistics said used cars, apparel and medical care services also got cheaper, CBS News reported. Housing and services remain sources of stubborn pressure.",
+    "**Background.** The Fed raised its key rate to 4–4.25% on Wednesday, its second hike this year and the highest level since October 2025, and projects two more in 2027. Chair Kevin Warsh said inflation \"has remained too high.\" AP said inflation has stayed well above the Fed's 2% target for years.",
+    "**The numbers.** Prices had risen 0.6% in September and 0.4% in October. Navy Federal's Heather Long noted inflation at 3.7% against wage growth of 3%. EY-Parthenon economists said stubborn food and services inflation will keep squeezing consumers.",
+    "**What it means.** Vital Knowledge's Adam Crisafulli said \"October was the peak for inflation\" on a yearly basis. Truist's Mike Skordeles said yearly figures may not show relief until spring because housing costs lag. Markets did not take comfort: US stocks fell about 3%."
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+    },
+    {
+     "name": "Associated Press (via WSVN)",
+     "url": "https://wsvn.com/news/us-world/us-stocks-tumble-inflation-worries/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "top": true,
+   "rank": 4,
+   "must": "US inflation steady at **3.7%** in November; core rises to 2.9%, keeping Fed hikes alive.",
+   "figures": "CPI 3.7% y/y · −0.1% m/m · core 2.9%"
+  },
+  {
+   "id": "us-china-truce",
+   "section": "econ-gl",
+   "time": "Thu, Dec 10 (US)",
+   "headline": "Trump says the US will extend its trade truce with China",
+   "gist": "The truce was due to expire on January 10; Trump meets Xi on Monday.",
+   "what": "President Trump said the US will extend its trade truce with China, which was due to expire on **January 10**, adding that China will \"buy a lot more soybeans\". He gave no details on how long.",
+   "bullets": [
+    "The truce cut US tariffs in return for easier rare-earth supplies",
+    "Trump and Xi are due to meet at the G20 in Miami on Monday",
+    "China faces a 20% tariff on top of 25% from Trump's first term"
+   ],
+   "why": "A rollover avoids a January tariff shock for world trade, which matters for India's exporters and markets.",
+   "more": [
+    "**The details.** Answering a reporter on Thursday, Trump said: \"We'll extend it, yeah, we'll do better.\" The extension keeps in place arrangements on critical minerals and AI chips, Al Jazeera reported. No reaction from Beijing was reported.",
+    "**Background.** The truce was reached in Busan, South Korea, in 2025 and has been extended before. Tensions over fentanyl and rare-earth shortages began when Trump took office, and he once threatened 150% tariffs on China.",
+    "**The numbers.** Last month the administration announced new tariffs on more than a dozen trading partners; China's 20% is the highest. The Miami meeting would be Trump and Xi's fourth this year.",
+    "**What it means.** Trade friction is far from over: China's exports rose 30.2% in November and its trade surplus for 11 months reached $1.16 trillion, SCMP reported. Washington also accuses China of industrial overproduction and is competing with it in advanced AI."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/economy/china-economy/article/3377216/china-exports-jump-302-imports-surge-418-november-trade-surplus-nears-record"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "top": true,
+   "rank": 7,
+   "must": "Trump says the US will **extend its China trade truce**, due to expire January 10.",
+   "watch": "Trump–Xi meeting at the G20 in Miami, Mon Dec 14"
+  },
+  {
+   "id": "china-exports-nov",
+   "section": "econ-gl",
+   "time": "Mon, Dec 8",
+   "headline": "China's exports jump 30% as its trade surplus nears a record",
+   "gist": "The 11-month surplus hit $1.16 trillion, close to all of 2025.",
+   "what": "China's exports rose **30.2%** from a year earlier to $429.7 billion in November, SCMP reported, slightly below the 31.15% economists expected. Its trade surplus for the first 11 months reached $1.16 trillion.",
+   "bullets": [
+    "The 11-month surplus is up 7.8% and near 2025's $1.18 trillion",
+    "Imports also surged as the global AI boom drove trade",
+    "November consumer prices rose 0.6% and producer prices 5.3%"
+   ],
+   "why": "China's export surge competes with Indian goods abroad and shapes the tariff fights that hit world trade.",
+   "more": [
+    "**The details.** Customs data showed the 11-month surplus up 7.8% from a year earlier, putting China on course for another annual record, the South China Morning Post reported. It linked the trade momentum to the global artificial intelligence boom.",
+    "**Background.** The full-year surplus in 2025 was $1.18 trillion. Washington accuses China of industrial overproduction, Al Jazeera noted, and Trump said on Thursday he would extend the trade truce with Beijing. China is India's largest source of imports, so goods diverted from the US and Europe can hit Indian makers of steel, chemicals and electronics.",
+    "**The numbers.** Consumer prices rose 0.6% in November and producer prices 5.3%, according to China Daily. Market Intel Labs called the CPI figure the weakest since July.",
+    "**What it means.** Economists expect export growth to cool next year. A huge surplus keeps pressure on China's trading partners, including the EU, which plans tariffs and export curbs to reduce its dependence on China, Bloomberg reported this week."
+   ],
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/economy/china-economy/article/3377216/china-exports-jump-302-imports-surge-418-november-trade-surplus-nears-record"
+    },
+    {
+     "name": "China Daily",
+     "url": "https://global.chinadaily.com.cn/a/202612/09/WS6b18e198e4b03ebf851a12d5.html"
+    },
+    {
+     "name": "Market Intel Labs",
+     "url": "https://marketintellabs.com/research/china-cpi-weakest-since-july"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/eu-to-launch-tariff-export-curb-plan-to-break-china-dependence"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "adobe-guidance",
+   "section": "econ-gl",
+   "time": "Thu, Dec 10 (US)",
+   "headline": "Adobe beats forecasts, but a weak 2027 outlook hits the shares",
+   "gist": "It guided next year's revenue about $1 billion below what analysts expected.",
+   "what": "Adobe's fourth-quarter revenue rose 10.8% to **$6.87 billion**, beating estimates, but it guided fiscal 2027 revenue to about $28 billion, roughly $1 billion below forecasts. Shares fell about 3.5% on Thursday.",
+   "bullets": [
+    "Recurring revenue growth is guided at only about 3%",
+    "At least eight brokers cut targets; Bernstein downgraded",
+    "The stock is down about 43% this year"
+   ],
+   "why": "Adobe is a test of whether AI helps or hurts big software firms, a question hanging over tech stocks worldwide.",
+   "more": [
+    "**The details.** Earnings were $6.38 a share against $6.33 expected, GazeWire reported. Ending annual recurring revenue grew 9.5%, short of the company's 10.2% target. For 2027 Adobe guided total growth of about 6% and roughly flat Creative revenue. Bernstein cut its target to $215 from $373, saying there are \"few possible catalysts\".",
+    "**Background.** Adobe had beaten estimates for eight straight quarters but its shares fell after five of those reports, FMP noted before the results. Investors want proof that AI supports rather than undermines its subscription business.",
+    "**The numbers.** Operating cash flow was $10.45 billion in fiscal 2026, and Adobe spent $8.84 billion on buybacks. The shares traded at $200.90 at 3:06 pm New York time, about 11.7 times earnings.",
+    "**What it means.** The bear case is that slowing recurring revenue and flat Creative sales mean share losses to AI-driven rivals. Baird argues buybacks can still deliver mid-teens earnings growth."
+   ],
+   "sources": [
+    {
+     "name": "GazeWire",
+     "url": "https://gazewire.com/economy/capital-markets/adobe-beats-q4-again-but-fy2027-guidance-resets-the-growth-debate"
+    },
+    {
+     "name": "FMP",
+     "url": "https://financialmodelingprep.com/market-news/adobe-nasdaq-adbe-prepares-for-q4-earnings-amid-ai-scrutiny"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "figures": "Adobe −3.5% · FY27 revenue guide ~$28B"
+  },
+  {
+   "id": "oracle-preview",
+   "section": "econ-gl",
+   "time": "Thu, Dec 10 (US)",
+   "headline": "Oracle reports Monday, with its heavy spending in focus",
+   "gist": "Analysts expect 30%-plus growth, but capital spending is the worry.",
+   "what": "Oracle reports fiscal second-quarter results after the US close on **December 14**, with analysts expecting $1.89 a share on revenue of $21.30 billion. Its shares are down about 50% this year.",
+   "bullets": [
+    "Revenue is expected to grow 30% to 34%",
+    "Last quarter its capital spending exceeded its operating income",
+    "Shares fell the day after 9 of its last 15 December reports"
+   ],
+   "why": "Oracle's spending and debt are a test case for the AI investment boom that drives global tech stocks.",
+   "more": [
+    "**The details.** Zacks Investment Research expects revenue growth of 30% to 34% in both constant currency and dollars, FMP reported. Seeking Alpha said the results could offer clues about Oracle's credit quality, though concerns are unlikely to be settled in a single quarter.",
+    "**Background.** Last quarter Oracle spent more on capital expenditure than its operations brought in. That is why spending may draw more attention than growth or earnings this time. The Motley Fool noted that the shares traded near $97, about half their level at the start of the year.",
+    "**The numbers.** Analysts expect earnings of $1.89 a share and revenue of $21.30 billion. Recent data and management comments suggest pressure on free cash flow should ease through the rest of fiscal 2027, according to Seeking Alpha.",
+    "**What it means.** After Thursday's selloff in AI and chip stocks, Oracle's report will be read as a test of whether heavy capital spending can be funded as rates rise. Its history of falling after December reports adds to the risk."
+   ],
+   "sources": [
+    {
+     "name": "FMP",
+     "url": "https://financialmodelingprep.com/market-news/oracle-q2-2027-earnings-report-analyst-estimates-stock-decline"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "watch": "Results after the US close, Mon Dec 14 (Tue morning IST)"
+  },
+  {
+   "id": "us-retail-warnings",
+   "section": "econ-gl",
+   "time": "Thu, Dec 10 (US)",
+   "headline": "Birkenstock plunges 23% as US retailers warn on holiday demand",
+   "gist": "Weak US holiday sales hit Birkenstock, Lovesac, Oxford and J.Jill.",
+   "what": "Birkenstock shares fell **23%** to $25.01 after it forecast revenue growth of just 5–6% for fiscal 2027, down from 15%. CEO Oliver Reichert blamed weak US holiday demand that left too many clogs unsold.",
+   "bullets": [
+    "Q4 revenue rose 16% to €610 million, just above estimates",
+    "Furniture maker Lovesac's sales fell 12.5%; it cut its outlook",
+    "J.Jill fell 25% and Oxford Industries halved its profit forecast"
+   ],
+   "why": "Weak US holiday spending is a warning for consumer brands and for exporters selling to American shoppers.",
+   "more": [
+    "**The details.** Birkenstock cited a more promotional US market and a weak start to holiday sales, which left high inventory, especially of its Boston Taupe clogs, FMP reported. Reichert called the problems temporary but said fixes would slow growth next year. William Blair downgraded the stock to Market Perform.",
+    "**Background.** The outlook fell below analysts' revenue forecast of €2.68 billion. Excluding tariff refunds, adjusted gross margin fell 30 basis points and adjusted earnings per share slipped to €0.51 from €0.52.",
+    "**The numbers.** Lovesac's net loss widened to $13.4 million. Oxford, owner of Tommy Bahama, cut its adjusted earnings forecast to $0.80–1.00 a share from $1.60–2.00, with CEO Thomas Chubb saying shoppers remain selective. J.Jill CEO Mary Coyne said early momentum did not carry through.",
+    "**What it means.** Several US retailers reported the same problem in one week: shoppers spending less and stores cutting prices. With inflation at 3.7% and wages rising 3%, American consumers are stretched."
+   ],
+   "sources": [
+    {
+     "name": "FMP",
+     "url": "https://financialmodelingprep.com/market-news/birkenstock-holding-plc-nyse-birk-downgraded-weaker-outlook-inventory-concerns"
+    },
+    {
+     "name": "FMP",
+     "url": "https://financialmodelingprep.com/market-news/the-lovesac-company-nasdaq-love-reports-wider-q3-loss-and-lowers-outlook"
+    },
+    {
+     "name": "FMP",
+     "url": "https://financialmodelingprep.com/market-news/oxford-industries-nyse-oxm-reports-wider-quarterly-loss-cuts-forecast"
+    },
+    {
+     "name": "FMP",
+     "url": "https://financialmodelingprep.com/market-news/j-jill-nyse-jill-price-target-cut-after-disappointing-q3-results"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "figures": "Birkenstock −23% · J.Jill −25%"
+  },
+  {
+   "id": "oil-dec11",
+   "section": "econ-gl",
+   "time": "Today, Fri Dec 11",
+   "headline": "Brent hovers near $90 as Iran tensions offset rising US stocks",
+   "gist": "Higher US crude stocks weighed, while Hormuz attacks gave support.",
+   "what": "Brent crude was at **$89.19** early Friday, down 1.1%, after settling at $90.18 on Thursday. A bigger-than-expected rise in US crude and fuel stocks weighed, while attacks on shipping near Hormuz gave support.",
+   "bullets": [
+    "WTI January futures were at $82.54 on Thursday afternoon",
+    "US EIA sees Brent averaging $85 in 2027, down from $96 this year",
+    "Iran is shutting schools in five provinces to save energy"
+   ],
+   "why": "Oil is India's biggest import, so prices near $90 shape inflation, the rupee and the fiscal maths.",
+   "more": [
+    "**The details.** Brent February futures traded at $90.41 around 3:30 pm IST on Thursday with modest losses, Kotak Neo reported, after a sharper-than-expected rise in US crude and fuel inventories. Continued attacks on commercial shipping in the Strait of Hormuz offered some support. AP said Brent settled up 0.5% at $90.18.",
+    "**Background.** Prices have swung between roughly $72 and $114 since February, when the US war with Iran began and disrupted oil shipments, AP reported this week. Secretary of State Marco Rubio said on Wednesday that Iran \"can get none of their energy to market.\"",
+    "**The numbers.** FMP data showed Brent at $89.19 early Friday, well below its 50-day average of $100.1. The EIA forecast for 2027 was reported in Al Jazeera's live coverage.",
+    "**What it means.** HDFC Securities' Dilip Parmar said softer crude is one reason the dollar's gains against the rupee should stay capped. A lasting break below $90 would ease pressure on India's import bill."
+   ],
+   "sources": [
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade/"
+    },
+    {
+     "name": "Associated Press (via WSVN)",
+     "url": "https://wsvn.com/news/us-world/us-stocks-tumble-inflation-worries/"
+    },
+    {
+     "name": "Associated Press (via AJC)",
+     "url": "https://www.ajc.com/news/2026/12/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+    },
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "figures": "Brent $89.19 · WTI $82.54"
+  },
+  {
+   "id": "accenture-ai-squeeze",
+   "section": "econ-gl",
+   "time": "Wed, Dec 9 (US)",
+   "headline": "Accenture trades 32% below its peak as AI clouds IT services",
+   "gist": "TD Cowen raised its target to $230, still below the share price.",
+   "what": "Accenture's shares closed on Monday at $247.95, **32.25%** below their February 2025 close of $365.96, as investors weigh whether AI tools cut demand for billable services. TD Cowen raised its target to $230, below the market price.",
+   "bullets": [
+    "Fiscal 2026 revenue rose 6.47% to $74.18 billion",
+    "It returned a record $11.5 billion to shareholders",
+    "It narrowed its growth outlook to 3–4% in local currency"
+   ],
+   "why": "Accenture competes with Indian IT firms for the same clients, so its outlook is read as a signal for TCS, Infosys and peers.",
+   "more": [
+    "**The details.** TD Cowen's $230 target came when the stock traded at $251.95, about 8.7% above it, FMP reported. A $1,000 investment five years ago would be worth less than $800, according to 24/7 Wall Street.",
+    "**Background.** CEO Julie Sweet said on an October call: \"We are definitely giving more productivity due to AI.\" Federal work cut fiscal 2026 growth by about one percentage point.",
+    "**The numbers.** Non-GAAP earnings per share were $13.97 and free cash flow $11.62 billion. The company booked 141 client deals worth at least $100 million each in the year.",
+    "**What it means.** The question for the whole IT services industry is whether AI shrinks the hours clients pay for. Indian IT stocks swung sharply this week as funds moved between AI hardware and services, and fell 1.85% on Thursday. Investors in TCS, Infosys and Wipro watch Accenture closely, because it competes for the same big outsourcing contracts."
+   ],
+   "sources": [
+    {
+     "name": "FMP",
+     "url": "https://financialmodelingprep.com/market-news/td-cowen-raises-price-target-for-accenture-amidst-financial-performance"
+    },
+    {
+     "name": "Angel One",
+     "url": "https://angelone.in/news/market-updates/top-gainers-and-losers-on-december-10-2026-bel-and-m-m-gain-while-reliance-drops-over-3"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "boj-dec-hike-poll",
+   "section": "econ-gl",
+   "time": "Thu, Dec 10",
+   "headline": "All 70 economists now expect a Bank of Japan hike next week",
+   "gist": "A Reuters poll sees rates reaching 2% by the end of 2027 as the yen slides.",
+   "what": "All 70 economists in a Reuters poll expect the Bank of Japan to raise rates by a quarter point to **1.5%** at its December 17–18 meeting. The median now sees 2% by the end of 2027, up from 1.75% a month ago.",
+   "bullets": [
+    "The yen slid back above 160 per dollar",
+    "Japan has spent $168 billion this year to support the yen",
+    "47 of 65 economists expect 1.75% by end-March"
+   ],
+   "why": "Higher Japanese rates can pull global money home and unsettle markets, including India's.",
+   "more": [
+    "**The details.** Governor Kazuo Ueda signalled a strong chance of a December hike in a late-November speech, Reuters reported. A December move would keep the BOJ on a once-a-quarter pace, faster than the six-to-12-month gaps it used before, and is partly meant to support the yen.",
+    "**Background.** The policy rate is already at a 31-year high. The economy unexpectedly shrank last quarter, but inflation remains above target. Last week the yen touched a four-month low of 161.47 per dollar.",
+    "**The numbers.** Over 40% of economists, 20 of 47, now see a 2% peak rate, up from 32%. Nearly 60% expect dovish successors for two hawkish board members whose terms end in July.",
+    "**What it means.** Mizuho Research's Yusuke Koshiyama said there are \"no signs at this point financial conditions have tightened noticeably\". With the Fed also hiking faster, the yen may stay weak even after the BOJ moves."
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via WKZO)",
+     "url": "https://wkzo.com/2026/12/09/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "since": "The full Reuters poll shows all 70 economists expect the hike, a 2% end-2027 rate, and the yen back above 160."
+  },
+  {
+   "id": "israel-eisenkot-vote",
+   "section": "world",
+   "time": "Thu, Dec 10",
+   "headline": "Eisenkot sworn in as Israel's prime minister, ousting Netanyahu",
+   "gist": "The Knesset approved his government 58–50, ending Netanyahu's 19 years in power.",
+   "what": "The Knesset approved Gadi Eisenkot's government **58–50** with 11 abstentions on Thursday, ending Benjamin Netanyahu's 19 years in power. The new government was sworn in right after the vote.",
+   "bullets": [
+    "Arab-led Ra'am backed him; the Joint List's 11 members abstained",
+    "Lieberman takes defence, Lapid foreign affairs, Golan national security",
+    "He sees no immediate need to resume US-Israeli strikes on Iran"
+   ],
+   "why": "Israel's stance on Iran and Gaza drives Gulf risk, oil prices and India's diaspora and trade interests in the region.",
+   "more": [
+    "**The details.** Eisenkot, 66, a former military chief who leads the Yashar party, called for \"unity in Israeli society\" and condemned attacks on Palestinian citizens of Israel, Al Jazeera reported. He said \"the war fronts are still open\" in Gaza and with Iran, and pledged to stop Iran getting nuclear weapons. A committee to investigate the October 7, 2023 attacks will be set up this week.",
+    "**Background.** In the October 27 election Netanyahu's bloc won 53 seats and Eisenkot's 48, short of 61. Netanyahu, who faces corruption charges, said the government was built on \"lies\" and vowed to return. Trump had predicted Eisenkot would be \"excellent\".",
+    "**The numbers.** Gaza's Health Ministry reports more than 74,800 Palestinians killed in the war, despite a ceasefire since October 2025. Eisenkot has called the two-state principle \"a mistake\".",
+    "**What it means.** Analysts quoted by Al Jazeera expect little change toward Palestinians. For markets, his reluctance to resume strikes on Iran is the signal to watch."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
+    {
+     "name": "The World in Summary",
+     "url": "https://www.worldinsummary.com/editions/2026-12-10/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "top": true,
+   "rank": 5,
+   "must": "Gadi Eisenkot ousts Netanyahu, winning Israel's Knesset vote **58–50**.",
+   "since": "Eisenkot won the confidence vote 58–50 and was sworn in, ending Netanyahu's 19-year rule."
+  },
+  {
+   "id": "putin-year-end-presser",
+   "section": "world",
+   "time": "Thu, Dec 10",
+   "headline": "Putin says Donetsk will fall but sets no date to end the war",
+   "gist": "At his year-end news conference he claimed big gains that war monitors dispute.",
+   "what": "At his year-end news conference Vladimir Putin said the capture of all of Donetsk is \"inevitable\" and that Russia aims to finish it by spring. He gave **no timeline** for ending the war.",
+   "bullets": [
+    "He claimed gains of 8,100 sq km; ISW counts just under 600",
+    "He said Russia \"never planned\" to attack Europe",
+    "Rubio said he did not like Zelenskyy's recent comments"
+   ],
+   "why": "A longer war keeps energy markets and sanctions on Russian oil in play, which matters for India's crude bill.",
+   "more": [
+    "**The details.** Putin said Ukrainian forces control only about 8% of Donetsk and that Russia holds the \"strategic initiative\", Al Jazeera reported. He did not mention the US-mediated talks, in which envoys Jared Kushner and Steve Witkoff have travelled between Moscow and Kyiv. He said Trump asked him not to put Coca-Cola's Russian assets under state management, and he agreed.",
+    "**Background.** Ukraine's commander-in-chief Mykhailo Drapatyi said on Sunday the army had largely repelled Russian advances. Putin said Russia would decide its next steps after taking Donetsk and promised to strengthen forces in Kaliningrad.",
+    "**The numbers.** The Institute for the Study of War puts proven Russian gains at just under 600 sq km, against Putin's claim of 8,100. Putin said Russia's nuclear arsenal exceeds NATO's; the Federation of American Scientists estimates about 4,400 Russian warheads.",
+    "**What it means.** With no end date and no mention of talks, a quick deal looks unlikely. US Secretary of State Marco Rubio, at his own year-end briefing, said \"I don't like hearing him make those comments\" about Zelenskyy."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
+    },
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/178053/early-edition-december-10-2026/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "modi-canada-visit",
+   "section": "world",
+   "time": "Today, Fri Dec 11",
+   "headline": "Modi heads to Canada; a trade deal tops the agenda",
+   "gist": "His first bilateral visit since 2015 includes a Toronto rally and talks with Carney.",
+   "what": "PM Narendra Modi visits Canada on **December 11–12**, his first bilateral visit since 2015, addressing the diaspora in Toronto and meeting PM Mark Carney in Ottawa. Both sides are widely expected to announce the end of free-trade talks.",
+   "bullets": [
+    "Over 30,000 expected at Toronto's Rogers Centre",
+    "Target: bilateral trade of $70 billion by 2030",
+    "Next stops: G20 in Miami on Dec 14–15, then Belgium"
+   ],
+   "why": "A trade deal would open Canadian markets for Indian goods and reset ties strained in recent years.",
+   "more": [
+    "**The details.** The agenda covers trade and investment, energy, critical minerals, defence, education and people-to-people ties, Outlook India reported. Canada's trade minister Maninder Sidhu named aerospace, agri-food and clean energy as sectors likely to benefit from a Comprehensive Economic Partnership Agreement. Carney did not say whether he would attend the Toronto rally.",
+    "**Background.** Carney visited India in March 2026 as the two countries rebuilt ties, and he describes them as building \"a new partnership for a new era\". He said re-engagement on security concerns had \"made progress\". Modi's four-nation tour began in Prague.",
+    "**The numbers.** Foreign Minister Anita Anand noted nearly 80 years of diplomatic relations. Sidhu cited India's market of more than 1.4 billion consumers.",
+    "**What it means.** A concluded trade deal would be the visit's headline. Foreign Secretary Vikram Misri is likely in Modi's entourage, Deccan Herald reported, weeks before he hands over to Pavan Kapoor."
+   ],
+   "sources": [
+    {
+     "name": "Outlook India",
+     "url": "https://www.outlookindia.com/international/will-carney-attend-pm-modis-toronto-diaspora-rally-canadian-pm-dodges-question-ahead-of-dec-11-event"
+    },
+    {
+     "name": "Dainik Jagran English",
+     "url": "https://english.dainikjagranmpcg.com/top-stories/december-11-2026-top-national-and-international-news/article-50386"
+    },
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/india/vikram-misris-extended-tenure-cut-short-ajit-dovals-deputy-pavan-kapoor-appointed-as-new-foreign-secretary-4248390"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "patel-moscow-trip",
+   "section": "world",
+   "time": "Thu, Dec 10",
+   "headline": "FBI chief Kash Patel makes a surprise trip to Moscow",
+   "gist": "It is the first visit by an FBI director since Robert Mueller's in 2013.",
+   "what": "FBI Director Kash Patel travelled to Moscow on Sunday and met Russian officials, the first visit by an FBI director since Robert Mueller's in **2013**. Attorney General Todd Blanche said they discussed cybersecurity.",
+   "bullets": [
+    "Two sources said he met FSB chief Alexander Bortnikov",
+    "The FBI said he completed \"counterpart engagements\"",
+    "Hackers stole data on 100,000+ people from the FBI this year"
+   ],
+   "why": "US-Russia security contacts are a sign of how Washington is handling Moscow while the Ukraine war goes on.",
+   "more": [
+    "**The details.** Axios first reported the unannounced trip, citing sources, and an FBI spokesperson confirmed only \"counterpart engagements\", Just Security's summary said. France 24 reported that Patel held talks with Russian law-enforcement counterparts, according to Blanche.",
+    "**Background.** The visit comes amid a wave of AI-driven cyberattacks. The FBI warned this week that hackers can now strike in under three hours. Rep. Jamie Raskin said the hacking group ShinyHunters stole data on more than 100,000 people when it broke into the FBI earlier this year.",
+    "**The numbers.** Raskin said the final count of people affected would \"likely be significantly higher\". The stolen material reportedly includes security-clearance files on White House staff, judges and congressional aides, Reuters reported.",
+    "**What it means.** No details of any agreement were released. The trip came the same week Putin said Russia never planned to attack Europe, and it is likely to draw questions in Congress."
+   ],
+   "sources": [
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/178053/early-edition-december-10-2026/"
+    },
+    {
+     "name": "The World in Summary",
+     "url": "https://www.worldinsummary.com/editions/2026-12-10/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "us-shutdown-house-vote",
+   "section": "world",
+   "time": "Today, Fri Dec 11",
+   "headline": "US shutdown deadline hits tonight as the Senate weighs the House bill",
+   "gist": "Senate leader John Thune says the Senate will move the House-passed stopgap.",
+   "what": "US government funding runs out at the end of **Friday**, and Senate Majority Leader John Thune said the Senate plans to take up the House-passed stopgap. The House passed it 344–74 on Wednesday.",
+   "bullets": [
+    "The House bill funds the government into March 2027",
+    "The Senate's own year-end plan failed to advance on Wednesday",
+    "Democrats take control of Congress on January 3"
+   ],
+   "why": "A shutdown would add to uncertainty in US markets, which set the tone for Indian stocks.",
+   "more": [
+    "**The details.** CBS News reported Thune's plan but gave no timing for a vote. The House bill also includes full-year funding for the legislative branch, military construction and veterans affairs, the Washington Post reported, via Just Security.",
+    "**Background.** The Republican-led Senate failed on Wednesday to advance a year-end spending bill that would have averted a shutdown, Al Jazeera reported. Democrats have pledged to use funding fights to press the administration to end the war with Iran. A stopgap, or continuing resolution, keeps agencies running at current spending levels until a set date.",
+    "**The numbers.** Without new legislation or another temporary measure, a funding gap begins on December 12, Dainik Jagran English noted. That is Saturday morning in India.",
+    "**What it means.** US stocks already fell about 3% on Thursday on inflation worries. A shutdown would add another source of uncertainty as markets head into the weekend. In a shutdown, non-essential federal workers are sent home and some US data releases can be delayed."
+   ],
+   "sources": [
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/178053/early-edition-december-10-2026/"
+    },
+    {
+     "name": "The World in Summary",
+     "url": "https://www.worldinsummary.com/editions/2026-12-10/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure"
+    },
+    {
+     "name": "Dainik Jagran English",
+     "url": "https://english.dainikjagranmpcg.com/top-stories/december-11-2026-top-national-and-international-news/article-50386"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "since": "The Senate's own plan failed on Wednesday; Thune now says the Senate will take up the House bill before tonight's deadline."
+  },
+  {
+   "id": "iran-energy-squeeze",
+   "section": "world",
+   "time": "Thu, Dec 10",
+   "headline": "Iran shuts schools in five provinces as war drains its energy",
+   "gist": "Rubio says Iran is \"paying a price\" as the US blockade bites.",
+   "what": "Iran is closing schools and universities in at least **five provinces** to save energy after nine months of war with the US, Al Jazeera reported. Secretary of State Marco Rubio said Iran \"can get none of their energy to market\".",
+   "bullets": [
+    "West Azerbaijan moves classes online until Dec 21",
+    "Tehran faces two-hour power cuts on some days",
+    "Iran's army says an attack is \"not zero\" probability"
+   ],
+   "why": "Iran's energy crisis and the US blockade keep Gulf supply risks alive for oil-importing India.",
+   "more": [
+    "**The details.** East Azerbaijan, Kermanshah, Lorestan and Gilan announced the same steps as West Azerbaijan, an AFP tally showed. Iran declared a nationwide holiday on Wednesday to save resources.",
+    "**Background.** Iran's gas shortages worsened after the war began in late February with US and Israeli strikes on infrastructure, including gas facilities. Rubio said there are no major combat operations now and the US is prioritising economic pressure, while defending shipping in Hormuz \"on a daily and nightly basis.\"",
+    "**The numbers.** The US imposed new sanctions on dozens of Iran-linked targets this week, Al Jazeera's live blog reported, and the US mission to the UN said \"Operation Economic Outcast will not stop until this regime stands completely alone.\"",
+    "**What it means.** Trump said the US is \"in the process of winning the war\" and cannot withdraw. Army spokesman Amir Akraminia said a deal looks unlikely and \"the probability of a military attack is not zero.\""
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "skorea-chief-justice",
+   "section": "world",
+   "time": "Thu, Dec 10",
+   "headline": "South Korea impeaches its chief justice for the first time",
+   "gist": "Parliament voted 169–4 over his handling of martial-law cases.",
+   "what": "South Korea's parliament voted **169–4** to impeach Supreme Court Chief Justice Jo Hee-de over his handling of martial-law cases, a first in its modern history. He is suspended pending a Constitutional Court trial.",
+   "bullets": [
+    "The opposition People Power Party boycotted the vote",
+    "The court has 180 days; at least six justices must back removal",
+    "A UN rapporteur said she was alarmed by the move"
+   ],
+   "why": "Political turmoil in a big Asian economy can unsettle regional markets that move with India's.",
+   "more": [
+    "**The details.** Of 180 lawmakers who voted, 169 backed the motion, 4 opposed, 3 abstained and 4 ballots were invalid, Al Jazeera reported. Some opposition lawmakers were pushed to the ground after security staff entered the chamber, and several were taken to hospital. Chun Dae-yup will act as chief justice.",
+    "**Background.** The Democratic Party accuses Jo of failing to act after former president Yoon Suk-yeol's December 2024 martial-law bid, rushing a case against now-President Lee Jae Myung, and misusing funds. Yoon has been sentenced to life for insurrection.",
+    "**The numbers.** The only earlier attempt, in 1985 under military rule, failed. Last week 46 chief judges warned that politically motivated impeachments threaten judicial independence.",
+    "**What it means.** Jo, 69, called the grounds \"unjust\" and warned the move could disrupt the courts and people's right to a swift trial. The opposition calls it political retaliation."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
+    },
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/178053/early-edition-december-10-2026/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "pillay-nobel",
+   "section": "world",
+   "time": "Thu, Dec 10",
+   "headline": "Nobel laureate Navi Pillay urges support for the ICC",
+   "gist": "The former UN rights chief received the 2026 Peace Prize in Oslo.",
+   "what": "Navi Pillay, the former UN human rights chief and international judge, received the **2026 Nobel Peace Prize** for her human rights work. She urged countries that back the International Criminal Court to give it practical help as it faces US sanctions.",
+   "bullets": [
+    "She suggested funding and help with financial payments",
+    "That includes ways to work around the US sanctions",
+    "The ceremony was held in Oslo on December 10"
+   ],
+   "why": "The fight over the ICC tests how far US sanctions reach into global institutions and finance.",
+   "more": [
+    "**The details.** Pillay said countries supporting the court should go beyond words, Reuters reported, as summarised by Just Security, suggesting funding and help with making financial payments, including ways to work around the sanctions.",
+    "**Background.** Pillay is a South African jurist and a former UN High Commissioner for Human Rights, Dainik Jagran English noted, and was recognised for contributions to peace and international law. The World in Summary described her as a former International Criminal Court judge.",
+    "**The numbers.** The prize ceremony took place in Oslo on December 10, Human Rights Day. The ICC faces US sanctions that complicate payments to and from the court.",
+    "**What it means.** Her call puts pressure on European backers of the court to find practical ways to keep it running. It also sets up a test of how far countries will go to shield an institution from US sanctions."
+   ],
+   "sources": [
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/178053/early-edition-december-10-2026/"
+    },
+    {
+     "name": "The World in Summary",
+     "url": "https://www.worldinsummary.com/editions/2026-12-10/"
+    },
+    {
+     "name": "Dainik Jagran English",
+     "url": "https://english.dainikjagranmpcg.com/top-stories/december-11-2026-top-national-and-international-news/article-50386"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "nipah-telangana",
+   "section": "india",
+   "time": "Thu, Dec 10",
+   "headline": "Nipah kills five in Telangana; 692 people quarantined",
+   "gist": "Three deaths in Jagtial and two in Karimnagar; toddy from palm sap is the suspected source.",
+   "what": "A Nipah outbreak has killed **five people** in Telangana, three in Jagtial and two in Karimnagar, and 692 contacts are in quarantine or isolation. Health officials suspect toddy made from date palm sap as the source.",
+   "bullets": [
+    "398 people are in home quarantine and 294 in hospital isolation",
+    "58 of 64 samples tested so far came back negative",
+    "Jagtial has banned toddy sales for a week"
+   ],
+   "why": "Nipah has no approved vaccine or cure, so fast tracing decides whether a cluster stays small.",
+   "more": [
+    "**The details.** Chief Minister Revanth Reddy and Health Minister Damodar Rajanarasimha reviewed the response, MLQ reported. A mobile lab from Pune's National Institute of Virology has been set up, and Gandhi Hospital in Hyderabad has a dedicated isolation facility. Contacts of each patient are being traced and tested.",
+    "**Background.** Nipah spreads from fruit bats, often through food or drink they have touched, such as raw palm sap, and then between people through close contact. India had cases in West Bengal in January and in Kerala in June this year.",
+    "**The numbers.** The World Health Organization puts Nipah's death rate at 40% to 75%. Dr Neetu Jain, quoted by MLQ, said quick isolation of contacts is the best defence while samples are tested.",
+    "**What it means.** Most tests so far are negative, which is a good sign. Officials will watch the next two weeks, the usual incubation window, for any new cases."
+   ],
+   "sources": [
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/nipah-kills-five-in-telangana-as-692-people-go-into-quarantine-or-isolation/"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "top": true,
+   "rank": 9,
+   "must": "Nipah kills **five** in Telangana; 692 quarantined as officials suspect toddy from palm sap."
+  },
+  {
+   "id": "pavan-kapoor-fs",
+   "section": "india",
+   "time": "Thu, Dec 10",
+   "headline": "Pavan Kapoor named foreign secretary, cutting Misri's term short",
+   "gist": "The deputy NSA takes over on Dec 30 with an extension to December 2028.",
+   "what": "The government named deputy national security adviser **Pavan Kapoor** as the next foreign secretary from December 30. Vikram Misri's extension, which ran to July 2027, has been cut short.",
+   "bullets": [
+    "Kapoor's service is extended to December 29, 2028",
+    "He was due to retire on December 31",
+    "He has been Ajit Doval's deputy since July 2024"
+   ],
+   "why": "The foreign secretary runs India's diplomacy day to day, including trade talks with the US and EU.",
+   "more": [
+    "**The details.** The Appointments Committee of the Cabinet approved the move on December 9, Deccan Herald reported. Kapoor, a 1990-batch Indian Foreign Service officer, would otherwise have retired at the end of this month, so his term has been extended by three years.",
+    "**Background.** Kapoor served as ambassador to Russia, the UAE and Israel before moving to the National Security Council Secretariat as deputy NSA in July 2024. Misri, who became foreign secretary in July 2024, had his term extended to July 2027 last year.",
+    "**The numbers.** Kapoor's term now runs just under three years, from December 30, 2026 to December 29, 2028. Misri leaves about 19 months before his extension was due to end.",
+    "**What it means.** Kapoor's Russia and Gulf experience comes as India balances its ties with Moscow against US pressure on oil. No reason was given for ending Misri's term early."
+   ],
+   "sources": [
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/india/vikram-misris-extended-tenure-cut-short-ajit-dovals-deputy-pavan-kapoor-appointed-as-new-foreign-secretary-4248390"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "cyber-apps-49-arrests",
+   "section": "india",
+   "time": "Wed, Dec 9",
+   "headline": "49 held in crackdown on fake government apps used for fraud",
+   "gist": "The home ministry's cybercrime centre raided 38 places in eight states.",
+   "what": "The Indian Cyber Crime Coordination Centre (I4C) arrested **49 people** in raids across 38 locations in eight states from December 1 to 3. The gang used fake apps posing as government services to steal money.",
+   "bullets": [
+    "Jharkhand had 17 arrests, Rajasthan 11 and Bihar 10",
+    "98 phones and 10 laptops were seized",
+    "Fake APK files posed as official government apps"
+   ],
+   "why": "Fake app links on WhatsApp and SMS are now one of the most common ways Indians lose money online.",
+   "more": [
+    "**The details.** The fraudsters sent links to APK files, Android apps installed outside the Play Store, that looked like government or bank apps. Once installed, the apps read messages and one-time passwords. Home Minister Amit Shah highlighted the operation, Inc42 reported.",
+    "**Background.** I4C, set up under the Ministry of Home Affairs, coordinates cybercrime work across state police forces. Many of these gangs run from small towns in Jharkhand, Bihar and Rajasthan.",
+    "**The numbers.** Indians lost ₹3,588.2 crore in 5.83 lakh such cases between FY22 and FY26. There were 26,268 complaints about malicious APKs in 2026, involving ₹133 crore. India's fraud rate of 7.1% is almost twice the 3.8% global figure cited.",
+    "**What it means.** Never install an app from a link. Use only the Play Store or App Store, and report fraud on 1930. Banks also warn customers never to share one-time passwords, even with callers who claim to be from the bank or the police."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/mha-cracks-down-on-cybercrime-syndicate-49-arrested-across-8-states/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "gujarat-ats-arrests",
+   "section": "india",
+   "time": "Thu, Dec 10",
+   "headline": "Gujarat ATS arrests three for online terror recruitment",
+   "gist": "Police say they recruited youths for a group called Khilafat-e-Hind over Instagram and WhatsApp.",
+   "what": "Gujarat's Anti-Terrorism Squad arrested **three men** accused of radicalising and recruiting young people online for a group called Khilafat-e-Hind. Police found literature by Jaish-e-Mohammed chief Masood Azhar.",
+   "bullets": [
+    "Recruitment ran over Instagram and WhatsApp groups",
+    "Police say targets included railway stations and petrol pumps",
+    "No Pakistani handlers have been found so far"
+   ],
+   "why": "It shows how terror recruitment has moved to social media, which is harder for police to track.",
+   "more": [
+    "**The details.** The ATS said the three shared extremist material in closed groups and tried to draw young men into the network, india.com reported. Officers recovered phones with literature linked to Masood Azhar. Reports citing NDTV said the group had discussed attacks on railway stations, petrol pumps and government offices.",
+    "**Background.** Police say the accused used closed chat groups to share material and pick out young men who might be drawn in. Jaish-e-Mohammed is a Pakistan-based group banned in India.",
+    "**The numbers.** Three men are in custody. Police have not said how many people the group reached online or how long it had been active.",
+    "**What it means.** Investigators are now checking the accused's contacts and money trail. The finding that there were no foreign handlers suggests a home-grown cell, but police said the probe is still at an early stage."
+   ],
+   "sources": [
+    {
+     "name": "India.com",
+     "url": "https://www.india.com/news/india/terror-recruitment-racket-busted-gujarat-ats-arrests-3-over-online-radicalisation-8551870/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "thirupparankundram-sc",
+   "section": "india",
+   "time": "Thu, Dec 10",
+   "headline": "Supreme Court bars dargah flag at disputed spot on Madurai hill",
+   "gist": "The flag may go up only inside the dargah during the Urs festival, under CRPF watch.",
+   "what": "The Supreme Court on Thursday barred the Sikandar Dargah on Thiruparankundram hill in Madurai from hoisting its flag at a disputed spot near a tree for the **Urs festival**. The flag may go up only inside the dargah, under CRPF supervision.",
+   "bullets": [
+    "Animal sacrifice and non-vegetarian food are banned on the hill during the festival",
+    "The dargah committee rejected the order and began a sit-in",
+    "Mosques across Tamil Nadu plan protests after Friday prayers"
+   ],
+   "why": "The hill is a flashpoint between Hindu and Muslim groups in Tamil Nadu, and protests are planned today.",
+   "more": [
+    "**The details.** The interim order covers the Santhanakoodu, or Urs, festival, which runs from December 10 to 27, with the main procession on December 26, Particle reported. The committee took its flag down to the mosque at the foot of the hill and said its peaceful sit-in will continue until the court rules again.",
+    "**Background.** The hill has both the ancient Murugan temple and the Hazrat Sultan Sikandar Badusha dargah, and the two sides dispute rights over parts of it. The dargah's lawyer told the court: \"Tomorrow they'll claim entire hill is holy,\" LiveLaw reported. A separate contempt case is also running.",
+    "**The numbers.** The festival lasts 18 days. CRPF personnel stay on the hill to enforce the order.",
+    "**What it means.** DMK chief M K Stalin urged the state to seek a review, while BJP leader K Annamalai pointed to earlier removals of the flag. Watch today's protests in Tamil Nadu."
+   ],
+   "sources": [
+    {
+     "name": "Particle",
+     "url": "https://particle.news/story/supreme-court-bars-dargah-flag-at-thirupparankundram-committee-begins-sit-in"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-10-2026-562040"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "khelo-india-hyderabad",
+   "section": "india",
+   "time": "Today, Fri Dec 11",
+   "headline": "Khelo India Youth Games open in Hyderabad today",
+   "gist": "About 5,900 young athletes compete in 27 sports across six Telangana cities until Dec 22.",
+   "what": "The 8th **Khelo India Youth Games** open today at Hyderabad's Lal Bahadur Shastri Stadium. About 5,914 athletes will compete in 27 sports across six cities in Telangana until December 22.",
+   "bullets": [
+    "Sports Minister Mansukh Mandaviya and CM Revanth Reddy open the Games",
+    "Softball is a full medal sport for the first time",
+    "Sailing and the Telangana martial art Karra Samu are demonstration sports"
+   ],
+   "why": "These Games are where India spots teenage talent for its 2036 Olympic bid.",
+   "more": [
+    "**The details.** Events will be held in Hyderabad, Khammam, Karimnagar, Hanumakonda, Mahabubnagar and Nizamabad, the sports ministry said in a release. Telangana Sports Minister Vakiti Srihari and other state ministers will also attend the opening ceremony.",
+    "**Background.** The Khelo India Youth Games began in 2018 as a national event for under-18 athletes. Medal winners can get scholarships and training support under the Khelo India scheme. Karra Samu is a traditional stick-fighting art from Telangana. Past editions were held in states including Maharashtra, Assam, Haryana, Madhya Pradesh, Tamil Nadu and Bihar, with Maharashtra usually near the top of the medal table.",
+    "**The numbers.** There are 29 sports in all: 27 with medals and two for demonstration. About 1,774 coaches and support staff will travel with the teams over the 12 days.",
+    "**What it means.** The government links the Games to India's goal of hosting the 2036 Olympics. One host city, Karimnagar, is also dealing with the Nipah outbreak."
+   ],
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347383&reg=48&lang=2"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "states-ratify-quota",
+   "section": "politics",
+   "time": "Thu, Dec 10",
+   "headline": "Women's quota amendment clears 14 states, heads to the President",
+   "gist": "Odisha, West Bengal, Uttarakhand and Gujarat ratified it on Thursday, crossing the halfway mark.",
+   "what": "The constitution amendment for **33% reservation** for women in the Lok Sabha and state assemblies has been ratified by 14 states, more than half, and now goes to the President for assent. Odisha, West Bengal, Uttarakhand and Gujarat voted on Thursday.",
+   "bullets": [
+    "The 132nd amendment also adds about 50% more seats",
+    "Kerala's assembly voted to reject the delimitation bill",
+    "The Delimitation (Second) Bill passed the Lok Sabha 363–166"
+   ],
+   "why": "This changes how many seats each state gets and who can contest them, starting with the next elections.",
+   "more": [
+    "**The details.** The states to ratify are Bihar, Assam, Andhra Pradesh, Madhya Pradesh, Manipur, Maharashtra, Arunachal Pradesh, Meghalaya, Mizoram, Chhattisgarh, Odisha, West Bengal, Uttarakhand and Gujarat, WION reported. A constitution amendment that changes the states' share of power needs approval from at least half of them.",
+    "**Background.** The package reserves a third of seats for women and expands the Lok Sabha after a fresh delimitation. Southern states fear that redrawing seats by population will cut their share, since their population has grown more slowly. The women's reservation law was passed in 2023 as the Nari Shakti Vandan Adhiniyam, but it could only take effect after a census and delimitation.",
+    "**The numbers.** The Lok Sabha would grow to 815 members. The Delimitation (Second) Bill passed 363–166, with one abstention.",
+    "**What it means.** Once the President signs, the Delimitation Commission's work begins. Expect a fight over how seats are shared between north and south. Women hold only about 14% of Lok Sabha seats today."
+   ],
+   "sources": [
+    {
+     "name": "WION",
+     "url": "https://www.wionews.com/india-news/fourteen-states-ratify-constitution-132nd-amendment-bill-paving-way-for-presidential-assent-1796927195769"
+    },
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/news/india/keralam-assembly-rejects-resolution-to-ratify-delimitation-bill-calls-it-threat-to-democracy-2026-12-10-1061538"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "top": true,
+   "rank": 8,
+   "must": "Women's quota amendment clears **14 states**; it now goes to the President for assent.",
+   "since": "Four more states ratified on Thursday, taking the total to 14, past the halfway mark."
+  },
+  {
+   "id": "kerala-rejects-delimitation",
+   "section": "politics",
+   "time": "Thu, Dec 10",
+   "headline": "Kerala assembly votes to reject the delimitation bill",
+   "gist": "The ruling UDF and the opposition LDF united against it; the BJP opposed the move.",
+   "what": "Kerala's assembly passed a resolution **rejecting** the delimitation bill and called it a threat to democracy. Chief Minister V D Satheesan moved the motion, and both the UDF and the LDF voted for it.",
+   "bullets": [
+    "The BJP, which backs the bill, opposed the resolution",
+    "Kerala fears losing weight as seats follow population",
+    "Its vote does not stop the amendment, which 14 states have ratified"
+   ],
+   "why": "It is the clearest sign yet of a north–south split over how Parliament's seats will be shared.",
+   "more": [
+    "**The details.** Leader of the Opposition Pinarayi Vijayan backed the resolution, and BJP leader V Muraleedharan criticised it, India TV reported. Speaker Thiruvanchoor Radhakrishnan was in the chair. The resolution calls the bill a threat to democracy.",
+    "**Background.** The bill redraws seats using new census data and grows the Lok Sabha to 815 members. States like Uttar Pradesh, whose populations grew faster, would gain far more seats than Kerala or Tamil Nadu. Seat numbers have been frozen on the basis of the 1971 census since 1976. Tamil Nadu and Karnataka have raised similar fears about losing influence.",
+    "**The numbers.** The gap between Uttar Pradesh's and Kerala's seat counts is about 60 today and could widen to about 90 after delimitation, the report said.",
+    "**What it means.** Kerala cannot block the change alone. But a joint southern front could shape the Delimitation Commission's rules and the debate ahead of the 2029 general election."
+   ],
+   "sources": [
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/news/india/keralam-assembly-rejects-resolution-to-ratify-delimitation-bill-calls-it-threat-to-democracy-2026-12-10-1061538"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "rahul-up-campaign",
+   "section": "politics",
+   "time": "Today, Fri Dec 11",
+   "headline": "Rahul Gandhi starts Congress's UP campaign with a Mathura rally",
+   "gist": "Congress has set up seven committees for the 2027 state election, with Salman Khurshid on the manifesto.",
+   "what": "Rahul Gandhi holds a rally in **Mathura** today to start the Congress campaign for Uttar Pradesh's 2027 assembly election. A second rally is planned in Saharanpur on December 17.",
+   "bullets": [
+    "Congress has formed seven election committees",
+    "Salman Khurshid heads the manifesto committee",
+    "Seat talks with the Samajwadi Party are under way"
+   ],
+   "why": "Uttar Pradesh is India's largest state, and its 2027 vote sets the tone for the 2029 general election.",
+   "more": [
+    "**The details.** UP Congress chief Aradhana Mishra is leading the preparations, The Week reported. The party wants to rebuild its base in western UP before seat-sharing talks with Akhilesh Yadav's Samajwadi Party are settled. Party leader Kunwar Singh Nishad was also quoted on the campaign plans.",
+    "**Background.** Congress won only two of 403 seats in the 2022 UP election. In the 2024 general election it did better as part of the INDIA bloc with the SP. The BJP has ruled Uttar Pradesh since 2017 under Yogi Adityanath and won a second term in 2022.",
+    "**The numbers.** Polls are expected in February and March 2027. UP's 403 assembly seats could rise to about 605 after delimitation.",
+    "**What it means.** Watch the SP seat-sharing deal. A weak Congress share would show the limits of its revival in the Hindi heartland. Mathura and Saharanpur are both in western Uttar Pradesh, where farm issues weigh heavily on voters."
+   ],
+   "sources": [
+    {
+     "name": "The Week",
+     "url": "https://www.theweek.in/news/india/2026/12/06/rahul-gandhi-up-election-campaign.html"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "winter-session-dates",
+   "section": "politics",
+   "time": "Fri, Dec 5",
+   "headline": "Parliament's short winter session runs Dec 21–30",
+   "gist": "Only seven sittings are planned, with a Christmas break; the opposition calls it too short.",
+   "what": "Parliament's winter session will run from **December 21 to 30**, with seven sittings and a break from December 25 to 27, Parliamentary Affairs Minister Kiren Rijiju said. Supplementary spending demands are on the agenda.",
+   "bullets": [
+    "Congress's K C Venugopal said the session is too short",
+    "TMC's Derek O'Brien also objected",
+    "The government plans to seek extra spending approval"
+   ],
+   "why": "A short session leaves little time to debate delimitation, the economy or new bills.",
+   "more": [
+    "**The details.** Rijiju announced the dates, Business Standard reported. Congress's K C Venugopal and TMC's Derek O'Brien both objected to the short schedule and said it leaves too little time for debate.",
+    "**Background.** The winter session usually runs for about three to four weeks from late November. This year it starts late and stops for Christmas. Supplementary demands for grants let the government ask Parliament for extra money beyond what the Budget allowed for the year.",
+    "**The numbers.** There are seven sittings over ten days, with three days off for Christmas.",
+    "**What it means.** Expect the supplementary demands for grants to pass quickly. Opposition parties will try to force debates on prices, jobs and delimitation. Watch for any surprise bills listed for the session. Short sessions often lose more time to protests and adjournments. Delimitation and the women's quota are likely to dominate the opposition's speeches."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/india-news/winter-session-of-parliament-to-be-held-from-dec-21-30-kiren-rijiju-126120500161_1.html"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "changi-airport-hack",
+   "section": "tech",
+   "time": "Thu, Dec 10",
+   "headline": "Changi Airport hack exposes data of about 1.7 million passengers",
+   "gist": "Passport and booking details were taken from a cloud system; no card data was hit.",
+   "what": "Hackers stole passport and booking details of about **1.7 million** passengers from a cloud system used by Singapore's Changi Airport, AsiaOne reported. The airport group said no payment card data was taken.",
+   "bullets": [
+    "The breach was detected on December 6",
+    "The data sat in a cloud environment, the airport group said",
+    "It follows a JAL systems outage that hit 110+ flights on Dec 8"
+   ],
+   "why": "Changi is a key hub for Indians flying to Southeast Asia and Australia, so many Indian travellers may be affected.",
+   "more": [
+    "**The details.** Changi Airport Group (CAG) said in a statement that it found unauthorised access to a cloud environment on December 6 and moved to contain it. It said payment card details were not part of the stolen data.",
+    "**Background.** Asian aviation has had a rough month online. Japan Airlines suffered a systems outage on December 8 that disrupted more than 110 flights. Singapore Airlines earlier reported a breach of about 46,000 records. Changi is one of Asia's busiest airports and a common transit point between India, Australia and Southeast Asia. Singapore law requires major data breaches to be reported to its privacy regulator.",
+    "**The numbers.** About 1.7 million passengers are affected. Passport numbers and booking records were exposed, but card data was not.",
+    "**What it means.** If you flew through Changi recently, be wary of messages that quote your booking and ask for payment or passport scans. Stolen passport data is often used for identity fraud and targeted scams."
+   ],
+   "sources": [
+    {
+     "name": "AsiaOne",
+     "url": "https://www.asiaone.com/singapore/changi-airport-passenger-data-stolen-cybersecurity-incident"
+    },
+    {
+     "name": "Moneycontrol (on X)",
+     "url": "https://x.com/moneycontrolcom/status/2130980855611060371"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "gemini-minis",
+   "section": "tech",
+   "time": "Wed, Dec 9 (US)",
+   "headline": "Google launches Gemini 'minis', AI helpers with their own email",
+   "gist": "Each mini gets its own email address and Drive account so teams can work with it like a colleague.",
+   "what": "Google launched **Gemini minis**, small AI helpers inside Workspace that take on tasks from a simple prompt. Each mini gets its own email address and Google Drive account, TechCrunch reported.",
+   "bullets": [
+    "Personal minis act only for one user, with that user's access",
+    "Team minis handle hand-offs between several people",
+    "Users can now pick which AI model handles each task"
+   ],
+   "why": "Google is racing Meta and OpenAI to put AI agents into everyday office work, which is where most companies will meet them.",
+   "more": [
+    "**The details.** Google calls personal minis \"dedicated extensions of your own Gemini agent\". They run with the user's existing credentials and can reach only the data the user allows. Team minis act as a \"collaborative coworker\". Jamie de Guerre, a senior director of product at Google Cloud AI, said each gets its own accounts so people can work with it like a teammate.",
+    "**Background.** Google unveiled its Gemini agent in October. It now works across Google apps and outside tools such as Slack, and learns from earlier work. Meta launched its Muse avatars this summer, and OpenAI followed with Dots weeks later.",
+    "**The numbers.** Google did not give prices or a country list for the launch.",
+    "**What it means.** An AI helper with its own inbox is a step toward agents that act on their own. Companies will need clear rules on what these agents can see and send."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "ai-hacks-wave",
+   "section": "tech",
+   "time": "Wed, Dec 9",
+   "headline": "AI-assisted hackers knock US state benefit systems offline",
+   "gist": "Attacks hit unemployment systems in at least 17 states; the FBI says break-ins now take under three hours.",
+   "what": "Hackers using AI tools attacked unemployment benefit systems in **at least 17 US states**, and at least seven were taken offline, according to news digests. The FBI said such attacks can now go from break-in to damage in under three hours.",
+   "bullets": [
+    "FBI official Jason Bilnoski gave the three-hour warning",
+    "The ShinyHunters gang is linked to a wave of recent breaches",
+    "Australia's Anthony Albanese called for a global response"
+   ],
+   "why": "AI is making hacks faster and cheaper, which raises risks for Indian banks, government portals and companies too.",
+   "more": [
+    "**The details.** The attacks targeted state systems that pay unemployment benefits, a frequent target for fraud, The World in Summary and Just Security reported. The FBI's Jason Bilnoski said AI has cut the time from break-in to damage to under three hours, leaving defenders little time to respond.",
+    "**Background.** ShinyHunters, a criminal group known for stealing and leaking company data, has been tied to a string of breaches this year. Governments have been warning that AI tools lower the skill needed to run serious attacks.",
+    "**The numbers.** At least 17 states were hit and at least seven systems went offline. The figures come from the digests and may rise as states report.",
+    "**What it means.** Expect pressure for faster patching and joint action between countries, as Albanese urged. Payment and benefit systems everywhere, including India's, are prime targets. For people, the advice stays the same: use strong, unique passwords and turn on two-step login."
+   ],
+   "sources": [
+    {
+     "name": "The World in Summary",
+     "url": "https://www.worldinsummary.com/editions/2026-12-10/"
+    },
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/178053/early-edition-december-10-2026/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "sim-binding-withdrawn",
+   "section": "tech",
+   "time": "Wed, Dec 9",
+   "headline": "Government drops rule tying WhatsApp and other apps to a SIM",
+   "gist": "The telecom department withdrew the SIM-binding mandate after pushback from Meta and industry.",
+   "what": "The Department of Telecommunications has **withdrawn** its order that messaging apps must stay tied to an active SIM card in the phone, Inc42 reported, citing a letter seen by Reuters. It will take a graded approach instead.",
+   "bullets": [
+    "The rule was due to take effect on December 31",
+    "Meta and other app makers opposed it",
+    "Cyber fraud losses were ₹22,495 crore in 2025"
+   ],
+   "why": "The rule would have logged users out of WhatsApp Web and other linked devices often, affecting millions of people.",
+   "more": [
+    "**The details.** The original order required apps like WhatsApp, Telegram and Signal to check that the SIM linked to an account is in the device, and to log out web sessions regularly. Industry said it would break how people use these apps across devices. The department will now bring in checks step by step.",
+    "**Background.** The government said the rule would stop fraudsters who run accounts from numbers whose SIMs are elsewhere, often abroad. App makers said it would hurt ordinary users more than criminals.",
+    "**The numbers.** Indians lost ₹22,495 crore to cyber fraud in 2025, against ₹22,845 crore in 2024, according to the figures cited in the report.",
+    "**What it means.** Nothing changes for users on December 31. Watch for the details of the graded approach, which may apply stricter checks to new or suspicious accounts first. For now, people can keep using WhatsApp Web and desktop apps as before."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/govt-withdraws-sim-binding-mandate-amid-industry-outcry/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "hercules-vibe-coding",
+   "section": "tech",
+   "time": "Wed, Dec 9 (US)",
+   "headline": "Hercules raises $41M to bring 'vibe coding' to big companies",
+   "gist": "The founder who sold Fig to Amazon says business users need more control than Lovable or Replit give.",
+   "what": "Hercules, a startup that lets business staff build software by describing it in plain words, raised a **$41 million** Series A led by General Catalyst with a16z, TechCrunch reported.",
+   "bullets": [
+    "Co-founder Brendan Falk sold his previous startup Fig to AWS",
+    "Annual revenue grew from $1M to tens of millions",
+    "It targets companies that need security and admin controls"
+   ],
+   "why": "AI coding tools are moving from hobbyists to big companies, and that is where the money is.",
+   "more": [
+    "**The details.** Falk started Hercules with Grant Gurvis. The pitch is that employees can build internal tools by describing them, while IT teams keep control of data and permissions. \"Lovable and Replit just can't get there,\" Falk said of rival tools built for individual users.",
+    "**Background.** \"Vibe coding\" means building apps by giving an AI instructions in plain language rather than writing code. It became popular this year, and several startups in the field have raised large rounds. Lovable, Replit and Cursor are among the best-known names, and most began with individual developers and small teams. General Catalyst and a16z are two of the most active AI investors.",
+    "**The numbers.** The round is $41 million. Hercules says annual recurring revenue went from $1 million to tens of millions of dollars, though it did not give an exact figure.",
+    "**What it means.** Big firms want AI-built software, but with controls. Investors are betting on tools that pair easy building with company-grade security."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "exa-500m",
+   "section": "startups",
+   "time": "Wed, Dec 9 (US)",
+   "headline": "AI search startup Exa raises $500M at a $7B valuation",
+   "gist": "Its value tripled in seven months as AI agents use its search engine to read the web.",
+   "what": "Exa, which builds a search engine for AI systems rather than people, raised **$500 million** in a Series D at a **$7 billion** valuation led by Menlo Ventures, TechCrunch reported. That is three times its value seven months ago.",
+   "bullets": [
+    "It says annual revenue is over $100 million",
+    "About 1 million developers use its tools",
+    "AI agents use it to look up and read web pages"
+   ],
+   "why": "AI agents need fresh web data, and the companies that supply it are among the fastest-growing in AI.",
+   "more": [
+    "**The details.** AI apps and agents call Exa's search to find and read web pages, then use the results in their answers. Menlo Ventures led the round.",
+    "**Background.** Traditional search engines are built for people clicking links. Exa and rivals sell search made for machines, which return full page text in a form AI models can use. Microsoft retired its Bing Search API in 2025, pushing developers to look for other ways to feed web results to AI.",
+    "**The numbers.** The round is $500 million at a $7 billion valuation. Exa says it has passed $100 million in annual recurring revenue and serves about 1 million developers.",
+    "**What it means.** The jump shows how much investors will pay for AI infrastructure with real revenue. It was one of several large AI rounds on the same day. A threefold jump in seven months is unusual even in AI, and shows how scarce fast-growing AI businesses with real revenue are."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "frido-250cr",
+   "section": "startups",
+   "time": "Wed, Dec 9",
+   "headline": "Comfort-products brand Frido raises ₹250 crore",
+   "gist": "The Pune firm, known for ergonomic cushions and footwear, got money from Claypond and OrbiMed.",
+   "what": "Pune-based Frido, which sells ergonomic cushions, insoles and comfort footwear, raised **₹250 crore** (about $26.9 million) from Claypond Capital, the family office of Manipal Group's Ranjan Pai, and OrbiMed, Entrackr reported.",
+   "bullets": [
+    "Frido was founded in 2015",
+    "Founders are Ganesh Sonawane and Arif Khan",
+    "OrbiMed is a specialist healthcare investor"
+   ],
+   "why": "Consumer health brands that sell direct to customers are drawing steady money in India.",
+   "more": [
+    "**The details.** Frido makes products meant to ease back, neck and foot pain, like seat cushions, pillows and shoes. Entrackr did not report the valuation.",
+    "**Background.** Claypond Capital is the investment arm of Ranjan Pai, who chairs Manipal Education and Medical Group. OrbiMed is a healthcare investor that backs many Indian health companies. Direct-to-consumer brands like Frido sell mainly through their own websites and online marketplaces rather than traditional shops.",
+    "**The numbers.** The round is ₹250 crore, or about $26.9 million. Frido has been in business for about 11 years. Other notable Indian rounds this week included Oolka's $45 million and Curium's $9 million seed.",
+    "**What it means.** Investors are backing profitable-looking consumer brands over cash-burning apps. Health-linked consumer products are one of the busier areas this year. Products for back and neck pain are a growing category as more Indians spend long hours at desks and on phones."
+   ],
+   "sources": [
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "ninjacart-flipkart",
+   "section": "startups",
+   "time": "Wed, Dec 9",
+   "headline": "Flipkart to invest in Ninjacart at about $700M valuation",
+   "gist": "The agritech firm turned EBITDA-positive in July and plans an IPO in about two years.",
+   "what": "Flipkart is set to invest **₹57.28 crore** (about $6 million) in agritech firm Ninjacart at a valuation of about ₹6,485 crore ($700 million), Entrackr reported.",
+   "bullets": [
+    "Ninjacart's FY25 revenue was ₹1,634 crore",
+    "It lost ₹256 crore in FY25",
+    "It plans to go public in about two years"
+   ],
+   "why": "Ninjacart moves fresh produce from farms to shops, so it sits at the heart of India's food supply chain.",
+   "more": [
+    "**The details.** Ninjacart buys fruit and vegetables from farmers and supplies them to retailers, restaurants and online grocers. The company says it turned positive on EBITDA, a measure of operating profit, in July 2026.",
+    "**Background.** Walmart and Flipkart invested $145 million in Ninjacart in 2021, when it was valued at about $815 million. The new round values it below that level. Ninjacart was founded in Bengaluru in 2015, and Tiger Global and Accel were among its earlier backers.",
+    "**The numbers.** The investment is ₹57.28 crore at about ₹6,485 crore valuation. FY25 revenue was ₹1,634 crore and the loss was ₹256 crore.",
+    "**What it means.** The lower valuation shows how prices have reset since 2021. Turning profitable and keeping Flipkart close are its path to an IPO. Losses of ₹256 crore on ₹1,634 crore of revenue show how thin margins are in fresh produce, where goods spoil quickly and prices swing daily."
+   ],
+   "sources": [
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/exclusive/exclusive-flipkart-set-to-invest-in-ninjacart-at-700-mn-valuation-12894241"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "karta-50m",
+   "section": "startups",
+   "time": "Wed, Dec 9 (US)",
+   "headline": "Karta raises $50M to give rich foreigners US credit cards",
+   "gist": "The Miami startup's card costs $300 a year and offers limits up to $200,000.",
+   "what": "Karta, a Miami startup that issues US credit cards to wealthy people who live outside the US, raised a **$50 million** Series B led by Norwest, TechCrunch reported.",
+   "bullets": [
+    "It also has a $125 million credit facility",
+    "Its card costs $300 a year, with limits up to $200,000",
+    "It says revenue grew seven times"
+   ],
+   "why": "Wealthy Indians who travel, study or invest in the US are among the customers such firms target.",
+   "more": [
+    "**The details.** People without a US credit history usually cannot get a US card. Karta works with more than 130 partners. Galaxy, Illuminate, Canary, F-Prime and VanEck also invested. Jordan Leites of Karta spoke to TechCrunch about the round.",
+    "**Background.** Global families often have homes, children at university and spending in the US. US cards give them rewards and better acceptance than foreign cards. US card issuers rely on credit bureaus such as Experian, Equifax and TransUnion, which have no record of people whose financial lives are abroad.",
+    "**The numbers.** $50 million in equity plus a $125 million credit line to fund card balances. The annual fee is $300. Karta says revenue grew seven times but did not give the base figure.",
+    "**What it means.** Fintechs are finding money in serving niche, wealthy groups that big banks ignore. Its high fee and limits mark it as a product for the very wealthy, not ordinary travellers. Investors are betting that this group is big enough to build a large business on."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "curium-9m",
+   "section": "startups",
+   "time": "Tue, Dec 8",
+   "headline": "Curium raises $9M seed to help brands show up in AI answers",
+   "gist": "General Catalyst and Nexus led the round; the startup works in Indian languages too.",
+   "what": "Curium, which helps companies appear in answers from AI chatbots, raised a **$9 million** seed round led by General Catalyst and Nexus Venture Partners, with Vicus also investing, Entrackr reported.",
+   "bullets": [
+    "Founders are Ameet Deshpande and Karthik Narasimhan",
+    "It works with over 20 enterprise clients and aims for 100+",
+    "It supports Indian languages, including Hinglish"
+   ],
+   "why": "As people ask ChatGPT and Gemini instead of Google, brands need new ways to be found.",
+   "more": [
+    "**The details.** Curium tracks how AI assistants describe a brand and suggests content changes so the brand is mentioned more often and more accurately. The field is often called AI search optimisation.",
+    "**Background.** For 20 years companies tuned websites for Google search rankings. AI chat answers now take a growing share of product searches, and the old methods do not carry over neatly. Narasimhan is a Princeton professor who co-wrote OpenAI's first GPT paper. The field is also called generative engine optimisation, or GEO.",
+    "**The numbers.** The seed round is $9 million. Curium has more than 20 enterprise clients and plans to pass 100.",
+    "**What it means.** It is a large seed for India, showing investor belief in AI marketing tools. Hinglish support matters because many Indians mix Hindi and English when asking AI tools questions. Nexus is one of India's longest-running venture firms."
+   ],
+   "sources": [
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/snippets/curium-raises-9-mn-seed-round-led-by-general-catalyst-and-nexus-venture-partners-12882417"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "ai-funding-day-dec10",
+   "section": "startups",
+   "time": "Wed, Dec 10",
+   "headline": "AI startups raise $1.6B in a single day of deals",
+   "gist": "Amca, Exa and Giga Energy led a day of big rounds; India's Oolka also featured.",
+   "what": "Startups raised about **$1.63 billion** in equity plus $610 million in debt in deals announced on one day this week, Tech Startups counted. AI companies took most of it.",
+   "bullets": [
+    "Amca raised $660M plus $300M in debt, led by a16z",
+    "Giga Energy raised $155M plus $310M in debt",
+    "India's Oolka's $45M round was on the list"
+   ],
+   "why": "It shows money is still flooding into AI even as AI stocks fall, a gap worth watching.",
+   "more": [
+    "**The details.** Exa raised $500 million and Karta $50 million. Xage raised $65 million led by GI Partners, and game platform Astrocade raised $60 million with Sequoia and Peak XV. Hercules raised $41 million, LatentWorlds a $31 million seed led by Northzone, and Beebop $20 million, Tech Startups reported.",
+    "**Background.** Private AI funding has stayed strong this year even as public AI stocks swung. Giga Energy's backer was CIV, and debt is increasingly used to pay for computing and power.",
+    "**The numbers.** Total equity was about $1.627 billion and debt about $610 million. The two biggest rounds, Amca and Exa, made up about 70% of the equity.",
+    "**What it means.** Private investors are still paying up while public markets are selling AI names. If the stock selloff lasts, these private valuations will be tested. Much of the money will go on computing power and data centres. Indian-linked investors are active too: Peak XV backed Astrocade."
+   ],
+   "sources": [
+    {
+     "name": "Tech Startups",
+     "url": "https://techstartups.com/2026/12/10/startup-funding-news-today-december-10-2026-amca-astrocade-exa-giga-energy-oolka-latentworlds-more/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30"
+  },
+  {
+   "id": "gukesh-loses-title",
+   "section": "social",
+   "time": "Thu, Dec 10",
+   "headline": "Gukesh loses world chess crown to Uzbekistan's Sindarov",
+   "gist": "Javokhir Sindarov, 21, drew game 13 in Geneva to win 7.5–5.5 and become the 19th undisputed champion.",
+   "what": "India's D Gukesh lost the world chess title to Uzbekistan's **Javokhir Sindarov**, who drew game 13 in Geneva to win the match 7.5–5.5. Sindarov, 21, is the 19th undisputed world champion.",
+   "bullets": [
+    "Game 13 was drawn after 69 moves",
+    "Gukesh, 20, had won the title against Ding Liren in Singapore",
+    "Indian fans flooded social media with support"
+   ],
+   "why": "Gukesh's win in 2024 sparked a chess boom in India, so this loss was the talk of Indian sports fans online.",
+   "more": [
+    "**The details.** Gukesh came out fighting in game 13, but Sindarov held the draw after 69 moves, The Hawk (IANS) reported. Commentators said Gukesh missed chances earlier in the match, including the move f3 and the defence ...Bf8 in key games.",
+    "**Background.** Gukesh became the youngest undisputed world champion when he beat China's Ding Liren in Singapore in December 2024. Sindarov won the right to challenge him and outplayed him over the match. Before Gukesh, Viswanathan Anand was India's only world champion. Uzbekistan has produced several strong young players in recent years.",
+    "**The numbers.** The final score was 7.5–5.5. Gukesh is 20 and Sindarov 21.",
+    "**What it means.** \"I've always fought till the very end in my career,\" Gukesh said. Sindarov said, \"Gukesh played a fantastic game.\" With Gukesh, Arjun Erigaisi and Praggnanandhaa all young, India will have more shots at the title."
+   ],
+   "sources": [
+    {
+     "name": "The Hawk (IANS)",
+     "url": "https://www.thehawk.in/news/sports/cricket/world-chess-championship-gukesh-comes-out-fighting-as-sindarov-wins-title-with-draw"
+    },
+    {
+     "name": "Outlook India",
+     "url": "https://www.outlookindia.com/sports/others/d-gukesh-vs-javokhir-sindarov-live-updates-fide-world-chess-championship-2026-game-13-latest-updates"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/chess/story/_/id/50740555/gukesh-sindarov-live-fide-world-chess-championship-2026-game-13-latest-updates"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "platform": "News and chess community, India",
+   "top": true,
+   "rank": 10,
+   "must": "Gukesh loses the world chess title to Uzbekistan's Sindarov, **7.5–5.5**."
+  },
+  {
+   "id": "love-war-trailer",
+   "section": "social",
+   "time": "Wed, Dec 10",
+   "headline": "Love & War trailer tops X trends as fans call it 'AI slop'",
+   "gist": "Bhansali's film with Ranbir, Vicky and Alia releases Jan 21; many viewers mocked its look.",
+   "what": "The trailer for Sanjay Leela Bhansali's **Love & War**, starring Ranbir Kapoor, Vicky Kaushal and Alia Bhatt, was released on Wednesday and #LoveAndWarTrailer topped India's X trends. Many users said it looked AI-generated.",
+   "bullets": [
+    "The film releases on January 21, 2027",
+    "Ranbir and Vicky play Indian Air Force pilots",
+    "Some fans compared it to Bombay Velvet"
+   ],
+   "why": "It is the year's most talked-about Hindi film trailer, and the reaction shows audience fatigue with heavy CGI.",
+   "more": [
+    "**The details.** The trailer runs 3 minutes 33 seconds. Ranbir plays Samar, Vicky plays Karam and Alia plays Rozy, Deccan Herald reported. The film will release in Hindi, Tamil and Telugu.",
+    "**Background.** Bhansali is known for lavish sets in films like Padmaavat and Gangubai Kathiawadi. Love & War brings together three of Hindi cinema's biggest young stars and has been one of the most awaited films of the year. Ranbir Kapoor and Alia Bhatt are married, and the film is their first together since Brahmastra. Bhansali first announced it in January 2024.",
+    "**The numbers.** #LoveAndWarTrailer was the top trend in India on X on Wednesday, according to getdaytrends.",
+    "**What it means.** Comments calling it \"AI slop\" and comparing it to the 2015 flop Bombay Velvet spread widely, India TV reported, while fans praised the cast. Early buzz, good or bad, keeps the film in the news before release."
+   ],
+   "sources": [
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/entertainment/love-war-trailer-ranbir-kapoor-vicky-kaushal-fight-for-alia-bhatt-but-netizens-say-it-feels-ai-generated-4249264"
+    },
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/entertainment/news/love-and-war-trailer-here-is-what-x-users-are-saying-about-ranbir-kapoor-alia-bhatt-vicky-kaushal-film-2026-12-10-1061511"
+    },
+    {
+     "name": "getdaytrends",
+     "url": "https://getdaytrends.com/india/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "platform": "X, India"
+  },
+  {
+   "id": "rbi-fake-notes-video",
+   "section": "social",
+   "time": "Wed, Dec 10",
+   "headline": "RBI says viral video of new notes with freedom fighters is fake",
+   "gist": "The clip claimed new notes with Bhagat Singh, Netaji, Patel and Shivaji; RBI denied it on X.",
+   "what": "The Reserve Bank of India said a viral video showing **new banknotes** with images of freedom fighters and Shivaji Maharaj is fake. It posted the clarification on X on Wednesday.",
+   "bullets": [
+    "The video showed Bhagat Singh on a ₹10 note",
+    "It showed Netaji on ₹100, Patel on ₹200 and Shivaji on ₹500",
+    "RBI said no such notes are being issued"
+   ],
+   "why": "Fake currency claims spread fast on WhatsApp and can confuse people about which notes are valid.",
+   "more": [
+    "**The details.** The video, shared widely on social media, claimed the RBI would issue a new series replacing Mahatma Gandhi's image, Daily Prabhat reported, citing ANI. The RBI said the claim was false.",
+    "**Background.** All current Indian banknotes carry Mahatma Gandhi's portrait. Any change in design is announced by the RBI through press releases on its website. The Mahatma Gandhi (New) Series of notes came out after the 2016 demonetisation, with new designs for each value. The RBI's \"RBI Kehta Hai\" campaign gives tips on spotting fake notes and false claims.",
+    "**The numbers.** The fake video showed four notes: ₹10, ₹100, ₹200 and ₹500.",
+    "**What it means.** All existing notes remain valid. Check the RBI website or its verified X account before believing or forwarding claims about new currency. When a new note is really coming, the RBI announces it first, explains its features and says old notes stay legal tender. Fake claims like this often spread fastest in family WhatsApp groups."
+   ],
+   "sources": [
+    {
+     "name": "Daily Prabhat (ANI)",
+     "url": "https://www.dailyprabhat.com/rbi-debunks-fake-viral-video-claiming-new-banknotes-featuring-bhagat-singh-netaji-patel-and-shivaji/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "platform": "X and WhatsApp, India"
+  },
+  {
+   "id": "khan-sir-accident",
+   "section": "social",
+   "time": "Thu, Dec 10",
+   "headline": "Teacher Khan Sir hurt in Bihar road accident, now stable",
+   "gist": "Fans pushed #khansir up X trends after his car crashed near Arrah early Thursday.",
+   "what": "Popular Patna teacher and YouTuber **Khan Sir** (Faisal Khan) was injured in a road accident near the Sakaddi toll plaza in Arrah, Bihar, at about 3 am on Thursday. He is now stable, The Week reported.",
+   "bullets": [
+    "He was first taken to ESIC Hospital in Bihta, then to Patna",
+    "#khansir trended on X in India",
+    "A Patna High Court hearing on his security plea is on Dec 15"
+   ],
+   "why": "Khan Sir has millions of students online, so his health news spreads fast across Bihar and beyond.",
+   "more": [
+    "**The details.** Police official SDPO Ranjit Kumar Singh confirmed the accident, The Week reported. Fans and students filled social media with messages for his recovery, and \"ESIC\" also trended on X in India.",
+    "**Background.** Khan Sir runs a coaching centre in Patna and a hugely popular YouTube channel for competitive exams. He had sought more security, and the report noted a firing incident in June 2026 and a rivalry with another teacher, Roshan Anand. His lessons are known for simple Hindi explanations of current affairs, and students preparing for government job exams make up much of his following.",
+    "**The numbers.** The crash happened at about 3 am. His security plea is listed in the Patna High Court on December 15.",
+    "**What it means.** Police have not said the crash was deliberate. Expect questions about his security at next week's hearing."
+   ],
+   "sources": [
+    {
+     "name": "The Week",
+     "url": "https://www.theweek.in/news/india/2026/12/10/khan-sir-injured-in-bihar-road-accident.html"
+    },
+    {
+     "name": "getdaytrends",
+     "url": "https://getdaytrends.com/india/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "platform": "X, India"
+  },
+  {
+   "id": "vinesh-suspension",
+   "section": "social",
+   "time": "Wed, Dec 9",
+   "headline": "Vinesh Phogat gets six-month suspension, vows a comeback",
+   "gist": "The wrestling federation's ban keeps her out until May 2027 over weight and anti-doping lapses.",
+   "what": "The Wrestling Federation of India suspended **Vinesh Phogat** for six months, keeping her out of competition until May 2027, The Tribune reported. She said she will come back stronger.",
+   "bullets": [
+    "Show-cause notices were sent in May and June",
+    "They cited weight issues and missed WADA whereabouts filings",
+    "She will miss the nationals in Varanasi, Dec 21–23"
+   ],
+   "why": "Vinesh is one of India's best-known athletes, and her clashes with the federation are followed closely online.",
+   "more": [
+    "**The details.** The federation said she failed to respond properly to notices over making weight and over the whereabouts rules that require athletes to tell anti-doping officials where they can be tested. Related matters have also reached the Delhi High Court.",
+    "**Background.** Vinesh was disqualified from the Paris Olympics final in 2024 for being 100 grams overweight. She later entered politics in Haryana and returned to wrestling. A complaint over Haryana trials is also part of the dispute. She won the Julana seat in the 2024 Haryana election as a Congress candidate. Before Paris she won Commonwealth Games and Asian Games gold medals.",
+    "**The numbers.** The ban lasts six months, until May 2027. The national championships are on December 21–23 in Varanasi.",
+    "**What it means.** The ban rules her out of key events early next year. Her fans see it as a continuation of her long fight with the federation."
+   ],
+   "sources": [
+    {
+     "name": "The Tribune",
+     "url": "https://tribuneindia.com/news/sports/vinesh-gets-six-month-wfi-suspension-vows-comeback"
+    }
+   ],
+   "addedAt": "2026-12-11T07:30:00+05:30",
+   "platform": "X and news comments, India"
+  }
+ ],
+ "explainers": [
+  {
+   "id": "x-rbi-inflation",
+   "title": "India's inflation fight",
+   "dek": "Inflation broke the RBI's 6% ceiling, so rates are going up again.",
+   "storyIds": [
+    "india-bonds-auction-dec11",
+    "india-cpi-preview",
+    "rupee-dec10",
+    "mf-equity-inflows-plunge"
+   ],
+   "timeline": [
+    {
+     "when": "October",
+     "what": "Retail inflation hits **6.09%**, food 8.94%; wholesale inflation 12.2%."
+    },
+    {
+     "when": "Fri, Dec 4",
+     "what": "RBI raises the repo rate by **50 bp to 6%**."
+    },
+    {
+     "when": "Mon–Tue, Dec 7–8",
+     "what": "RBI adds cash with a **₹1 lakh crore** 14-day repo; S&P and UBS raise growth forecasts."
+    },
+    {
+     "when": "Tue, Dec 8",
+     "what": "Economists expect RBI bond purchases in Jan–Mar; 10-year yield eases to **7.2465%**."
+    },
+    {
+     "when": "Wed, Dec 9",
+     "what": "ADB raises India's FY27 growth forecast to **7.1%** and inflation to 5.2%; rupee steady near 92.5."
+    },
+    {
+     "when": "Wed, Dec 9",
+     "what": "10-year yield falls **4 bp to 7.2443%**, best day in a month; QuantEco sees a $75 billion payments surplus."
+    },
+    {
+     "when": "Thu, Dec 10",
+     "what": "10-year yield climbs back to **7.2548%** before the auction; Reuters poll sees November CPI at **6.3%**, a 39-month high."
+    }
+   ],
+   "next": "₹34,000 crore 10-year auction today; November CPI Mon Dec 14; next policy Feb 3–5.",
+   "sources": [
+    {
+     "name": "The Economic Times (Reuters) via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/EB3ADBB368CAF293F4DE9154592C99CF"
+    },
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/4121B9A8FAF0E604398AB584080BD278"
+    },
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/B80F96BAF24F7C9F9476422917DB0454"
+    },
+    {
+     "name": "The Economic Times (Reuters) via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/92AF4E4C5723B066C183776A0FD82F21"
+    },
+    {
+     "name": "News Minimalist (ET)",
+     "url": "https://www.newsminimalist.com/articles/indian-bonds-give-up-early-gains-ahead-of-10-year-auction-40d4dc34"
+    },
+    {
+     "name": "SquawkNews",
+     "url": "https://squawknews.com/news/1041967-india-10-yr-benchmark-govt-bond-yield-ends-at-7-2548-previous-close-7-2443"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/economy/news/india-s-retail-inflation-likely-rose-to-6-3-in-nov-above-rbi-target-poll-126120900305_1.html"
+    }
+   ]
+  },
+  {
+   "id": "x-ai-selloff",
+   "title": "Why AI stocks are falling",
+   "dek": "A run of bad news for AI hardware has sent money toward software and services.",
+   "storyIds": [
+    "nvidia-10q-deadline",
+    "ciena-chip-selloff",
+    "wall-st-cpi-rout",
+    "asia-rout-dec11",
+    "it-stocks-reverse",
+    "adobe-guidance"
+   ],
+   "timeline": [
+    {
+     "when": "Fri, Dec 4",
+     "what": "Nvidia misses its 10-Q deadline and falls **7.8%**."
+    },
+    {
+     "when": "Mon, Dec 7",
+     "what": "Nvidia −5.76%; Nasdaq −1.5%; Nifty IT +4.6% as funds rotate."
+    },
+    {
+     "when": "Tue, Dec 8",
+     "what": "US charges a Megaspeed-linked executive over Nvidia chip diversion; Brad Smith warns AI is \"slipping beyond our control\"; Microsoft **+4.2%**."
+    },
+    {
+     "when": "Wed, Dec 9",
+     "what": "Nvidia's extended 10-Q deadline; it has lost over **$2.6 trillion** since October."
+    },
+    {
+     "when": "Wed, Dec 9",
+     "what": "Oracle's CDS tops **400 bp**; Indian IT stocks rally as funds rotate out of AI hardware."
+    },
+    {
+     "when": "Wed, Dec 9",
+     "what": "Nvidia files its 10-Q and warns of fines; Broadcom's AI sales jump **245%**."
+    },
+    {
+     "when": "Thu, Dec 10",
+     "what": "Huang gives a classified House interview; Nvidia **−5.5%**, Ciena −11.6%, Nasdaq −3%."
+    },
+    {
+     "when": "Fri, Dec 11",
+     "what": "Asia follows: Kospi **−3.8%**, Nikkei −2.7% in early trade."
+    }
+   ],
+   "next": "Oracle results Mon Dec 14; Broadcom and Micron commentary next week.",
+   "sources": [
+    {
+     "name": "CNBC via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/FDAD0A7D24D73C7CB1A6CBF5CF1E0D67"
+    },
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/29FAF3B0C58106AC669B00B482531A89"
+    },
+    {
+     "name": "Reuters via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/C165354049938D1CC4F800FB1788220A"
+    },
+    {
+     "name": "CNBC via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/DCF6A68C1C5483FCCFB9E3FF6B829DF0"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://wsvn.com/news/us-world/us-stocks-tumble-inflation-worries/"
+    },
+    {
+     "name": "FMP",
+     "url": "https://financialmodelingprep.com/market-news/nvidia-nasdaq-nvda-reiterated-overweight-financial-report-filed-ceo-testify"
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/"
+    }
+   ]
+  },
+  {
+   "id": "x-iran-oil",
+   "title": "War in the Gulf, yet oil keeps falling",
+   "dek": "Attacks near Hormuz have not stopped weaker demand and ample supply from holding Brent near $90.",
+   "storyIds": [
+    "oil-dec11",
+    "iran-energy-squeeze",
+    "israel-eisenkot-vote"
+   ],
+   "timeline": [
+    {
+     "when": "November",
+     "what": "Oil falls about **20%**; OPEC output drops 610,000 barrels a day."
+    },
+    {
+     "when": "Dec 5–6",
+     "what": "OPEC+ keeps quotas into 2027; Aramco cuts January prices for Asia."
+    },
+    {
+     "when": "Mon, Dec 7",
+     "what": "Four tankers hit mines near Hormuz."
+    },
+    {
+     "when": "Tue, Dec 8",
+     "what": "Brent touches **$89.49**; US sanctions an Iranian oil network and vows to cut Iran's oil income to zero."
+    },
+    {
+     "when": "Wed, Dec 9",
+     "what": "Iran shuts its government for a day to **save fuel**; Brent near $90.5."
+    },
+    {
+     "when": "Wed, Dec 9",
+     "what": "Houthi missile debris hits Riyadh's Kingdom Tower; Brent slips to **$89.70**."
+    },
+    {
+     "when": "Thu, Dec 10",
+     "what": "Iran shuts schools in **five provinces** to save energy; Rubio says Iran can get \"none of their energy to market\"; Brent settles at $90.18."
+    }
+   ],
+   "next": "Eisenkot's first moves on Iran; US funding deadline Sat 10:30 am IST.",
+   "sources": [
+    {
+     "name": "The Economic Times via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/FD8962FB643B4164742D6F63CCB086DE"
+    },
+    {
+     "name": "Reuters via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/75D9A87EB32309086378B6005B365D89"
+    },
+    {
+     "name": "Alliance News via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/B065B41ED6922579EC12BEBB3D38FEA4"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure"
+    }
+   ]
+  },
+  {
+   "id": "x-womens-quota",
+   "title": "Women's quota: from Parliament to the states",
+   "dek": "A constitutional amendment for 33% reservation needs half the state assemblies to ratify.",
+   "storyIds": [
+    "states-ratify-quota",
+    "kerala-rejects-delimitation",
+    "rahul-up-campaign"
+   ],
+   "timeline": [
+    {
+     "when": "Lok Sabha",
+     "what": "Passes the amendment **363–166–1** after several opposition MPs cross-vote."
+    },
+    {
+     "when": "Thu, Dec 3",
+     "what": "Rajya Sabha passes it."
+    },
+    {
+     "when": "Mon, Dec 7",
+     "what": "Bihar, Assam, Andhra Pradesh, Madhya Pradesh and Manipur ratify."
+    },
+    {
+     "when": "Tue, Dec 8",
+     "what": "Maharashtra ratifies by voice vote: **6 of 14** states needed; Bihar Congress turns on the RJD over cross-voting."
+    },
+    {
+     "when": "Wed, Dec 9",
+     "what": "Chhattisgarh ratifies **51–36** and Arunachal follows: 8 of 14 states."
+    },
+    {
+     "when": "Thu, Dec 10",
+     "what": "Odisha, West Bengal, Uttarakhand and Gujarat ratify: **14 states**, so it goes to the President; Kerala's assembly rejects delimitation."
+    }
+   ],
+   "next": "Presidential assent; then the Delimitation Commission starts work. Winter session Dec 21–30.",
+   "sources": [
+    {
+     "name": "Moneycontrol via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/B2F8FF3104466112FA2A583BDB06B4C4"
+    },
+    {
+     "name": "The Hindu via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/AF4F03C793BBAAF7E5ED534947199491"
+    },
+    {
+     "name": "The Times of India via Bigdata.com",
+     "url": "https://app.bigdata.com/documents/E31C06E1E53378AAE61BFD1CCA7AC494"
+    },
+    {
+     "name": "WION",
+     "url": "https://www.wionews.com/india-news/fourteen-states-ratify-constitution-132nd-amendment-bill-paving-way-for-presidential-assent-1796927195769"
+    },
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/news/india/keralam-assembly-rejects-resolution-to-ratify-delimitation-bill-calls-it-threat-to-democracy-2026-12-10-1061538"
+    }
+   ]
+  }
+ ],
+ "funding": {
+  "period": "Deals announced Dec 8–10",
+  "summary": "A big day for AI money: startups raised about $1.63 billion in equity plus $610 million in debt on Dec 10, led by Amca and Exa, Tech Startups counted. In India, Frido raised ₹250 crore, Oolka $45 million and Curium a $9 million seed, while Flipkart is set to invest in Ninjacart at about $700 million.",
+  "sectors": [
+   {
+    "sector": "Fintech",
+    "usdM": 45,
+    "deals": 1
+   },
+   {
+    "sector": "Consumer health",
+    "usdM": 26.9,
+    "deals": 1
+   },
+   {
+    "sector": "AI",
+    "usdM": 9,
+    "deals": 1
+   },
+   {
+    "sector": "Agritech",
+    "usdM": 6,
+    "deals": 1
+   }
+  ],
+  "deals": [
+   {
+    "company": "Amca",
+    "amount": "$660M + $300M debt",
+    "where": "Global",
+    "sector": "AI",
+    "stage": "—",
+    "investors": "a16z",
+    "url": "https://techstartups.com/2026/12/10/startup-funding-news-today-december-10-2026-amca-astrocade-exa-giga-energy-oolka-latentworlds-more/"
+   },
+   {
+    "company": "Exa",
+    "amount": "$500M",
+    "where": "Global",
+    "sector": "AI search",
+    "stage": "Series D",
+    "investors": "Menlo Ventures",
+    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+   },
+   {
+    "company": "Giga Energy",
+    "amount": "$155M + $310M debt",
+    "where": "Global",
+    "sector": "Energy",
+    "stage": "—",
+    "investors": "CIV",
+    "url": "https://techstartups.com/2026/12/10/startup-funding-news-today-december-10-2026-amca-astrocade-exa-giga-energy-oolka-latentworlds-more/"
+   },
+   {
+    "company": "Xage",
+    "amount": "$65M",
+    "where": "Global",
+    "sector": "Cybersecurity",
+    "stage": "—",
+    "investors": "GI Partners",
+    "url": "https://techstartups.com/2026/12/10/startup-funding-news-today-december-10-2026-amca-astrocade-exa-giga-energy-oolka-latentworlds-more/"
+   },
+   {
+    "company": "Astrocade",
+    "amount": "$60M",
+    "where": "Global",
+    "sector": "AI gaming",
+    "stage": "—",
+    "investors": "Sequoia, Peak XV",
+    "url": "https://techstartups.com/2026/12/10/startup-funding-news-today-december-10-2026-amca-astrocade-exa-giga-energy-oolka-latentworlds-more/"
+   },
+   {
+    "company": "Karta",
+    "amount": "$50M",
+    "where": "Global",
+    "sector": "Fintech",
+    "stage": "Series B",
+    "investors": "Norwest, Galaxy, F-Prime, VanEck",
+    "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/"
+   },
+   {
+    "company": "Oolka",
+    "amount": "$45M",
+    "where": "India",
+    "sector": "Fintech",
+    "stage": "Series B",
+    "investors": "Bessemer, Prosus",
+    "url": "https://techstartups.com/2026/12/10/startup-funding-news-today-december-10-2026-amca-astrocade-exa-giga-energy-oolka-latentworlds-more/"
+   },
+   {
+    "company": "Hercules",
+    "amount": "$41M",
+    "where": "Global",
+    "sector": "AI coding",
+    "stage": "Series A",
+    "investors": "General Catalyst, a16z",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+   },
+   {
+    "company": "LatentWorlds",
+    "amount": "$31M",
+    "where": "Global",
+    "sector": "AI",
+    "stage": "Seed",
+    "investors": "Northzone",
+    "url": "https://techstartups.com/2026/12/10/startup-funding-news-today-december-10-2026-amca-astrocade-exa-giga-energy-oolka-latentworlds-more/"
+   },
+   {
+    "company": "Frido",
+    "amount": "₹250 crore ($26.9M)",
+    "where": "India",
+    "sector": "Consumer health",
+    "stage": "—",
+    "investors": "Claypond Capital, OrbiMed",
+    "url": "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818"
+   },
+   {
+    "company": "Curium",
+    "amount": "$9M",
+    "where": "India",
+    "sector": "AI",
+    "stage": "Seed",
+    "investors": "General Catalyst, Nexus, Vicus",
+    "url": "https://entrackr.com/snippets/curium-raises-9-mn-seed-round-led-by-general-catalyst-and-nexus-venture-partners-12882417"
+   },
+   {
+    "company": "Ninjacart",
+    "amount": "₹57.28 crore ($6M)",
+    "where": "India",
+    "sector": "Agritech",
+    "stage": "Strategic",
+    "investors": "Flipkart",
+    "url": "https://entrackr.com/exclusive/exclusive-flipkart-set-to-invest-in-ninjacart-at-700-mn-valuation-12894241"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Tech Startups",
+    "url": "https://techstartups.com/2026/12/10/startup-funding-news-today-december-10-2026-amca-astrocade-exa-giga-energy-oolka-latentworlds-more/"
+   },
+   {
+    "name": "Entrackr",
+    "url": "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+   }
+  ]
+ },
+ "coverage": [
+  {
+   "outlet": "ET",
+   "lead": "Indian bonds give up early gains ahead of 10-year auction",
+   "status": "covered",
+   "storyId": "india-bonds-auction-dec11"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "(front page not checked)",
+   "status": "dropped",
+   "reason": "front page not reachable this run (Bigdata.com out of credits; site blocked for fetch)"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "Changi Airport passenger data stolen",
+   "status": "covered",
+   "storyId": "changi-airport-hack"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Putin says Donetsk capture inevitable",
+   "status": "covered",
+   "storyId": "putin-year-end-presser"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "South Korea's chief justice",
+   "status": "covered",
+   "storyId": "skorea-chief-justice"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "BOJ seen hiking in December: poll",
+   "status": "covered",
+   "storyId": "boj-dec-hike-poll"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "India's inflation likely hit 6.3% in November: poll",
+   "status": "covered",
+   "storyId": "india-cpi-preview"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Gold falls as Fed signals higher rates",
+   "status": "covered",
+   "storyId": "gold-dec11"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "(front page not checked)",
+   "status": "dropped",
+   "reason": "front page not reachable this run (Bigdata.com out of credits; site blocked for fetch)"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "SpiceJet grounded by DGCA",
+   "status": "covered",
+   "storyId": "spicejet-grounded-dec17"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "China's exports and EU tariff pressure",
+   "status": "covered",
+   "storyId": "china-exports-nov"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "(front page not checked)",
+   "status": "dropped",
+   "reason": "front page not reachable this run (Bigdata.com out of credits; site blocked for fetch)"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "(front page not checked)",
+   "status": "dropped",
+   "reason": "front page not reachable this run (Bigdata.com out of credits; site blocked for fetch)"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Nipah outbreak in India",
+   "status": "covered",
+   "storyId": "nipah-telangana"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Nvidia under scrutiny in Washington",
+   "status": "covered",
+   "storyId": "nvidia-10q-deadline"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "(section front not checked)",
+   "status": "dropped",
+   "reason": "not reachable this run: Bigdata.com out of credits, ET blocked for fetch"
+  },
+  {
+   "outlet": "Mint Startups",
+   "lead": "(section front not checked)",
+   "status": "dropped",
+   "reason": "not reachable this run: Bigdata.com out of credits, Mint blocked for fetch"
+  },
+  {
+   "outlet": "Moneycontrol Startups",
+   "lead": "(section front not checked)",
+   "status": "dropped",
+   "reason": "not reachable this run: Bigdata.com out of credits, Moneycontrol blocked for fetch"
+  },
+  {
+   "outlet": "Inc42",
+   "lead": "Govt withdraws SIM-binding mandate",
+   "status": "covered",
+   "storyId": "sim-binding-withdrawn"
+  },
+  {
+   "outlet": "Inc42",
+   "lead": "MHA cracks down on cybercrime syndicate, 49 arrested",
+   "status": "covered",
+   "storyId": "cyber-apps-49-arrests"
+  },
+  {
+   "outlet": "Entrackr",
+   "lead": "Frido raises ₹250 crore",
+   "status": "covered",
+   "storyId": "frido-250cr"
+  },
+  {
+   "outlet": "Entrackr",
+   "lead": "Flipkart to invest in Ninjacart",
+   "status": "covered",
+   "storyId": "ninjacart-flipkart"
+  },
+  {
+   "outlet": "Entrackr",
+   "lead": "LIC, GIC lead Prism's anchor book",
+   "status": "covered",
+   "storyId": "prism-oyo-ipo"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "Exa raises $500M at $7B",
+   "status": "covered",
+   "storyId": "exa-500m"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "Hercules raises $41M",
+   "status": "covered",
+   "storyId": "hercules-vibe-coding"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "Karta raises $50M",
+   "status": "covered",
+   "storyId": "karta-50m"
+  }
+ ],
+ "etpicks": [
+  {
+   "newsletter": "ET Markets",
+   "item": "Indian bonds give up gains ahead of auction",
+   "status": "covered",
+   "storyId": "india-bonds-auction-dec11"
+  },
+  {
+   "newsletter": "ETtech",
+   "item": "Section front not reachable this run",
+   "status": "dropped",
+   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+  },
+  {
+   "newsletter": "ET Rise",
+   "item": "Section front not reachable this run",
+   "status": "dropped",
+   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+  },
+  {
+   "newsletter": "ET Industry",
+   "item": "Section front not reachable this run",
+   "status": "dropped",
+   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+  },
+  {
+   "newsletter": "ET Prime",
+   "item": "Section front not reachable this run",
+   "status": "dropped",
+   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+  },
+  {
+   "newsletter": "ET Panache",
+   "item": "Section front not reachable this run",
+   "status": "dropped",
+   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+  },
+  {
+   "newsletter": "ET Opinion",
+   "item": "Section front not reachable this run",
+   "status": "dropped",
+   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+  },
+  {
+   "newsletter": "ET Wealth",
+   "item": "Section front not reachable this run",
+   "status": "dropped",
+   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+  }
+ ],
+ "trend": {
+  "week": "Week of Dec 7",
+  "title": "Quick commerce enters its shakeout",
+  "dek": "Instamart and BigBasket retreat while Eternal's Blinkit pulls ahead.",
+  "numbers": [
+   {
+    "label": "Instamart Q2 adjusted Ebitda loss",
+    "value": "₹895 crore"
+   },
+   {
+    "label": "Swiggy shares in 2026",
+    "value": "−51%"
+   },
+   {
+    "label": "Eternal shares in 2026",
+    "value": "+40%"
+   },
+   {
+    "label": "BigBasket consumer arm FY26 net loss",
+    "value": "₹3,073 crore (+66%)"
+   },
+   {
+    "label": "FirstClub monthly burn vs revenue",
+    "value": "₹44 cr vs ₹40 cr"
+   }
+  ],
+  "body": [
+   "**The retreat.** This week Swiggy's Instamart said it will exit about 10 tier-2 and tier-3 cities after cutting 340 jobs, and Tata-owned BigBasket is shutting bbDaily, its eight-year-old morning subscription service, from December 11. Both are trimming to fund the costly quick-commerce race.",
+   "**The scoreboard.** Investors have picked a winner. Eternal, which owns Blinkit, is up 40% this year and hit a 52-week high on Wednesday, while Swiggy touched a record low of ₹169 and is down 51%. Instamart's adjusted Ebitda loss widened to ₹895 crore in the September quarter, from ₹778 crore.",
+   "**Still burning.** New entrants are still raising money. Premium grocery startup FirstClub is in talks for $100–120 million at about a $500 million valuation, while burning about ₹44 crore a month against roughly ₹40 crore of monthly revenue, ET reported.",
+   "**What to watch.** Whether Instamart's cuts narrow its losses next quarter, and how hard Blinkit and Amazon Now push into the cities Instamart leaves. The market is already rewarding profit discipline over expansion."
+  ],
+  "storyIds": [],
+  "sources": [
+   {
+    "name": "The Economic Times via Bigdata.com",
+    "url": "https://app.bigdata.com/documents/CBA789D2555BC391399CA55AEF8EEF28"
+   },
+   {
+    "name": "Mint via Bigdata.com",
+    "url": "https://app.bigdata.com/documents/D352097BF8FC27F3D5EDA6E0C221C5BD"
+   },
+   {
+    "name": "Mint via Bigdata.com",
+    "url": "https://app.bigdata.com/documents/2BB788471C13C3BE2807991CBA3521A8"
+   },
+   {
+    "name": "The Economic Times via Bigdata.com",
+    "url": "https://app.bigdata.com/documents/551AFE5CE9A952AA490FC0DC3AA11098"
+   }
+  ]
+ },
+ "moves": [
+  {
+   "kind": "Acquisition",
+   "where": "India",
+   "what": "PhonePe to buy **Flipkart Finance**, Flipkart's lending arm",
+   "storyId": "phonepe-flipkart-finance"
+  }
+ ]
+}
