@@ -40,7 +40,7 @@ Order of work, cheapest first. Do not open a web page for something a connector 
 Goal: no story leading the big front pages is missed.
 
 1. For each outlet, list its **top 5 lead stories right now** (headlines only): **ET** (economictimes.indiatimes.com), **Mint** (livemint.com), **Moneycontrol**, **Reuters** (India + world), **WSJ**, **Bloomberg**, and for India and geopolitics **The Hindu**, **Indian Express** and **BBC** (World + India pages).
-2. How, cheapest first: Bigdata.com `bigdata_search` smart mode with the outlet named in `context` (e.g. "search in The Economic Times") and "top stories in the last 12 hours" as text; then one WebSearch per outlet (e.g. `site:livemint.com` latest); one WebFetch of the outlet's home page only if both fail. Never bypass a paywall: for WSJ and Bloomberg take headlines only.
+2. How, cheapest first (if Bigdata.com is unavailable, use step 3a-0 instead): Bigdata.com `bigdata_search` smart mode with the outlet named in `context` (e.g. "search in The Economic Times") and "top stories in the last 12 hours" as text; then one WebSearch per outlet (e.g. `site:livemint.com` latest); one WebFetch of the outlet's home page only if both fail. Never bypass a paywall: for WSJ and Bloomberg take headlines only.
 2b. **Startups must-cover (daily):** top 3 startup stories of **ET Startups** (ET Rise / ETtech startups page), **Mint Startups**, **Moneycontrol Startups**, **Inc42**, **Entrackr** and **TechCrunch** (global). One WebSearch or Bigdata.com search each, headlines only. Log them in `coverage` like the others (outlet names exactly as written here). Each becomes a `startups` story or is dropped with a reason.
 3. Also note trending items: one WebSearch for "top news India today" and one for "top world news today", to catch big breaking stories none of the six lead with.
 2c. **Blocked outlets: use these Bigdata.com fast-mode routes first (tested live Dec 9).** WebFetch returns SITE_BLOCKED for ET, Mint, Moneycontrol, Reuters, WSJ, The Hindu, Indian Express and BBC, and RSS/Google News feeds are blocked too, so do not spend fetches on them. Instead call `bigdata_search` in **fast** mode with the outlet's source id and a timestamp window of the last ~30 hours (UTC). Leave out entity filters (smart mode adds an "India" entity that can empty the result):
@@ -51,6 +51,45 @@ Goal: no story leading the big front pages is missed.
    - BBC: if `A61D00` has nothing relevant, log "dropped: BBC not indexed and site blocked" and rely on Reuters/AP/Al Jazeera for the same events. No working free route for bbc.com was found (search engine does not index it via `site:`; digg/newsnow mirrors are stale or lack BBC).
    - WebSearch: do **not** pass `allowed_domains` (the proxy rejects the call with HTTP 400); put `site:` in the query instead. `site:moneycontrol.com` and `site:bbc.com` return mostly unrelated pages, so prefer Bigdata.com for those two.
 4. Merge duplicates across outlets. Each distinct lead must end up either as a story (same event) or consciously left out with a short reason (e.g. "opinion piece", "already covered yesterday, no new facts", "no open source to confirm"). Record every lead in `coverage` (format in step 5). The validator fails if any outlet is missing or a lead has no story and no reason.
+
+### 3a-0. If Bigdata.com is unavailable (fallback mode)
+
+Karan asked (Dec 11) that coverage must not drop when Bigdata.com is out of credits or down. Make the **first** Bigdata.com call of the run a small one (e.g. the ET filters-only search in step 2c with `max_chunks: 3`). If it errors ("You've used up your credits", auth or server error), switch the whole run to fallback mode: **do not call any Bigdata.com tool again this run** (each failed call wastes time), and use the routes below instead. All were tested live on Dec 11 with WebFetch (feed-reader pages, not the blocked outlet sites). They cost WebFetches, so budget about 15 for this step.
+
+**Freshness check, every fetch.** WebFetch sometimes serves a stored copy (it prints `retrieved_at`). If `retrieved_at` is more than 24 hours old, or the newest item is more than 36 hours old, treat it as stale: try the same feeder.co page with a language prefix once (e.g. `https://feeder.co/de/discover/...` or `/ja/discover/...`; these are separate copies), then the next route. Never log a stale item as today's lead.
+
+Front pages (step 3a), cheapest working route first:
+
+| Outlet | Fallback route (WebFetch) | Notes |
+| --- | --- | --- |
+| ET | `https://feeder.co/de/discover/35e5338e4d/economictimes-indiatimes-com` (ET top stories feed) | Fresh on Dec 11. Also Markets `https://feeder.co/de/discover/cbeb1dd6bd/economictimes-indiatimes-com-markets`, Economy `https://feeder.co/de/discover/516eb5768f/economictimes-indiatimes-com-news-economy-articlelist-1373380680-cms` |
+| Mint | `https://feeder.co/discover/945a0f603b/livemint-com` (Mint home) | Fresh. Also News `https://feeder.co/discover/a949867156/livemint-com-rss-news`, Markets `https://feeder.co/discover/c606d6a4db/livemint-com-rss-markets` |
+| Moneycontrol | `https://feeder.co/discover/627be10b36/moneycontrol-com` (Editor's Picks) and `https://feeder.co/discover/cc03ebb98f/moneycontrol-com` (business news listing) | Moneycontrol's own RSS feeds are dead (no posts in 2 years); only these page-built feeds work. Skip stock tips and "Buy X; target" notes |
+| WSJ | `https://feeds.content.dowjones.io/public/rss/RSSWorldNews` and `.../RSSMarketsMain` (also `RSSWSJD` tech, `WSJcomUSBusiness`) | Direct WebFetch works. Headlines only (paywall) |
+| The Hindu | `https://rss-parrot.net/u/www.thehindu.com` | Fresh, dated items. Hindu Morning Digest also on thereader.ai |
+| Indian Express | `https://rss-parrot.net/u/indianexpress.com` | Fresh, dated items |
+| BBC | `https://feeder.co/discover/005c4382e0/bbc-co-uk-news-world` (World) | Fresh on Dec 11. The BBC India feeder page (`https://feeder.co/discover/94f4a321b7/bbc-co-uk-news`) served a month-old copy: check `retrieved_at` |
+| Bloomberg | `https://www.bloomberg.com/india/llms.txt` (unchanged) | Headlines only |
+| Reuters | No free feed. WebSearch `mode: "extended"` ("Reuters India news today", "Reuters world news today"), plus Reuters wire stories that appear in the ET, Mint and WSJ feeds above | Log as dropped with a reason if nothing dated today turns up |
+
+Do **not** use: Telegram `t.me/s/...` channel pages (WebFetch serves months-old copies), Google News search or RSS (robots-blocked), the outlets' own sites or RSS (SITE_BLOCKED), Alpha Vantage `NEWS_SENTIMENT` (premium-only on our key), rss-parrot for ET, Mint or Moneycontrol (errors), WebSearch `site:` for Mint, Hindu, Indian Express, WSJ or Moneycontrol (returns mirrors and old pages).
+
+Startup desks (step 2b):
+
+| Desk | Fallback route (WebFetch) | Notes |
+| --- | --- | --- |
+| ET Startups | `https://feeder.co/de/discover/d4c7fa6eb8/economictimes-indiatimes-com-tech-articlelist-13357270-cms` (ETtech) | No separate ET Rise feed exists; pick the startup items from ETtech |
+| Mint Startups | `https://feeder.co/discover/0f871ae89c/rss-companies` (Mint Companies) | Mint has no startups feed; startup items sit in Companies |
+| Moneycontrol Startups | The Moneycontrol business listing feed above (`cc03ebb98f`); startup stories carry `/startup/` in the URL | Dec 11 test: PRISM (OYO) and Atomberg anchor rounds |
+| Inc42, Entrackr, TechCrunch | Their own sites (unchanged, they work) | |
+
+ET picks (step 3a-2) in fallback mode: ET Prime `https://feeder.co/de/discover/96c64dea8c/economictimes-indiatimes-com-prime` (headlines and deks only, paywalled) and ET Opinion `https://feeder.co/de/discover/12dc56da96/economictimes-indiatimes-com-opinion-opinionshome-897228639-cms`. Other ET section feeds (Wealth, Industry, IPOs; no Panache feed) are listed at `https://feeder.co/de/discover/site/economictimes.indiatimes.com`.
+
+Finance research (step 3b) in fallback mode: pick markets and economy stories from the outlet feeds above, then write each card from a free full article (Mint, ET and Moneycontrol articles stay blocked, so use the same story at Business Standard, CNBC, Al Jazeera, a Reuters syndication or the primary source such as RBI, SEBI, PIB, the Fed). Use WebSearch `mode: "extended"` to find those free copies (standard mode returned stale 2025 pages on Dec 11). Feed headlines and one-line deks alone are not enough to write a card (section 4).
+
+Calendar (step 3c) in fallback mode: FMP `calendar` earnings-calendar for US results (unchanged); FMP has no economic calendar, so use one WebSearch `mode: "extended"` each for "economic calendar today" and "India IPO opening listing today". Keep `today` short rather than guess.
+
+Log coverage and ET picks normally. In the run's report, say that Bigdata.com was unavailable so Karan knows to top up credits.
 
 ### 3a-2. ET picks (`etpicks`)
 
