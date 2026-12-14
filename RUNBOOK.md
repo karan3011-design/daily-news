@@ -54,25 +54,25 @@ Goal: no story leading the big front pages is missed.
 
 ### 3a-0. If Bigdata.com is unavailable (fallback mode)
 
-Karan asked (Dec 11) that coverage must not drop when Bigdata.com is out of credits or down. Make the **first** Bigdata.com call of the run a small one (e.g. the ET filters-only search in step 2c with `max_chunks: 3`). If it errors ("You've used up your credits", auth or server error), switch the whole run to fallback mode: **do not call any Bigdata.com tool again this run** (each failed call wastes time), and use the routes below instead. All were tested live on Dec 11 with WebFetch (feed-reader pages, not the blocked outlet sites). They cost WebFetches, so budget about 15 for this step.
+Karan asked (Dec 11) that coverage must not drop when Bigdata.com is out of credits or down. **Check Bigdata.com every run (Karan, Dec 14):** make the **first** Bigdata.com call of the run a small one (e.g. the Mint filters-only search in step 2c with `max_chunks: 3`), so the edition goes back to Bigdata.com automatically the day credits return. If it errors ("You've used up your credits", auth or server error), switch the whole run to fallback mode: **do not call any Bigdata.com tool again this run** (each failed call wastes time), and use the routes below instead. All were tested live on Dec 11 with WebFetch (feed-reader pages, not the blocked outlet sites). They cost WebFetches, so budget about 15 for this step and keep the whole run under 100 WebFetches (Dec 12 and 13 runs used 110 to 130): give the Haiku helper its lead lists and only 15 fetches, and use WebSearch `mode: "extended"` to find free copies before fetching.
 
-**Freshness check, every fetch.** WebFetch sometimes serves a stored copy (it prints `retrieved_at`). If `retrieved_at` is more than 24 hours old, or the newest item is more than 36 hours old, treat it as stale: try the same feeder.co page with a language prefix once (e.g. `https://feeder.co/de/discover/...` or `/ja/discover/...`; these are separate copies), then the next route. Never log a stale item as today's lead.
+**Freshness check, every fetch.** WebFetch sometimes serves a stored copy (it prints `retrieved_at`). If `retrieved_at` is more than 24 hours old, or the newest item is more than 36 hours old, treat it as stale: try the same feeder.co page with another language prefix (plain, `/de/`, `/hi/`, `/ja/`; each is a separate stored copy, and which one is fresh changes day to day), then the next route. Feeder pages show only relative ages ("2 hours ago" means before *its* capture), so also check dates in item URLs or image paths (e.g. `2026/12/14`). Never log a stale item as today's lead.
 
 Front pages (step 3a), cheapest working route first:
 
 | Outlet | Fallback route (WebFetch) | Notes |
 | --- | --- | --- |
 | ET | `https://feeder.co/de/discover/35e5338e4d/economictimes-indiatimes-com` (ET top stories feed) | Fresh on Dec 11. Also Markets `https://feeder.co/de/discover/cbeb1dd6bd/economictimes-indiatimes-com-markets`, Economy `https://feeder.co/de/discover/516eb5768f/economictimes-indiatimes-com-news-economy-articlelist-1373380680-cms` |
-| Mint | `https://feeder.co/discover/945a0f603b/livemint-com` (Mint home) | Fresh. Also News `https://feeder.co/discover/a949867156/livemint-com-rss-news`, Markets `https://feeder.co/discover/c606d6a4db/livemint-com-rss-markets` |
+| Mint | `https://feeder.co/de/discover/a949867156/livemint-com-rss-news` (Mint News, fresh Dec 14) and `https://feeder.co/hi/discover/945a0f603b/livemint-com` (Mint home, fresh Dec 14) | Mint copies go stale often (plain `945a0f603b` was a Nov 20 copy on Dec 14): rotate prefixes. Also Markets `https://feeder.co/discover/c606d6a4db/livemint-com-rss-markets` |
 | Moneycontrol | `https://feeder.co/discover/627be10b36/moneycontrol-com` (Editor's Picks) and `https://feeder.co/discover/cc03ebb98f/moneycontrol-com` (business news listing) | Moneycontrol's own RSS feeds are dead (no posts in 2 years); only these page-built feeds work. Skip stock tips and "Buy X; target" notes |
 | WSJ | `https://feeds.content.dowjones.io/public/rss/RSSWorldNews` and `.../RSSMarketsMain` (also `RSSWSJD` tech, `WSJcomUSBusiness`) | Direct WebFetch works. Headlines only (paywall) |
-| The Hindu | `https://rss-parrot.net/u/www.thehindu.com` | Fresh, dated items. Hindu Morning Digest also on thereader.ai |
+| The Hindu | `https://rss-parrot.net/web/feeds/www.thehindu.com.news.national` (fresh, dated, Dec 14), then `https://rss-parrot.net/u/www.thehindu.com` | The `/u/` copy was stale Dec 12 to 14. Last resort: WebSearch "The Hindu Morning Digest <date>" (thereader.ai or beloud.com mirror it) |
 | Indian Express | `https://rss-parrot.net/u/indianexpress.com` | Fresh, dated items |
 | BBC | `https://feeder.co/discover/005c4382e0/bbc-co-uk-news-world` (World) | Fresh on Dec 11. The BBC India feeder page (`https://feeder.co/discover/94f4a321b7/bbc-co-uk-news`) served a month-old copy: check `retrieved_at` |
 | Bloomberg | `https://www.bloomberg.com/india/llms.txt` (unchanged) | Headlines only |
-| Reuters | No free feed. WebSearch `mode: "extended"` ("Reuters India news today", "Reuters world news today"), plus Reuters wire stories that appear in the ET, Mint and WSJ feeds above | Log as dropped with a reason if nothing dated today turns up |
+| Reuters | `https://feeder.co/discover/4b75daacfb/reuters-com` (Reuters Latest, ~250 items a day, item URLs carry the date; fresh Dec 14) | The "India \| Reuters" feeder page (`196c359c01`) only returns bridge errors: skip it. Other Reuters feeds are listed at `https://feeder.co/discover/site/reuters.com`. Last resort: WebSearch `mode: "extended"` |
 
-Do **not** use: Telegram `t.me/s/...` channel pages (WebFetch serves months-old copies), Google News search or RSS (robots-blocked), the outlets' own sites or RSS (SITE_BLOCKED), Alpha Vantage `NEWS_SENTIMENT` (premium-only on our key), rss-parrot for ET, Mint or Moneycontrol (errors), WebSearch `site:` for Mint, Hindu, Indian Express, WSJ or Moneycontrol (returns mirrors and old pages).
+Do **not** use: Telegram `t.me/s/...` channel pages (WebFetch serves months-old copies), Google News search or RSS (robots-blocked), the outlets' own sites or RSS (SITE_BLOCKED), Alpha Vantage `NEWS_SENTIMENT` (premium-only on our key), Google Finance pages (months-old stored copies), CNBC section pages (stale copies), rss-parrot for ET, Mint or Moneycontrol (errors), WebSearch `site:` for Mint, Hindu, Indian Express, WSJ or Moneycontrol (returns mirrors and old pages).
 
 Startup desks (step 2b):
 
@@ -82,6 +82,19 @@ Startup desks (step 2b):
 | Mint Startups | `https://feeder.co/discover/0f871ae89c/rss-companies` (Mint Companies) | Mint has no startups feed; startup items sit in Companies |
 | Moneycontrol Startups | The Moneycontrol business listing feed above (`cc03ebb98f`); startup stories carry `/startup/` in the URL | Dec 11 test: PRISM (OYO) and Atomberg anchor rounds |
 | Inc42, Entrackr, TechCrunch | Their own sites (unchanged, they work) | |
+
+Every section in fallback mode (so the edition stays complete):
+
+| Section | Primary | Backup when Bigdata.com is down |
+| --- | --- | --- |
+| markets, econ-in | Bigdata.com finance searches (3b) | ET Markets + Economy, Mint News, Moneycontrol, Reuters Latest feeds above for picks; write from free copies (Business Standard, Upstox news, CNBC, RBI, SEBI, PIB) found with WebSearch extended |
+| econ-gl | Bigdata.com | WSJ Markets + World feeds, Reuters Latest, FRED connector for US data, Al Jazeera, CNBC articles |
+| india, politics | Haiku helper (3d) | The Hindu + Indian Express feeds, Reuters Latest, ET top stories |
+| world | Haiku helper | BBC World + WSJ World feeds, Reuters Latest, Al Jazeera |
+| tech, startups | Haiku helper + 2b | ETtech, Mint Companies, Moneycontrol listing feeds, Inc42, Entrackr, TechCrunch sites |
+| social, deep | 3g, 3i | Unchanged (they never used Bigdata.com) |
+| ET picks | Bigdata.com ET searches | ET Prime + Opinion feeds above |
+| today, calendar | Bigdata.com calendars | FMP earnings calendar + WebSearch extended (see below) |
 
 ET picks (step 3a-2) in fallback mode: ET Prime `https://feeder.co/de/discover/96c64dea8c/economictimes-indiatimes-com-prime` (headlines and deks only, paywalled) and ET Opinion `https://feeder.co/de/discover/12dc56da96/economictimes-indiatimes-com-opinion-opinionshome-897228639-cms`. Other ET section feeds (Wealth, Industry, IPOs; no Panache feed) are listed at `https://feeder.co/de/discover/site/economictimes.indiatimes.com`.
 
@@ -187,6 +200,19 @@ Order on the strip: Nifty 50, Sensex, Bank Nifty, GIFT Nifty, ₹ per $, S&P 500
 | Brent $ | FMP `commodity` commodities-quote `BZUSD` | Gives price, change %, timestamp. |
 | S&P 500, Nasdaq, Dow, Nikkei | FMP `indexes` index-quote-short `^GSPC`, `^IXIC`, `^DJI`, `^N225` (one symbol per call; FMP `quote` batch is not on the plan) | pct = change / (price − change). |
 | US 10Y | Alpha Vantage `TREASURY_YIELD` interval=daily maturity=10year | Daily close only. |
+
+**When a connector fails (Kite signed out, FMP or Alpha Vantage limits), tested Dec 14.** Never leave the strip short and never copy a number from memory; label the source and time in `marketsAsOf`.
+
+| Item | Backup, in order |
+| --- | --- |
+| Nifty 50, Bank Nifty | NSE live connector `cm_get_index_quote` ("NIFTY 50", "NIFTY BANK"; gives last, previousClose, percChange and `nseTimestamp`). Outside 9:15 am to 3:30 pm it is the last close |
+| Sensex | No connector backup (FMP `^BSESN` needs a higher plan). WebSearch extended "Sensex closing today <date>" → Business Standard or Upstox market-wrap article. Web pages can disagree with themselves (an Upstox page's title and body differed on Dec 14): take the figure two sources agree on, or leave Sensex out of the strip and say why |
+| GIFT Nifty | WebSearch extended "GIFT Nifty today <date>" → a pre-market note (Kotak Neo, DSIJ) with its time. Label "(pre-market, <time>)" |
+| ₹ per $ | Alpha Vantage `CURRENCY_EXCHANGE_RATE` USD→INR (spot, has timestamp), or FMP `forex` forex-quote-short `USDINR` (gives change) |
+| Gold ₹/10g (MCX) | WebSearch extended "MCX gold price today <date>" → Upstox gold-silver tracker or India TV. Label "(MCX, <time>)" |
+| Gold $/oz | FMP `commodity` `GCUSD` labelled "(fut)" when Alpha Vantage is rate-limited (it allows 1 call per second and 25 a day: space AV calls) |
+| US 10Y | FRED connector `fred-get-series-observations` series `DGS10` (daily close) |
+| S&P 500, Nasdaq, Dow, Nikkei, Brent | FMP as above (US indices and `^N225` work on our plan). If FMP fails: WSJ Markets feed or a CNBC/Reuters market close story |
 
 Note: MCX gold sits well above dollar spot × rupee rate (about $4,340/oz equivalent vs $3,764 spot on Dec 7) (likely import duty and local premium; not verified). Both feeds matched independent web quotes on Dec 7; that gap is why web sources looked like they conflicted. Do not "correct" one from the other.
 
