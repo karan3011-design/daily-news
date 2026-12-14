@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-11T07:30:00+05:30",
+ "updated": "2026-12-11T10:05:00+05:30",
  "edition": "Morning edition",
  "brief": [
   "Wall Street's worst day in months: S&P 500 −2.9% after US inflation held at 3.7%; Asia follows.",
-  "Nifty closed at 25,719 (−0.94%); GIFT Nifty points lower. ₹34,000 crore bond auction today.",
+  "Nifty steadies near 25,700 after Thursday's 0.94% fall; SAIL share sale opens to retail today.",
   "Eisenkot sworn in as Israel's PM, ending Netanyahu's 19 years; Trump to extend China truce.",
   "Women's quota amendment clears 14 states and goes to the President; Kerala rejects delimitation.",
   "US funding runs out at 10:30 am IST Saturday unless the Senate acts."
  ],
- "marketsAsOf": "Nifty, Sensex, Bank Nifty: Thu Dec 10 close (Kite) · GIFT Nifty: Fri 6:41 am (Kite) · ₹: Dec futures Thu close (Kite) · US indices: Thu close (FMP) · Nikkei: Fri early (FMP) · Brent: Fri early (FMP) · Gold ₹: MCX Feb fut Thu close (Kite) · Gold $: spot Fri 6:52 am (Alpha Vantage) · US 10Y: Wed Dec 9 daily (Alpha Vantage)",
+ "marketsAsOf": "Nifty, Sensex, Bank Nifty, GIFT Nifty, ₹ fut, MCX gold: Fri 9:44 am live (Kite) · US indices: Thu close (FMP) · Nikkei, Brent: Fri morning (FMP) · Gold $: spot Fri 9:47 am (Alpha Vantage) · US 10Y: Wed Dec 9 daily (Alpha Vantage)",
  "markets": [
   {
    "name": "Nifty 50",
-   "value": "25,719.5",
-   "pct": -0.94
+   "value": "25,699.5",
+   "pct": -0.08
   },
   {
    "name": "Sensex",
-   "value": "83,839.8",
-   "pct": -0.8
+   "value": "83,804.4",
+   "pct": -0.04
   },
   {
    "name": "Bank Nifty",
-   "value": "63,869.6",
-   "pct": -0.66
+   "value": "63,667.5",
+   "pct": -0.32
   },
   {
    "name": "GIFT Nifty",
-   "value": "25,638.5",
-   "pct": -0.16
+   "value": "25,781.5",
+   "pct": 0.4
   },
   {
    "name": "₹ per $",
-   "value": "92.97 (fut)",
+   "value": "92.92 (fut)",
    "pct": null
   },
   {
@@ -57,22 +57,22 @@
   },
   {
    "name": "Nikkei",
-   "value": "58,279.4",
-   "pct": -2.57
+   "value": "58,048.6",
+   "pct": -2.95
   },
   {
    "name": "Brent $",
-   "value": "89.19",
-   "pct": -1.1
+   "value": "88.23",
+   "pct": -2.16
   },
   {
    "name": "Gold ₹/10g",
-   "value": "1,28,367 (MCX fut)",
-   "pct": -1.32
+   "value": "1,25,761 (MCX fut)",
+   "pct": -2.03
   },
   {
    "name": "Gold $/oz",
-   "value": "3,662.3 (spot)",
+   "value": "3,646.8 (spot)",
    "pct": null
   }
  ],
@@ -237,7 +237,8 @@
    "top": true,
    "rank": 2,
    "must": "Nifty fell **0.94%** to 25,719; Wall Street's rout points to a weaker open today.",
-   "figures": "Nifty −0.94% · Sensex −0.80% · GIFT Nifty 25,638.5"
+   "figures": "Nifty −0.94% · Sensex −0.80% · GIFT Nifty 25,638.5",
+   "updatedNote": "9:44 am: the Nifty recovered from a low of 25,549.9 to 25,699.45 (−0.08%); Sensex 83,804 (−0.04%), Kite data."
   },
   {
    "id": "reliance-four-day-slide",
@@ -602,7 +603,7 @@
    ],
    "addedAt": "2026-12-11T07:30:00+05:30",
    "top": true,
-   "rank": 6,
+   "rank": 7,
    "must": "Equity fund inflows fell **79%** to ₹6,929 crore in November; gold ETFs drew more."
   },
   {
@@ -950,7 +951,7 @@
    ],
    "addedAt": "2026-12-11T07:30:00+05:30",
    "top": true,
-   "rank": 7,
+   "rank": 8,
    "must": "Trump says the US will **extend its China trade truce**, due to expire January 10.",
    "watch": "Trump–Xi meeting at the G20 in Miami, Mon Dec 14"
   },
@@ -1504,7 +1505,7 @@
    ],
    "addedAt": "2026-12-11T07:30:00+05:30",
    "top": true,
-   "rank": 9,
+   "rank": 10,
    "must": "Nipah kills **five** in Telangana; 692 quarantined as officials suspect toddy from palm sap."
   },
   {
@@ -1620,33 +1621,6 @@
    "addedAt": "2026-12-11T07:30:00+05:30"
   },
   {
-   "id": "khelo-india-hyderabad",
-   "section": "india",
-   "time": "Today, Fri Dec 11",
-   "headline": "Khelo India Youth Games open in Hyderabad today",
-   "gist": "About 5,900 young athletes compete in 27 sports across six Telangana cities until Dec 22.",
-   "what": "The 8th **Khelo India Youth Games** open today at Hyderabad's Lal Bahadur Shastri Stadium. About 5,914 athletes will compete in 27 sports across six cities in Telangana until December 22.",
-   "bullets": [
-    "Sports Minister Mansukh Mandaviya and CM Revanth Reddy open the Games",
-    "Softball is a full medal sport for the first time",
-    "Sailing and the Telangana martial art Karra Samu are demonstration sports"
-   ],
-   "why": "These Games are where India spots teenage talent for its 2036 Olympic bid.",
-   "more": [
-    "**The details.** Events will be held in Hyderabad, Khammam, Karimnagar, Hanumakonda, Mahabubnagar and Nizamabad, the sports ministry said in a release. Telangana Sports Minister Vakiti Srihari and other state ministers will also attend the opening ceremony.",
-    "**Background.** The Khelo India Youth Games began in 2018 as a national event for under-18 athletes. Medal winners can get scholarships and training support under the Khelo India scheme. Karra Samu is a traditional stick-fighting art from Telangana. Past editions were held in states including Maharashtra, Assam, Haryana, Madhya Pradesh, Tamil Nadu and Bihar, with Maharashtra usually near the top of the medal table.",
-    "**The numbers.** There are 29 sports in all: 27 with medals and two for demonstration. About 1,774 coaches and support staff will travel with the teams over the 12 days.",
-    "**What it means.** The government links the Games to India's goal of hosting the 2036 Olympics. One host city, Karimnagar, is also dealing with the Nipah outbreak."
-   ],
-   "sources": [
-    {
-     "name": "PIB",
-     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347383&reg=48&lang=2"
-    }
-   ],
-   "addedAt": "2026-12-11T07:30:00+05:30"
-  },
-  {
    "id": "states-ratify-quota",
    "section": "politics",
    "time": "Thu, Dec 10",
@@ -1677,7 +1651,7 @@
    ],
    "addedAt": "2026-12-11T07:30:00+05:30",
    "top": true,
-   "rank": 8,
+   "rank": 9,
    "must": "Women's quota amendment clears **14 states**; it now goes to the President for assent.",
    "since": "Four more states ratified on Thursday, taking the total to 14, past the halfway mark."
   },
@@ -2101,10 +2075,7 @@
     }
    ],
    "addedAt": "2026-12-11T07:30:00+05:30",
-   "platform": "News and chess community, India",
-   "top": true,
-   "rank": 10,
-   "must": "Gukesh loses the world chess title to Uzbekistan's Sindarov, **7.5–5.5**."
+   "platform": "News and chess community, India"
   },
   {
    "id": "love-war-trailer",
@@ -2229,6 +2200,249 @@
    ],
    "addedAt": "2026-12-11T07:30:00+05:30",
    "platform": "X and news comments, India"
+  },
+  {
+   "id": "tata-sons-listing",
+   "section": "econ-in",
+   "time": "Thu, Dec 10",
+   "headline": "Tata Sons tells RBI it will list within 180 days of shareholder nod",
+   "gist": "Tata Sons commits to an IPO roadmap; Rahul Gandhi calls it a 'coerced' transfer of control.",
+   "what": "Tata Sons told the RBI it will list within **180 days** of getting shareholder approval, a day before the regulator's deadline. Rahul Gandhi called the forced listing a 'coerced transfer of control'.",
+   "bullets": [
+    "Draft papers to go to SEBI within 90 days of shareholder approval",
+    "Tata Trusts own about 66%; the Shapoorji Pallonji group about 18%",
+    "Bombay High Court hears the Trusts' challenge on Jan 21, 2027"
+   ],
+   "why": "A Tata Sons listing would change who controls India's best-known business group, and the fight has now turned political.",
+   "more": [
+    "**The details.** In a letter signed by CFO Eruch N Kapadia and sent on Thursday, Tata Sons committed to an IPO within 180 days of shareholder approval and to file draft offer documents with SEBI within 90 days of that approval. It said it will 'comply with the requirement to list' but flagged difficulty in calling a general meeting because of 'quasi-judicial orders'. The board approved the plan on November 30 on chairman N Chandrasekaran's casting vote; Noel Tata dissented.",
+    "**Background.** The RBI placed Tata Sons in the upper layer of NBFCs in September 2022, which requires a listing; the original deadline was September 30, 2025. In September the RBI rejected its bid to deregister as a core investment company. The August 18 AGM failed for lack of quorum, and the Registrar of Companies has set December 31, 2026 as the deadline to hold one.",
+    "**The numbers.** Tata Trusts hold about 66% and have challenged the casting votes in the Bombay High Court, with a hearing on January 21, 2027. The Shapoorji Pallonji group owns roughly 18%, has borrowed heavily against it and backs a listing so it can sell part of its stake.",
+    "**What it means.** Noel Tata, who chairs Tata Trusts, fears a listing will change the 158-year-old 'Tata way'. On X, Rahul Gandhi said India Inc 'sits and watches in silence, like lambs to the slaughter' and warned: 'you're next, guys.' Neither Tata Sons nor Tata Trusts had responded."
+   ],
+   "watch": "Shareholder meeting due by Dec 31; Bombay HC hearing Jan 21",
+   "sources": [
+    {
+     "name": "The Tribune (PTI)",
+     "url": "https://www.tribuneindia.com/news/india/forced-listing-of-tata-sons-is-coerced-transfer-of-control-rahul-gandhi"
+    },
+    {
+     "name": "Gujarat Samachar",
+     "url": "https://english.gujaratsamachar.com/news/national/youre-next-rahul-gandhi-warns-india-inc-as-tata-sons-sends-listing-plan-to-rbi-16853657926"
+    }
+   ],
+   "top": true,
+   "rank": 6,
+   "must": "Tata Sons tells RBI it will **list within 180 days** of shareholder approval.",
+   "addedAt": "2026-12-11T10:05:00+05:30"
+  },
+  {
+   "id": "sail-ofs",
+   "section": "markets",
+   "time": "Today",
+   "headline": "SAIL share sale opens to retail investors today at ₹148 floor",
+   "gist": "Government sells up to 7% of SAIL; retail bids today.",
+   "what": "The government's offer for sale in SAIL opens to retail investors today at a floor price of **₹148**, after institutions bid on Thursday. Selling the full 7% would raise up to ₹4,279 crore at the floor.",
+   "bullets": [
+    "Base offer 3.5%, plus a 3.5% green shoe option",
+    "Government stake could fall from 65% to 58%",
+    "SAIL shares fell 4.72% to ₹154.50 on Thursday"
+   ],
+   "why": "PSU stake sales feed the government's disinvestment target and test retail appetite in a falling market.",
+   "more": [
+    "**The details.** Non-retail investors bid on Thursday, December 10, and retail investors bid today. The base offer of 3.5% (14.46 crore shares, about ₹2,140 crore) can double to 7% (28.91 crore shares) if the green shoe is used. Ten percent of the offer is kept for retail investors, Ventura Securities noted, and a separate employee offer of up to 5 lakh shares follows.",
+    "**Background.** The government owns 65% of the state-run steelmaker and is selling existing shares, so no new money goes to SAIL. The floor price was set about 4.2% below the prevailing price, Free Press Journal reported. SAIL's September-quarter profit rose about 315% from a year earlier to ₹1,774 crore, on 5.16 million tonnes of steel sales.",
+    "**The numbers.** The Centre has set an ₹80,000 crore target for FY27 from PSU disinvestment and asset monetisation and has raised ₹55,757 crore so far this year. SAIL closed at ₹154.50 on Thursday, still about 4% above the floor.",
+    "**What it means.** Ventura says the sale does not improve SAIL's balance sheet or earnings and flags steel prices, coking coal costs and rising imports as risks; finished steel imports are up 33.3% this financial year. Retail bidders should compare the final allotment price with the market price rather than treat ₹148 as an automatic buy."
+   ],
+   "sources": [
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/sail-stake-sale-opens-at-148-per-share-government-targets-4200-crore-disinvestment-boost"
+    },
+    {
+     "name": "Ventura Securities",
+     "url": "https://www.venturasecurities.com/news/stocks/fundamental-stock-analysis/govt-opens-sail-ofs-at-148-to-raise-up-to-4279-crore-should-you-bid/"
+    }
+   ],
+   "figures": "Floor ₹148 · Thu close ₹154.50 · Govt stake 65% → 58%",
+   "addedAt": "2026-12-11T10:05:00+05:30"
+  },
+  {
+   "id": "deepseek-ipo",
+   "section": "startups",
+   "time": "Thu, Dec 10",
+   "headline": "DeepSeek weighs a $250 billion valuation for its Shanghai IPO",
+   "gist": "China's AI lab aims to file by early February, Reuters reports.",
+   "what": "China's DeepSeek is weighing a valuation of about **$250 billion** for a Shanghai IPO and aims to file by early February, Reuters reported. That is nearly three times its value two months ago.",
+   "bullets": [
+    "Valued above $90B after a round of over 100B yuan in October",
+    "STAR Market debut expected around mid-2027",
+    "Annualised revenue was about $1B in September, per The Information"
+   ],
+   "why": "It would set a benchmark for how markets value AI labs, just as AI stocks are selling off.",
+   "more": [
+    "**The details.** The Hangzhou-based lab plans to file by February 6, the start of Lunar New Year, and is expected to debut on Shanghai's STAR Market around mid-2027 under a faster regulatory review, people familiar told Reuters. Proceeds would go to research, technology infrastructure and hiring. The timetable and valuation are not final, and DeepSeek did not respond to Reuters.",
+    "**Background.** DeepSeek took its first outside money in June, raising $7.4 billion at a 351 billion yuan ($52.6 billion) valuation, with China's state-backed national AI fund taking part. A round of over 100 billion yuan that closed in October valued it at more than 600 billion yuan ($90 billion). It released its R1 model in January 2025 and V4 Pro in August.",
+    "**The numbers.** Annualised revenue was about $1 billion as of September, The Information reported; other financials are not public. For comparison, Anthropic's November IPO raised $81 billion at a $1.5 trillion valuation, and OpenAI raised $11 billion privately at $1.25 trillion.",
+    "**What it means.** The plan tests investor appetite for AI listings at a time when AI stocks are falling on Wall Street and in Asia."
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482"
+    }
+   ],
+   "reportedBy": "Reuters",
+   "addedAt": "2026-12-11T10:05:00+05:30"
+  },
+  {
+   "id": "tbx-30m",
+   "section": "startups",
+   "time": "Thu, Dec 10",
+   "headline": "Corporate banking platform TBX raises $30M led by Unbound",
+   "gist": "Formerly TransBnk, TBX will expand into the Middle East and the US.",
+   "what": "TBX, formerly TransBnk, raised **$30 million** in a Series C round led by Shravin Bharti Mittal's Unbound. It will use the money to grow trade finance and cards and to enter the Middle East and the US.",
+   "bullets": [
+    "Arkam, Bessemer, Fundamentum and GMO Venture Partners also joined",
+    "Building AI-led cash and risk tools for global treasurers",
+    "Founded in 2022; valuation not disclosed"
+   ],
+   "why": "Investors are backing Indian B2B fintech that sells software to banks and big companies, and helping it go abroad.",
+   "more": [
+    "**The details.** Unbound, the global growth fund Shravin Bharti Mittal founded in 2017, led the round. Existing investors Arkam Ventures, Bessemer Venture Partners, Fundamentum Partnership and GMO Venture Partners also put in money. The company did not disclose a valuation, Business Standard reported.",
+    "**Background.** TBX was founded in 2022 as TransBnk by Vaibhav Tambe, Pulak Jain, Sachin Gupta and Lavin Kotian. It sells a single corporate banking technology platform that helps businesses and financial institutions modernise how they run corporate banking.",
+    "**The numbers.** The $30 million will go to scaling its trade finance and commercial cards businesses, building AI-led cash and risk intelligence for global treasurers, and entering the Middle East and US markets.",
+    "**What it means.** 'We are building for the next hundred years of banking,' founder and CEO Vaibhav Tambe said. Unbound managing director Vikram Dhingra pointed to the team's 'deep understanding of corporate banking'. The round also appeared among ET's top stories this morning."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/start-ups/shravin-bharti-mittal-s-unbound-leads-30-million-series-c-round-in-tbx-126121001523_1.html"
+    }
+   ],
+   "addedAt": "2026-12-11T10:05:00+05:30"
+  },
+  {
+   "id": "nscale-sale",
+   "section": "tech",
+   "time": "Thu, Dec 10",
+   "headline": "Nscale weighs selling its giant US data centre built for Anthropic",
+   "gist": "Cash-strapped AI builder paused construction and dropped a $1.65B deal.",
+   "what": "UK AI infrastructure startup Nscale is considering selling its 2,250-acre Monarch campus in West Virginia, the FT reported. The site anchors a **$45 billion** computing lease with Anthropic.",
+   "bullets": [
+    "Construction at Monarch was paused on Wednesday",
+    "Nscale also dropped its $1.65B purchase of Anyscale",
+    "Nvidia, which has invested over $2B, may offer a credit backstop"
+   ],
+   "why": "It shows the strain in financing AI data centres, the worry behind this week's AI stock selloff.",
+   "more": [
+    "**The details.** Nscale's board was to discuss a sale this week among several financing options, sources told the Financial Times; a sale would be a last resort. Other options include bridge financing and a possible new credit backstop from Nvidia. On Wednesday the company said it was temporarily pausing construction at Monarch and abandoned its planned $1.65 billion acquisition of AI software company Anyscale.",
+    "**Background.** Nscale is raising capital after delays to its planned $35 billion IPO. It has not secured full financing for the Monarch project, and Anthropic can end the lease if financing or delivery deadlines are missed.",
+    "**The numbers.** The Anthropic deal is about 40% of Nscale's revenue backlog. Nscale expects to spend at least $31 billion on the first building and its computing equipment.",
+    "**What it means.** Trouble at one of the most aggressive AI builders adds to doubts over how the AI build-out will be paid for, as chip and AI stocks fall in the US and Asia."
+   ],
+   "sources": [
+    {
+     "name": "Financial Times (via Yahoo Finance)",
+     "url": "https://ca.finance.yahoo.com/news/nscale-weighs-sale-flagship-data-201513528.html"
+    }
+   ],
+   "reportedBy": "Financial Times",
+   "addedAt": "2026-12-11T10:05:00+05:30"
+  },
+  {
+   "id": "saudi-g20-skip",
+   "section": "world",
+   "time": "Thu, Dec 10",
+   "headline": "Saudi crown prince skips G20 in Florida as Houthi strikes escalate",
+   "gist": "Mohammed bin Salman stays home after a second Riyadh skyscraper is hit.",
+   "what": "Mohammed bin Salman will skip next week's G20 summit in Florida to oversee security at home, a Saudi official told AP. It came a day after a Houthi strike on a Riyadh skyscraper injured **more than a dozen** people.",
+   "bullets": [
+    "Foreign Minister Prince Faisal bin Farhan will lead the delegation",
+    "It was the second Riyadh skyscraper hit in under a week",
+    "Missiles and drones have also targeted Riyadh airport and energy sites"
+   ],
+   "why": "Attacks on Saudi cities and energy sites keep oil prices jumpy, which matters for India's import bill.",
+   "more": [
+    "**The details.** The crown prince is staying in the kingdom to 'oversee efforts to protect the security of the Kingdom and the safety of its people and residents', a senior Saudi official said on Thursday. Foreign Affairs Minister Prince Faisal bin Farhan bin Abdullah will lead the delegation instead, AP reported.",
+    "**Background.** The Iran-backed Houthis control much of Yemen, including the capital Sanaa, and have gained ground along the Red Sea coast. Their missiles and drones have hit Riyadh's King Khalid International Airport and energy facilities, and the Saudi-led coalition is struggling to stop them. The Wall Street Journal reported that the prince has not addressed the nation about the strikes.",
+    "**What it means.** Saudi Arabia has pressed for US military support for strikes on the Houthis, but President Trump has so far resisted, AP said. The war is now reaching the kingdom's capital and its biggest diplomatic outings."
+   ],
+   "sources": [
+    {
+     "name": "Associated Press (via ABC News)",
+     "url": "https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083"
+    },
+    {
+     "name": "The Wall Street Journal",
+     "url": "https://www.wsj.com/world/middle-east/saudi-arabias-powerful-prince-stays-in-shadows-as-houthi-attacks-escalate-6b5c98c7"
+    }
+   ],
+   "addedAt": "2026-12-11T10:05:00+05:30"
+  },
+  {
+   "id": "bengal-voters-sc",
+   "section": "politics",
+   "time": "Thu, Dec 10",
+   "headline": "Supreme Court asks Bengal to reply on welfare denial to deleted voters",
+   "gist": "Petitioners say voters struck off in the SIR are losing welfare schemes.",
+   "what": "The Supreme Court asked West Bengal to respond to a plea alleging that voters deleted in the special intensive revision are being denied welfare schemes. The matter returns on **December 18**.",
+   "bullets": [
+    "Prashant Bhushan said at least six schemes are being denied",
+    "Solicitor General Tushar Mehta called the claims 'wrong'",
+    "Over 61,600 in Kolkata await tribunal rulings on exclusion appeals"
+   ],
+   "why": "It tests whether a voter-roll deletion can spill over into people's access to welfare.",
+   "more": [
+    "**The details.** A bench of Chief Justice Surya Kant and Justices Joymalya Bagchi and V Mohana heard the application in Mostari Banu v. Election Commission of India on Thursday, LiveLaw reported. Prashant Bhushan, for the petitioners, cited state orders saying deleted voters are not entitled to at least six welfare schemes, and alleged some are being detained and deported while appeals are pending. 'Responding is not enough, they must stop!' he said.",
+    "**Background.** The court had earlier said an SIR deletion should not automatically take away welfare benefits, and its Bihar SIR judgment said deletion would not affect other rights. Solicitor General Tushar Mehta, appearing for West Bengal, said no scheme had been withdrawn and that he would file a reply.",
+    "**The numbers.** An Election Commission note showed more than 61,600 voters in the Kolkata Municipal Corporation area alone awaiting tribunal decisions on their exclusion appeals, The Hindu reported.",
+    "**What it means.** The Election Commission said it had filed a compliance report and would take remedial steps. A fresh petition for people still 'under adjudication' was tagged with the main Bengal SIR cases."
+   ],
+   "watch": "Hearing on Dec 18",
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-seeks-west-bengal-govt-response-on-voters-being-denied-welfare-benefits-after-sir-deletion-sg-tushar-mehta-prashant-bhushan-clash-561995"
+    },
+    {
+     "name": "The Hindu (Morning Digest, via The Reader)",
+     "url": "https://thereader.ai/news/politics/the-hindu-morning-digest-december-11-2026-6b1b5227df918b1209a2bfa1"
+    }
+   ],
+   "addedAt": "2026-12-11T10:05:00+05:30"
+  },
+  {
+   "id": "high-seas-treaty",
+   "section": "india",
+   "time": "Thu, Dec 10",
+   "headline": "India ratifies the UN High Seas Treaty on ocean biodiversity",
+   "gist": "Cabinet clears the BBNJ Agreement ahead of the first meeting of parties in January.",
+   "what": "The Union Cabinet approved India's ratification of the BBNJ Agreement, the UN treaty on marine life in waters beyond national control. Those high seas cover nearly **65%** of the world's oceans.",
+   "bullets": [
+    "India signed the treaty in September 2024",
+    "The Ministry of Earth Sciences will coordinate implementation",
+    "First Conference of Parties meets in New York, Jan 11–22, 2027"
+   ],
+   "why": "It lets India help write the rules on deep-sea genetic resources and ocean protected areas.",
+   "more": [
+    "**The details.** The Cabinet approved ratification on Thursday, DD India reported. The Agreement on the Conservation and Sustainable Use of Marine Biological Diversity of Areas Beyond National Jurisdiction is the third implementing agreement under the UN Convention on the Law of the Sea, after the 1994 Part XI agreement and the 1995 Fish Stocks Agreement.",
+    "**Background.** The treaty entered into force on January 17, 2026, after 60 countries ratified it. It covers waters beyond the 200-nautical-mile exclusive economic zones and four areas: marine genetic resources with fair benefit sharing, marine protected areas, environmental impact assessments, and capacity building with technology transfer.",
+    "**The numbers.** The high seas make up nearly 65% of the world's oceans. The first Conference of Parties runs at UN headquarters in New York from January 11 to 22, 2027.",
+    "**What it means.** Ratifying lets India take part in that meeting, widen marine research beyond its own waters, and tap genetic resources, sequence data and scientific data shared through the treaty's Clearing-House Mechanism. It also supports the UN goal on life below water."
+   ],
+   "sources": [
+    {
+     "name": "DD India",
+     "url": "https://ddindia.co.in/2026/12/cabinet-approves-indias-ratification-of-un-high-seas-treaty-on-marine-biodiversity-conservation/"
+    },
+    {
+     "name": "All India Radio News",
+     "url": "https://newsonair.gov.in/union-cabinet-approves-ratification-of-bbnj-agreement/"
+    }
+   ],
+   "addedAt": "2026-12-11T10:05:00+05:30"
   }
  ],
  "explainers": [
@@ -2314,7 +2528,8 @@
     "wall-st-cpi-rout",
     "asia-rout-dec11",
     "it-stocks-reverse",
-    "adobe-guidance"
+    "adobe-guidance",
+    "nscale-sale"
    ],
    "timeline": [
     {
@@ -2634,6 +2849,15 @@
     "stage": "Strategic",
     "investors": "Flipkart",
     "url": "https://entrackr.com/exclusive/exclusive-flipkart-set-to-invest-in-ninjacart-at-700-mn-valuation-12894241"
+   },
+   {
+    "company": "TBX (formerly TransBnk)",
+    "amount": "$30M",
+    "where": "India",
+    "sector": "Fintech",
+    "stage": "Series C",
+    "investors": "Unbound (lead), Arkam, Bessemer, Fundamentum, GMO VP",
+    "url": "https://www.business-standard.com/companies/start-ups/shravin-bharti-mittal-s-unbound-leads-30-million-series-c-round-in-tbx-126121001523_1.html"
    }
   ],
   "sources": [
@@ -2657,12 +2881,6 @@
    "lead": "Indian bonds give up early gains ahead of 10-year auction",
    "status": "covered",
    "storyId": "india-bonds-auction-dec11"
-  },
-  {
-   "outlet": "Mint",
-   "lead": "(front page not checked)",
-   "status": "dropped",
-   "reason": "front page not reachable this run (Bigdata.com out of credits; site blocked for fetch)"
   },
   {
    "outlet": "Moneycontrol",
@@ -2701,12 +2919,6 @@
    "storyId": "gold-dec11"
   },
   {
-   "outlet": "WSJ",
-   "lead": "(front page not checked)",
-   "status": "dropped",
-   "reason": "front page not reachable this run (Bigdata.com out of credits; site blocked for fetch)"
-  },
-  {
    "outlet": "Bloomberg",
    "lead": "SpiceJet grounded by DGCA",
    "status": "covered",
@@ -2719,18 +2931,6 @@
    "storyId": "china-exports-nov"
   },
   {
-   "outlet": "The Hindu",
-   "lead": "(front page not checked)",
-   "status": "dropped",
-   "reason": "front page not reachable this run (Bigdata.com out of credits; site blocked for fetch)"
-  },
-  {
-   "outlet": "Indian Express",
-   "lead": "(front page not checked)",
-   "status": "dropped",
-   "reason": "front page not reachable this run (Bigdata.com out of credits; site blocked for fetch)"
-  },
-  {
    "outlet": "BBC",
    "lead": "Nipah outbreak in India",
    "status": "covered",
@@ -2741,24 +2941,6 @@
    "lead": "Nvidia under scrutiny in Washington",
    "status": "covered",
    "storyId": "nvidia-10q-deadline"
-  },
-  {
-   "outlet": "ET Startups",
-   "lead": "(section front not checked)",
-   "status": "dropped",
-   "reason": "not reachable this run: Bigdata.com out of credits, ET blocked for fetch"
-  },
-  {
-   "outlet": "Mint Startups",
-   "lead": "(section front not checked)",
-   "status": "dropped",
-   "reason": "not reachable this run: Bigdata.com out of credits, Mint blocked for fetch"
-  },
-  {
-   "outlet": "Moneycontrol Startups",
-   "lead": "(section front not checked)",
-   "status": "dropped",
-   "reason": "not reachable this run: Bigdata.com out of credits, Moneycontrol blocked for fetch"
   },
   {
    "outlet": "Inc42",
@@ -2807,6 +2989,192 @@
    "lead": "Karta raises $50M",
    "status": "covered",
    "storyId": "karta-50m"
+  },
+  {
+   "outlet": "ET",
+   "lead": "Rahul Gandhi calls Tata's IPO a 'forced' listing",
+   "status": "covered",
+   "storyId": "tata-sons-listing"
+  },
+  {
+   "outlet": "ET",
+   "lead": "Saudi crown prince will skip G20 summit in Florida",
+   "status": "covered",
+   "storyId": "saudi-g20-skip"
+  },
+  {
+   "outlet": "ET",
+   "lead": "Wall St's AI hangover deepens as stocks tumble 3%",
+   "status": "covered",
+   "storyId": "wall-st-cpi-rout"
+  },
+  {
+   "outlet": "ET",
+   "lead": "Centre mandates domestic sale of imported raw sugar",
+   "status": "dropped",
+   "reason": "Free sources only show the Nov 25 DGFT deadline change; today's ET detail not confirmed"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "Nvidia selloff deepens as Nasdaq drops 3%",
+   "status": "covered",
+   "storyId": "nvidia-10q-deadline"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "SAIL OFS for retail investors opens today",
+   "status": "covered",
+   "storyId": "sail-ofs"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "Gold, silver rates: MCX test after US inflation",
+   "status": "covered",
+   "storyId": "gold-dec11"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "How big is India's GCC market? New report",
+   "status": "dropped",
+   "reason": "Report details not reachable (Mint blocked); no free copy found"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "Morgan Stanley's Chachra: K-shaped recovery continues",
+   "status": "dropped",
+   "reason": "Interview; Mint blocked for full text"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Israeli lawmakers vote to oust Netanyahu",
+   "status": "covered",
+   "storyId": "israel-eisenkot-vote"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Putin adds weapons on NATO's border",
+   "status": "covered",
+   "storyId": "putin-year-end-presser"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Dollar hits 21-month high on Fed hike bets",
+   "status": "covered",
+   "storyId": "rupee-dec10"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Fed finalizes bank capital rules over rare dissent",
+   "status": "dropped",
+   "reason": "Paywalled; no free copy found this run"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Colombia hunts suspects in drone attack on president",
+   "status": "dropped",
+   "reason": "Lower relevance for India; paywalled"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Israel's parliament approves Eisenkot as PM",
+   "status": "covered",
+   "storyId": "israel-eisenkot-vote"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Sindarov wins the World Chess Championship",
+   "status": "covered",
+   "storyId": "gukesh-loses-title"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "SC seeks Bengal's response on deleted voters' welfare",
+   "status": "covered",
+   "storyId": "bengal-voters-sc"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "India ratifies the 'High Seas' Treaty",
+   "status": "covered",
+   "storyId": "high-seas-treaty"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Trade unions warn on Indo-US trade deal",
+   "status": "dropped",
+   "reason": "Union statement only; no new step in the trade talks"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "How Eisenkot built a consensus to unseat Netanyahu",
+   "status": "covered",
+   "storyId": "israel-eisenkot-vote"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Tata Sons writes to RBI on listing plan",
+   "status": "covered",
+   "storyId": "tata-sons-listing"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Gukesh loses world title to Sindarov",
+   "status": "covered",
+   "storyId": "gukesh-loses-title"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Why India wants to mine uranium in the Aravallis",
+   "status": "dropped",
+   "reason": "Explainer; Indian Express blocked for full text"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Modi in Prague, meets Czech PM",
+   "status": "dropped",
+   "reason": "Headline only; not confirmed from a free source this run"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "TBX raises $30M led by Unbound",
+   "status": "covered",
+   "storyId": "tbx-30m"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "DeepSeek weighs $250B IPO valuation",
+   "status": "covered",
+   "storyId": "deepseek-ipo"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "Nscale funding squeeze halts US data centre",
+   "status": "covered",
+   "storyId": "nscale-sale"
+  },
+  {
+   "outlet": "Mint Startups",
+   "lead": "Nscale weighs data centre sale",
+   "status": "covered",
+   "storyId": "nscale-sale"
+  },
+  {
+   "outlet": "Mint Startups",
+   "lead": "DeepSeek eyes $250B IPO valuation",
+   "status": "covered",
+   "storyId": "deepseek-ipo"
+  },
+  {
+   "outlet": "Mint Startups",
+   "lead": "Bira eyes a quiet revival",
+   "status": "dropped",
+   "reason": "Feature; Mint blocked for full text"
+  },
+  {
+   "outlet": "Moneycontrol Startups",
+   "lead": "Amazon Now won't stop at 300 cities",
+   "status": "dropped",
+   "reason": "Interview; only the headline reachable, free copies are June 2026 reports"
   }
  ],
  "etpicks": [
@@ -2817,46 +3185,106 @@
    "storyId": "india-bonds-auction-dec11"
   },
   {
-   "newsletter": "ETtech",
-   "item": "Section front not reachable this run",
+   "newsletter": "ET Home",
+   "item": "Rahul Gandhi calls Tata's IPO a 'forced' listing",
+   "status": "covered",
+   "storyId": "tata-sons-listing"
+  },
+  {
+   "newsletter": "ET Home",
+   "item": "Saudi crown prince will skip G20 summit in Florida",
+   "status": "covered",
+   "storyId": "saudi-g20-skip"
+  },
+  {
+   "newsletter": "ET Markets",
+   "item": "Wall St's AI hangover deepens as stocks tumble 3%",
+   "status": "covered",
+   "storyId": "wall-st-cpi-rout"
+  },
+  {
+   "newsletter": "ET Home",
+   "item": "Huang's apology fails to ease Capitol Hill anger",
+   "status": "covered",
+   "storyId": "nvidia-10q-deadline"
+  },
+  {
+   "newsletter": "ET Home",
+   "item": "Modi congratulates Eisenkot on becoming Israel's PM",
+   "status": "covered",
+   "storyId": "israel-eisenkot-vote"
+  },
+  {
+   "newsletter": "ET Home",
+   "item": "US wary as China showcases advanced arsenal",
    "status": "dropped",
-   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+   "reason": "Headline only; no free copy read this run"
+  },
+  {
+   "newsletter": "ET Economy",
+   "item": "Centre mandates domestic sale of imported raw sugar",
+   "status": "dropped",
+   "reason": "Free sources only show the Nov 25 DGFT change; today's detail not confirmed"
+  },
+  {
+   "newsletter": "ETtech",
+   "item": "DeepSeek weighs $250 billion IPO valuation",
+   "status": "covered",
+   "storyId": "deepseek-ipo"
+  },
+  {
+   "newsletter": "ETtech",
+   "item": "Nscale funding squeeze halts work on giant US data centre",
+   "status": "covered",
+   "storyId": "nscale-sale"
   },
   {
    "newsletter": "ET Rise",
-   "item": "Section front not reachable this run",
-   "status": "dropped",
-   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+   "item": "Banking infrastructure startup TBX raises $30M",
+   "status": "covered",
+   "storyId": "tbx-30m"
   },
   {
-   "newsletter": "ET Industry",
-   "item": "Section front not reachable this run",
+   "newsletter": "ETtech",
+   "item": "Banking GCCs cut 6,000 jobs while hiring over 1 lakh",
    "status": "dropped",
-   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+   "reason": "No free copy of today's report; search found only older figures"
   },
   {
    "newsletter": "ET Prime",
-   "item": "Section front not reachable this run",
-   "status": "dropped",
-   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+   "item": "The SpiceJet file: 7 years, 3 auditors, 1 warning",
+   "status": "covered",
+   "storyId": "spicejet-grounded-dec17"
   },
   {
-   "newsletter": "ET Panache",
-   "item": "Section front not reachable this run",
+   "newsletter": "ET Prime",
+   "item": "Narayana Hrudayalaya: what a new hospital bed costs (part 2)",
    "status": "dropped",
-   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+   "reason": "Paywalled ET Prime read; headline only"
+  },
+  {
+   "newsletter": "ET Prime",
+   "item": "The government as venture capitalist: inside its 5 bets",
+   "status": "dropped",
+   "reason": "Paywalled ET Prime read; headline only"
   },
   {
    "newsletter": "ET Opinion",
-   "item": "Section front not reachable this run",
+   "item": "Clean energy's next challenge is transmission, not generation",
    "status": "dropped",
-   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+   "reason": "Opinion; ET blocked, only the teaser was readable"
+  },
+  {
+   "newsletter": "ET Opinion",
+   "item": "Indian startups need global capital, not ownership barriers",
+   "status": "dropped",
+   "reason": "Opinion; ET blocked, only the teaser was readable"
   },
   {
    "newsletter": "ET Wealth",
-   "item": "Section front not reachable this run",
+   "item": "Will your retirement savings last till 95?",
    "status": "dropped",
-   "reason": "Bigdata.com out of credits and ET blocked for fetch this run"
+   "reason": "Personal-finance explainer; ET blocked for full text"
   }
  ],
  "trend": {
