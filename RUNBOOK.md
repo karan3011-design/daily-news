@@ -7,7 +7,7 @@ Reader: Karan, in India (IST). English only. Finance and economy matter most.
 ## 1. Which edition
 
 - **One edition a day, the morning edition** (run around 6:40 am IST): full rebuild for the new day. Replace the whole file. There is no 4 pm top-up any more; its share is folded into the morning.
-- **Sunday morning:** also add 6 to 8 `review` section stories covering the week's most important events and what changed (on top of the counts below).
+- **Sunday morning:** also write the week in review (step 3j): 5 to 8 `review` stories plus the `week` block, on top of the counts below. Only on Sundays; the validator rejects `review` stories on other days.
 - Read `data/today.json` first. Use the previous file only to avoid repeating yesterday's stories unless there is real news on them (then write the new development, same `id`, and fill `since`: one line on what is new since yesterday's edition; the page shows it as "Since yesterday" and tags the story "Developing"). The validator checks every repeated id against the previous archive file.
 - Carry `explainers` forward from the previous file: keep the ones still running, add today's development as the newest timeline entry, drop ones that ended (step 3h).
 - If a one-off afternoon run is ever asked for: keep the morning's stories, add 8 to 10 new ones, set `updatedNote` on stories that moved, refresh `markets`, `today` and `brief`.
@@ -166,6 +166,15 @@ Karan asked (Dec 9) where The Ken and similar long reads are covered, and wants 
 
 **Big moves (`moves`), 0 to 6 a day.** One-line log of the day's startup turning points, India and global: `{kind: "IPO filing" | "Shutdown" | "Layoffs" | "Down round" | "Acquisition", where: "India" | "Global", what (max 20 words, key number in bold), storyId (if it is a story today) or url}`. These come from the startup research you already did (steps 3a 2b and 3f); no extra searches. Leave the list empty on a quiet day.
 
+### 3j. Sunday: week in review (`review` stories + `week`)
+
+Karan wants a Sunday recap of the week's big threads. Build it almost entirely from the **last six archive files** (`data/archive/`, Monday to Saturday): no new research beyond what the Sunday run already does, so it costs little.
+
+1. Read the six archives (headline, `since`, `what`, `forYou` and `explainers` only). Pick the 5 to 8 threads that ran on several days or moved markets most: rate moves, rupee and FII flows, big policy or court calls, wars and trade deals, the biggest startup money.
+2. For each, write one `review` story (normal card format) with `time: "Week to Dec 12"`, a `timeline` of 2 to 7 `{when: "Tue", what}` steps through the week (key number in bold), and the usual `what` (where it ended up), `bullets`, `why` and `more` (150 to 250 words: what happened, why it mattered, where it stands, what to watch). Facts come from the earlier editions' cards, which were checked when they ran; cite those cards' original `sources`. Anything new since Saturday follows section 4 as usual.
+3. `week` block: `{title: "Week of Dec 7 to 13" (max 8 words), dek: one line on the week's story, numbers: [{label: "Nifty 50, week", value: "−1.4%"}] (3 to 6: Nifty, Sensex or Bank Nifty, ₹ per $, US 10Y or S&P 500, Brent, gold), next: [{when: "Mon Dec 14", what}] (2 to 6 dated items for the coming week)}`. Week numbers: compare Friday's close in Saturday's archive `markets` with the previous Friday's close (the Saturday archive of the week before); if either is missing, take it from the market-strip connectors and say "Fri close". `next` comes from `calendar`.
+4. The page shows a "Week in review" banner under the Sunday brief and a Week in review tab: the `week` numbers, then the threads with their timelines, then Next week.
+
 ### 3d. Fill the rest and write
 
 - india, politics, world, tech, startups: one subagent on the cheapest model (Agent tool, `model: "haiku"`) for those five sections. Give it the must-cover list so it does not duplicate, cap it at **20 WebFetches**, and ask for a shortlist with URLs and key facts. Give it the step 3a-0 feed lists as starting points. Prefer WebSearch `mode: "extended"` (standard returns stale pages) over WebFetch.
@@ -222,6 +231,18 @@ gist: one line for the headline list
 what: two sentences; wrap the key number in **double asterisks**
 bullets: exactly 3 one-line facts
 why: one line on why it matters to an Indian reader interested in markets and economy
+  (finance stories use forYou instead; why is then optional)
+forYou (required for markets, econ-in, econ-gl): "Why it matters to you", 8 to 32
+  words, written for Karan as an Indian investor and earner: what it does to
+  interest rates and EMIs, the rupee, his stocks or a named sector, prices he
+  pays, or his savings. Concrete and honest ("little direct effect for India"
+  is fine). One **bold** phrase allowed. Same accuracy rules: say "could" or
+  "analysts expect" unless a source states the effect. No extra research: write
+  it from what you already read for the story.
+hits (with forYou): 1 to 4 tags for what it moves: [{on: "Rupee", dir: "down"}],
+  `on` max 3 words (Rates, EMIs, Rupee, Bank stocks, IT stocks, Fuel prices,
+  Gold, Bond yields, FII flows…), `dir` up, down or mixed, or leave it out when
+  the direction is unclear. Shown as chips on the card and as "Moves:" in lists.
 more: 3 or 4 paragraphs, 150 to 250 words in total (validator: 140 to 280).
   This is the "Read more" text and must add what the collapsed card does not
   say. Start each paragraph with a bold lead-in and cover, in this order:
@@ -250,7 +271,7 @@ platform (social stories only): where it is trending, e.g. "X, India"
 updatedNote (optional), addedAt: ISO time of this run in +05:30
 ```
 
-Top level: `updated` (ISO +05:30), `edition` ("Morning edition"), `brief` (5 one-line bullets of the day), `marketsAsOf`, `markets` [{name, value, pct}], `watchlist` [], `today` [{time, where, what}] (step 3c), `calendar` [{when, what}] for the next 7 days after today, `glossary` {term: two-line plain explanation} for jargon used in today's cards (10 to 15 terms), `explainers` (step 3h), `funding` (step 3f), `etpicks` (step 3a-2), `trend` and `moves` (step 3i), and `coverage` (step 3a). `brief` (5 lines) is now optional; the brief screen uses the `must` lines.
+Top level: `updated` (ISO +05:30), `edition` ("Morning edition"), `brief` (5 one-line bullets of the day), `marketsAsOf`, `markets` [{name, value, pct}], `watchlist` [], `today` [{time, where, what}] (step 3c), `calendar` [{when, what}] for the next 7 days after today, `glossary` {term: two-line plain explanation} for jargon used in today's cards (10 to 15 terms), `explainers` (step 3h), `funding` (step 3f), `etpicks` (step 3a-2), `trend` and `moves` (step 3i), `week` on Sundays only (step 3j), and `coverage` (step 3a). `brief` (5 lines) is now optional; the brief screen uses the `must` lines.
 
 ```
 coverage: [
@@ -266,6 +287,6 @@ The page shows the 10 `must` lines as the 5-minute brief (first screen, "Brief" 
 ## 6. Publish
 
 1. `python3 -I tools/validate.py data/today.json` must print OK. Fix until it does.
-2. Copy to `data/archive/YYYY-MM-DD.json` (IST date).
+2. Copy to `data/archive/YYYY-MM-DD.json` (IST date), then run `python3 -I tools/build_index.py` to refresh `data/search.json` (the app's search across past editions). Commit both. Never delete archive files: they are Karan's searchable history.
 3. Commit to `main` with message "Edition: <edition> <date>" and push.
 4. If anything fails, leave the previous `today.json` in place; never publish a half-built file.

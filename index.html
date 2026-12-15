@@ -295,6 +295,21 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--
 .toast.on{display:flex}
 .toast button{color:var(--hl);font-weight:700;min-height:44px;padding:0 10px}
 .err{padding:var(--s5) 18px;color:var(--sub);text-align:center}
+/* since you last read: new = lime edge + badge, seen before = dimmed, read = dimmed + tick */
+.row.seen .hl,.row.seen .gist{color:var(--sub)}
+.row.isnew .open{box-shadow:inset 3px 0 var(--hl);padding-left:12px}
+.must li.seen .l,.must li.seen .l b{color:var(--sub)}
+.divider .lbl.nw{color:var(--sc)}
+.sincel{display:flex;align-items:center;gap:6px 8px;flex-wrap:wrap;font-size:13.5px;color:var(--text);margin:0 0 var(--s3)}
+.sincel .chip{min-height:34px;font-size:13px}
+/* why it matters to you (finance) */
+.hits{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.hit{font:600 12.5px/1 var(--sans);padding:6px 8px;border-radius:4px;background:var(--soft);color:var(--ink)}
+.hit i{font-style:normal;margin-left:5px;color:var(--sub);font-size:11px}
+.hitl{display:block;margin-top:6px;font-size:12.5px;color:var(--sub)}
+/* week in review */
+.card .tl{font-family:var(--sans)}
+.past .meta .lbl{font-size:13px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media (hover:hover) and (pointer:fine) and (min-width:760px){.cnav{display:flex}.pos .hint{display:inline}.cards{cursor:grab}}
 /* desktop: section rail on the left */
@@ -380,6 +395,21 @@ let cur=store.get('sec','top'),mode=store.get('mode','list');
 let read=new Set(store.get('read',[])),skip=new Set(store.get('skip',[])),saved=new Set(store.get('saved',[])),pins=store.get('pins',[]),picked=new Set();
 let prefs=store.get('prefs',{});
 let only=null,startAt=0,lastRow=null,newIds=new Set();
+// "since you last read": a story is new until its row or card has been on screen ~1s; a developing story is new again when its since line changes
+const hsh=x=>{let h=0;for(const c of String(x))h=(h*31+c.charCodeAt(0))|0;return (h>>>0).toString(36)};
+const skey=s=>s.id+(s.since?'~'+hsh(s.since):'');
+let seen=null,seenBefore=new Set(),prevVisit=store.get('lastVisit',null),hiddenAt=0;const bootAt=Date.now();
+store.set('lastVisit',bootAt);
+const nw=s=>!archived&&newIds.has(s.id)&&!read.has(s.id);
+const wasSeen=s=>!archived&&!read.has(s.id)&&!newIds.has(s.id)&&seenBefore.has(skey(s));
+let seenT;function markSeen(id){if(archived||!seen||!D)return;const s=D.stories.find(x=>x.id===id);if(!s)return;const k=skey(s);if(seen.has(k))return;seen.add(k);clearTimeout(seenT);seenT=setTimeout(()=>store.set('seen',[...seen].slice(-3000)),400)}
+function watchSeen(root,sel){if(archived||!root)return;const tm=new Map();
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;if(e.isIntersecting)tm.set(el,setTimeout(()=>{markSeen(el.dataset.id);io.unobserve(el)},1000));else clearTimeout(tm.get(el))}),{root,threshold:.6});
+  root.querySelectorAll(sel).forEach(x=>io.observe(x))}
+const edDate=u=>new Date(new Date(u).getTime()+5.5*36e5).toISOString().slice(0,10);
+function whenLbl(ts){const iso=new Date(ts).toISOString(),same=fmtDay(iso)===fmtDay(new Date().toISOString());return (same?'today':fmtDay(iso,{day:undefined,month:undefined}))+', '+fmtTime(iso)}
+const DIR={up:'▲',down:'▼',mixed:'▲▼'};
+const hitsTxt=h=>(h||[]).map(x=>esc(x.on)+(DIR[x.dir]?' '+DIR[x.dir]:'')).join(' · ');
 const save=()=>{store.set('read',[...read].slice(-800));store.set('skip',[...skip].slice(-800));store.set('saved',[...saved]);store.set('savedStories',savedStories)};
 let savedStories=store.get('savedStories',{});
 const secOf=id=>SECTIONS.find(s=>s.id===id)||SECTIONS[0];
@@ -396,7 +426,7 @@ function storiesFor(id){
   if(id!=='saved')a=a.filter(s=>!skip.has(s.id));
   if(id==='top'){a.sort((x,y)=>(x.rank??99)-(y.rank??99));return a}
   const un=a.filter(s=>!read.has(s.id)),rd=a.filter(s=>read.has(s.id));
-  return un.concat(rd);
+  return un.filter(nw).concat(un.filter(s=>!nw(s)),rd);
 }
 // reading time
 const words=t=>String(t||'').split(/\s+/).filter(Boolean).length;
@@ -469,12 +499,12 @@ function leadLine(){if(archived)return '';const t=istParts(),m=t.h*60+t.m,wk=t.w
   return '<div class="lead"><span class="lbl">'+(wk?'After the close':'Markets closed')+'</span><span>Numbers are from '+esc(fmtTime(D.updated))+'. Next edition '+nextEdition()+'</span></div>';
 }
 function rowHtml(s,mixed,rank,first){
-  const sec=secOf(s.section);const nw=newIds.has(s.id);
-  return '<li class="row'+(first?' first':'')+(read.has(s.id)?' read':'')+(picked.has(s.id)?' picked':'')+'" data-id="'+esc(s.id)+'"><div class="skip">Not interested</div><div class="in">'+
+  const sec=secOf(s.section);const isN=nw(s);const tm=cur==='saved'&&s._ed&&TODAY&&edDate(s._ed)!==edDate(TODAY.updated)?fmtDay(s._ed):s.time;
+  return '<li class="row'+(first?' first':'')+(read.has(s.id)?' read':'')+(isN?' isnew':'')+(wasSeen(s)?' seen':'')+(picked.has(s.id)?' picked':'')+'" data-id="'+esc(s.id)+'"><div class="skip">Not interested</div><div class="in">'+
    '<button class="open"><span class="meta">'+(rank?'<span class="rank">'+String(rank).padStart(2,'0')+'</span>':'')+(mixed?'<span class="dot" style="background:'+sec.c+'"></span><span class="lbl">'+esc(sec.name)+'</span><span class="sep"></span>':'')+
-   '<span>'+esc(s.time||'')+'</span>'+(srcName(s)?'<span class="sep"></span><span>'+esc(srcName(s))+'</span>':'')+(s.section==='deep'?'':'<span class="sep"></span><span>'+fullMin(s)+' min</span>')+(s.platform?'<span class="sep"></span><span>'+esc(s.platform)+'</span>':'')+(s.section==='deep'&&s.paywall?'<span class="sep"></span><span>Paywalled</span>':'')+
-   (nw?' <span class="new">New</span>':'')+(s.since?' <span class="dev">Developing</span>':'')+(s.updatedNote?'<span class="sep"></span><span>'+esc(s.updatedNote)+'</span>':'')+(cur==='etpicks'&&s.section==='etpicks'?'<span class="sep"></span><span>'+esc(etSec(s.id))+'</span>':'')+'<span class="rd"></span></span>'+
-   '<span class="hl">'+esc(s.headline)+'</span><span class="gist">'+esc(s.gist)+'</span></button>'+
+   '<span>'+esc(tm||'')+'</span>'+(srcName(s)?'<span class="sep"></span><span>'+esc(srcName(s))+'</span>':'')+(s.section==='deep'?'':'<span class="sep"></span><span>'+fullMin(s)+' min</span>')+(s.platform?'<span class="sep"></span><span>'+esc(s.platform)+'</span>':'')+(s.section==='deep'&&s.paywall?'<span class="sep"></span><span>Paywalled</span>':'')+
+   (isN?' <span class="new">New</span>':'')+(s.since?' <span class="dev">Developing</span>':'')+(s.updatedNote?'<span class="sep"></span><span>'+esc(s.updatedNote)+'</span>':'')+(cur==='etpicks'&&s.section==='etpicks'?'<span class="sep"></span><span>'+esc(etSec(s.id))+'</span>':'')+'<span class="rd"></span></span>'+
+   '<span class="hl">'+esc(s.headline)+'</span><span class="gist">'+esc(s.gist)+'</span>'+((s.hits||[]).length?'<span class="hitl">Moves: '+hitsTxt(s.hits)+'</span>':'')+'</button>'+
    '<button class="pick" aria-label="Pick to read" aria-pressed="'+picked.has(s.id)+'"><i>'+(picked.has(s.id)?'✓':'')+'</i></button></div></li>'}
 const etFrom=id=>{const n=[...new Set((D.etpicks||[]).filter(x=>x.storyId===id).map(x=>x.newsletter))];return n.length?'<span class="sep"></span><span>in '+esc(n.join(', '))+'</span>':''};
 function caughtUp(){const secs=orderedSecs().filter(s=>!['top','saved'].includes(s.id)).map(s=>[s,unreadIn(s.id)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,6);
@@ -483,7 +513,7 @@ function caughtUp(){const secs=orderedSecs().filter(s=>!['top','saved'].includes
 function mustHtml(a){
   const left=a.filter(s=>!read.has(s.id));
   return '<div class="bhead"><span class="lbl">The 10 things to know</span><span class="lbl">'+a.length+' stories · '+briefMin(a)+' min</span></div><ol class="must">'+a.map((s,i)=>{const c=secOf(s.section);
-    return '<li class="'+(read.has(s.id)?'read':'')+'"><button class="mustgo" data-id="'+esc(s.id)+'"><span class="n"><span>'+String(i+1).padStart(2,'0')+'</span></span><span class="l">'+md(esc(s.must||s.gist||s.headline))+(newIds.has(s.id)?' <span class="new">New</span>':'')+'</span><span class="d dot" style="background:'+c.c+'" title="'+esc(c.name)+'"></span></button></li>'}).join('')+'</ol>'+
+    return '<li class="'+(read.has(s.id)?'read':wasSeen(s)?'seen':'')+'"><button class="mustgo" data-id="'+esc(s.id)+'"><span class="n"><span>'+String(i+1).padStart(2,'0')+'</span></span><span class="l">'+md(esc(s.must||s.gist||s.headline))+(nw(s)?' <span class="new">New</span>':'')+'</span><span class="d dot" style="background:'+c.c+'" title="'+esc(c.name)+'"></span></button></li>'}).join('')+'</ol>'+
    (left.length?'<div class="cta"><span>'+(left.length<a.length?(a.length-left.length)+' of '+a.length+' read · '+briefMin(left)+' min left':'About '+briefMin(a)+' min')+'</span><button class="btn" id="readTop">'+(left.length<a.length?'Continue':'Read as cards')+'</button></div>':caughtUp())}
 function explHtml(){const x=D.explainers||[];if(!x.length)return '';
   return '<div class="lab"><span class="lbl">Big running stories</span><small>how we got here</small></div><div class="xs">'+x.map(e=>{const s=byId((e.storyIds||[])[0]);const c=secOf(s?s.section:'top');const tl=e.timeline||[];const last=tl[tl.length-1];
@@ -508,6 +538,16 @@ function trendHtml(t){if(!t||!t.title)return '';
 function movesHtml(m){if(!m||!m.length)return '';
   return '<div class="lab"><span class="lbl">Big moves</span><small>IPO filings, shutdowns, layoffs, down rounds</small></div><div class="panel"><ul class="cal moves">'+m.map(x=>{const s=x.storyId&&byId(x.storyId);
    return '<li><span>'+esc(x.kind||'')+'</span><div>'+(x.where?'<span class="tag">'+esc(x.where)+'</span>':'')+(s?'<button class="jump" data-id="'+esc(s.id)+'">'+md(esc(x.what))+' →</button>':x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+md(esc(x.what))+'</a>':md(esc(x.what)))+'</div></li>'}).join('')+'</ul></div>'}
+function sinceLine(){if(archived||!prevVisit||!seenBefore.size)return '';const a=D.stories.filter(s=>!skip.has(s.id)&&nw(s)&&hasSec(s.section));if(!a.length)return '';
+  const g=new Map();a.forEach(s=>g.set(s.section,(g.get(s.section)||0)+1));const dev=a.filter(s=>s.since).length;
+  return '<div class="sincel"><span class="new">'+a.length+' new</span><span>since you last read, '+esc(whenLbl(prevVisit))+(dev?' · '+dev+' developing':'')+'</span>'+
+   [...g].sort((x,y)=>y[1]-x[1]).slice(0,4).map(([id,n])=>{const s=secOf(id);return '<button class="chip" data-go="'+id+'"><span class="dot" style="background:'+s.c+'"></span>'+esc(s.name)+' <small>'+n+'</small></button>'}).join('')+'</div>'}
+function weekBanner(){const w=D.week,n=D.stories.filter(s=>s.section==='review').length;if(!w||!n)return '';
+  return '<button class="rs" data-go="review" style="--cc:var(--sc)"><span class="lbl">Week in review</span><b>'+esc(w.title)+'</b><span>'+n+' threads →</span></button>'}
+function weekHtml(w){if(!w)return '';
+  return '<div class="trend" style="--cc:var(--sc)"><h3>'+esc(w.title)+'</h3>'+(w.dek?'<p class="dek">'+md(esc(w.dek))+'</p>':'')+
+  ((w.numbers||[]).length?'<div class="tn">'+w.numbers.map(n=>'<div><b>'+esc(n.value)+'</b><span>'+esc(n.label)+'</span></div>').join('')+'</div>':'')+'</div><div class="lab"><span class="lbl">The big threads</span></div>'}
+function weekNext(w){return w&&(w.next||[]).length?'<div class="lab"><span class="lbl">Next week</span></div>'+cal(w.next):''}
 const AI='<p class="ai">Summaries are written by AI from the linked sources each morning. Every number is checked against an opened source; tap Original to read the reporting.</p>';
 function renderList(){
   const sec=secOf(cur);let a=storiesFor(cur);
@@ -515,7 +555,7 @@ function renderList(){
   let h='<div class="pane" id="pane"><div class="wrap"><div class="sechead"><div><span class="lbl">'+(cur==='top'?esc(fmtDay(D.updated,{weekday:'long'})):cur==='saved'?'Kept on this device':unread?unread+' unread · '+a.length+' stories':'All read')+'</span><h1 tabindex="-1" id="h1">'+esc(cur==='top'?'Today':sec.name)+'</h1></div>'+(cur==='top'||cur==='saved'?'':seg())+'</div>';
   const fin=cur==='markets'||cur==='econ-in'||cur==='econ-gl';
   const tail=()=>(D.today&&D.today.length?'<div class="lab"><span class="lbl">What\'s on today</span></div>'+todayList(D.today):'')+(D.calendar&&D.calendar.length?'<div class="lab"><span class="lbl">Coming up</span></div>'+cal(D.calendar):'');
-  if(cur==='top'){h+=leadLine()+(a.length?mustHtml(a):'')+explHtml()+'<div class="lab"><span class="lbl">Markets</span><button class="chip" id="shareBrief" style="min-height:34px">Share brief</button></div>'+strip(D.markets)+tail()+frontCheck(D.coverage)+AI}
+  if(cur==='top'){h+=leadLine()+sinceLine()+(a.length?mustHtml(a):'')+weekBanner()+explHtml()+'<div class="lab"><span class="lbl">Markets</span><button class="chip" id="shareBrief" style="min-height:34px">Share brief</button></div>'+strip(D.markets)+tail()+frontCheck(D.coverage)+AI}
   else{
     if(cur==='startups')h+=fundHtml(D.funding);
     if(cur==='deep'){h+='<p class="dek">The week\'s best long reads on business, economy and tech, picked from quality outlets. Paywalled pieces are summarised from their free preview only.</p>'+(a.length?'<div class="lab"><span class="lbl">Today\'s deep dives</span><small>'+a.length+'</small></div>':'')}
@@ -529,15 +569,23 @@ function renderList(){
       h+=[...g].map(([k,v])=>'<div class="lab"><span class="lbl">'+esc(k)+'</span><small>'+v.length+'</small></div><ul class="list">'+v.map(s=>rowHtml(s,true)).join('')+'</ul>').join('');
       const dr=(D.etpicks||[]).filter(x=>x.status==='dropped');if(dr.length)h+='<details class="fpc"><summary><span>Also on ET, left out: <b>'+dr.length+'</b></span></summary><ul>'+dr.map(x=>'<li><i>'+esc(x.newsletter)+':</i> '+esc(x.item)+' — '+esc(x.reason||'')+'</li>').join('')+'</ul></details>';
       a=[]}
-    let divided=false;
-    h+='<ul class="list">'+a.map((s,i)=>{let x='';if(!divided&&read.has(s.id)&&cur!=='saved'&&a.some(y=>!read.has(y.id))){divided=true;x='<li class="divider"><span class="lbl">Already read</span></li>'}return x+rowHtml(s,cur==='saved'||cur==='etpicks',0,i===0&&!read.has(s.id))}).join('')+'</ul>';
+    if(cur==='review')h+=weekHtml(D.week);
+    const dv={};
+    h+='<ul class="list">'+a.map((s,i)=>{let x='';
+      if(cur!=='saved'){
+        if(nw(s)&&!dv.n&&a.some(y=>!nw(y))){dv.n=1;x='<li class="divider"><span class="lbl nw">New since you last read'+(prevVisit?' · '+esc(whenLbl(prevVisit)):'')+'</span></li>'}
+        else if(dv.n&&!dv.s&&!nw(s)&&!read.has(s.id)){dv.s=1;x='<li class="divider"><span class="lbl">Seen before</span></li>'}
+        else if(!dv.r&&read.has(s.id)&&a.some(y=>!read.has(y.id))){dv.r=1;x='<li class="divider"><span class="lbl">Already read</span></li>'}}
+      return x+rowHtml(s,cur==='saved'||cur==='etpicks',0,i===0&&!read.has(s.id))}).join('')+'</ul>';
     if(cur==='deep')h+=trendHtml(D.trend)+movesHtml(D.moves);
+    if(cur==='review')h+=weekNext(D.week);
     if(a.length&&!unread&&cur!=='saved')h+=caughtUp();
     if(fin)h+=tail();
     if(skip.size&&cur!=='saved'&&D.stories.some(s=>s.section===cur&&skip.has(s.id)))h+='<button class="linkbtn" id="unskip">Show skipped stories</button>';
   }
   h+='<div class="pickbar" id="pickbar"></div></div></div>';
   $('main').innerHTML=h;pickbar();
+  watchSeen($('pane'),'.row[data-id],.mustgo');
   const pane=$('pane'),sp=store.get('scroll',{});if(sp.sec===cur&&sp.y)pane.scrollTop=sp.y;
   let tm;pane.addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(()=>store.set('scroll',{sec:cur,y:pane.scrollTop}),150)},{passive:true});
 }
@@ -554,9 +602,11 @@ function cardHtml(s,i,n){
   const src=srcList(s.sources);
   const x=explOf(s.id),u=srcUrl(s);
   return '<article class="card" data-id="'+esc(s.id)+'" style="--cc:'+sec.c+'" aria-label="'+esc(s.headline)+'"><div class="sheetc">'+
-  '<div class="meta"><span class="dot" style="background:'+sec.c+'"></span><span class="lbl">'+esc(sec.name)+'</span><span class="sep"></span><span>'+esc(s.time||'')+'</span>'+(srcName(s)?'<span class="sep"></span><span>'+esc(srcName(s))+'</span>':'')+(newIds.has(s.id)?' <span class="new">New</span>':'')+(s.updatedNote?'<span class="sep"></span><span>'+esc(s.updatedNote)+'</span>':'')+'</div>'+
+  '<div class="meta"><span class="dot" style="background:'+sec.c+'"></span><span class="lbl">'+esc(sec.name)+'</span><span class="sep"></span><span>'+esc(s.time||'')+'</span>'+(srcName(s)?'<span class="sep"></span><span>'+esc(srcName(s))+'</span>':'')+(nw(s)?' <span class="new">New</span>':'')+(s.updatedNote?'<span class="sep"></span><span>'+esc(s.updatedNote)+'</span>':'')+'</div>'+
   '<h2 tabindex="-1">'+esc(s.headline)+'</h2><div class="body">'+(s.since?'<p class="since"><span class="lbl">Since yesterday</span>'+md(esc(s.since))+'</p>':'')+'<p class="what">'+glossify(esc(s.what))+'</p>'+(pts?'<ul class="pts">'+pts+'</ul>':'')+
-  (s.why?'<div class="why"><span class="lbl">Why it matters</span>'+glossify(esc(s.why))+'</div>':'')+
+  (s.timeline&&s.timeline.length?'<span class="lbl">Through the week</span><ol class="tl">'+s.timeline.map(x=>'<li><span class="when">'+esc(x.when)+'</span>'+md(esc(x.what))+'</li>').join('')+'</ol>':'')+
+  (s.forYou?'<div class="why you"><span class="lbl">Why it matters to you</span>'+glossify(esc(s.forYou))+((s.hits||[]).length?'<div class="hits">'+s.hits.map(x=>'<span class="hit">'+esc(x.on)+(DIR[x.dir]?'<i>'+DIR[x.dir]+'</i>':'')+'</span>').join('')+'</div>':'')+'</div>':
+   s.why?'<div class="why"><span class="lbl">Why it matters</span>'+glossify(esc(s.why))+'</div>':'')+
   (more?'<div class="more"><button class="morebtn" aria-expanded="false" data-l="'+mlabel(s)+'">'+mlabel(s)+'</button><div class="ext">'+more+
   (s.figures?'<div class="figs">'+esc(s.figures)+'</div>':'')+(s.watch?'<p><b>What to watch:</b> '+esc(s.watch)+'</p>':'')+'</div></div>':'')+
   '<div class="src">'+(s.section==='deep'&&s.paywall?'Paywalled at '+esc(srcName(s))+': summary from its free headline and preview. ':'')+(s.reportedBy?'Reported by '+esc(s.reportedBy)+'. ':'')+'Sources: '+src+'</div></div>'+
@@ -573,7 +623,7 @@ function renderCards(){
   const c=$('cards');const cards=[...c.children];
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.6){const id=e.target.dataset.id;
     $('prog').style.width=((cards.indexOf(e.target)+1)/cards.length*100)+'%';
-    if(id){store.set('at',{sec:cur,only,id});if(!read.has(id)){read.add(id);save();tabs();header()}}
+    if(id){store.set('at',{sec:cur,only,id});markSeen(id);if(!read.has(id)){read.add(id);save();tabs();header()}}
     const top=storiesFor('top'),left=top.filter(s=>!read.has(s.id));$('pc').textContent=brief?(left.length?(top.length-left.length)+' of '+top.length+' · '+briefMin(left)+' min left':'All '+top.length+' read'):''}}),{root:c,threshold:[.6]});
   cards.forEach(x=>io.observe(x));
   let t=0;if(startAt){t=Math.max(0,cards.findIndex(x=>x.dataset.id===startAt));c.scrollTop=t*c.clientHeight;startAt=0}
@@ -596,7 +646,7 @@ function popover(btn){const k=btn.dataset.t,p=$('pop');p.innerHTML='<b>'+esc(k)+
   const left=Math.max(12,Math.min(r.left,innerWidth-w-12));p.style.left=left+'px';
   const below=r.bottom+8+p.offsetHeight<innerHeight-80;p.style.top=(below?r.bottom+8:Math.max(12,r.top-8-p.offsetHeight))+'px'}
 function toggleSave(id,btn){const was=saved.has(id);
-  if(was){saved.delete(id)}else{saved.add(id);const s=byId(id);if(s)savedStories[id]=s}
+  if(was){saved.delete(id)}else{saved.add(id);const s=byId(id);if(s)savedStories[id]=Object.assign({},s,{_ed:s._ed||D.updated})}
   save();if(btn)btn.outerHTML=saveBtn(!was);tabs();
   toast(was?'Removed from Saved':'Saved for later',()=>{if(was){saved.add(id)}else{saved.delete(id)}save();const b=document.querySelector('.card[data-id="'+CSS.escape(id)+'"] .save');if(b)b.outerHTML=saveBtn(saved.has(id));tabs()})}
 function share(s){const url=location.origin+location.pathname+'#s='+encodeURIComponent(s.id);const text=s.headline+'\n'+(s.gist||'');
@@ -611,22 +661,36 @@ function aaSheet(){const o=(k,v,l)=>'<button data-pref="'+k+'" data-v="'+v+'" ar
    '<h4 class="lbl">Story text</h4><div class="opts">'+o('body','sans','Sans')+o('body','serif','<span style="font-family:\'Source Serif 4\',Georgia,serif">Serif</span>')+'</div><button class="close">Done</button>','Reading settings')}
 function keysSheet(){sheet('<h3>Shortcuts</h3><div class="kbd"><kbd>J / ↓</kbd><span>Next story</span><kbd>K / ↑</kbd><span>Previous story</span><kbd>← →</kbd><span>Previous / next section</span><kbd>S</kbd><span>Save the open story</span><kbd>/</kbd><span>Search</span><kbd>Esc</kbd><span>Close, or back to the list</span><kbd>?</kbd><span>This list</span></div><button class="close">Close</button>','Shortcuts')}
 function searchSheet(){const rec=store.get('recent',[]);
-  sheet('<h3>Search</h3><input id="q" type="search" placeholder="Nifty, RBI, Trump, funding…" autocomplete="off" aria-label="Search this edition"><div id="res"></div><button class="close">Close</button>','Search');
+  sheet('<h3>Search</h3><input id="q" type="search" placeholder="Nifty, RBI, Trump, funding…" autocomplete="off" aria-label="Search today and past editions"><div id="res"></div><div id="pres"></div><button class="close">Close</button>','Search');
   const q=$('q'),res=$('res');q.focus();
-  const recent=()=>{const r=store.get('recent',[]);res.innerHTML=r.length?'<span class="lbl">Recent</span><div class="chips" style="margin-top:8px">'+r.map(x=>'<button class="chip" data-q="'+esc(x)+'">'+esc(x)+'</button>').join('')+'</div>':'<p class="asof">Search all '+D.stories.length+' stories in this edition.</p>'};
-  const run=()=>{const v=q.value.trim().toLowerCase();if(v.length<2)return recent();
-    const hits=D.stories.filter(s=>(s.headline+' '+s.gist+' '+s.what+' '+(s.bullets||[]).join(' ')).toLowerCase().includes(v));
-    if(!hits.length){res.innerHTML='<div class="empty"><b>No matches</b>Nothing in this edition mentions "'+esc(q.value.trim())+'".</div>';return}
+  const recent=()=>{const r=store.get('recent',[]);res.innerHTML=r.length?'<span class="lbl">Recent</span><div class="chips" style="margin-top:8px">'+r.map(x=>'<button class="chip" data-q="'+esc(x)+'">'+esc(x)+'</button>').join('')+'</div>':'<p class="asof">Searches today\'s '+D.stories.length+' stories and every past edition.</p>'};
+  const run=()=>{const v=q.value.trim().toLowerCase();$('pres').innerHTML='';if(v.length<2)return recent();
+    const terms=v.split(/\s+/),hit=t=>{t=t.toLowerCase();return terms.every(x=>t.includes(x))};
+    pastSearch(v,terms,D.stories.map(s=>s.id));
+    const hits=D.stories.filter(s=>hit(s.headline+' '+s.gist+' '+s.what+' '+(s.bullets||[]).join(' ')));
+    if(!hits.length){res.innerHTML='<p class="asof">Nothing in '+(archived?'this':'today\'s')+' edition mentions "'+esc(q.value.trim())+'".</p>';return}
     const g={};hits.forEach(s=>(g[s.section]=g[s.section]||[]).push(s));
     res.innerHTML=SECTIONS.filter(s=>g[s.id]).map(s=>'<div class="grp"><span class="lbl"><span class="dot" style="background:'+s.c+';margin-right:6px"></span>'+esc(s.name)+' · '+g[s.id].length+'</span><ul class="list">'+g[s.id].slice(0,8).map(x=>rowHtml(x,false)).join('')+'</ul></div>').join('')};
   q.oninput=run;q.onkeydown=e=>{if(e.key==='Enter')remember(q.value)};recent();searchSheet.run=v=>{q.value=v;run()}}
+let IDX=null;
+function loadIdx(){return IDX?Promise.resolve(IDX):fetch('data/search.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>IDX=j).catch(()=>null)}
+function pastSearch(v,terms,skipIds){const cd=edDate(D.updated);loadIdx().then(ix=>{const q=$('q'),p=$('pres');if(!q||!p||q.value.trim().toLowerCase()!==v)return;
+  if(!ix){p.innerHTML='<p class="asof">Past editions are not reachable right now.</p>';return}
+  const got=new Set(skipIds),out=[];
+  for(const x of ix.items){if(x.d===cd||got.has(x.id))continue;if(terms.every(t=>(x.h+' '+x.g+' '+x.w).toLowerCase().includes(t))){got.add(x.id);out.push(x);if(out.length>=40)break}}
+  p.innerHTML=out.length?'<div class="grp"><span class="lbl">Earlier editions · '+out.length+(out.length>=40?'+':'')+'</span><ul class="list">'+out.map(x=>{const s=secOf(x.s);
+    return '<li class="row past"><div class="in"><button class="open" data-d="'+esc(x.d)+'" data-id="'+esc(x.id)+'"><span class="meta"><span class="dot" style="background:'+s.c+'"></span><span class="lbl">'+esc(s.name)+'</span><span class="sep"></span><span>'+esc(new Date(x.d+'T12:00:00+05:30').toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'}))+'</span></span><span class="hl">'+esc(x.h)+'</span><span class="gist">'+esc(x.g)+'</span></button></div></li>'}).join('')+'</ul></div>':
+   '<p class="asof">No matches in '+ix.editions.length+' past editions.</p>'})}
 function remember(v){v=(v||'').trim();if(v.length<2)return;store.set('recent',[v].concat(store.get('recent',[]).filter(x=>x.toLowerCase()!==v.toLowerCase())).slice(0,6))}
 async function archiveSheet(){sheet('<h3>Editions</h3><p class="asof">Looking for past editions…</p><button class="close">Close</button>','Editions');
-  const days=[];for(let i=0;i<8;i++){const d=new Date(Date.now()+5.5*36e5-i*864e5);days.push(d.toISOString().slice(0,10))}
-  const ok=(await Promise.all(days.map(d=>fetch('data/archive/'+d+'.json',{method:'HEAD',cache:'no-cache'}).then(r=>r.ok?d:null).catch(()=>null)))).filter(Boolean);
+  const ix=await loadIdx();let ok,wk={};
+  if(ix){ok=ix.editions.map(e=>e.d);ix.editions.forEach(e=>{if(e.w)wk[e.d]=e.w})}
+  else{const days=[];for(let i=0;i<8;i++){const d=new Date(Date.now()+5.5*36e5-i*864e5);days.push(d.toISOString().slice(0,10))}
+    ok=(await Promise.all(days.map(d=>fetch('data/archive/'+d+'.json',{method:'HEAD',cache:'no-cache'}).then(r=>r.ok?d:null).catch(()=>null)))).filter(Boolean)}
   if(!$('sheet').classList.contains('on'))return;
-  $('sheetIn').innerHTML='<h3>Editions</h3><ul class="seclist"><li><button class="go" data-today="1">Today\'s edition<small>'+esc(TODAY?fmtDay(TODAY.updated):'')+'</small></button></li>'+ok.filter(d=>!TODAY||d!==new Date(new Date(TODAY.updated).getTime()+5.5*36e5).toISOString().slice(0,10)).map(d=>'<li><button class="go" data-arch="'+d+'">'+esc(new Date(d+'T12:00:00+05:30').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'short'}))+'</button></li>').join('')+'</ul>'+(ok.length?'':'<p class="asof">No past editions found (offline?).</p>')+'<button class="close">Close</button>'}
-function loadArchive(d){fetch('data/archive/'+d+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;archived=true;newIds=new Set();cur='top';only=null;closeAll();render()}).catch(()=>toast('Could not load that edition'))}
+  $('sheetIn').innerHTML='<h3>Editions</h3><ul class="seclist"><li><button class="go" data-today="1">Today\'s edition<small>'+esc(TODAY?fmtDay(TODAY.updated):'')+'</small></button></li>'+ok.filter(d=>!TODAY||d!==new Date(new Date(TODAY.updated).getTime()+5.5*36e5).toISOString().slice(0,10)).map(d=>'<li><button class="go" data-arch="'+d+'">'+esc(new Date(d+'T12:00:00+05:30').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'short'}))+(wk[d]?'<small>Week in review</small>':'')+'</button></li>').join('')+'</ul>'+(ok.length?'':'<p class="asof">No past editions found (offline?).</p>')+'<button class="close">Close</button>'}
+function loadArchive(d,openId){if(TODAY&&d===edDate(TODAY.updated)){D=TODAY;archived=false;computeNew();closeAll();if(openId)return openStories([openId],openId);return render()}
+  fetch('data/archive/'+d+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;archived=true;newIds=new Set();cur='top';only=null;closeAll();render();if(openId&&D.stories.some(s=>s.id===openId))openStories([openId],openId)}).catch(()=>toast('Could not load that edition'))}
 document.addEventListener('click',e=>{
   if(!e.target.closest('.pop')&&!e.target.closest('.term'))$('pop').classList.remove('on');
   const t=e.target.closest('button');if(!t)return;
@@ -646,6 +710,7 @@ document.addEventListener('click',e=>{
   if(t.classList.contains('mustgo'))return openStories(storiesFor('top').map(s=>s.id),t.dataset.id);
   if(t.id==='readTop'){const a=storiesFor('top');return openStories(a.map(s=>s.id),(a.find(s=>!read.has(s.id))||a[0]).id)}
   if(t.id==='shareBrief')return shareBrief();
+  if(t.classList.contains('open')&&t.dataset.d){if($('q'))remember($('q').value);return loadArchive(t.dataset.d,t.dataset.id)}
   if(t.classList.contains('open')){const inSheet=!!t.closest('.sheet');if(inSheet&&$('q'))remember($('q').value);closeAll();const id=t.closest('.row').dataset.id;
     if(inSheet||cur==='top'||cur==='saved'||!storiesFor(cur).some(s=>s.id===id))return openStories([id],id);lastRow=id;startAt=id;only=null;mode='swipe';return renderCards()}
   if(t.classList.contains('pick')){const r=t.closest('.row'),id=r.dataset.id;picked.has(id)?picked.delete(id):picked.add(id);r.classList.toggle('picked');t.setAttribute('aria-pressed',picked.has(id));t.querySelector('i').textContent=picked.has(id)?'✓':'';return pickbar()}
@@ -717,12 +782,14 @@ $('main').addEventListener('wheel',e=>{if(Math.abs(e.deltaX)<=Math.abs(e.deltaY)
   if(Math.abs(wx)>140){step(wx>0?1:-1);wx=0;wlock=n+700}},{passive:false});
 DESK.addEventListener('change',()=>{if(D){tabs();header()}});
 // "new since you last opened": ids not in the edition you saw before this one
-function computeNew(){const seen=store.get('seenEd',null);
-  if(seen&&seen.updated!==D.updated){store.set('prevIds',seen.ids);store.set('seenEd',{updated:D.updated,ids:D.stories.map(s=>s.id)})}
-  else if(!seen)store.set('seenEd',{updated:D.updated,ids:D.stories.map(s=>s.id)});
-  const prev=store.get('prevIds',null);newIds=new Set(prev?D.stories.filter(s=>!prev.includes(s.id)).map(s=>s.id):[])}
+function computeNew(){
+  if(!seen){let s=store.get('seen',null);
+    if(!s){const ed=store.get('seenEd',null);s=(ed&&ed.updated===D.updated?store.get('prevIds',[]):ed?ed.ids:[]).concat([...read]);if(s.length)store.set('seen',s)}
+    seen=new Set(s);seenBefore=new Set(s)}
+  newIds=new Set(seenBefore.size?D.stories.filter(s=>!seenBefore.has(skey(s))).map(s=>s.id):[])}
 function boot(j,fromCache){const first=!D;const changed=!D||D.updated!==j.updated;TODAY=j;if(!archived)D=j;
   if(!changed&&!first)return header();
+  if(!first&&seen&&Date.now()-bootAt>15e3){seenBefore=new Set(seen);prevVisit=store.get('lastVisit',prevVisit)}
   computeNew();if(!hasSec(cur))cur='top';
   if(first){const at=store.get('at',null);if(at&&at.sec===cur&&at.id&&D.stories.some(s=>s.id===at.id)){startAt=at.id;lastRow=at.id;if(at.only)only=at.only.filter(id=>D.stories.some(s=>s.id===id))||null;if(!at.only)mode='swipe'}
     const m=location.hash.match(/^#s=(.+)$/);if(m){const id=decodeURIComponent(m[1]);history.replaceState(null,'',location.pathname);if(D.stories.some(s=>s.id===id)){only=[id];startAt=id}else setTimeout(()=>toast('That story was in an earlier edition'),300)}}
@@ -732,6 +799,9 @@ function load(){offline=false;fetch('data/today.json',{cache:'no-cache'}).then(r
 applyPrefs();
 try{const c=localStorage.getItem('dn.ed');if(c)boot(JSON.parse(c),true)}catch(e){}
 load();
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden){hiddenAt=Date.now();store.set('lastVisit',hiddenAt);return}
+  if(hiddenAt&&Date.now()-hiddenAt>30*6e4&&seen&&D&&!archived){prevVisit=hiddenAt;seenBefore=new Set(seen);computeNew();if(!$('cards'))render()}});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&TODAY&&Date.now()-new Date(TODAY.updated).getTime()>6*36e5)load()});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
