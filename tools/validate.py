@@ -13,6 +13,7 @@ for s in stories:
     if sid in ids: err.append(f'duplicate id {sid}')
     ids.add(sid)
     for k in ('section','time','headline','gist','what','bullets','why','sources','addedAt'):
+        if k == 'why' and s.get('section') in FIN and s.get('forYou'): continue  # forYou replaces why on finance cards
         if not s.get(k): err.append(f'{sid}: missing {k}')
     if s.get('section') not in SECS: err.append(f'{sid}: bad section {s.get("section")}')
     if len(s.get('headline','').split()) > 16: err.append(f'{sid}: headline too long')
@@ -154,5 +155,38 @@ log_check('etpicks', 'newsletter', etp, None)
 if etp and len(etp) < 8: err.append(f'etpicks: {len(etp)} items, want 12-18')
 for s in etr:
     if not any(e.get('storyId') == s.get('id') for e in etp): err.append(f'{s.get("id")}: ET read not logged in etpicks')
-print('\n'.join(err) or f'OK: {n} core stories ({fin} finance) + {soc} social, 10 top, {len(ex)} explainers, {len(d.get("today", []))} today, {len(d.get("coverage") or [])} leads, {len(etp)} ET picks, {len(etr)} ET reads, {len(deep)} deep dives, trend {"yes" if t else "no"}, {len(mv)} big moves')
+# "Why it matters to you" on finance stories: forYou line + 1-4 impact tags (Karan, Dec 15)
+HITDIR = (None, '', 'up', 'down', 'mixed')
+for s in stories:
+    if s.get('section') not in FIN: continue
+    sid, fy = s.get('id', '?'), s.get('forYou', '')
+    if not fy: err.append(f'{sid}: finance story needs a forYou line (why it matters to you)'); continue
+    if not 8 <= len(fy.replace('**', '').split()) <= 32: err.append(f'{sid}: forYou wants 8-32 words')
+    h = s.get('hits') or []
+    if not 1 <= len(h) <= 4: err.append(f'{sid}: hits wants 1-4 tags (rates, rupee, sectors…)')
+    for x in h:
+        if not isinstance(x, dict) or not x.get('on') or len(x['on'].split()) > 3: err.append(f'{sid}: bad hit {x}, want {{on: "Rupee", dir: "down"}}')
+        elif x.get('dir') not in HITDIR: err.append(f'{sid}: hit dir must be up, down or mixed: {x}')
+# Sunday week in review: 5-8 review stories with a week timeline, plus the `week` block
+import datetime as _dt
+try: _sun = _dt.date.fromisoformat(day).weekday() == 6
+except ValueError: _sun = False
+rv = [s for s in stories if s.get('section') == 'review']
+wk = d.get('week')
+if _sun and 'morning' in d.get('edition', '').lower():
+    if not 5 <= len(rv) <= 8: err.append(f'Sunday: {len(rv)} week-in-review stories, want 5-8')
+    if not wk: err.append('Sunday: missing week block (week in review)')
+if rv and not _sun: err.append('review stories only go in the Sunday edition')
+for s in rv:
+    tl = s.get('timeline') or []
+    if not 2 <= len(tl) <= 7 or any(not x.get('when') or not x.get('what') for x in tl):
+        err.append(f'{s.get("id")}: review story wants a timeline of 2-7 {{when, what}} steps through the week')
+if wk:
+    for k in ('title', 'dek', 'numbers', 'next'):
+        if not wk.get(k): err.append(f'week: missing {k}')
+    if not 3 <= len(wk.get('numbers', [])) <= 6: err.append('week: want 3-6 numbers (how markets ended the week)')
+    for x in wk.get('numbers', []):
+        if not x.get('label') or not x.get('value'): err.append(f'week number missing label/value: {x}')
+    if not 2 <= len(wk.get('next', [])) <= 6: err.append('week: next wants 2-6 dated items for the coming week')
+print('\n'.join(err) or f'OK: {n} core stories ({fin} finance) + {soc} social, 10 top, {len(ex)} explainers, {len(d.get("today", []))} today, {len(d.get("coverage") or [])} leads, {len(etp)} ET picks, {len(etr)} ET reads, {len(deep)} deep dives, trend {"yes" if t else "no"}, {len(mv)} big moves, {len(rv)} week-in-review')
 sys.exit(1 if err else 0)
