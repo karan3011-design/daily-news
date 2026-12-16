@@ -21,11 +21,12 @@ Reader: Karan, in India (IST). English only. Finance and economy matter most.
 | markets | Markets: Nifty, Sensex, Bank Nifty, US indices, bonds, rupee, crude, gold, big movers, FII/DII flows | 10 |
 | econ-in | Economy and finance, India: RBI, inflation, GDP, budget, banks, SEBI, IPOs, earnings | 12 |
 | econ-gl | Economy and finance, global: Fed, ECB, China, US data, trade, oil | 7 |
-| india | India: national news, policy, courts, business, states | 7 |
+| india | India: national news, policy, courts, business, states | 6 |
 | politics | Indian politics | 5 |
-| world | World and geopolitics: US (incl. Trump administration), China, Russia–Ukraine, Middle East, India's foreign policy | 8 |
+| world | World and geopolitics: US (incl. Trump administration), China, Russia–Ukraine, Middle East, India's foreign policy | 7 |
 | tech | Tech and AI, India and global: launches, AI models, chips, policy | 5 |
 | startups | Startups, India and global: big rounds, IPOs, shutdowns, layoffs, new funds (plus the `funding` block, step 3f) | 7 |
+| jobs | Jobs and careers (Karan, Dec 16): hiring and layoffs at big employers (IT services, GCCs, banks, Big Tech), campus placements and fresher hiring, pay and appraisals, HR and workplace policy (labour codes, return to office, AI at work), job-market data (PLFS, Naukri JobSpeak, Indeed). Startup layoffs stay in `startups`; US payrolls stay in `econ-gl` (step 3k) | 3 to 4 |
 | social | Trending online: what India and the world are talking about on X, Reddit, YouTube, LinkedIn (step 3g) | 5 to 8 |
 | deep | Deep dives: the best long reads of the week from The Ken, The Arc, ET Prime, Stratechery and similar, plus `trend` and `moves` (step 3i). Not counted in the core | 0 to 3 |
 
@@ -86,6 +87,7 @@ Where each section's stories come from:
 | india, politics | The Hindu + Indian Express feeds, Reuters Latest, ET top stories | The Hindu, Indian Express articles (via the feed links), PIB, Tribune/ANI, DD India |
 | world | BBC World + WSJ World feeds, Reuters Latest | Al Jazeera, AP, CBS, feed summaries plus a second outlet |
 | tech, startups | ETtech, Mint Companies, Moneycontrol listing feeds | Inc42, Entrackr, TechCrunch, The Logic, Startup Fortune sites |
+| jobs | Step 3k: jobs items in the feeds already fetched, plus one WebSearch extended | Free copies found by search (careerindia, Careers360, Business Standard, Moneycontrol, AIR News, PIB, company statements) |
 | social, deep | Steps 3g, 3i | Unchanged |
 | ET picks | ET top, Markets, ETtech, Prime, Opinion feeds above | Headlines and deks only for ET Prime; same-story free copies for news items |
 | today, calendar | FMP earnings calendar + WebSearch extended (step 3c) | |
@@ -175,9 +177,20 @@ Karan wants a Sunday recap of the week's big threads. Build it almost entirely f
 3. `week` block: `{title: "Week of Dec 7 to 13" (max 8 words), dek: one line on the week's story, numbers: [{label: "Nifty 50, week", value: "−1.4%"}] (3 to 6: Nifty, Sensex or Bank Nifty, ₹ per $, US 10Y or S&P 500, Brent, gold), next: [{when: "Mon Dec 14", what}] (2 to 6 dated items for the coming week)}`. Week numbers: compare Friday's close in Saturday's archive `markets` with the previous Friday's close (the Saturday archive of the week before); if either is missing, take it from the market-strip connectors and say "Fri close". `next` comes from `calendar`.
 4. The page shows a "Week in review" banner under the Sunday brief and a Week in review tab: the `week` numbers, then the threads with their timelines, then Next week.
 
+### 3k. Jobs and careers (`jobs` section)
+
+Karan asked (Dec 16) why an ET Jobs story on AI cheating making campus hiring tougher was missed. Causes: no section owned jobs and workplace news, ET's Jobs desk (`economictimes.indiatimes.com/jobs/...`) and ETHRWorld have no working feed page, and a Mint lead on the same theme ("AI-driven placement squeeze") was dropped because no free copy was looked for. So, 3 to 4 stories a day, almost no extra spend:
+
+1. While reading the feeds you already fetch (ET top, News India, Industry, Company, ETtech; Mint News and Companies; Moneycontrol listing; Reuters Latest), pull out every jobs item: ET Jobs URLs carry `/jobs/`, and look for hiring, layoffs, placements, freshers, appraisals, salaries, attrition, labour codes, return to office, AI and jobs.
+2. One WebSearch `mode: "extended"`: "India jobs hiring layoffs campus placements <today's date>". ET Jobs and ETHRWorld stories usually have free same-story copies (careerindia, Careers360, AIR News, Business Standard, Moneycontrol); write from those, credit the outlet that broke it in `reportedBy`.
+3. **Before dropping any must-cover lead on jobs or education for "no free copy", run that one search for it.** Dropped only if the search finds nothing dated in the last 48 hours.
+4. Pick for Karan: what moves Indian white-collar and tech hiring first (IT services, GCCs, BFSI, campus season), then global Big Tech hiring and AI-at-work shifts. Skip job-listing posts, sarkari naukri notices, exam results and "top 10 skills" pieces.
+
+Budget: 1 WebSearch, at most 4 WebFetches. Validator wants at least 2 `jobs` stories in the morning edition.
+
 ### 3d. Fill the rest and write
 
-- india, politics, world, tech, startups: one subagent on the cheapest model (Agent tool, `model: "haiku"`) for those five sections. Give it the must-cover list so it does not duplicate, cap it at **20 WebFetches**, and ask for a shortlist with URLs and key facts. Give it the step 3a-0 feed lists as starting points. Prefer WebSearch `mode: "extended"` (standard returns stale pages) over WebFetch.
+- india, politics, world, tech, startups, jobs: one subagent on the cheapest model (Agent tool, `model: "haiku"`) for those five sections. Give it the must-cover list so it does not duplicate, cap it at **20 WebFetches**, and ask for a shortlist with URLs and key facts. Give it the step 3a-0 feed lists as starting points. Prefer WebSearch `mode: "extended"` (standard returns stale pages) over WebFetch.
 - **WebFetch budget is 100 per hour, shared with subagents.** Plan: about 20 for the subagent, up to 6 for front pages if needed, about 4 for funding, about 4 for trending, and keep at least 25 for fact checks. WebSearch and connector calls do not count against it. Connector calls do not count against it.
 - The stronger model (the run itself) picks the final stories, writes every card and does the fact check. The cheap model only triages.
 - **Depth without extra spend:** the fuller "Read more" (step 5) must come from text already read for the story, not from extra page opens. Ask the Haiku subagent to return, per shortlisted story, 6 to 10 key facts with numbers, quotes and background lines copied from the article (not just one line), so the writer can build depth without reopening pages. Spend fact-check WebFetches on top-10 stories and any card whose depth rests on a single short source.
