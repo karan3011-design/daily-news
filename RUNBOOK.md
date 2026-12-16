@@ -37,6 +37,27 @@ Mark exactly 10 stories with `"top": true` and `"rank"` 1 to 10. These are the *
 
 Order of work, cheapest first. Do not open a web page for something a connector already gave you.
 
+### Credit budget (Karan, Dec 16: keep daily runs lean)
+
+Most of a run's cost is the main model reading text, so cap page opens and keep what you read short. Dec 15 and 16 runs used about 110 WebFetches; the target is **70 or fewer**.
+
+| Step | WebFetches | WebSearches (extended) |
+| --- | --- | --- |
+| Outlet + startup feeds (3a-0) and the broad sweep (3l) | 17 | 0 unless a feed is stale |
+| Haiku helper (india, politics, world, tech, startups, jobs, notable) | 12 | as it needs |
+| Finance free copies (3b) | 14 | 10 |
+| Free-copy rescue of dropped leads (3l) | 0 to 3 | up to 8 |
+| What's on today (3c), funding (3f), trending (3g), deep dives (3i) | 2 + 2 + 2 + 2 | 2 + 1 + 1 + 1 |
+| Fact checks (top 10 first) | 15 | |
+
+Ways to stay inside it without losing quality:
+- **Ask WebFetch for compact output.** For a feed page: "list headline, URL and date for every item, one line each, no commentary". For an article: "give the key facts, numbers, names, dates and 2 quotes as short bullets". Never ask for a full-page summary.
+- **Search before you fetch.** A WebSearch result often carries enough to confirm a fact; open the page only when the card needs more than the snippet.
+- **One open per story.** Write the card, `more` included, from the text you opened; don't reopen a page you already read. Keep notes with URLs in `/tmp/ed` so nothing has to be fetched twice.
+- **Don't read whole data files.** `data/today.json` and the archives are thousands of lines: pull only the fields you need with a short `python3 -c` or `jq` (ids, headlines, `since`, explainers, links), not the Read tool.
+- **Validate once, fix only what it flags.** Build `data/today.json` with a script from your notes, run the validator, then patch the flagged entries; don't regenerate the whole file.
+- **Skip rather than pad.** When a step's budget is spent, drop the weakest remaining item with a reason instead of opening more pages.
+
 ### 3a. Must-cover check (do this first)
 
 Goal: no story leading the big front pages is missed.
@@ -44,13 +65,13 @@ Goal: no story leading the big front pages is missed.
 1. For each outlet, list its **top 5 lead stories right now** (headlines only): **ET** (economictimes.indiatimes.com), **Mint** (livemint.com), **Moneycontrol**, **Reuters** (India + world), **WSJ**, **Bloomberg**, and for India and geopolitics **The Hindu**, **Indian Express** and **BBC** (World + India pages).
 2. How: WebFetch the outlet feed pages in step 3a-0 (one or two per outlet). WebSearch `mode: "extended"` only when a feed page is stale. Never bypass a paywall: for WSJ and Bloomberg take headlines only.
 2b. **Startups must-cover (daily):** top 3 startup stories of **ET Startups** (ET Rise / ETtech startups page), **Mint Startups**, **Moneycontrol Startups**, **Inc42**, **Entrackr** and **TechCrunch** (global). Use the startup-desk routes in step 3a-0, headlines only. Log them in `coverage` like the others (outlet names exactly as written here). Each becomes a `startups` story or is dropped with a reason.
-3. Also note trending items: one WebSearch for "top news India today" and one for "top world news today", to catch big breaking stories none of the six lead with.
+3. Big breaking stories none of the outlets lead with are caught by the broad sweep and gap check in step 3l (no separate "top news today" searches).
 2c. WebFetch returns SITE_BLOCKED for the outlets' own sites and RSS (ET, Mint, Moneycontrol, Reuters, WSJ, The Hindu, Indian Express, BBC), so always go through the step 3a-0 pages. WebSearch: do **not** pass `allowed_domains` (the proxy rejects the call with HTTP 400); `site:` searches for these outlets return mirrors and old pages, so don't rely on them.
 4. Merge duplicates across outlets. Each distinct lead must end up either as a story (same event) or consciously left out with a short reason (e.g. "opinion piece", "already covered yesterday, no new facts", "no open source to confirm"). Record every lead in `coverage` (format in step 5). The validator fails if any outlet is missing or a lead has no story and no reason.
 
 ### 3a-0. Outlet feeds (the main news route)
 
-**Bigdata.com is dropped (Karan, Dec 15): never call any Bigdata.com tool.** These free feed-reader pages replace it. They were tested live Dec 11 to 15 with WebFetch (they are mirrors of the outlets' own feeds, not the blocked sites), and each item carries a headline, link and a one-line summary. Budget about 15 WebFetches for this step and keep the whole run under 100 WebFetches (Dec 12 and 13 runs used 110 to 130): give the Haiku helper its lead lists and only 15 fetches, and use WebSearch `mode: "extended"` to find free copies before fetching.
+**Bigdata.com is dropped (Karan, Dec 15): never call any Bigdata.com tool.** These free feed-reader pages replace it. They were tested live Dec 11 to 15 with WebFetch (they are mirrors of the outlets' own feeds, not the blocked sites), and each item carries a headline, link and a one-line summary. Budget about 15 WebFetches for this step and keep the whole run at 70 or fewer (see Credit budget above): give the Haiku helper its lead lists and only 12 fetches, and use WebSearch `mode: "extended"` to find free copies before fetching.
 
 **Freshness check, every fetch.** WebFetch sometimes serves a stored copy (it prints `retrieved_at`). If `retrieved_at` is more than 24 hours old, or the newest item is more than 36 hours old, treat it as stale: try the same feeder.co page with another language prefix (plain, `/de/`, `/hi/`, `/ja/`; each is a separate stored copy, and which one is fresh changes day to day), then the next route. Feeder pages show only relative ages ("2 hours ago" means before *its* capture), so also check dates in item URLs or image paths (e.g. `2026/12/14`). Never log a stale item as today's lead.
 
@@ -120,7 +141,7 @@ Pick the day's finance stories from the outlet feeds in step 3a-0 (ET Markets an
 2. WebFetch the free copy: Business Standard (works, full text), Upstox news, Reuters syndications on free sites, CNBC articles, Al Jazeera economy, or the primary source (RBI, SEBI, PIB, BLS, Fed, company filings). Mint, ET and Moneycontrol articles stay blocked.
 3. Connectors for hard numbers: Kite and the NSE live connector for Indian prices, FMP for US indices and commodities, FRED for US data series.
 
-About 10 to 14 searches and 15 to 20 fetches in total. Feed headlines and one-line summaries alone are not enough to write a card (section 4).
+About 10 searches and 14 fetches in total. Feed headlines and one-line summaries alone are not enough to write a card (section 4).
 
 ### 3c. What's on today (`today`)
 
@@ -147,7 +168,7 @@ Karan wants to see who raised money and which sectors are getting it, India and 
 What India and the world are talking about. Never log in or bypass anything; Reddit pages are blocked by the proxy.
 
 - One WebFetch each of getdaytrends.com/india/ and getdaytrends.com/ (worldwide X trends). These are often cached copies, so check the date on the page and skip stale trends.
-- One WebSearch for "trending on social media India today" and one for "viral today" world; news "trending" desks (Hindustan Times, Indian Express, BBC) explain what a trend is about.
+- One WebSearch for "trending on social media India today" (add "viral world" in the same query); news "trending" desks (Hindustan Times, Indian Express, BBC) explain what a trend is about.
 - Pick 5 to 8 trends that are news, culture, business or tech, not fan-war hashtags or spam. Each becomes a `social` story with `platform` ("X, India", "Reddit, global", "YouTube"…), explaining what people are saying and why, from a news source that reported on it. Same accuracy rules: no claims from a trend name alone.
 
 ### 3h. Explainers (`explainers`)
@@ -187,23 +208,23 @@ Karan asked (Dec 16) why an ET Jobs story on AI cheating making campus hiring to
 3. **Before dropping any must-cover lead on jobs or education for "no free copy", run that one search for it.** Dropped only if the search finds nothing dated in the last 48 hours.
 4. Pick for Karan: what moves Indian white-collar and tech hiring first (IT services, GCCs, BFSI, campus season), then global Big Tech hiring and AI-at-work shifts. Skip job-listing posts, sarkari naukri notices, exam results and "top 10 skills" pieces.
 
-Budget: 1 WebSearch, at most 4 WebFetches. Validator wants at least 2 `jobs` stories in the morning edition.
+Budget: 1 WebSearch, at most 2 WebFetches (the Haiku helper's share). Validator wants at least 2 `jobs` stories in the morning edition.
 
 ### 3l. Nothing notable slips through: free-copy rescue, gap check, `notable`
 
 Karan (Dec 16) wants the missed jobs story treated as one example of a wider gap, not a one-off. Two causes repeat every day: 9 to 15 must-cover leads are dropped as "paywalled or blocked" without anyone looking for a free copy (15 on Dec 16, including the Mint lead on AI and campus placements), and stories that fit none of our sections are never picked even when several outlets carry them.
 
-1. **Free-copy rescue.** Before dropping any must-cover lead as paywalled, blocked or "no free copy", run one WebSearch `mode: "extended"` on its key words plus the date. If a free copy dated in the last 48 hours turns up (wire syndications, Business Standard, Moneycontrol, NDTV, Hindustan Times, careerindia, AIR News, PIB, the company's own statement), write the card from it and credit the original outlet in `reportedBy`. Up to 12 such searches a run, most important leads first. A lead dropped after its search says "searched" in the reason, e.g. "paywalled; searched, no free copy". The validator rejects a paywalled/blocked drop unless the reason says "searched" or "minor". Leads that are minor for Karan ("paywalled; minor for India") or dropped for other reasons ("covered yesterday, no new facts") need no search.
+1. **Free-copy rescue.** Before dropping any must-cover lead as paywalled, blocked or "no free copy", run one WebSearch `mode: "extended"` on its key words plus the date. If a free copy dated in the last 48 hours turns up (wire syndications, Business Standard, Moneycontrol, NDTV, Hindustan Times, careerindia, AIR News, PIB, the company's own statement), write the card from it and credit the original outlet in `reportedBy`. Up to 8 such searches a run, most important leads first; one search can cover two leads on the same story. Leads beyond that are dropped as "minor" only if they really are. A lead dropped after its search says "searched" in the reason, e.g. "paywalled; searched, no free copy". The validator rejects a paywalled/blocked drop unless the reason says "searched" or "minor". Leads that are minor for Karan ("paywalled; minor for India") or dropped for other reasons ("covered yesterday, no new facts") need no search.
 2. **Broad sweep (2 WebFetches).** Fetch ET News India `https://feeder.co/de/discover/13a5a1cf6a/economictimes-indiatimes-com-news-india` and ET News home `https://feeder.co/de/discover/90b1466bf0/economictimes-indiatimes-com-newshome-cms` (both fresh Dec 16, broad mix: safety, consumer prices, courts, family policy). Skip their `/short-videos/` items.
 3. **Gap check (no new fetches).** Once the sections are drafted, list every headline from all the feeds fetched this run that is not in the edition. Pick the ones that ran in two or more outlets, or that touch many people's daily lives (exams and education, jobs, health, prices, safety, science, climate, AI in everyday use). Put each in its natural section if it fits; otherwise write it as a `notable` story.
 4. **`notable` section ("Also notable" tab), 2 to 6 stories, not counted in the core.** Same card format and accuracy rules. Skip celebrity, crime-of-the-day and listicle items.
 
-Budget: up to 12 WebSearches and 2 to 4 WebFetches.
+Budget: up to 8 WebSearches and 2 to 3 WebFetches.
 
 ### 3d. Fill the rest and write
 
-- india, politics, world, tech, startups, jobs, notable: one subagent on the cheapest model (Agent tool, `model: "haiku"`) for those five sections. Give it the must-cover list so it does not duplicate, cap it at **20 WebFetches**, and ask for a shortlist with URLs and key facts. Give it the step 3a-0 feed lists as starting points. Prefer WebSearch `mode: "extended"` (standard returns stale pages) over WebFetch.
-- **WebFetch budget is 100 per hour, shared with subagents.** Plan: about 20 for the subagent, up to 6 for front pages if needed, about 4 for funding, about 4 for trending, and keep at least 25 for fact checks. WebSearch and connector calls do not count against it. Connector calls do not count against it.
+- india, politics, world, tech, startups, jobs, notable: one subagent on the cheapest model (Agent tool, `model: "haiku"`) for those five sections. Give it the must-cover list so it does not duplicate, cap it at **12 WebFetches**, and ask for a shortlist with URLs and key facts. Give it the step 3a-0 feed lists as starting points. Prefer WebSearch `mode: "extended"` (standard returns stale pages) over WebFetch.
+- **WebFetch budget: 70 a run** (tool limit is 100 per hour, shared with subagents). Split as in the Credit budget table at the top of section 3. WebSearch and connector calls do not count against the tool limit, but they still cost tokens: keep to the table.
 - The stronger model (the run itself) picks the final stories, writes every card and does the fact check. The cheap model only triages.
 - **Depth without extra spend:** the fuller "Read more" (step 5) must come from text already read for the story, not from extra page opens. Ask the Haiku subagent to return, per shortlisted story, 6 to 10 key facts with numbers, quotes and background lines copied from the article (not just one line), so the writer can build depth without reopening pages. Spend fact-check WebFetches on top-10 stories and any card whose depth rests on a single short source.
 - **Paywalls:** use paywalled outlets only for their headlines. Write every summary from text you actually read: free outlets (Reuters, AP, CNBC, Moneycontrol, Business Standard free stories, Mint, The Hindu, Indian Express, Inc42, Entrackr, TechCrunch, BBC, Al Jazeera) or primary sources (RBI, SEBI, PIB, BLS, Fed, company filings). Never bypass a paywall. When a story is only in a paywalled outlet, set `reportedBy` to that outlet and say in `what` that details are pending.
