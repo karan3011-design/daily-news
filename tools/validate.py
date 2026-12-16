@@ -1,6 +1,6 @@
 """Check data/today.json before publishing. Usage: python3 -I tools/validate.py data/today.json"""
 import json, sys, os, glob, re
-SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','social','review','etpicks','deep'}
+SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','jobs','social','review','etpicks','deep'}
 FIN = ('markets', 'econ-in', 'econ-gl')
 d = json.load(open(sys.argv[1]))
 err = []
@@ -105,6 +105,8 @@ if 'morning' in d.get('edition', '').lower():
     if not 58 <= n <= 65: err.append(f'{n} core stories, want 58-65 in the morning edition')
     if fin < 29: err.append(f'{fin} markets/economy stories, want at least 29')
     if not 5 <= soc <= 8: err.append(f'{soc} social stories, want 5-8')
+    jobs = sum(1 for s in core if s.get('section') == 'jobs')
+    if not 2 <= jobs <= 5: err.append(f'{jobs} jobs stories, want 2-5 (RUNBOOK step 3k)')
 # What's on today: list of {time, where, what}
 if 'today' not in d: err.append('missing top-level key today (use [] only if nothing is scheduled)')
 for e in d.get('today', []):
