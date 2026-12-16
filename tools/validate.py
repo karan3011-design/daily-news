@@ -1,6 +1,6 @@
 """Check data/today.json before publishing. Usage: python3 -I tools/validate.py data/today.json"""
 import json, sys, os, glob, re
-SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','jobs','social','review','etpicks','deep'}
+SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','jobs','notable','social','review','etpicks','deep'}
 FIN = ('markets', 'econ-in', 'econ-gl')
 d = json.load(open(sys.argv[1]))
 err = []
@@ -96,7 +96,7 @@ for m in mv:
     if m.get('storyId') and m['storyId'] not in ids: err.append(f'move: points to missing story {m["storyId"]}')
     if not m.get('storyId') and not str(m.get('url', '')).startswith('https://'): err.append(f'move: needs storyId or https url: {m.get("what")}')
 # Story count: one morning edition a day
-core = [s for s in stories if s.get('section') not in ('review', 'social', 'etpicks', 'deep')]
+core = [s for s in stories if s.get('section') not in ('review', 'social', 'etpicks', 'deep', 'notable')]
 etr = [s for s in stories if s.get('section') == 'etpicks']
 if len(etr) > 6: err.append(f'{len(etr)} ET reads, want 0-6')
 n, fin = len(core), sum(1 for s in core if s.get('section') in FIN)
@@ -107,6 +107,8 @@ if 'morning' in d.get('edition', '').lower():
     if not 5 <= soc <= 8: err.append(f'{soc} social stories, want 5-8')
     jobs = sum(1 for s in core if s.get('section') == 'jobs')
     if not 2 <= jobs <= 5: err.append(f'{jobs} jobs stories, want 2-5 (RUNBOOK step 3k)')
+    nb = sum(1 for s in stories if s.get('section') == 'notable')
+    if not 2 <= nb <= 6: err.append(f'{nb} also-notable stories, want 2-6 (RUNBOOK step 3l)')
 # What's on today: list of {time, where, what}
 if 'today' not in d: err.append('missing top-level key today (use [] only if nothing is scheduled)')
 for e in d.get('today', []):
@@ -146,6 +148,9 @@ def log_check(name, key, entries, need):
             if c.get('storyId') not in ids: err.append(f'{name}: "{c.get("lead") or c.get("item")}" points to missing story {c.get("storyId")}')
         elif st == 'dropped':
             if not c.get('reason'): err.append(f'{name}: "{c.get("lead") or c.get("item")}" dropped without a reason')
+            r = str(c.get('reason', '')).lower()
+            if name == 'coverage' and any(w in r for w in ('paywall', 'blocked', 'no free', 'not reachable')) and not any(w in r for w in ('searched', 'minor')):
+                err.append(f'coverage: "{c.get("lead")}" dropped as paywalled/blocked: search for a free copy first and say "searched" in the reason (RUNBOOK step 3l)')
         else: err.append(f'{name}: bad status {st}')
 # Must-cover front-page check
 OUTLETS = {'ET', 'Mint', 'Moneycontrol', 'Reuters', 'WSJ', 'Bloomberg', 'The Hindu', 'Indian Express', 'BBC'}

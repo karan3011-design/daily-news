@@ -27,6 +27,7 @@ Reader: Karan, in India (IST). English only. Finance and economy matter most.
 | tech | Tech and AI, India and global: launches, AI models, chips, policy | 5 |
 | startups | Startups, India and global: big rounds, IPOs, shutdowns, layoffs, new funds (plus the `funding` block, step 3f) | 7 |
 | jobs | Jobs and careers (Karan, Dec 16): hiring and layoffs at big employers (IT services, GCCs, banks, Big Tech), campus placements and fresher hiring, pay and appraisals, HR and workplace policy (labour codes, return to office, AI at work), job-market data (PLFS, Naukri JobSpeak, Indeed). Startup layoffs stay in `startups`; US payrolls stay in `econ-gl` (step 3k) | 3 to 4 |
+| notable | Also notable (Karan, Dec 16): big stories that fit no section above (education and exams, health, consumer prices, safety and disasters, science, space and climate, AI in daily life, big sport or culture moments). Not counted in the core (step 3l) | 2 to 6 |
 | social | Trending online: what India and the world are talking about on X, Reddit, YouTube, LinkedIn (step 3g) | 5 to 8 |
 | deep | Deep dives: the best long reads of the week from The Ken, The Arc, ET Prime, Stratechery and similar, plus `trend` and `moves` (step 3i). Not counted in the core | 0 to 3 |
 
@@ -188,9 +189,20 @@ Karan asked (Dec 16) why an ET Jobs story on AI cheating making campus hiring to
 
 Budget: 1 WebSearch, at most 4 WebFetches. Validator wants at least 2 `jobs` stories in the morning edition.
 
+### 3l. Nothing notable slips through: free-copy rescue, gap check, `notable`
+
+Karan (Dec 16) wants the missed jobs story treated as one example of a wider gap, not a one-off. Two causes repeat every day: 9 to 15 must-cover leads are dropped as "paywalled or blocked" without anyone looking for a free copy (15 on Dec 16, including the Mint lead on AI and campus placements), and stories that fit none of our sections are never picked even when several outlets carry them.
+
+1. **Free-copy rescue.** Before dropping any must-cover lead as paywalled, blocked or "no free copy", run one WebSearch `mode: "extended"` on its key words plus the date. If a free copy dated in the last 48 hours turns up (wire syndications, Business Standard, Moneycontrol, NDTV, Hindustan Times, careerindia, AIR News, PIB, the company's own statement), write the card from it and credit the original outlet in `reportedBy`. Up to 12 such searches a run, most important leads first. A lead dropped after its search says "searched" in the reason, e.g. "paywalled; searched, no free copy". The validator rejects a paywalled/blocked drop unless the reason says "searched" or "minor". Leads that are minor for Karan ("paywalled; minor for India") or dropped for other reasons ("covered yesterday, no new facts") need no search.
+2. **Broad sweep (2 WebFetches).** Fetch ET News India `https://feeder.co/de/discover/13a5a1cf6a/economictimes-indiatimes-com-news-india` and ET News home `https://feeder.co/de/discover/90b1466bf0/economictimes-indiatimes-com-newshome-cms` (both fresh Dec 16, broad mix: safety, consumer prices, courts, family policy). Skip their `/short-videos/` items.
+3. **Gap check (no new fetches).** Once the sections are drafted, list every headline from all the feeds fetched this run that is not in the edition. Pick the ones that ran in two or more outlets, or that touch many people's daily lives (exams and education, jobs, health, prices, safety, science, climate, AI in everyday use). Put each in its natural section if it fits; otherwise write it as a `notable` story.
+4. **`notable` section ("Also notable" tab), 2 to 6 stories, not counted in the core.** Same card format and accuracy rules. Skip celebrity, crime-of-the-day and listicle items.
+
+Budget: up to 12 WebSearches and 2 to 4 WebFetches.
+
 ### 3d. Fill the rest and write
 
-- india, politics, world, tech, startups, jobs: one subagent on the cheapest model (Agent tool, `model: "haiku"`) for those five sections. Give it the must-cover list so it does not duplicate, cap it at **20 WebFetches**, and ask for a shortlist with URLs and key facts. Give it the step 3a-0 feed lists as starting points. Prefer WebSearch `mode: "extended"` (standard returns stale pages) over WebFetch.
+- india, politics, world, tech, startups, jobs, notable: one subagent on the cheapest model (Agent tool, `model: "haiku"`) for those five sections. Give it the must-cover list so it does not duplicate, cap it at **20 WebFetches**, and ask for a shortlist with URLs and key facts. Give it the step 3a-0 feed lists as starting points. Prefer WebSearch `mode: "extended"` (standard returns stale pages) over WebFetch.
 - **WebFetch budget is 100 per hour, shared with subagents.** Plan: about 20 for the subagent, up to 6 for front pages if needed, about 4 for funding, about 4 for trending, and keep at least 25 for fact checks. WebSearch and connector calls do not count against it. Connector calls do not count against it.
 - The stronger model (the run itself) picks the final stories, writes every card and does the fact check. The cheap model only triages.
 - **Depth without extra spend:** the fuller "Read more" (step 5) must come from text already read for the story, not from extra page opens. Ask the Haiku subagent to return, per shortlisted story, 6 to 10 key facts with numbers, quotes and background lines copied from the article (not just one line), so the writer can build depth without reopening pages. Spend fact-check WebFetches on top-10 stories and any card whose depth rests on a single short source.
