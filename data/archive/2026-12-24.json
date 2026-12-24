@@ -1405,7 +1405,7 @@
    "id": "asansol-mine",
    "section": "india",
    "time": "Today",
-   "headline": "Asansol mine toll reaches 42 as all ten accused are arrested",
+   "headline": "All ten accused in Asansol mine blast are now under arrest",
    "gist": "About 20 workers are still feared trapped, 11 days after the blast.",
    "what": "At least **42 people have died** in the blast at the Chinakuri coal mine near Asansol, West Bengal, and about 20 are still feared trapped. Police have now arrested all 10 people named in the case.",
    "bullets": [
@@ -1414,7 +1414,7 @@
     "The blast was on December 13."
    ],
    "more": [
-    "**The details.** Alok Agarwal, a director of Innovative Mining Projects, which ran the mine's operations, was arrested at Kolkata airport on Wednesday. The company's general manager, Soumen Chatterjee, was picked up in the Behala area of the city. A labour contractor, Wazid Ali, had surrendered a day earlier and is in custody for 14 days.",
+    "**The details.** Alok Agarwal, a director of Innovative Mining Projects, which ran the mine's operations, was arrested at Kolkata airport on Wednesday. The company's general manager, Soumen Chatterjee, was picked up in the Behala area of the city. A labour contractor, Wazid Ali, had already surrendered and is in custody for 14 days.",
     "**Why the contractor matters.** Police expect Ali to tell them how many workers were sent underground that day. Eleven days on, the exact number is still not clear. The Army, the disaster response force, Coal India and mine rescue teams are all still at work.",
     "**Background.** Another director, Naveen Tulsian, was caught in Surat on Monday. Two people were also arrested in a separate case of alleged destruction of evidence. They are accused of damaging cameras, removing recorders and hiding documents.",
     "**What it means.** The central government formed a high-level committee on December 17 and has listed ₹99 lakh in assistance. The focus is now shifting from rescue to who is responsible, and to how safely private contractors run old mines."
@@ -1436,9 +1436,9 @@
    "addedAt": "2026-12-24T07:15:00+05:30",
    "why": "The disaster raises hard questions about **contract work in coal mines**.",
    "watch": "Court hearings and the count of missing workers",
-   "since": "The toll has risen to 42, and the last of the ten accused were arrested on Wednesday.",
+   "since": "The last of the ten accused were arrested on Wednesday; about 20 workers are still missing.",
    "rank": 8,
-   "must": "Asansol mine blast toll rises to **42**; all ten accused are now under arrest.",
+   "must": "All ten accused in the Asansol mine blast, which killed **42**, are now under arrest.",
    "top": true
   },
   {
@@ -1547,8 +1547,8 @@
    "more": [
     "**The details.** The theft took place between December 14 and 17. The gang allegedly got around the bank's rule that one person enters a payment and another checks it, and also its one-time password system. About ₹3.5 crore came from an account of the BCCI, the cricket board.",
     "**How it worked.** Police describe a \"decentralised network\" in which one person ran each city like a regional manager. Cheques were used because ATMs limit how much can be taken out. In Pune alone, 88 transactions moved about ₹1 crore. \"We have information that these individuals were in contact with the perpetrators,\" said Police Commissioner Amitesh Kumar.",
-    "**Background.** The bank's shares fell about 6% after the fraud came to light, though it said it saw no material impact. In one Pune case, a couple offered an autorickshaw driver a commission to use his account. About ₹2.5 lakh was credited to it and then taken out.",
-    "**What it means.** Cash is much harder to trace than a bank transfer, so more than half of the money may be difficult to recover. Never let anyone use your account for a fee: that is how these networks operate."
+    "**Background.** The bank's shares fell about 6% after the fraud came to light, though it said it saw no material impact. It said by Monday that the full amount had been restored to the affected accounts. In one Pune case, a couple offered an autorickshaw driver a commission to use his account. About ₹2.5 lakh was credited to it and then taken out.",
+    "**What it means.** Cash is much harder to trace than a bank transfer, so whoever bears the loss may find it difficult to get back. Account holders have been made whole. Never let anyone use your account for a fee: that is how these networks operate."
    ],
    "sources": [
     {
@@ -1558,6 +1558,10 @@
     {
      "name": "Upstox",
      "url": "https://upstox.com/news/market-news/stocks/banking-stocks-on-edge-as-punjab-and-sind-bank-detects-cybersecurity-incident-attempt-4th-indian-bank-this-month/article-205494/"
+    },
+    {
+     "name": "Daily Jagran",
+     "url": "https://www.thedailyjagran.com/india/news/bank-of-maharashtra-cyber-fraud-full-amount-of-rs-92-cr-recovered-6-who-received-rs-10-cr-arrested-from-pune-10340741"
     }
    ],
    "addedAt": "2026-12-24T07:15:00+05:30",
