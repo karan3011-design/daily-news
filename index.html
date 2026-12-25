@@ -14,26 +14,26 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap" rel="stylesheet">
 <script>
 // apply saved reading prefs before first paint (no flash)
 (function(){try{var p=JSON.parse(localStorage.getItem('dn.prefs')||'{}'),h=document.documentElement;
- h.dataset.theme=p.theme||'system';h.dataset.size=p.size||'m';h.dataset.body=p.body||'sans';
- if(p.body==='serif')document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap">')}catch(e){}})();
+ h.dataset.theme=p.theme||'system';h.dataset.size=p.size||'m';h.dataset.body=p.body||'sans';}catch(e){}})();
 </script>
 <style>
-/* DESIGN LANGUAGE "Desk" v3 (keep every change inside these rules)
-   VOICE   a trader's morning sheet: crisp, exact, a little loud where it counts. No gradients, no emoji.
-   SURFACE editorial things (brief, headlines, story text) sit straight on the page (--bg), split by
-           hairlines. Cards (--card + 1px --line) only hold DATA: market tiles, running stories, calendars,
-           funding. One shadow (--sh) only for things that float (tab bar, sheets, popover, toast).
-   COLOUR  ink + grey do the work. Lime = brand + "selected" only (--hl fill with --onhl text; --sc as text).
-           Section colours (--c-*) only inside their own section, and as the small dot beside a label.
+/* DESIGN LANGUAGE "Desk" v4, news first (keep every change inside these rules)
+   VOICE   a well-edited daily paper: crisp, exact, a little loud where it counts. No gradients, no emoji.
+   SURFACE everything sits straight on the page (--bg), split by hairlines; a 2px ink rule opens a block.
+           The one filled block is the feature slab (--slab): one per screen, always a feature, never news.
+           One shadow (--sh) only for things that float (sheets, popover, toast).
+   COLOUR  ink + grey do the work. Lime = brand, "selected", and the big number on a slab.
+           Section colours (--c-*) only as small marks inside a story card.
            Green/red only for market numbers, always with ▲/▼.
-   TYPE    Archivo condensed 700-800 = display (wordmark, headlines, page titles). Geist = everything you
-           read; body text in --text (softer than ink). Geist Mono = numbers and tickers only.
-           Labels = small-caps sans. Bold = one key phrase per paragraph.
-   TOKENS  radius --r1 8px (controls, chips, tiles) and --r2 16px (panels, sheets). Space 4/8/16/24/40.
+   TYPE    Archivo condensed 700-800 = display (wordmark, headlines, page titles, big numbers).
+           Geist = news and controls; Source Serif 4 = features only (intro and text), so a long read feels different.
+           Geist Mono = numbers and tickers only. Bold = one key phrase per paragraph.
+   PICTURE a feature's own number (`stat`) is its picture. No number: a larger headline instead.
+   TOKENS  radius --r1 8px (controls) and --r2 16px (sheets). Space 4/8/16/24/40.
    MOTION  150-200ms, only for change of place (story slide, sheet); none under reduced motion. */
 :root{color-scheme:light dark;
 --r1:8px;--r2:16px;--s1:4px;--s2:8px;--s3:16px;--s4:24px;--s5:40px;
@@ -46,6 +46,7 @@
 --c-india:light-dark(#d26f00,#f5a04a);--c-politics:light-dark(#c0263a,#ff7d8c);--c-world:light-dark(#0f8577,#4fcdbd);
 --c-tech:light-dark(#6d48d6,#ad93ff);--c-startups:light-dark(#c03597,#f08ad0);--c-jobs:light-dark(#b5502f,#f2936c);--c-notable:light-dark(#2d6f8f,#72b8da);--c-etpicks:light-dark(#5f7f1a,#a8cf55);
 --c-social:light-dark(#1281c4,#6bbcef);--c-deep:light-dark(#8a5a36,#d9a77c);--c-neutral:light-dark(#7a8290,#9199a5);
+--slab:light-dark(#0d0f12,#26292f);--slabt:#fff;--slabs:#c3c8d0;--slabn:#c6f24e;--serif:"Source Serif 4",Georgia,serif;
 --k:1;--base:17.5px;--fs:calc(var(--base)*var(--k));--top:env(safe-area-inset-top);--bot:env(safe-area-inset-bottom);
 --disp:Archivo,"Arial Narrow",system-ui,sans-serif;--sans:Geist,system-ui,sans-serif;--body:var(--sans);--mono:"Geist Mono",ui-monospace,monospace}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -63,51 +64,55 @@ a{color:inherit}
 .lbl{font:600 13px/1.2 var(--sans);font-variant-caps:all-small-caps;letter-spacing:.07em;color:var(--sub)}
 .app{display:grid;grid-template-rows:auto 1fr;grid-template-areas:"head" "main";height:100dvh}
 /* masthead */
-header{grid-area:head;padding:calc(var(--top) + 12px) 16px 0;display:flex;align-items:center;gap:var(--s2);flex-wrap:wrap}
-.mast{flex:1;display:flex;align-items:center;gap:12px;text-align:left}
+header{grid-area:head;padding:calc(var(--top) + 8px) 8px 8px 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:var(--s2);flex-wrap:wrap}
+.mast{flex:1;min-height:44px;display:flex;align-items:center;gap:12px;text-align:left}
 .wm{flex:none;font:800 27px/.9 var(--disp);font-stretch:72%;letter-spacing:-.01em;text-transform:uppercase;display:flex;align-items:center;gap:5px;white-space:nowrap}
 .wm i{width:10px;height:10px;background:var(--hl);border-radius:2px;display:inline-block}
 .ed{border-left:1px solid var(--line);padding-left:12px;line-height:1.25;font-size:12.5px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ed{font-size:12px}@media (max-width:420px){.wm{font-size:23px}.mast{gap:9px}.ed{padding-left:9px}}
 .ed b{display:block;color:var(--ink);font-weight:600;font-size:13.5px}
 .ed .pg{color:var(--sc);font-weight:600}
-.ib{width:44px;height:44px;display:grid;place-items:center;border-radius:var(--r1);font-size:15px;font-weight:700;border:1px solid var(--line);background:var(--card)}
+.ib{width:44px;height:44px;display:grid;place-items:center;border-radius:var(--r1);font-size:15px;font-weight:700}
 .ib:hover{background:var(--soft)}
-.tape{flex:0 0 100%;display:flex;gap:var(--s3);overflow-x:auto;scrollbar-width:none;font:500 12px/1 var(--mono);letter-spacing:-.02em;white-space:nowrap;
- border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 16px;margin:12px -16px 0;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
-.tape::-webkit-scrollbar{display:none}.tape:empty{display:none}
-.tape>span{flex:none;color:var(--sub)}.tape b{font-weight:600;color:var(--ink);margin-left:6px}.tape i{font-style:normal;margin-left:5px}
 .up{color:var(--up)}.dn{color:var(--dn)}
 .note{flex:0 0 100%;font-size:12.5px;color:var(--sub);padding:6px 0 0;display:flex;gap:var(--s2);align-items:center}
 .note:empty{display:none}
 .note button{color:var(--sc);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 main{grid-area:main;overflow:hidden;position:relative}
 .pane{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
-.wrap{max-width:680px;margin:0 auto;padding:var(--s4) 16px calc(var(--bot) + 110px)}
+.wrap{max-width:680px;margin:0 auto;padding:var(--s2) 16px calc(var(--bot) + 110px)}
 .sechead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 0 var(--s3)}
-h1{font:800 44px/.95 var(--disp);font-stretch:75%;letter-spacing:-.01em;margin:var(--s1) 0 0;text-transform:uppercase}
+h1{font:800 44px/.95 var(--disp);font-stretch:75%;letter-spacing:-.01em;margin:var(--s1) 0 0;text-transform:uppercase;outline:0}
+h1:focus-visible{outline:0}.vtop .seg button{min-height:40px}
+@media (max-width:379px){h1{font-size:37px}.seg button{padding:0 9px}.wm{font-size:20px!important}}
 .seg{display:flex;background:var(--soft);border-radius:var(--r1);padding:3px;flex:none}
-.seg button{font-size:13px;font-weight:600;padding:0 12px;border-radius:6px;color:var(--sub);min-height:36px}
+.seg button{font-size:13px;font-weight:600;padding:0 11px;border-radius:6px;color:var(--sub);min-height:44px}
 .seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 2px #0002}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:var(--s1) var(--s3);margin-bottom:var(--s3)}
-.lab{margin:var(--s5) 0 var(--s2);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.panel{margin-bottom:var(--s3)}
+.lab{margin:var(--s5) 0 0;display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:var(--s2)}
+.lab .lbl,.bhead .lbl:first-child{font:700 15px/1.3 var(--sans);letter-spacing:0;color:var(--ink)}
 .lab small{font:400 12.5px var(--sans);color:var(--sub)}
-/* lead line (time aware) */
-.lead{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--text);border:1px solid var(--line);border-radius:var(--r1);padding:10px 12px;margin:0 0 var(--s3)}
-.lead b{font-weight:600;color:var(--ink)}
-.lead .lbl{color:var(--sc)}
+/* market line (time aware): one row on the phone brief, the numbers live in Money */
+.lead{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;min-height:44px;text-align:left;font-size:14px;color:var(--ink);border-bottom:1px solid var(--line);margin:0 0 20px;line-height:1.25}
+.lead .num{font-size:13px;letter-spacing:-.03em;white-space:nowrap}
+@media (max-width:379px){.lead{font-size:13px;letter-spacing:-.01em}.lead .num{font-size:12px}}
 /* 5-minute brief: on the page, no card */
 .bhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:var(--s2)}
 .must{margin:0;padding:0;list-style:none}
 .must li{border-bottom:1px solid var(--line)}
-.must button{display:grid;grid-template-columns:30px 1fr auto;gap:var(--s2);width:100%;text-align:left;padding:12px 0;align-items:baseline}
-.must .n{font:500 13px/1.6 var(--mono);color:var(--sub);position:relative}
+.must .item{display:grid;grid-template-columns:26px 1fr;gap:var(--s2);width:100%;text-align:left;padding:12px 0;align-items:baseline}
+.must .n{font:500 14px/1.6 var(--mono);color:var(--sub);position:relative}
 .must .l{font-size:calc(var(--fs)*.94);line-height:1.42;color:var(--text);font-family:var(--body)}
 .must .l b{color:var(--ink);font-weight:600}
-.must .d{width:7px;height:7px;border-radius:2px;margin-left:4px}
+.must small{font-size:13px;color:var(--sub);white-space:nowrap}
+.must .leadgo{display:block;width:100%;text-align:left;padding:14px 0 16px}
+.leadgo .hl{display:block;font:800 calc(34px*var(--k))/1.04 var(--disp);font-stretch:78%;margin:6px 0 8px;text-wrap:balance}
+.leadgo .gist{display:block;font-size:calc(var(--fs)*.94);line-height:1.45;color:var(--text)}
+.must li.read .leadgo .hl{color:var(--sub)}
+.tagl{font-size:13px;font-weight:600;color:var(--sub)}
 .must li.read .l{color:var(--sub)}.must li.read .l b{color:var(--sub)}
 .must li.read .n span{visibility:hidden}.must li.read .n:before{content:"✓";position:absolute;color:var(--up);font-weight:700}
-.must button:hover .l{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.must button:hover .l,.leadgo:hover .hl{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .cta{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:var(--s3)}
 .cta span{font-size:13px;color:var(--sub)}
 .btn{background:var(--ink);color:var(--bg);font-weight:700;font-size:14px;padding:0 18px;min-height:44px;border-radius:var(--r1)}
@@ -119,14 +124,43 @@ h1{font:800 44px/.95 var(--disp);font-stretch:75%;letter-spacing:-.01em;margin:v
 .chips{display:flex;flex-wrap:wrap;gap:var(--s2)}
 .chip{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:var(--r1);background:var(--bg)}
 .chip small{font:500 12px var(--mono);color:var(--sub)}
-/* tiles (data, carded) */
-.strip{display:flex;gap:var(--s2);overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px 4px;scroll-snap-type:x proximity}
-.strip::-webkit-scrollbar{display:none}
-.q{flex:none;min-width:118px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r1);padding:10px 12px;line-height:1.25}
-.q>span{display:block;font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.02em;color:var(--sub);white-space:nowrap}
-.q b{display:block;font:600 18px var(--mono);letter-spacing:-.03em;white-space:nowrap;margin:4px 0 5px}
-.q i{font:600 12px var(--mono);font-style:normal;padding:2px 6px;border-radius:4px;background:var(--soft);color:var(--sub)}
-.q i.up{color:var(--up);background:var(--upbg)}.q i.dn{color:var(--dn);background:var(--dnbg)}
+/* market tiles: hairline grid */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.q{border-bottom:1px solid var(--line);border-left:1px solid var(--line);padding:10px 0 10px 12px;line-height:1.3}
+.q:nth-child(3n+1){border-left:0;padding-left:0}
+.q span{display:block;font-size:13px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.q b{display:block;font:600 18px/1.35 var(--mono);letter-spacing:-.04em;white-space:nowrap}
+.q i{display:block;font:500 13px/1.4 var(--mono);font-style:normal;color:var(--sub);white-space:nowrap}
+.q i.up{color:var(--up)}.q i.dn{color:var(--dn)}
+.moremk summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;font-size:14px;font-weight:600}
+.moremk summary::-webkit-details-marker{display:none}.moremk summary::after{content:'+';margin-left:auto;font-size:18px}.moremk[open] summary::after{content:'−'}
+.filt{display:flex;gap:var(--s2);flex-wrap:wrap;margin:var(--s3) 0 var(--s1)}
+.filt button{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:var(--r1);font-size:14px;font-weight:600}
+.filt button[aria-pressed=true]{background:var(--hl);border-color:var(--hl);color:var(--onhl)}
+/* features: the slab and the rows */
+.slab{display:block;width:100%;text-align:left;background:var(--slab);color:var(--slabt);padding:22px 20px 20px}
+.slab .st{display:flex;justify-content:space-between;gap:10px;font-size:14px;font-weight:600}.slab .st span+span{font-weight:400;color:var(--slabs)}
+.bignum{display:block;font:800 92px/.95 var(--disp);font-stretch:78%;color:var(--slabn);margin-top:22px;white-space:nowrap}
+.bignum.m{font-size:70px}.bignum.s{font-size:52px}
+.slab .nl{display:block;font-size:14px;color:var(--slabs);margin-top:2px}
+.slab .hl{display:block;font:700 calc(33px*var(--k))/1.05 var(--disp);font-stretch:78%;margin-top:22px;text-wrap:balance}
+.slab.nonum .hl{font-size:calc(42px*var(--k))}
+.slab .gist{display:block;font:400 calc(18px*var(--k))/1.45 var(--serif);color:#e3e6ea;margin-top:10px}
+.slab .by{display:block;font-size:14px;color:var(--slabs);margin-top:16px}
+.slab:hover .hl{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.slab:focus-visible{outline-offset:-6px;outline-color:var(--slabn)}
+.row.f .in{grid-template-columns:1fr}.row.f .open{padding:20px 0}
+.fnum{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:14px}
+.fnum b{font:800 54px/.9 var(--disp);font-stretch:78%;white-space:nowrap}.fnum span{font-size:13px;color:var(--sub);text-align:right}
+.row.f .hl{font-size:calc(25px*var(--k));line-height:1.08;font-stretch:78%;text-wrap:balance}.row.f.nonum .hl{font-size:calc(34px*var(--k))}
+.row.f .gist{font:400 calc(17px*var(--k))/1.45 var(--serif)}
+.row.f .by{display:block;font-size:13px;color:var(--sub);margin-top:9px}
+.row.f.read .fnum b{color:var(--sub)}
+/* two columns on desktop, one ordered column on the phone */
+.duo{display:flex;flex-direction:column}.duo>div{display:contents}
+.o1{order:1}.o2{order:2}.o3{order:3}.o4{order:4}.o5{order:5}
+.bleed{margin:var(--s4) -16px 0}
+.deskonly{display:none}
 .asof{font-size:12.5px;color:var(--sub);margin:var(--s2) 0 0}
 .cal{margin:0;padding:0;list-style:none}
 .cal li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.4;color:var(--text)}
@@ -140,7 +174,7 @@ h1{font:800 44px/.95 var(--disp);font-stretch:75%;letter-spacing:-.01em;margin:v
 .fpc ul{margin:var(--s2) 0 0;padding:0;list-style:none}
 .fpc li{padding:6px 0;border-bottom:1px solid var(--line);line-height:1.4}
 .fpc li i{font-style:normal;font-weight:700}
-.fpc .jump{color:var(--sc);text-decoration:underline}
+.fpc .jump{min-height:32px;color:var(--sc);text-decoration:underline}
 .ai{font-size:12.5px;color:var(--sub);margin-top:var(--s4)}
 /* headline rows: on the page, hairline split */
 .list{list-style:none;margin:0;padding:0}
@@ -217,27 +251,37 @@ h1{font:800 44px/.95 var(--disp);font-stretch:75%;letter-spacing:-.01em;margin:v
 .cnav button{width:44px;height:44px;border-radius:var(--r1);background:var(--card);border:1px solid var(--line);display:grid;place-items:center}
 .cnav button:hover{background:var(--soft)}
 .endcard .sheetc{justify-content:center}
-/* running stories (data, carded) */
-.xs{display:flex;gap:var(--s2);overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px 4px}
-.xs::-webkit-scrollbar{display:none}
-.xbtn{flex:none;width:236px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:14px}
-.xbtn b{display:block;font:750 19px/1.05 var(--disp);font-stretch:82%}
-.xbtn>span{display:block;font-size:13px;color:var(--text);margin-top:6px;line-height:1.38}
-.steps{display:flex;align-items:center;gap:3px;margin-top:10px;font:500 11.5px var(--mono);color:var(--sub)}
-.steps i{width:14px;height:4px;border-radius:2px;background:var(--line)}
-.steps i.on{background:var(--cc)}
-.steps em{font-style:normal;margin-left:6px}
+/* a feature opened: slab header, then serif text, nothing folded */
+.fe .slab{margin:0 -18px;width:auto;padding:8px 18px 26px}
+.fe .bignum{font-size:112px;margin-top:14px}.fe .bignum.m{font-size:84px}.fe .bignum.s{font-size:60px}
+.card .fe h2,.card.ft h2{font-size:clamp(36px,10.6vw,46px);line-height:1.02;margin:22px 0 0;color:var(--slabt)}
+.fe .slab .gist{font-size:calc(20px*var(--k));line-height:1.42;margin-top:14px}
+.card.ft .sheetc{padding-top:0;border-top:0}
+.fe .byl{font-size:14px;color:var(--sub);margin:18px 0 20px}
+.fe .body,.card.ft .body{font-family:var(--serif);font-size:calc(19px*var(--k))}
+.fe .body p{margin:0 0 18px}
+.fe .body .li{display:block;font:700 26px/1.1 var(--disp);font-stretch:78%;font-variant-caps:normal;letter-spacing:0;color:var(--ink);margin:26px 0 8px}
+.fe blockquote{margin:28px 0;padding:18px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.fe blockquote p{font:700 calc(29px*var(--k))/1.1 var(--disp);font-stretch:78%;color:var(--ink);margin:0!important;text-wrap:balance}
+.fe blockquote footer{font:400 14px/1.4 var(--sans);color:var(--sub);margin-top:10px}
+.fe .acts .btn2{flex:1;justify-content:center;min-height:48px}
+.full{display:flex;align-items:center;justify-content:center;min-height:52px;background:var(--ink);color:var(--bg);border-radius:var(--r1);font-weight:700;text-decoration:none;margin-top:var(--s2);padding:0 16px;text-align:center}
+.fe .src{font-family:var(--sans)}
+/* running stories */
+.xbtn{display:block;width:100%;text-align:left;padding:12px 0;border-bottom:1px solid var(--line)}
+.xbtn b{display:block;font-size:16px;font-weight:650}.xbtn>span{display:block;font-size:14px;color:var(--sub);line-height:1.4}
+.xbtn:hover b{text-decoration:underline;text-underline-offset:3px}
 .tl{list-style:none;margin:12px 0;padding:0 0 0 16px;border-left:2px solid var(--line)}
 .tl li{position:relative;padding:0 0 14px;font-size:15px;line-height:1.45;color:var(--text)}
 .tl li:before{content:"";position:absolute;left:-22px;top:.45em;width:10px;height:10px;border-radius:5px;background:var(--bg);border:2px solid var(--sc)}
 .tl li:last-child:before{background:var(--sc)}
 .tl .when{display:block;font:500 12px var(--mono);color:var(--sub)}
 .dek{color:var(--text);margin:0 0 6px;font-size:15px}
-.trend{--cc:var(--c-deep);border-top:2px solid var(--cc);padding-top:12px;margin-bottom:var(--s4)}
+.trend{padding-top:14px;margin-bottom:var(--s4)}
 .trend h3{font:800 calc(var(--fs)*1.35)/1.08 var(--disp);font-stretch:85%;margin:0 0 6px;color:var(--ink)}
 .trend>p{font-size:var(--fs);line-height:1.55;color:var(--text);margin:0 0 10px}
-.tn{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0 14px}
-.tn div{background:var(--card);border:1px solid var(--line);border-radius:var(--r1);padding:10px 12px}
+.tn{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:0 16px;margin:12px 0 14px}
+.tn div{border-top:1px solid var(--line);padding:10px 0}
 .tn b{display:block;font:600 20px var(--mono);color:var(--ink)}
 .tn span{display:block;font-size:12.5px;color:var(--sub);line-height:1.3;margin-top:2px}
 .moves a,.moves .jump{color:inherit;text-align:left;text-decoration:none}
@@ -259,7 +303,7 @@ h1{font:800 44px/.95 var(--disp);font-stretch:75%;letter-spacing:-.01em;margin:v
 /* bottom tab bar (phone) */
 nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--bot) + 6px);
  background:light-dark(#f2f3f5e6,#17181be6);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);border-top:1px solid var(--line)}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;max-width:520px;margin:0 auto}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:0;max-width:520px;margin:0 auto}
 .tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:50px;border-radius:var(--r1);font-size:11.5px;font-weight:600;color:var(--sub);position:relative;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 4px}
 .tab svg{width:22px;height:22px}
 .tab>span{max-width:100%;overflow:hidden;text-overflow:ellipsis}
@@ -283,6 +327,8 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--
 .seclist{list-style:none;margin:0;padding:0}
 .seclist li{display:flex;align-items:center;border-bottom:1px solid var(--line)}
 .seclist .go{flex:1;display:flex;align-items:center;gap:10px;min-height:52px;text-align:left;font-weight:600;font-size:16px}
+.secs .go{min-height:57px;justify-content:space-between}.secs .go b{font:700 25px/1 var(--disp);font-stretch:78%}.secs .go[aria-current=true] b{text-decoration:underline;text-decoration-color:var(--hl);text-decoration-thickness:4px;text-underline-offset:5px}
+.seclist.secs .go small{margin:0;font:400 14px var(--sans);color:var(--sub);text-align:right}
 .seclist .go small{font:500 12.5px var(--mono);color:var(--sub);margin-left:auto;padding-right:12px}
 .seclist .go[aria-current=true]{color:var(--sc)}
 .pin{min-width:64px;min-height:36px;border-radius:var(--r1);border:1px solid var(--line);font-size:12.5px;font-weight:600;color:var(--sub)}
@@ -323,22 +369,23 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--
  .rail button{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:0 12px;border-radius:var(--r1);font-size:14.5px;font-weight:600;color:var(--sub);text-align:left}
  .rail button:hover{color:var(--ink);background:var(--soft)}
  .rail button[aria-current=true]{background:var(--hl);color:var(--onhl)}
- .rail button[aria-current=true] .dot{display:none}
  .rail small{margin-left:auto;font:500 12px var(--mono);opacity:.75}
  .rail .lbl{display:block;padding:var(--s4) 12px var(--s1)}
  .rail .lbl:first-child{padding-top:0}
- header{padding:var(--s4) 28px 0;width:100%;max-width:736px;justify-self:center}
- .tape{margin:var(--s3) 0 0;padding:9px 0}
+ header{padding:18px 28px 14px;border-bottom:0;width:100%;max-width:1200px;justify-self:center}
+ header:after{content:"";flex:0 0 100%;border-top:2px solid var(--ink)}
  .wm{font-size:32px}
- .wrap{padding:var(--s4) 28px 60px}
+ .wrap{padding:var(--s2) 28px 60px;max-width:1200px}
+ .duo{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(320px,1fr);gap:36px;align-items:start}.duo>div{display:block}
+ .duo>div>:first-child,.duo>div>:first-child>.lab:first-child{margin-top:0}
+ .bleed{margin:0}.deskonly{display:block}.lead{display:none}
+ .leadgo .hl{font-size:calc(46px*var(--k))}
+ .fe .slab{margin:0;padding:20px 28px 30px}
  .pickbar{bottom:20px}
  .toast{bottom:28px}
  .card{padding:64px 90px 28px}
  .card>.sheetc{padding:var(--s4) 0 var(--s3)}
  h1{font-size:56px}
- .strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));overflow:visible;margin:0;padding:2px 0 4px}
- .xs{flex-wrap:wrap;overflow:visible;margin:0;padding:2px 0 4px}
- .xbtn{flex:1 1 200px;width:auto}
 }
 </style>
 </head>
@@ -351,7 +398,6 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--
     </button>
     <button class="ib" id="searchBtn" aria-label="Search (/)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
     <button class="ib" id="aaBtn" aria-label="Reading settings">Aa</button>
-    <div class="tape" id="tape" aria-hidden="true"></div>
     <div class="note" id="note" role="status"></div>
   </header>
   <main id="main"><div class="pane"><div class="wrap" aria-busy="true" aria-label="Loading today's edition">
@@ -370,24 +416,25 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 {
+// tabs shown to the reader; `of` lists the edition's section ids each one holds
 const SECTIONS=[
- {id:'top',name:'Brief',c:'var(--sc)'},
- {id:'markets',name:'Markets',c:'var(--c-markets)'},
- {id:'econ-in',name:'Economy India',c:'var(--c-econ-in)'},
- {id:'econ-gl',name:'Economy Global',c:'var(--c-econ-gl)'},
- {id:'india',name:'India',c:'var(--c-india)'},
- {id:'politics',name:'Politics',c:'var(--c-politics)'},
- {id:'world',name:'World',c:'var(--c-world)'},
- {id:'tech',name:'Tech',c:'var(--c-tech)'},
- {id:'startups',name:'Startups',c:'var(--c-startups)'},
- {id:'jobs',name:'Jobs',c:'var(--c-jobs)'},
- {id:'notable',name:'Also notable',c:'var(--c-notable)'},
- {id:'etpicks',name:'ET picks',c:'var(--c-etpicks)'},
- {id:'deep',name:'Features',c:'var(--c-deep)'},
- {id:'social',name:'Trending',c:'var(--c-social)'},
- {id:'review',name:'Week in review',c:'var(--c-neutral)'},
- {id:'saved',name:'Saved',c:'var(--c-neutral)'}];
-const FIXED=['top','markets','saved'];
+ {id:'top',name:'Brief',d:'10 things to know',c:'var(--sc)',of:[]},
+ {id:'money',name:'Money',d:'Markets, India, global',c:'var(--c-markets)',of:['markets','econ-in','econ-gl']},
+ {id:'deep',name:'Features',d:'Good reads and trends',c:'var(--c-deep)',of:['deep','etpicks']},
+ {id:'india',name:'India',d:'News and politics',c:'var(--c-india)',of:['india','politics']},
+ {id:'world',name:'World',d:'Conflict, trade, diplomacy',c:'var(--c-world)',of:['world']},
+ {id:'tech',name:'Tech',d:'AI, chips, products',c:'var(--c-tech)',of:['tech']},
+ {id:'startups',name:'Startups',d:'Companies, then funding',c:'var(--c-startups)',of:['startups']},
+ {id:'jobs',name:'Jobs',d:'Hiring, pay, campuses',c:'var(--c-jobs)',of:['jobs']},
+ {id:'social',name:'Trending',d:'What people are sharing',c:'var(--c-social)',of:['social','notable']},
+ {id:'review',name:'Week in review',d:'The big threads',c:'var(--c-neutral)',of:['review']},
+ {id:'saved',name:'Saved',d:'Kept on this device',c:'var(--c-neutral)',of:[]}];
+const TAB={};SECTIONS.forEach(s=>{TAB[s.id]=s.id;s.of.forEach(x=>TAB[x]=s.id)});
+const tabOf=x=>TAB[x]||'top';
+const SUB={markets:'Markets','econ-in':'India','econ-gl':'Global',politics:'Politics',notable:'Also notable',etpicks:'ET read'};
+const ANGLE={funding:'Funding',company:'Company',trend:'Trend',shutdown:'Shutdown',product:'Product',people:'People',policy:'Policy'};
+const subOf=s=>s.section==='startups'?ANGLE[s.angle]||'':SUB[s.section]||'';
+const FIXED=['top','money','deep','saved'];
 const NEXT_RUN={h:6,m:40};
 const store={get(k,d){try{const v=localStorage.getItem('dn.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
  set(k,v){try{localStorage.setItem('dn.'+k,JSON.stringify(v))}catch(e){}}};
@@ -396,8 +443,8 @@ const $=id=>document.getElementById(id);
 const RM=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 const DESK=matchMedia('(min-width:980px)');
 let D=null,TODAY=null,archived=false,offline=false;
-let cur=store.get('sec','top'),mode=store.get('mode','list');
-let read=new Set(store.get('read',[])),skip=new Set(store.get('skip',[])),saved=new Set(store.get('saved',[])),pins=store.get('pins',[]),picked=new Set();
+let cur=tabOf(store.get('sec','top')),finf='all',mode=store.get('mode','list');
+let read=new Set(store.get('read',[])),skip=new Set(store.get('skip',[])),saved=new Set(store.get('saved',[])),picked=new Set();
 let prefs=store.get('prefs',{});
 let only=null,startAt=0,lastRow=null,newIds=new Set();
 // "since you last read": a story is new until its row or card has been on screen ~1s; a developing story is new again when its since line changes
@@ -417,19 +464,18 @@ const DIR={up:'▲',down:'▼',mixed:'▲▼'};
 const hitsTxt=h=>(h||[]).map(x=>esc(x.on)+(DIR[x.dir]?' '+DIR[x.dir]:'')).join(' · ');
 const save=()=>{store.set('read',[...read].slice(-800));store.set('skip',[...skip].slice(-800));store.set('saved',[...saved]);store.set('savedStories',savedStories)};
 let savedStories=store.get('savedStories',{});
-const secOf=id=>SECTIONS.find(s=>s.id===id)||SECTIONS[0];
+const secOf=id=>SECTIONS.find(s=>s.id===tabOf(id))||SECTIONS[0];
 const byId=id=>D.stories.find(s=>s.id===id)||savedStories[id];
-const etIds=()=>[...new Set(D.stories.filter(s=>s.section==='etpicks').map(s=>s.id).concat((D.etpicks||[]).filter(x=>x.status==='covered'&&D.stories.some(s=>s.id===x.storyId)).map(x=>x.storyId)))];
-const etSec=id=>((D.etpicks||[]).find(x=>x.storyId===id)||{}).newsletter||'ET';
-const hasSec=id=>id==='top'||id==='saved'||(id==='etpicks'?etIds().length>0:id==='deep'?!!(D.trend||(D.moves||[]).length||D.stories.some(x=>x.section==='deep')):D.stories.some(x=>x.section===id));
-function orderedSecs(){const v=SECTIONS.filter(s=>hasSec(s.id));const p=pins.filter(id=>v.some(s=>s.id===id));
-  const top=v.filter(s=>s.id==='top'),rest=v.filter(s=>s.id!=='top'&&s.id!=='saved');
-  return top.concat(p.map(secOf),rest.filter(s=>!p.includes(s.id)),v.filter(s=>s.id==='saved'))}
+const isEt=id=>(D.etpicks||[]).some(x=>x.status==='covered'&&x.storyId===id);
+const inTab=(s,id)=>tabOf(s.section)===id;
+const hasSec=id=>id==='top'||id==='saved'||(id==='deep'&&!!(D.trend||(D.moves||[]).length))||D.stories.some(x=>inTab(x,id));
+const orderedSecs=()=>SECTIONS.filter(s=>hasSec(s.id));
 const explOf=id=>(D.explainers||[]).find(x=>(x.storyIds||[]).includes(id));
-function storiesFor(id){
-  let a=id==='top'?D.stories.filter(s=>s.top):id==='saved'?[...saved].map(byId).filter(Boolean):id==='etpicks'?etIds().map(byId):D.stories.filter(s=>s.section===id);
+function storiesFor(id,all){
+  let a=id==='top'?D.stories.filter(s=>s.top):id==='saved'?[...saved].map(byId).filter(Boolean):D.stories.filter(s=>inTab(s,id)&&(all||id!=='money'||finf==='all'||s.section===finf));
   if(id!=='saved')a=a.filter(s=>!skip.has(s.id));
-  if(id==='top'){a.sort((x,y)=>(x.rank??99)-(y.rank??99));return a}
+  if(id==='top'){a.sort((x,y)=>(x.section==='deep')-(y.section==='deep')||(x.rank??99)-(y.rank??99));return a}
+  if(id!=='saved')a=a.filter(s=>s.top).sort((x,y)=>(x.rank??99)-(y.rank??99)).concat(a.filter(s=>!s.top));
   const un=a.filter(s=>!read.has(s.id)),rd=a.filter(s=>read.has(s.id));
   return un.filter(nw).concat(un.filter(s=>!nw(s)),rd);
 }
@@ -445,7 +491,6 @@ function fmtDay(iso,o){try{return new Date(iso).toLocaleDateString('en-IN',Objec
 function nextEdition(){const t=istParts();const mins=t.h*60+t.m,run=NEXT_RUN.h*60+NEXT_RUN.m;return (mins<run?'today':'tomorrow')+' at 6:40 am'}
 // prefs
 function applyPrefs(){const h=document.documentElement;h.dataset.theme=prefs.theme||'system';h.dataset.size=prefs.size||'m';h.dataset.body=prefs.body||'sans';
-  if(prefs.body==='serif'&&!$('serifcss')){const l=document.createElement('link');l.id='serifcss';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap';document.head.appendChild(l)}
   const dark=prefs.theme==='dark'||((prefs.theme||'system')==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);$('tc').content=dark?'#17181b':'#f2f3f5';store.set('prefs',prefs)}
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',applyPrefs);
 // text: one bold per paragraph; "**Lead.**" openers become small-caps labels
@@ -470,61 +515,69 @@ function header(){
   const upd='Updated '+esc(fmtTime(D.updated));
   $('ed').innerHTML=DESK.matches?'<b>'+esc(fmtDay(D.updated,{weekday:'long',month:'long'}))+'</b>'+esc(archived?'Past edition':D.edition||'Edition')+' · '+upd+(pg?' · '+pg:''):
    '<b>'+esc(fmtDay(D.updated))+'</b>'+(pg||upd);
-  $('tape').innerHTML=(D.markets||[]).map(q=>{const p=Number(q.pct),ok=q.pct!=null&&q.pct!==''&&!isNaN(p);return '<span>'+esc(q.name)+'<b>'+esc(q.value)+'</b>'+(ok?'<i class="'+(p>0?'up':p<0?'dn':'')+'">'+(p>0?'▲':p<0?'▼':'')+Math.abs(p).toFixed(2)+'%</i>':'')+'</span>'}).join('');
   $('note').innerHTML=archived?'Viewing the '+esc(fmtDay(D.updated))+' edition. <button id="backToday">Back to today</button>':offline?'Offline, showing the '+esc(fmtTime(D.updated))+' '+esc(fmtDay(D.updated))+' edition. <button id="retry">Retry</button>':'';
 }
-const ICON={top:'<path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/>',markets:'<path d="M4 18l5-6 4 3 7-9"/><path d="M15 6h5v5"/>',secs:'<path d="M4 6h16M4 12h16M4 18h16"/>',saved:'<path d="M6 3h12v18l-6-4.5L6 21z"/>'};
+const ICON={feat:'<path d="M12 6c-2-2-5-2-9-2v14c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2z"/><path d="M12 6v14"/>',top:'<path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/>',markets:'<path d="M4 18l5-6 4 3 7-9"/><path d="M15 6h5v5"/>',secs:'<path d="M4 6h16M4 12h16M4 18h16"/>',saved:'<path d="M6 3h12v18l-6-4.5L6 21z"/>'};
 const ico=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">'+ICON[k]+'</svg>';
-const unreadIn=id=>id==='saved'?saved.size:storiesFor(id).filter(x=>!read.has(x.id)).length;
+const unreadIn=id=>id==='saved'?saved.size:storiesFor(id,true).filter(x=>!read.has(x.id)).length;
 function tabs(){
   const other=!FIXED.includes(cur);
-  const t=[['top','Brief','top'],['markets','Markets','markets'],['__secs',other?secOf(cur).name:'Sections','secs'],['saved','Saved','saved']];
-  $('tabs').innerHTML=t.map(([id,name,ic])=>{const n=id==='__secs'?0:unreadIn(id);const on=id==='__secs'?other:id===cur;
-    return '<button class="tab" data-s="'+id+'" aria-current="'+on+'">'+ico(ic)+'<span>'+esc(name)+'</span>'+(n&&id!=='top'?'<small>'+n+'</small>':'')+'</button>'}).join('');
-  const o=orderedSecs();
-  $('rail').innerHTML='<span class="lbl">Today</span>'+o.map((s,i)=>{const n=unreadIn(s.id);const pin=pins.includes(s.id);
-    const lab=(i===1&&pins.length?'<span class="lbl">Pinned</span>':'')+(i===1+pins.filter(p=>hasSec(p)).length&&s.id!=='saved'?'<span class="lbl">Sections</span>':'')+(s.id==='saved'?'<span class="lbl">Yours</span>':'');
-    return lab+'<button class="tab2" data-s="'+s.id+'" aria-current="'+(s.id===cur)+'">'+(s.id!=='top'&&s.id!=='saved'?'<span class="dot" style="background:'+s.c+'"></span>':'')+esc(s.name)+(n?'<small>'+n+'</small>':'')+'</button>'}).join('');
+  const t=[['top','Brief','top'],['money','Money','markets'],['deep','Features','feat'],['__secs',other?(cur==='review'?'Week':secOf(cur).name):'Sections','secs'],['saved','Saved','saved']];
+  $('tabs').innerHTML=t.map(([id,name,ic])=>{const on=id==='__secs'?other:id===cur;
+    return '<button class="tab" data-s="'+id+'"'+(id==='__secs'?' aria-haspopup="dialog"':'')+' aria-current="'+on+'">'+ico(ic)+'<span>'+esc(name)+'</span></button>'}).join('');
+  $('rail').innerHTML=orderedSecs().map(s=>{const n=unreadIn(s.id);
+    return (s.id==='saved'?'<span class="lbl">Yours</span>':'')+'<button class="tab2" data-s="'+s.id+'" aria-current="'+(s.id===cur)+'">'+esc(s.name)+(n?'<small>'+n+'</small>':'')+'</button>'}).join('');
 }
-function strip(items){return items&&items.length?'<div class="strip">'+items.map(q=>{
-  const p=Number(q.pct);const cl=p>0?'up':p<0?'dn':'';
-  return '<div class="q"><span>'+esc(q.name)+'</span><b>'+esc(q.value)+'</b>'+(isNaN(p)||q.pct==null||q.pct===''?'':'<i class="'+cl+'">'+(p>0?'▲ ':p<0?'▼ ':'')+Math.abs(p).toFixed(2)+'%</i>')+'</div>'}).join('')+'</div>'+(D.marketsAsOf?'<div class="asof">As of '+esc(D.marketsAsOf)+'</div>':''):''}
+function tile(q){const p=Number(q.pct),ok=q.pct!=null&&q.pct!==''&&!isNaN(p),m=String(q.value).match(/^(.*?)\s*\((.+)\)$/);
+  return '<div class="q"><span>'+esc(q.name)+'</span><b>'+esc(m?m[1]:q.value)+'</b><i class="'+(ok?p>0?'up':p<0?'dn':'':'')+'">'+(ok?(p>0?'▲':p<0?'▼':'')+Math.abs(p).toFixed(2)+'%':m?esc(m[2]):'&nbsp;')+'</i></div>'}
+const KEYM=[/^nifty 50/i,/^sensex/i,/^s&p/i,/₹ per/i,/^brent/i,/10y/i];
+function tiles(items){if(!items||!items.length)return '';let k=KEYM.map(re=>items.find(q=>re.test(q.name))).filter(Boolean);if(k.length<6)k=k.concat(items.filter(q=>!k.includes(q))).slice(0,6);
+  const rest=items.filter(q=>!k.includes(q));
+  return '<div class="tiles">'+k.map(tile).join('')+'</div>'+(rest.length||D.marketsAsOf?'<details class="moremk"><summary>'+(rest.length?rest.length+' more, and when each was taken':'When each was taken')+'</summary>'+(rest.length?'<div class="tiles">'+rest.map(tile).join('')+'</div>':'')+(D.marketsAsOf?'<p class="asof">As of '+esc(D.marketsAsOf)+'</p>':'')+'</details>':'')}
 function todayList(items){return items&&items.length?'<div class="panel"><ul class="cal">'+items.map(c=>'<li><span>'+esc(c.time)+'</span><div>'+(c.where?'<span class="tag">'+esc(c.where)+'</span>':'')+esc(c.what)+'</div></li>').join('')+'</ul></div>':''}
 function cal(items){return items&&items.length?'<div class="panel"><ul class="cal">'+items.map(c=>'<li><span>'+esc(c.when)+'</span><div>'+esc(c.what)+'</div></li>').join('')+'</ul></div>':''}
 function frontCheck(c){if(!c||!c.length)return '';const ins=c.filter(x=>x.status==='covered').length,outs=new Set(c.map(x=>x.outlet)).size;
   return '<details class="fpc"><summary><span>Front-page check: <b>'+ins+' of '+c.length+'</b> lead stories from '+outs+' papers are in this edition.</span></summary><ul>'+
   c.map(x=>'<li><i>'+esc(x.outlet)+':</i> '+esc(x.lead)+' — '+(x.status==='covered'?'<button class="jump" data-id="'+esc(x.storyId||'')+'">in this edition →</button>':'left out: '+esc(x.reason||''))+'</li>').join('')+'</ul></details>'}
 // time-aware lead line
-function leadLine(){if(archived)return '';const t=istParts(),m=t.h*60+t.m,wk=t.wd!=='Sat'&&t.wd!=='Sun';
-  const gift=(D.markets||[]).find(q=>/gift/i.test(q.name)),nifty=(D.markets||[]).find(q=>/^nifty/i.test(q.name));
-  const fq=q=>q?esc(q.name)+' <b class="num">'+esc(q.value)+'</b>'+(q.pct!=null&&q.pct!==''&&!isNaN(+q.pct)?' <span class="num '+(+q.pct>0?'up':+q.pct<0?'dn':'')+'">'+(+q.pct>0?'▲':+q.pct<0?'▼':'')+Math.abs(+q.pct).toFixed(2)+'%</span>':''):'';
-  const ev=(D.today||[])[0];
-  const edToday=fmtDay(D.updated)===fmtDay(new Date().toISOString());
-  if(D.marketHoliday&&edToday)return '<div class="lead"><span class="lbl">Markets closed</span><span>NSE and BSE are shut for '+esc(D.marketHoliday)+'</span>'+(nifty?'<span>Last close: '+fq(nifty)+'</span>':'')+'</div>';
-  if(wk&&m<555)return '<div class="lead"><span class="lbl">Before the open</span>'+(gift?'<span>'+fq(gift)+'</span>':'')+'<span>Market opens 9:15 am</span>'+(ev?'<span>First up: '+esc(ev.time)+' '+esc(ev.what.split(':')[0])+'</span>':'')+'</div>';
-  if(wk&&m<930)return '<div class="lead"><span class="lbl">Market open</span><span>Closes 3:30 pm</span>'+(nifty?'<span>At edition time: '+fq(nifty)+'</span>':'')+'</div>';
-  return '<div class="lead"><span class="lbl">'+(wk?'After the close':'Markets closed')+'</span><span>Numbers are from '+esc(fmtTime(D.updated))+'. Next edition '+nextEdition()+'</span></div>';
-}
+function mkState(){const t=istParts(),m=t.h*60+t.m,wk=t.wd!=='Sat'&&t.wd!=='Sun',same=fmtDay(D.updated)===fmtDay(new Date().toISOString());
+  if(D.marketHoliday&&same)return 'Markets shut for '+D.marketHoliday;
+  return !wk?'Markets closed':m<555?'Market opens 9:15 am':m<930?'Market open until 3:30 pm':'Market closed for the day'}
+function leadLine(){if(archived)return '';const t=istParts(),m=t.h*60+t.m,wk=t.wd!=='Sat'&&t.wd!=='Sun',f=re=>(D.markets||[]).find(q=>re.test(q.name));
+  const q=(wk&&m<555&&!D.marketHoliday&&f(/gift/i))||f(/^nifty/i),p=q?Number(q.pct):0;
+  return '<button class="lead" data-go="money"><span>'+esc(mkState())+'</span>'+(q?'<span class="num">'+esc(q.name.replace(/ 50$/,''))+' '+esc(q.value)+(q.pct!=null&&q.pct!==''&&!isNaN(p)?' <span class="'+(p>0?'up':p<0?'dn':'')+'">'+(p>0?'▲':p<0?'▼':'')+Math.abs(p).toFixed(2)+'%</span>':'')+'</span>':'')+'</button>'}
+// features: the story's own number is the picture; without one the headline grows
+const statOf=s=>s.stat&&s.stat.value?s.stat:null;
+const nsz=v=>{const n=String(v).length;return n<=6?'':n<=8?' m':' s'};
+const bigNum=s=>{const x=statOf(s);return x?'<span class="bignum'+nsz(x.value)+'">'+esc(x.value)+'</span><span class="nl">'+esc(x.label||'')+'</span>':''};
+const fby=s=>[s.kind==='Wildcard'?'Something different':s.kind,srcName(s),s.time].filter(Boolean).map(esc).join(' · ')+(s.paywall?' · Paywalled':'');
+function slabHtml(s,label){if(!s)return '';
+  return '<button class="slab fgo'+(statOf(s)?'':' nonum')+'" data-id="'+esc(s.id)+'"><span class="st"><span>'+esc(label)+'</span><span>'+(read.has(s.id)?'✓ Read':fullMin(s)+' min')+'</span></span>'+bigNum(s)+'<span class="hl">'+esc(s.headline)+'</span><span class="gist">'+esc(s.gist)+'</span><span class="by">'+fby(s)+'</span></button>'}
+function featRow(s){const x=statOf(s);
+  return '<li class="row f'+(x?'':' nonum')+(read.has(s.id)?' read':'')+'" data-id="'+esc(s.id)+'"><div class="skip">Not interested</div><div class="in"><button class="open">'+(x?'<span class="fnum"><b>'+esc(x.value)+'</b><span>'+esc(x.label||'')+'</span></span>':'')+
+   '<span class="hl">'+esc(s.headline)+'</span><span class="gist">'+esc(s.gist)+'</span><span class="by">'+(read.has(s.id)?'✓ Read · ':'')+fby(s)+'</span></button></div></li>'}
+const feats=()=>D.stories.filter(s=>s.section==='deep'&&!skip.has(s.id));
+const topFeat=()=>storiesFor('top').find(s=>s.section==='deep')||feats().find(s=>!s.paywall)||feats()[0];
 function rowHtml(s,mixed,rank,first){
-  const sec=secOf(s.section);const isN=nw(s);const tm=cur==='saved'&&s._ed&&TODAY&&edDate(s._ed)!==edDate(TODAY.updated)?fmtDay(s._ed):s.time;
+  if(s.section==='deep'&&!mixed)return featRow(s);
+  const isN=nw(s),tag=mixed?secOf(s.section).name:subOf(s);const tm=cur==='saved'&&s._ed&&TODAY&&edDate(s._ed)!==edDate(TODAY.updated)?fmtDay(s._ed):s.time;
   return '<li class="row'+(first?' first':'')+(read.has(s.id)?' read':'')+(isN?' isnew':'')+(wasSeen(s)?' seen':'')+(picked.has(s.id)?' picked':'')+'" data-id="'+esc(s.id)+'"><div class="skip">Not interested</div><div class="in">'+
-   '<button class="open"><span class="meta">'+(rank?'<span class="rank">'+String(rank).padStart(2,'0')+'</span>':'')+(mixed?'<span class="dot" style="background:'+sec.c+'"></span><span class="lbl">'+esc(sec.name)+'</span><span class="sep"></span>':'')+
-   '<span>'+esc(tm||'')+'</span>'+(srcName(s)?'<span class="sep"></span><span>'+esc(srcName(s))+'</span>':'')+(s.section==='deep'?'':'<span class="sep"></span><span>'+fullMin(s)+' min</span>')+(s.platform?'<span class="sep"></span><span>'+esc(s.platform)+'</span>':'')+(s.section==='deep'&&s.paywall?'<span class="sep"></span><span>Paywalled</span>':'')+
-   (isN?' <span class="new">New</span>':'')+(s.since?' <span class="dev">Developing</span>':'')+(s.updatedNote?'<span class="sep"></span><span>'+esc(s.updatedNote)+'</span>':'')+(cur==='etpicks'&&s.section==='etpicks'?'<span class="sep"></span><span>'+esc(etSec(s.id))+'</span>':'')+'<span class="rd"></span></span>'+
+   '<button class="open"><span class="meta">'+(tag?'<span class="tagl">'+esc(tag)+'</span><span class="sep"></span>':'')+
+   '<span>'+esc(tm||'')+'</span>'+(srcName(s)?'<span class="sep"></span><span>'+esc(srcName(s))+'</span>':'')+'<span class="sep"></span><span>'+fullMin(s)+' min</span>'+(s.platform?'<span class="sep"></span><span>'+esc(s.platform)+'</span>':'')+(s.section==='deep'&&s.paywall?'<span class="sep"></span><span>Paywalled</span>':'')+
+   (isN?' <span class="new">New</span>':'')+(s.since?' <span class="dev">Developing</span>':'')+(isEt(s.id)?' <span class="dev">ET pick</span>':'')+(s.updatedNote?'<span class="sep"></span><span>'+esc(s.updatedNote)+'</span>':'')+'<span class="rd"></span></span>'+
    '<span class="hl">'+esc(s.headline)+'</span><span class="gist">'+esc(s.gist)+'</span>'+((s.hits||[]).length?'<span class="hitl">Moves: '+hitsTxt(s.hits)+'</span>':'')+'</button>'+
    '<button class="pick" aria-label="Pick to read" aria-pressed="'+picked.has(s.id)+'"><i>'+(picked.has(s.id)?'✓':'')+'</i></button></div></li>'}
-const etFrom=id=>{const n=[...new Set((D.etpicks||[]).filter(x=>x.storyId===id).map(x=>x.newsletter))];return n.length?'<span class="sep"></span><span>in '+esc(n.join(', '))+'</span>':''};
 function caughtUp(){const secs=orderedSecs().filter(s=>!['top','saved'].includes(s.id)).map(s=>[s,unreadIn(s.id)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,6);
   return '<div class="done"><h2><i></i>You\'re caught up</h2><p>'+(archived?'That was a past edition.':'Next edition '+nextEdition()+'.')+(secs.length?' Still unread in other sections:':'')+'</p>'+
-  (secs.length?'<div class="chips">'+secs.map(([s,n])=>'<button class="chip" data-go="'+s.id+'"><span class="dot" style="background:'+s.c+'"></span>'+esc(s.name)+' <small>'+n+'</small></button>').join('')+'</div>':'')+'</div>'}
+  (secs.length?'<div class="chips">'+secs.map(([s,n])=>'<button class="chip" data-go="'+s.id+'">'+esc(s.name)+' <small>'+n+'</small></button>').join('')+'</div>':'')+'</div>'}
 function mustHtml(a){
-  const left=a.filter(s=>!read.has(s.id));
-  return '<div class="bhead"><span class="lbl">The 10 things to know</span><span class="lbl">'+a.length+' stories · '+briefMin(a)+' min</span></div><ol class="must">'+a.map((s,i)=>{const c=secOf(s.section);
-    return '<li class="'+(read.has(s.id)?'read':wasSeen(s)?'seen':'')+'"><button class="mustgo" data-id="'+esc(s.id)+'"><span class="n"><span>'+String(i+1).padStart(2,'0')+'</span></span><span class="l">'+md(esc(s.must||s.gist||s.headline))+(nw(s)?' <span class="new">New</span>':'')+'</span><span class="d dot" style="background:'+c.c+'" title="'+esc(c.name)+'"></span></button></li>'}).join('')+'</ol>'+
-   (left.length?'<div class="cta"><span>'+(left.length<a.length?(a.length-left.length)+' of '+a.length+' read · '+briefMin(left)+' min left':'About '+briefMin(a)+' min')+'</span><button class="btn" id="readTop">'+(left.length<a.length?'Continue':'Read as cards')+'</button></div>':caughtUp())}
+  const left=a.filter(s=>!read.has(s.id)),cls=s=>read.has(s.id)?'read':wasSeen(s)?'seen':'',nb=s=>nw(s)?' <span class="new">New</span>':'';
+  return '<div class="bhead"><span class="lbl">'+a.length+' things to know</span><span class="lbl">'+briefMin(a)+' min</span></div><ol class="must">'+a.map((s,i)=>s.section==='deep'?'':
+    !i?'<li class="'+cls(s)+'"><button class="mustgo leadgo" data-id="'+esc(s.id)+'"><span class="tagl">'+(read.has(s.id)?'✓':'1')+' · '+esc(secOf(s.section).name)+'</span>'+nb(s)+'<span class="hl">'+esc(s.headline)+'</span><span class="gist">'+md(esc(s.must||s.gist))+'</span></button></li>':
+    '<li class="'+cls(s)+'"><button class="mustgo item" data-id="'+esc(s.id)+'"><span class="n"><span>'+(i+1)+'</span></span><span class="l">'+md(esc(s.must||s.gist||s.headline))+' <small>'+esc(secOf(s.section).name)+'</small>'+nb(s)+'</span></button></li>').join('')+'</ol>'+
+   (left.length?'<div class="cta"><button class="linkbtn" id="shareBrief" style="margin:0">Share brief</button><button class="btn" id="readTop">'+(left.length<a.length?'Continue · '+briefMin(left)+' min left':'Read as cards')+'</button></div>':caughtUp())}
 function explHtml(){const x=D.explainers||[];if(!x.length)return '';
-  return '<div class="lab"><span class="lbl">Big running stories</span><small>how we got here</small></div><div class="xs">'+x.map(e=>{const s=byId((e.storyIds||[])[0]);const c=secOf(s?s.section:'top');const tl=e.timeline||[];const last=tl[tl.length-1];
-   return '<button class="xbtn" data-x="'+esc(e.id)+'" style="--cc:'+c.c+'"><b>'+esc(e.title)+'</b><span>'+esc(e.dek||'')+'</span><div class="steps" aria-label="'+tl.length+' developments">'+tl.map((t,i)=>'<i class="'+(i===tl.length-1?'on':'')+'"></i>').join('')+'<em>'+tl.length+' steps'+(last?' · latest '+esc(last.when):'')+'</em></div></button>'}).join('')+'</div>'}
+  return '<div class="lab"><span class="lbl">Running stories</span><small>How we got here</small></div>'+x.map(e=>'<button class="xbtn" data-x="'+esc(e.id)+'"><b>'+esc(e.title)+'</b><span>'+esc(e.dek||'')+'</span></button>').join('')}
 function explSheet(id){const e=(D.explainers||[]).find(x=>x.id===id);if(!e)return;
   const rel=(e.storyIds||[]).map(byId).filter(Boolean);
   sheet('<span class="lbl">How we got here</span><h3>'+esc(e.title)+'</h3><p class="dek">'+md(esc(e.dek||''))+'</p><ol class="tl">'+(e.timeline||[]).map(t=>'<li><span class="when">'+esc(t.when)+'</span>'+md(esc(t.what))+'</li>').join('')+'</ol>'+
@@ -546,54 +599,52 @@ function trendHtml(t){if(!t||!t.title)return '';
 function movesHtml(m){if(!m||!m.length)return '';
   return '<div class="lab"><span class="lbl">Big moves</span><small>IPO filings, shutdowns, layoffs, down rounds</small></div><div class="panel"><ul class="cal moves">'+m.map(x=>{const s=x.storyId&&byId(x.storyId);
    return '<li><span>'+esc(x.kind||'')+'</span><div>'+(x.where?'<span class="tag">'+esc(x.where)+'</span>':'')+(s?'<button class="jump" data-id="'+esc(s.id)+'">'+md(esc(x.what))+' →</button>':x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+md(esc(x.what))+'</a>':md(esc(x.what)))+'</div></li>'}).join('')+'</ul></div>'}
-function sinceLine(){if(archived||!prevVisit||!seenBefore.size)return '';const a=D.stories.filter(s=>!skip.has(s.id)&&nw(s)&&hasSec(s.section));if(!a.length)return '';
-  const g=new Map();a.forEach(s=>g.set(s.section,(g.get(s.section)||0)+1));const dev=a.filter(s=>s.since).length;
-  return '<div class="sincel"><span class="new">'+a.length+' new</span><span>since you last read, '+esc(whenLbl(prevVisit))+(dev?' · '+dev+' developing':'')+'</span>'+
-   [...g].sort((x,y)=>y[1]-x[1]).slice(0,4).map(([id,n])=>{const s=secOf(id);return '<button class="chip" data-go="'+id+'"><span class="dot" style="background:'+s.c+'"></span>'+esc(s.name)+' <small>'+n+'</small></button>'}).join('')+'</div>'}
+function sinceLine(){if(archived||!prevVisit||!seenBefore.size)return '';const a=D.stories.filter(s=>!skip.has(s.id)&&nw(s));if(!a.length)return '';
+  const dev=a.filter(s=>s.since).length;
+  return '<div class="sincel"><span class="new">'+a.length+' new</span><span>since you last read, '+esc(whenLbl(prevVisit))+(dev?' · '+dev+' developing':'')+'</span></div>'}
 function weekBanner(){const w=D.week,n=D.stories.filter(s=>s.section==='review').length;if(!w||!n)return '';
   return '<button class="rs" data-go="review" style="--cc:var(--sc)"><span class="lbl">Week in review</span><b>'+esc(w.title)+'</b><span>'+n+' threads →</span></button>'}
 function weekHtml(w){if(!w)return '';
-  return '<div class="trend" style="--cc:var(--sc)"><h3>'+esc(w.title)+'</h3>'+(w.dek?'<p class="dek">'+md(esc(w.dek))+'</p>':'')+
+  return '<div class="trend"><h3>'+esc(w.title)+'</h3>'+(w.dek?'<p class="dek">'+md(esc(w.dek))+'</p>':'')+
   ((w.numbers||[]).length?'<div class="tn">'+w.numbers.map(n=>'<div><b>'+esc(n.value)+'</b><span>'+esc(n.label)+'</span></div>').join('')+'</div>':'')+'</div><div class="lab"><span class="lbl">The big threads</span></div>'}
 function weekNext(w){return w&&(w.next||[]).length?'<div class="lab"><span class="lbl">Next week</span></div>'+cal(w.next):''}
 const AI='<p class="ai">Summaries are written by AI from the linked sources each morning. Every number is checked against an opened source; tap Original to read the reporting.</p>';
+const NUMW=['No','One','Two','Three','Four','Five','Six','Seven','Eight'];
+const block=(o,h)=>h?'<section class="'+o+'">'+h+'</section>':'';
+const duo=(l,rt)=>'<div class="duo"><div>'+l+'</div><div>'+rt+'</div></div>';
+function listHtml(a){const dv={};
+  return '<ul class="list">'+a.map((s,i)=>{let x='';
+    if(cur!=='saved'){
+      if(nw(s)&&!dv.n&&a.some(y=>!nw(y))){dv.n=1;x='<li class="divider"><span class="lbl nw">New since you last read'+(prevVisit?' · '+esc(whenLbl(prevVisit)):'')+'</span></li>'}
+      else if(dv.n&&!dv.s&&!nw(s)&&!read.has(s.id)){dv.s=1;x='<li class="divider"><span class="lbl">Seen before</span></li>'}
+      else if(!dv.r&&read.has(s.id)&&a.some(y=>!read.has(y.id))){dv.r=1;x='<li class="divider"><span class="lbl">Already read</span></li>'}}
+    return x+rowHtml(s,cur==='saved',0,i===0&&!read.has(s.id))}).join('')+'</ul>'}
+function filters(){return '<div class="filt" role="group" aria-label="Show">'+[['all','All'],['markets','Markets'],['econ-in','India'],['econ-gl','Global']].map(([k,l])=>'<button data-f="'+k+'" aria-pressed="'+(finf===k)+'">'+l+'</button>').join('')+'</div>'}
 function renderList(){
-  const sec=secOf(cur);let a=storiesFor(cur);
-  const unread=a.filter(s=>!read.has(s.id)).length;
-  let h='<div class="pane" id="pane"><div class="wrap"><div class="sechead"><div><span class="lbl">'+(cur==='top'?esc(fmtDay(D.updated,{weekday:'long'})):cur==='saved'?'Kept on this device':unread?unread+' unread · '+a.length+' stories':'All read')+'</span><h1 tabindex="-1" id="h1">'+esc(cur==='top'?'Today':sec.name)+'</h1></div>'+(cur==='top'||cur==='saved'?'':seg())+'</div>';
-  const fin=cur==='markets'||cur==='econ-in'||cur==='econ-gl';
-  const tail=()=>(D.today&&D.today.length?'<div class="lab"><span class="lbl">What\'s on today</span></div>'+todayList(D.today):'')+(D.calendar&&D.calendar.length?'<div class="lab"><span class="lbl">Coming up</span></div>'+cal(D.calendar):'');
-  if(cur==='top'){h+=leadLine()+sinceLine()+(a.length?mustHtml(a):'')+weekBanner()+explHtml()+'<div class="lab"><span class="lbl">Markets</span><button class="chip" id="shareBrief" style="min-height:34px">Share brief</button></div>'+strip(D.markets)+tail()+frontCheck(D.coverage)+AI}
+  const sec=secOf(cur),a=storiesFor(cur),unread=a.filter(s=>!read.has(s.id)).length;
+  const days=(D.today&&D.today.length?'<div class="lab"><span class="lbl">What\'s on today</span></div>'+todayList(D.today):'')+(D.calendar&&D.calendar.length?'<div class="lab"><span class="lbl">Coming up</span></div>'+cal(D.calendar):'');
+  const mk=l=>'<div class="lab" style="margin-top:0"><span class="lbl">'+l+'</span><small>'+(archived?'':esc(mkState()))+'</small></div>'+tiles(D.markets);
+  let h='<div class="pane" id="pane"><div class="wrap">';
+  if(cur==='top'){const f=topFeat(),fi=f?a.indexOf(f):-1;
+    h+='<h1 class="sr" tabindex="-1" id="h1">Brief, '+esc(fmtDay(D.updated,{weekday:'long'}))+'</h1>'+leadLine()+
+     duo(block('o1',sinceLine()+(a.length?mustHtml(a):'')+weekBanner())+block('o3',explHtml())+block('o5',frontCheck(D.coverage)+AI),
+      (f?'<div class="o2 bleed">'+slabHtml(f,(fi>=0?(fi+1)+' · ':'')+'Read this today')+'</div>':'')+'<section class="o4 deskonly" style="margin-top:var(--s5)">'+mk('Markets')+'</section>'+block('o4',days))}
   else{
-    if(cur==='deep'){h+='<p class="dek">Trend stories, company stories and long reads worth slowing down for. Paywalled pieces are summarised from their free preview only.</p>'+(a.length?'<div class="lab"><span class="lbl">Today\'s features</span><small>'+a.length+'</small></div>':'')}
-    if(cur==='etpicks')h+='<p class="dek">What ET led with today across its sections, plus its best reads beyond markets. Written up from open sources.</p>';
-    if(cur==='markets')h+=strip(D.markets)+(D.watchlist&&D.watchlist.length?'<div class="lab"><span class="lbl">Your watchlist</span></div>'+strip(D.watchlist):'');
-    if(fin)h+='<div class="lab"><span class="lbl">Stories</span></div>';
-    if(!a.length&&cur==='deep')h+='<div class="empty"><b>No new features today</b>Nothing good enough came out since yesterday. We skip rather than pad.</div>';
-    else if(!a.length)h+=cur==='saved'?'<div class="empty"><b>Nothing saved yet</b>Open any story and tap Save. Saved stories stay on this device after the next edition replaces today\'s.</div>':'<div class="empty"><b>Nothing here today</b>This section has no stories in this edition.</div>';
-    if(cur==='etpicks'){const reads=a.filter(s=>s.section==='etpicks'),news=a.filter(s=>s.section!=='etpicks');const g=new Map();news.forEach(s=>{const k=etSec(s.id);if(!g.has(k))g.set(k,[]);g.get(k).push(s)});
-      if(reads.length)h+='<div class="lab"><span class="lbl">ET reads</span><small>beyond the markets</small></div><ul class="list">'+reads.map((s,i)=>rowHtml(s,false,0,i===0&&!read.has(s.id))).join('')+'</ul>';
-      h+=[...g].map(([k,v])=>'<div class="lab"><span class="lbl">'+esc(k)+'</span><small>'+v.length+'</small></div><ul class="list">'+v.map(s=>rowHtml(s,true)).join('')+'</ul>').join('');
-      const dr=(D.etpicks||[]).filter(x=>x.status==='dropped');if(dr.length)h+='<details class="fpc"><summary><span>Also on ET, left out: <b>'+dr.length+'</b></span></summary><ul>'+dr.map(x=>'<li><i>'+esc(x.newsletter)+':</i> '+esc(x.item)+' — '+esc(x.reason||'')+'</li>').join('')+'</ul></details>';
-      a=[]}
-    if(cur==='review')h+=weekHtml(D.week);
-    const dv={};
-    h+='<ul class="list">'+a.map((s,i)=>{let x='';
-      if(cur!=='saved'){
-        if(nw(s)&&!dv.n&&a.some(y=>!nw(y))){dv.n=1;x='<li class="divider"><span class="lbl nw">New since you last read'+(prevVisit?' · '+esc(whenLbl(prevVisit)):'')+'</span></li>'}
-        else if(dv.n&&!dv.s&&!nw(s)&&!read.has(s.id)){dv.s=1;x='<li class="divider"><span class="lbl">Seen before</span></li>'}
-        else if(!dv.r&&read.has(s.id)&&a.some(y=>!read.has(y.id))){dv.r=1;x='<li class="divider"><span class="lbl">Already read</span></li>'}}
-      return x+rowHtml(s,cur==='saved'||cur==='etpicks',0,i===0&&!read.has(s.id))}).join('')+'</ul>';
-    if(cur==='startups')h+=fundHtml(D.funding);
-    if(cur==='deep')h+=trendHtml(D.trend)+movesHtml(D.moves);
-    if(cur==='review')h+=weekNext(D.week);
-    if(a.length&&!unread&&cur!=='saved')h+=caughtUp();
-    if(fin)h+=tail();
-    if(skip.size&&cur!=='saved'&&D.stories.some(s=>s.section===cur&&skip.has(s.id)))h+='<button class="linkbtn" id="unskip">Show skipped stories</button>';
+    h+='<div class="sechead"><div><span class="lbl">'+(cur==='saved'?'Kept on this device':!a.length?'':unread?unread+' unread of '+a.length:'All read')+'</span><h1 tabindex="-1" id="h1">'+esc(sec.name)+'</h1></div>'+(cur==='saved'||!a.length?'':seg())+'</div>';
+    const none=(b,x)=>'<div class="empty"><b>'+b+'</b>'+x+'</div>';
+    const end=(a.length&&!unread&&cur!=='saved'?caughtUp():'')+(skip.size&&cur!=='saved'&&D.stories.some(s=>inTab(s,cur)&&skip.has(s.id))?'<button class="linkbtn" id="unskip">Show skipped stories</button>':'');
+    if(cur==='deep'){const f=a[0]&&a[0].section==='deep'?a[0]:null,n=a.length,ex=trendHtml(D.trend)+movesHtml(D.moves);
+      h+=duo(block('o1',(n?'<p class="dek" style="font:400 18px/1.45 var(--serif)">'+(NUMW[n]||n)+' good read'+(n===1?'':'s')+' for today.</p>':none('No new features today','Nothing good enough came out since yesterday.'))+(f?'<div class="bleed" style="margin-top:var(--s3)">'+slabHtml(f,read.has(f.id)?'Read again':'Start here')+'</div>':'')+listHtml(f?a.slice(1):a)+end),block('o2',ex))}
+    else if(cur==='money')h+=duo(block('o2',filters()+(a.length?listHtml(a):none('Nothing here today','No stories in this group.'))+end),
+      block('o1','<div style="border-top:2px solid var(--ink)">'+tiles(D.markets)+'</div>'+(D.watchlist&&D.watchlist.length?'<div class="lab"><span class="lbl">Your watchlist</span></div><div class="tiles">'+D.watchlist.map(tile).join('')+'</div>':''))+block('o3',days));
+    else if(cur==='saved')h+=a.length?listHtml(a):none('Nothing saved yet','Open any story and tap Save. Saved stories stay on this device after the next edition replaces today\'s.');
+    else{const body=(cur==='review'?weekHtml(D.week):'')+(a.length?listHtml(a):none('Nothing here today','This section has no stories in this edition.'))+(cur==='review'?weekNext(D.week):'')+end;
+      const f=topFeat();
+      h+=duo(block('o1',body),cur==='startups'?block('o2',fundHtml(D.funding)):f?'<div class="deskonly">'+slabHtml(f,'Read this today')+'</div>':'')}
   }
   h+='<div class="pickbar" id="pickbar"></div></div></div>';
   $('main').innerHTML=h;pickbar();
-  watchSeen($('pane'),'.row[data-id],.mustgo');
+  watchSeen($('pane'),'.row[data-id],.mustgo,.fgo');
   const pane=$('pane'),sp=store.get('scroll',{});if(sp.sec===cur&&sp.y)pane.scrollTop=sp.y;
   let tm;pane.addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(()=>store.set('scroll',{sec:cur,y:pane.scrollTop}),150)},{passive:true});
 }
@@ -609,18 +660,28 @@ function cardHtml(s,i,n){
   const more=(s.more||[]).map(p=>'<p>'+glossify(esc(p),true)+'</p>').join('');
   const src=srcList(s.sources);
   const x=explOf(s.id),u=srcUrl(s);
+  if(s.section==='deep')return featCard(s,i,n,pts,src,u);
   return '<article class="card" data-id="'+esc(s.id)+'" style="--cc:'+sec.c+'" aria-label="'+esc(s.headline)+'"><div class="sheetc">'+
-  '<div class="meta"><span class="dot" style="background:'+sec.c+'"></span><span class="lbl">'+esc(sec.name)+'</span><span class="sep"></span><span>'+esc(s.time||'')+'</span>'+(srcName(s)?'<span class="sep"></span><span>'+esc(srcName(s))+'</span>':'')+(nw(s)?' <span class="new">New</span>':'')+(s.updatedNote?'<span class="sep"></span><span>'+esc(s.updatedNote)+'</span>':'')+'</div>'+
+  '<div class="meta"><span class="dot" style="background:'+sec.c+'"></span><span class="lbl">'+esc(sec.name)+(subOf(s)?' · '+esc(subOf(s)):'')+'</span><span class="sep"></span><span>'+esc(s.time||'')+'</span>'+(srcName(s)?'<span class="sep"></span><span>'+esc(srcName(s))+'</span>':'')+(nw(s)?' <span class="new">New</span>':'')+(s.updatedNote?'<span class="sep"></span><span>'+esc(s.updatedNote)+'</span>':'')+'</div>'+
   '<h2 tabindex="-1">'+esc(s.headline)+'</h2><div class="body">'+(s.since?'<p class="since"><span class="lbl">Since yesterday</span>'+md(esc(s.since))+'</p>':'')+'<p class="what">'+glossify(esc(s.what))+'</p>'+(pts?'<ul class="pts">'+pts+'</ul>':'')+
   (s.timeline&&s.timeline.length?'<span class="lbl">Through the week</span><ol class="tl">'+s.timeline.map(x=>'<li><span class="when">'+esc(x.when)+'</span>'+md(esc(x.what))+'</li>').join('')+'</ol>':'')+
   (s.forYou?'<div class="why you"><span class="lbl">Why it matters to you</span>'+glossify(esc(s.forYou))+((s.hits||[]).length?'<div class="hits">'+s.hits.map(x=>'<span class="hit">'+esc(x.on)+(DIR[x.dir]?'<i>'+DIR[x.dir]+'</i>':'')+'</span>').join('')+'</div>':'')+'</div>':
    s.why?'<div class="why"><span class="lbl">Why it matters</span>'+glossify(esc(s.why))+'</div>':'')+
   (more?'<div class="more"><button class="morebtn" aria-expanded="false" data-l="'+mlabel(s)+'">'+mlabel(s)+'</button><div class="ext">'+more+
   (s.figures?'<div class="figs">'+esc(s.figures)+'</div>':'')+(s.watch?'<p><b>What to watch:</b> '+esc(s.watch)+'</p>':'')+'</div></div>':'')+
-  '<div class="src">'+(s.section==='deep'&&s.paywall?'Paywalled at '+esc(srcName(s))+': summary from its free headline and preview. ':'')+(s.reportedBy?'Reported by '+esc(s.reportedBy)+'. ':'')+'Sources: '+src+'</div></div>'+
+  '<div class="src">'+(s.reportedBy?'Reported by '+esc(s.reportedBy)+'. ':'')+'Sources: '+src+'</div></div>'+
   (x?'<button class="rs" data-x="'+esc(x.id)+'"><span class="lbl">Running story</span><b>'+esc(x.title)+'</b><span>→</span></button>':'')+
-  '<div class="acts">'+saveBtn(saved.has(s.id))+'<button class="btn2 share">'+SH+'Share</button>'+(u?'<a class="btn2" href="'+esc(u)+'" target="_blank" rel="noopener">'+(s.section==='deep'?'Read at '+esc(srcName(s)):'Original')+' ↗</a>':'')+'</div>'+
+  '<div class="acts">'+saveBtn(saved.has(s.id))+'<button class="btn2 share">'+SH+'Share</button>'+(u?'<a class="btn2" href="'+esc(u)+'" target="_blank" rel="noopener">'+'Original ↗</a>':'')+'</div>'+
   '<div class="pos"><span><span class="num">'+String(i+1).padStart(2,'0')+' / '+String(n).padStart(2,'0')+'</span><span class="hint"> · J/K next story · S save · ? shortcuts</span></span><span>'+fullMin(s)+' min</span></div></div></article>'}
+function featCard(s,i,n,pts,src,u){
+  const more=(s.more||[]).map(p=>'<p>'+glossify(esc(p),true)+'</p>'),q=s.quote,fs=feats(),nx=fs.length>1?fs[(fs.findIndex(x=>x.id===s.id)+1)%fs.length]:null;
+  if(q&&q.text)more.splice(Math.min(1,more.length),0,'<blockquote><p>“'+esc(q.text)+'”</p>'+(q.by?'<footer>'+esc(q.by)+'</footer>':'')+'</blockquote>');
+  return '<article class="card ft" data-id="'+esc(s.id)+'" style="--cc:var(--c-deep)" aria-label="'+esc(s.headline)+'"><div class="sheetc fe"><div class="slab'+(statOf(s)?'':' nonum')+'">'+bigNum(s)+'<h2 tabindex="-1">'+esc(s.headline)+'</h2><span class="gist">'+esc(s.gist)+'</span></div>'+
+  '<p class="byl">'+fby(s)+' · '+fullMin(s)+' min summary</p><div class="body"><p>'+glossify(esc(s.what))+'</p>'+(pts?'<ul class="pts">'+pts+'</ul>':'')+more.join('')+
+  (s.why?'<div class="why"><span class="lbl">Why it is worth your time</span>'+glossify(esc(s.why))+'</div>':'')+'<div class="src">'+(s.paywall?'Paywalled at '+esc(srcName(s))+': summary from its free headline and preview. ':'')+'Sources: '+src+'</div></div>'+
+  '<div class="acts">'+saveBtn(saved.has(s.id))+'<button class="btn2 share">'+SH+'Share</button></div>'+(u?'<a class="full" href="'+esc(u)+'" target="_blank" rel="noopener">Read the full piece at '+esc(srcName(s))+' ↗</a>':'')+
+  (nx?'<div class="lab"><span class="lbl">Next read</span></div><ul class="list">'+featRow(nx)+'</ul>':'')+
+  '<div class="pos"><span class="num">'+String(i+1).padStart(2,'0')+' / '+String(n).padStart(2,'0')+'</span></div></div></article>'}
 function renderCards(){
   const a=only?only.map(byId).filter(Boolean):storiesFor(cur);
   if(!a.length){mode='list';only=null;return render()}
@@ -638,11 +699,11 @@ function renderCards(){
   const h=cards[t]&&cards[t].querySelector('h2');if(h)h.focus({preventScroll:true});
 }
 function render(){header();tabs();if(only||(mode==='swipe'&&cur!=='top'&&cur!=='saved'))renderCards();else renderList()}
-function go(id){cur=id;only=null;picked.clear();store.set('sec',cur);store.set('at',null);closeAll();render();const h=$('h1');if(h)h.focus({preventScroll:true})}
+function go(id){cur=tabOf(id);finf='all';only=null;picked.clear();store.set('sec',cur);store.set('at',null);closeAll();render();const h=$('h1');if(h)h.focus({preventScroll:true})}
 function step(d){const v=orderedSecs();let i=v.findIndex(s=>s.id===cur)+d;if(i<0||i>=v.length)return;go(v[i].id)}
 function curCard(){const c=$('cards');if(!c)return null;return c.children[Math.round(c.scrollTop/c.clientHeight)]}
 function backToList(){only=null;picked.clear();mode=store.get('mode','list');store.set('at',null);render();
-  if(lastRow){const r=document.querySelector('[data-id="'+CSS.escape(lastRow)+'"] .open,[data-id="'+CSS.escape(lastRow)+'"].mustgo');if(r){r.focus();r.scrollIntoView({block:'center'})}}}
+  if(lastRow){const r=document.querySelector('[data-id="'+CSS.escape(lastRow)+'"] .open,[data-id="'+CSS.escape(lastRow)+'"].mustgo,.pane [data-id="'+CSS.escape(lastRow)+'"].fgo');if(r){r.focus();r.scrollIntoView({block:'center'})}}}
 function openStories(ids,at){lastRow=at;startAt=at;only=ids;renderCards()}
 // sheets, popover, toast
 function sheet(h,label){$('sheetIn').innerHTML=h;$('sheet').classList.add('on');$('sheet').setAttribute('aria-label',label||'Panel');const f=$('sheetIn').querySelector('input,button');if(f&&f.tagName!=='INPUT')f.focus()}
@@ -661,8 +722,8 @@ function share(s){const url=location.origin+location.pathname+'#s='+encodeURICom
   if(navigator.share)navigator.share({title:s.headline,text,url}).catch(()=>{});else navigator.clipboard&&navigator.clipboard.writeText(text+'\n'+url).then(()=>toast('Link copied'))}
 function shareBrief(){const a=storiesFor('top');const text='Daily brief, '+fmtDay(D.updated)+'\n\n'+a.map((s,i)=>(i+1)+'. '+(s.must||s.headline).replace(/\*\*/g,'')).join('\n');
   if(navigator.share)navigator.share({title:'Daily brief',text,url:location.origin+location.pathname}).catch(()=>{});else navigator.clipboard&&navigator.clipboard.writeText(text).then(()=>toast('Brief copied'))}
-function sectionsSheet(){const o=orderedSecs().filter(s=>!['top','saved'].includes(s.id));
-  sheet('<h3>Sections</h3><ul class="seclist">'+o.map(s=>'<li><button class="go" data-go="'+s.id+'" aria-current="'+(s.id===cur)+'"><span class="dot" style="background:'+s.c+'"></span>'+esc(s.name)+'<small>'+(unreadIn(s.id)||'')+'</small></button>'+(s.id!=='markets'?'<button class="pin" data-pin="'+s.id+'" aria-pressed="'+pins.includes(s.id)+'">'+(pins.includes(s.id)?'Pinned':'Pin')+'</button>':'')+'</li>').join('')+'</ul><p class="asof">Pin up to 3 sections to put them first.</p><button class="close">Close</button>','Sections')}
+function sectionsSheet(){const o=orderedSecs().filter(s=>s.id!=='saved');
+  sheet('<h3>Sections</h3><ul class="seclist secs">'+o.map(s=>{const n=s.id==='top'?0:unreadIn(s.id);return '<li><button class="go" data-go="'+s.id+'" aria-current="'+(s.id===cur)+'"><b>'+esc(s.name)+'</b><small>'+esc(s.d)+(n?' · '+n:'')+'</small></button></li>'}).join('')+'</ul><button class="close">Close</button>','Sections')}
 function aaSheet(){const o=(k,v,l)=>'<button data-pref="'+k+'" data-v="'+v+'" aria-pressed="'+((prefs[k]||{size:'m',theme:'system',body:'sans'}[k])===v)+'">'+l+'</button>';
   sheet('<h3>Reading</h3><span class="lbl">Text size</span><div class="opts">'+o('size','s','<span style="font-size:14px">Aa</span>')+o('size','m','<span style="font-size:17px">Aa</span>')+o('size','l','<span style="font-size:21px">Aa</span>')+'</div>'+
    '<h4 class="lbl">Theme</h4><div class="opts">'+o('theme','light','Light')+o('theme','dark','Dark')+o('theme','system','System')+'</div>'+
@@ -677,8 +738,8 @@ function searchSheet(){const rec=store.get('recent',[]);
     pastSearch(v,terms,D.stories.map(s=>s.id));
     const hits=D.stories.filter(s=>hit(s.headline+' '+s.gist+' '+s.what+' '+(s.bullets||[]).join(' ')));
     if(!hits.length){res.innerHTML='<p class="asof">Nothing in '+(archived?'this':'today\'s')+' edition mentions "'+esc(q.value.trim())+'".</p>';return}
-    const g={};hits.forEach(s=>(g[s.section]=g[s.section]||[]).push(s));
-    res.innerHTML=SECTIONS.filter(s=>g[s.id]).map(s=>'<div class="grp"><span class="lbl"><span class="dot" style="background:'+s.c+';margin-right:6px"></span>'+esc(s.name)+' · '+g[s.id].length+'</span><ul class="list">'+g[s.id].slice(0,8).map(x=>rowHtml(x,false)).join('')+'</ul></div>').join('')};
+    const g={};hits.forEach(s=>{const k=tabOf(s.section);(g[k]=g[k]||[]).push(s)});
+    res.innerHTML=SECTIONS.filter(s=>g[s.id]).map(s=>'<div class="grp"><span class="lbl">'+esc(s.name)+' · '+g[s.id].length+'</span><ul class="list">'+g[s.id].slice(0,8).map(x=>rowHtml(x,true)).join('')+'</ul></div>').join('')};
   q.oninput=run;q.onkeydown=e=>{if(e.key==='Enter')remember(q.value)};recent();searchSheet.run=v=>{q.value=v;run()}}
 let IDX=null;
 function loadIdx(){return IDX?Promise.resolve(IDX):fetch('data/search.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>IDX=j).catch(()=>null)}
@@ -687,7 +748,7 @@ function pastSearch(v,terms,skipIds){const cd=edDate(D.updated);loadIdx().then(i
   const got=new Set(skipIds),out=[];
   for(const x of ix.items){if(x.d===cd||got.has(x.id))continue;if(terms.every(t=>(x.h+' '+x.g+' '+x.w).toLowerCase().includes(t))){got.add(x.id);out.push(x);if(out.length>=40)break}}
   p.innerHTML=out.length?'<div class="grp"><span class="lbl">Earlier editions · '+out.length+(out.length>=40?'+':'')+'</span><ul class="list">'+out.map(x=>{const s=secOf(x.s);
-    return '<li class="row past"><div class="in"><button class="open" data-d="'+esc(x.d)+'" data-id="'+esc(x.id)+'"><span class="meta"><span class="dot" style="background:'+s.c+'"></span><span class="lbl">'+esc(s.name)+'</span><span class="sep"></span><span>'+esc(new Date(x.d+'T12:00:00+05:30').toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'}))+'</span></span><span class="hl">'+esc(x.h)+'</span><span class="gist">'+esc(x.g)+'</span></button></div></li>'}).join('')+'</ul></div>':
+    return '<li class="row past"><div class="in"><button class="open" data-d="'+esc(x.d)+'" data-id="'+esc(x.id)+'"><span class="meta"><span class="tagl">'+esc(s.name)+'</span><span class="sep"></span><span>'+esc(new Date(x.d+'T12:00:00+05:30').toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'}))+'</span></span><span class="hl">'+esc(x.h)+'</span><span class="gist">'+esc(x.g)+'</span></button></div></li>'}).join('')+'</ul></div>':
    '<p class="asof">No matches in '+ix.editions.length+' past editions.</p>'})}
 function remember(v){v=(v||'').trim();if(v.length<2)return;store.set('recent',[v].concat(store.get('recent',[]).filter(x=>x.toLowerCase()!==v.toLowerCase())).slice(0,6))}
 async function archiveSheet(){sheet('<h3>Editions</h3><p class="asof">Looking for past editions…</p><button class="close">Close</button>','Editions');
@@ -705,7 +766,8 @@ document.addEventListener('click',e=>{
   if(t.id==='undo'){$('toast').classList.remove('on');return toast.undo&&toast.undo()}
   if(t.classList.contains('tab')||t.classList.contains('tab2')){if(t.dataset.s==='__secs')return sectionsSheet();return go(t.dataset.s)}
   if(t.dataset.go)return go(t.dataset.go);
-  if(t.dataset.pin){const id=t.dataset.pin;if(pins.includes(id))pins=pins.filter(x=>x!==id);else{if(pins.length>=3){toast('You can pin 3 sections');return}pins.push(id)}store.set('pins',pins);tabs();return sectionsSheet()}
+  if(t.dataset.f){finf=t.dataset.f;store.set('scroll',{});render();const b=document.querySelector('[data-f="'+finf+'"]');if(b)b.focus({preventScroll:true});return}
+  if(t.classList.contains('fgo')){const id=t.dataset.id;if(cur==='deep'){lastRow=id;startAt=id;only=null;mode='swipe';return renderCards()}return openStories([id],id)}
   if(t.dataset.pref){prefs[t.dataset.pref]=t.dataset.v;applyPrefs();t.parentNode.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===t));return}
   if(t.dataset.q){searchSheet.run(t.dataset.q);return}
   if(t.dataset.today){D=TODAY;archived=false;computeNew();closeAll();return render()}
@@ -720,12 +782,12 @@ document.addEventListener('click',e=>{
   if(t.id==='shareBrief')return shareBrief();
   if(t.classList.contains('open')&&t.dataset.d){if($('q'))remember($('q').value);return loadArchive(t.dataset.d,t.dataset.id)}
   if(t.classList.contains('open')){const inSheet=!!t.closest('.sheet');if(inSheet&&$('q'))remember($('q').value);closeAll();const id=t.closest('.row').dataset.id;
-    if(inSheet||cur==='top'||cur==='saved'||!storiesFor(cur).some(s=>s.id===id))return openStories([id],id);lastRow=id;startAt=id;only=null;mode='swipe';return renderCards()}
+    if(inSheet||t.closest('.card')||cur==='top'||cur==='saved'||!storiesFor(cur).some(s=>s.id===id))return openStories([id],id);lastRow=id;startAt=id;only=null;mode='swipe';return renderCards()}
   if(t.classList.contains('pick')){const r=t.closest('.row'),id=r.dataset.id;picked.has(id)?picked.delete(id):picked.add(id);r.classList.toggle('picked');t.setAttribute('aria-pressed',picked.has(id));t.querySelector('i').textContent=picked.has(id)?'✓':'';return pickbar()}
   if(t.classList.contains('jump')){const id=t.dataset.id;if(D.stories.some(x=>x.id===id))return openStories([id],id);return}
   if(t.id==='readPicked')return openStories([...picked],[...picked][0]);
   if(t.id==='backList')return backToList();
-  if(t.id==='unskip'){D.stories.filter(s=>s.section===cur).forEach(s=>skip.delete(s.id));save();return render()}
+  if(t.id==='unskip'){D.stories.filter(s=>inTab(s,cur)).forEach(s=>skip.delete(s.id));save();return render()}
   if(t.classList.contains('morebtn')){const c=t.closest('.card');c.classList.toggle('x');const x=c.classList.contains('x');t.setAttribute('aria-expanded',x);t.textContent=x?'Show less ↑':t.dataset.l;return}
   if(t.classList.contains('save'))return toggleSave(t.closest('.card').dataset.id,t);
   if(t.classList.contains('share')){const s=byId(t.closest('.card').dataset.id);return s&&share(s)}
@@ -741,7 +803,7 @@ document.addEventListener('scroll',()=>$('pop').classList.remove('on'),true);
 addEventListener('online',()=>{if(offline)load()});
 // touch: swipe a headline left to skip; in Swipe view, swipe sideways to change section; in the brief or picked stories, sideways moves story
 let sx=0,sy=0,row=null,dx=0,lock=null;
-$('main').addEventListener('touchstart',e=>{const p=e.touches[0];sx=p.clientX;sy=p.clientY;dx=0;lock=null;row=e.target.closest('.row');if(e.target.closest('.strip,.xs'))lock='n'},{passive:true});
+$('main').addEventListener('touchstart',e=>{const p=e.touches[0];sx=p.clientX;sy=p.clientY;dx=0;lock=null;row=e.target.closest('.row');if(e.target.closest('.tiles'))lock='n'},{passive:true});
 $('main').addEventListener('touchmove',e=>{if(lock==='n')return;const p=e.touches[0];dx=p.clientX-sx;const dy=p.clientY-sy;
   if(!lock)lock=Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)*1.4?'x':Math.abs(dy)>12?'y':null;
   if(lock==='x'&&row&&dx<0)row.querySelector('.in').style.transform='translateX('+dx+'px)'},{passive:true});
@@ -764,12 +826,12 @@ document.addEventListener('keydown',e=>{
   else if(e.key==='ArrowLeft'&&!only)step(-1);
   else if($('cards')&&(e.key==='ArrowDown'||e.key==='j'||e.key==='PageDown'||(e.key===' '&&!e.shiftKey))){e.preventDefault();cardStep(1)}
   else if($('cards')&&(e.key==='ArrowUp'||e.key==='k'||e.key==='PageUp'||(e.key===' '&&e.shiftKey))){e.preventDefault();cardStep(-1)}
-  else if(!$('cards')&&(e.key==='j'||e.key==='k')){const rows=[...document.querySelectorAll('.row .open,.mustgo')];const i=rows.indexOf(document.activeElement);const n=rows[Math.max(0,Math.min(rows.length-1,i+(e.key==='j'?1:-1)))];if(n){n.focus();n.scrollIntoView({block:'nearest'})}}
+  else if(!$('cards')&&(e.key==='j'||e.key==='k')){const rows=[...document.querySelectorAll('.row .open,.mustgo,.fgo')];const i=rows.indexOf(document.activeElement);const n=rows[Math.max(0,Math.min(rows.length-1,i+(e.key==='j'?1:-1)))];if(n){n.focus();n.scrollIntoView({block:'nearest'})}}
 });
 // desktop: drag with the mouse like a finger swipe
 let mg=null,dragged=false;
 $('main').addEventListener('pointerdown',e=>{
-  if(e.pointerType!=='mouse'||e.button!==0||e.target.closest('a,input,.pick,.btn2,.morebtn,.seg,.cnav,.term,.vtop,.rs,.chip,.strip'))return;
+  if(e.pointerType!=='mouse'||e.button!==0||e.target.closest('a,input,.pick,.btn2,.morebtn,.seg,.cnav,.term,.vtop,.rs,.chip,.tiles,summary'))return;
   mg={x:e.clientX,y:e.clientY,row:e.target.closest('.row'),card:e.target.closest('.card'),lock:null,dx:0,dy:0};dragged=false});
 addEventListener('pointermove',e=>{if(!mg)return;mg.dx=e.clientX-mg.x;mg.dy=e.clientY-mg.y;
   if(!mg.lock&&(Math.abs(mg.dx)>8||Math.abs(mg.dy)>8)){mg.lock=Math.abs(mg.dx)>Math.abs(mg.dy)?'x':'y';dragged=true;const c=$('cards');if(c)c.classList.add('drag');getSelection().removeAllRanges()}
@@ -786,7 +848,7 @@ addEventListener('click',e=>{if(dragged){e.stopPropagation();e.preventDefault();
 // trackpad: two-finger sideways swipe changes section
 let wx=0,wt=0,wlock=0;
 $('main').addEventListener('wheel',e=>{if(Math.abs(e.deltaX)<=Math.abs(e.deltaY)||only)return;
-  if(e.target.closest('.strip,.xs'))return;e.preventDefault();const n=Date.now();if(n<wlock)return;if(n-wt>250)wx=0;wt=n;wx+=e.deltaX;
+  e.preventDefault();const n=Date.now();if(n<wlock)return;if(n-wt>250)wx=0;wt=n;wx+=e.deltaX;
   if(Math.abs(wx)>140){step(wx>0?1:-1);wx=0;wlock=n+700}},{passive:false});
 DESK.addEventListener('change',()=>{if(D){tabs();header()}});
 // "new since you last opened": ids not in the edition you saw before this one

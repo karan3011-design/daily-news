@@ -29,6 +29,11 @@ for s in stories:
         if mw > 280: err.append(f'{sid}: feature read-more has {mw} words, max 280')
         if s.get('paywall') is False and mw < 140: err.append(f'{sid}: free feature read-more has {mw} words, want 150-280')
         if not isinstance(s.get('paywall'), bool): err.append(f'{sid}: feature needs paywall true/false')
+        st, q = s.get('stat'), s.get('quote')
+        if st is not None and not (isinstance(st, dict) and 0 < len(str(st.get('value') or '')) <= 10 and 0 < len(str(st.get('label') or '').split()) <= 10):
+            err.append(f'{sid}: stat needs value (max 10 characters) and label (max 8 words), or leave it out')
+        if q is not None and not (isinstance(q, dict) and q.get('by') and 0 < len(str(q.get('text') or '').split()) <= 30):
+            err.append(f'{sid}: quote needs text (max 25 words) and by, or leave it out')
         if s.get('kind') not in KINDS: err.append(f'{sid}: feature kind must be one of {sorted(KINDS)}')
         if len(s.get('bullets', [])) < 2: err.append(f'{sid}: feature needs 2-3 bullets')
     else:
