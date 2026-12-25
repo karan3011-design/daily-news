@@ -131,7 +131,7 @@ h1{font:800 44px/.95 var(--disp);font-stretch:75%;letter-spacing:-.01em;margin:v
 .cal{margin:0;padding:0;list-style:none}
 .cal li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.4;color:var(--text)}
 .cal li:last-child{border:0}
-.cal li>span{font:500 13px/1.5 var(--mono);color:var(--ink);white-space:nowrap}
+.cal li>span{font:500 13px/1.5 var(--mono);color:var(--ink)}
 .tag{font:600 12px/1 var(--sans);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--sub);margin-right:6px}
 .fpc{margin:var(--s5) 0 0;font-size:13.5px;color:var(--sub)}
 .fpc summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center}
@@ -248,6 +248,9 @@ h1{font:800 44px/.95 var(--disp);font-stretch:75%;letter-spacing:-.01em;margin:v
 .bars li{display:grid;grid-template-columns:7.5em 1fr auto;gap:8px;align-items:center;padding:4px 0;font-size:13px}
 .bars i{display:block;height:8px;border-radius:2px;background:var(--cc)}
 .bars em{font:500 12px var(--mono);font-style:normal;color:var(--sub)}
+.barsl{font-size:12.5px;color:var(--sub);margin-top:10px}
+.moredeals summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;font-weight:600;border-top:1px solid var(--line)}
+.moredeals summary::-webkit-details-marker{display:none}.moredeals summary::after{content:'+';margin-left:auto;font-size:18px}.moredeals[open] summary::after{content:'−'}
 .deals{list-style:none;margin:0;padding:0}
 .deals li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:9px 0;border-top:1px solid var(--line)}
 .deals b{font-weight:700}.deals .amt{font:600 13.5px var(--mono);text-align:right}
@@ -380,7 +383,7 @@ const SECTIONS=[
  {id:'jobs',name:'Jobs',c:'var(--c-jobs)'},
  {id:'notable',name:'Also notable',c:'var(--c-notable)'},
  {id:'etpicks',name:'ET picks',c:'var(--c-etpicks)'},
- {id:'deep',name:'Deep dives',c:'var(--c-deep)'},
+ {id:'deep',name:'Features',c:'var(--c-deep)'},
  {id:'social',name:'Trending',c:'var(--c-social)'},
  {id:'review',name:'Week in review',c:'var(--c-neutral)'},
  {id:'saved',name:'Saved',c:'var(--c-neutral)'}];
@@ -496,6 +499,8 @@ function leadLine(){if(archived)return '';const t=istParts(),m=t.h*60+t.m,wk=t.w
   const gift=(D.markets||[]).find(q=>/gift/i.test(q.name)),nifty=(D.markets||[]).find(q=>/^nifty/i.test(q.name));
   const fq=q=>q?esc(q.name)+' <b class="num">'+esc(q.value)+'</b>'+(q.pct!=null&&q.pct!==''&&!isNaN(+q.pct)?' <span class="num '+(+q.pct>0?'up':+q.pct<0?'dn':'')+'">'+(+q.pct>0?'▲':+q.pct<0?'▼':'')+Math.abs(+q.pct).toFixed(2)+'%</span>':''):'';
   const ev=(D.today||[])[0];
+  const edToday=fmtDay(D.updated)===fmtDay(new Date().toISOString());
+  if(D.marketHoliday&&edToday)return '<div class="lead"><span class="lbl">Markets closed</span><span>NSE and BSE are shut for '+esc(D.marketHoliday)+'</span>'+(nifty?'<span>Last close: '+fq(nifty)+'</span>':'')+'</div>';
   if(wk&&m<555)return '<div class="lead"><span class="lbl">Before the open</span>'+(gift?'<span>'+fq(gift)+'</span>':'')+'<span>Market opens 9:15 am</span>'+(ev?'<span>First up: '+esc(ev.time)+' '+esc(ev.what.split(':')[0])+'</span>':'')+'</div>';
   if(wk&&m<930)return '<div class="lead"><span class="lbl">Market open</span><span>Closes 3:30 pm</span>'+(nifty?'<span>At edition time: '+fq(nifty)+'</span>':'')+'</div>';
   return '<div class="lead"><span class="lbl">'+(wk?'After the close':'Markets closed')+'</span><span>Numbers are from '+esc(fmtTime(D.updated))+'. Next edition '+nextEdition()+'</span></div>';
@@ -525,11 +530,12 @@ function explSheet(id){const e=(D.explainers||[]).find(x=>x.id===id);if(!e)retur
   sheet('<span class="lbl">How we got here</span><h3>'+esc(e.title)+'</h3><p class="dek">'+md(esc(e.dek||''))+'</p><ol class="tl">'+(e.timeline||[]).map(t=>'<li><span class="when">'+esc(t.when)+'</span>'+md(esc(t.what))+'</li>').join('')+'</ol>'+
    (e.next?'<p><b>Next:</b> '+esc(e.next)+'</p>':'')+(rel.length?'<div class="lab"><span class="lbl">In this edition</span></div><ul class="list">'+rel.map(s=>rowHtml(s,true)).join('')+'</ul>':'')+
    '<div class="src">Sources: '+(e.sources||[]).map(x=>'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+'</a>').join(' · ')+'</div><button class="close">Close</button>')}
-function fundHtml(f){if(!f||!(f.deals||[]).length)return '';const mx=Math.max(...(f.sectors||[]).map(s=>+s.usdM||0),1);
+function fundHtml(f){if(!f||!(f.deals||[]).length)return '';const sec=f.sectors||[],usd=sec.length&&sec.every(s=>+s.usdM>0),val=s=>+(usd?s.usdM:s.deals)||0,mx=Math.max(...sec.map(val),1);
+  const dl=d=>'<li><b>'+(d.url?'<a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+esc(d.company)+'</a>':esc(d.company))+'</b><span class="amt">'+esc(d.amount||'')+'</span><small>'+[d.where,d.sector,d.stage,d.investors].filter(Boolean).map(esc).join(' · ')+'</small></li>',rest=f.deals.slice(3);
   return '<div class="lab"><span class="lbl">Who raised money</span><small>'+esc(f.period||'')+'</small></div><div class="panel fund">'+
   (f.summary?'<p class="sum">'+md(esc(f.summary))+'</p>':'')+
-  ((f.sectors||[]).length?'<ul class="bars">'+f.sectors.map(s=>'<li><span>'+esc(s.sector)+'</span><i style="width:'+Math.max(4,(+s.usdM||0)/mx*100)+'%"></i><em>'+(s.usdM!=null?'$'+esc(s.usdM)+'M':'')+(s.deals?' · '+esc(s.deals):'')+'</em></li>').join('')+'</ul>':'')+
-  '<ul class="deals">'+f.deals.map(d=>'<li><b>'+(d.url?'<a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+esc(d.company)+'</a>':esc(d.company))+'</b><span class="amt">'+esc(d.amount||'')+'</span><small>'+[d.where,d.sector,d.stage,d.investors].filter(Boolean).map(esc).join(' · ')+'</small></li>').join('')+'</ul>'+
+  (sec.some(val)?'<div class="barsl">'+(usd?'By amount raised':'By number of deals')+'</div><ul class="bars">'+sec.map(s=>'<li><span>'+esc(s.sector)+'</span><i style="width:'+Math.max(4,val(s)/mx*100)+'%"></i><em>'+[s.usdM!=null?'$'+esc(s.usdM)+'M':'',s.deals?esc(s.deals)+(+s.deals===1?' deal':' deals'):''].filter(Boolean).join(' · ')+'</em></li>').join('')+'</ul>':'')+
+  '<ul class="deals">'+f.deals.slice(0,3).map(dl).join('')+'</ul>'+(rest.length?'<details class="moredeals"><summary>Show '+rest.length+' more '+(rest.length===1?'deal':'deals')+'</summary><ul class="deals">'+rest.map(dl).join('')+'</ul></details>':'')+
   (f.sources&&f.sources.length?'<div class="src">Sources: '+f.sources.map(x=>'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+'</a>').join(' · ')+'</div>':'')+'</div>'}
 function trendHtml(t){if(!t||!t.title)return '';
   return '<div class="lab"><span class="lbl">Trend of the week</span><small>'+esc(t.week||'')+'</small></div><div class="trend"><h3>'+esc(t.title)+'</h3>'+(t.dek?'<p class="dek">'+md(esc(t.dek))+'</p>':'')+
@@ -559,12 +565,11 @@ function renderList(){
   const tail=()=>(D.today&&D.today.length?'<div class="lab"><span class="lbl">What\'s on today</span></div>'+todayList(D.today):'')+(D.calendar&&D.calendar.length?'<div class="lab"><span class="lbl">Coming up</span></div>'+cal(D.calendar):'');
   if(cur==='top'){h+=leadLine()+sinceLine()+(a.length?mustHtml(a):'')+weekBanner()+explHtml()+'<div class="lab"><span class="lbl">Markets</span><button class="chip" id="shareBrief" style="min-height:34px">Share brief</button></div>'+strip(D.markets)+tail()+frontCheck(D.coverage)+AI}
   else{
-    if(cur==='startups')h+=fundHtml(D.funding);
-    if(cur==='deep'){h+='<p class="dek">The week\'s best long reads on business, economy and tech, picked from quality outlets. Paywalled pieces are summarised from their free preview only.</p>'+(a.length?'<div class="lab"><span class="lbl">Today\'s deep dives</span><small>'+a.length+'</small></div>':'')}
+    if(cur==='deep'){h+='<p class="dek">Trend stories, company stories and long reads worth slowing down for. Paywalled pieces are summarised from their free preview only.</p>'+(a.length?'<div class="lab"><span class="lbl">Today\'s features</span><small>'+a.length+'</small></div>':'')}
     if(cur==='etpicks')h+='<p class="dek">What ET led with today across its sections, plus its best reads beyond markets. Written up from open sources.</p>';
     if(cur==='markets')h+=strip(D.markets)+(D.watchlist&&D.watchlist.length?'<div class="lab"><span class="lbl">Your watchlist</span></div>'+strip(D.watchlist):'');
-    if(fin||(cur==='startups'&&D.funding))h+='<div class="lab"><span class="lbl">Stories</span></div>';
-    if(!a.length&&cur==='deep')h+='<div class="empty"><b>No new deep dive today</b>Nothing good enough came out since yesterday. We skip rather than pad.</div>';
+    if(fin)h+='<div class="lab"><span class="lbl">Stories</span></div>';
+    if(!a.length&&cur==='deep')h+='<div class="empty"><b>No new features today</b>Nothing good enough came out since yesterday. We skip rather than pad.</div>';
     else if(!a.length)h+=cur==='saved'?'<div class="empty"><b>Nothing saved yet</b>Open any story and tap Save. Saved stories stay on this device after the next edition replaces today\'s.</div>':'<div class="empty"><b>Nothing here today</b>This section has no stories in this edition.</div>';
     if(cur==='etpicks'){const reads=a.filter(s=>s.section==='etpicks'),news=a.filter(s=>s.section!=='etpicks');const g=new Map();news.forEach(s=>{const k=etSec(s.id);if(!g.has(k))g.set(k,[]);g.get(k).push(s)});
       if(reads.length)h+='<div class="lab"><span class="lbl">ET reads</span><small>beyond the markets</small></div><ul class="list">'+reads.map((s,i)=>rowHtml(s,false,0,i===0&&!read.has(s.id))).join('')+'</ul>';
@@ -579,6 +584,7 @@ function renderList(){
         else if(dv.n&&!dv.s&&!nw(s)&&!read.has(s.id)){dv.s=1;x='<li class="divider"><span class="lbl">Seen before</span></li>'}
         else if(!dv.r&&read.has(s.id)&&a.some(y=>!read.has(y.id))){dv.r=1;x='<li class="divider"><span class="lbl">Already read</span></li>'}}
       return x+rowHtml(s,cur==='saved'||cur==='etpicks',0,i===0&&!read.has(s.id))}).join('')+'</ul>';
+    if(cur==='startups')h+=fundHtml(D.funding);
     if(cur==='deep')h+=trendHtml(D.trend)+movesHtml(D.moves);
     if(cur==='review')h+=weekNext(D.week);
     if(a.length&&!unread&&cur!=='saved')h+=caughtUp();
