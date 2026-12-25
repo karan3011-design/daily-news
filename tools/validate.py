@@ -2,6 +2,8 @@
 import json, sys, os, glob, re
 SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','jobs','notable','social','review','etpicks','deep'}
 FIN = ('markets', 'econ-in', 'econ-gl')
+KINDS = {'Trend', 'Company story', 'Tech and AI', 'World', 'Wildcard'}
+ANGLES = {'funding', 'company', 'trend', 'shutdown', 'product', 'people', 'policy'}
 d = json.load(open(sys.argv[1]))
 err = []
 for k in ('updated','edition','markets','calendar','stories','glossary'):
@@ -23,10 +25,12 @@ for s in stories:
     if isinstance(more, str): more = [more]
     mw = sum(len(p.split()) for p in more)
     if s.get('section') == 'deep':
-        # deep dives: summary of a long read; paywalled ones only have a free preview, so read-more is optional
-        if mw > 250: err.append(f'{sid}: deep-dive read-more has {mw} words, max 250')
-        if not isinstance(s.get('paywall'), bool): err.append(f'{sid}: deep dive needs paywall true/false')
-        if len(s.get('bullets', [])) < 2: err.append(f'{sid}: deep dive needs 2-3 bullets')
+        # features: free ones need a full read-more; paywalled ones only have a free preview, so it is optional
+        if mw > 280: err.append(f'{sid}: feature read-more has {mw} words, max 280')
+        if s.get('paywall') is False and mw < 140: err.append(f'{sid}: free feature read-more has {mw} words, want 150-280')
+        if not isinstance(s.get('paywall'), bool): err.append(f'{sid}: feature needs paywall true/false')
+        if s.get('kind') not in KINDS: err.append(f'{sid}: feature kind must be one of {sorted(KINDS)}')
+        if len(s.get('bullets', [])) < 2: err.append(f'{sid}: feature needs 2-3 bullets')
     else:
         if not 140 <= mw <= 280: err.append(f'{sid}: read-more has {mw} words, want 150-250')
         if len(more) < 3: err.append(f'{sid}: read-more needs 3-4 paragraphs, has {len(more)}')
@@ -43,6 +47,10 @@ for s in tops:
     m = s.get('must', '')
     if not m: err.append(f'{s.get("id")}: top story without must line')
     elif len(m.replace('**', '').split()) > 16: err.append(f'{s.get("id")}: must line over 16 words')
+topfin = sum(1 for s in tops if s.get('section') in FIN)
+if topfin > 4: err.append(f'{topfin} markets/economy stories in the top 10, max 4')
+topfeat = [s for s in tops if s.get('section') == 'deep']
+if len(topfeat) != 1 or topfeat[0].get('paywall') is not False: err.append('top 10 needs exactly one feature (section deep), free to read')
 # Top 10 must not lean on one outlet: a story counts toward an outlet when that
 # outlet is its only source; at most 2 such single-outlet top stories per outlet.
 import re as _re
@@ -61,16 +69,17 @@ if prev:
     old = {s.get('id') for s in json.load(open(prev[-1])).get('stories', [])}
     for s in stories:
         if s.get('id') in old and not s.get('since'): err.append(f'{s.get("id")}: was in {os.path.basename(prev[-1])}, needs a since line')
-# Deep dives: 0-3 a day, never one already run in the last 7 editions (same id or same link)
+# Features: 4-6 a day, at most one paywalled, never one already run in any past edition (same id or same link)
 deep = [s for s in stories if s.get('section') == 'deep']
-if len(deep) > 3: err.append(f'{len(deep)} deep dives, want 0-3')
-for f in prev[-7:]:
+if 'morning' in d.get('edition', '').lower() and not 4 <= len(deep) <= 6: err.append(f'{len(deep)} features, want 4-6 (RUNBOOK step 3i)')
+if sum(1 for s in deep if s.get('paywall')) > 1: err.append('more than one paywalled feature, max 1')
+for f in prev:
     for o in json.load(open(f)).get('stories', []):
         if o.get('section') != 'deep': continue
         ou = {x.get('url') for x in o.get('sources', [])}
         for s in deep:
             if s.get('id') == o.get('id') or ou & {x.get('url') for x in s.get('sources', [])}:
-                err.append(f'{s.get("id")}: deep dive already ran in {os.path.basename(f)}')
+                err.append(f'{s.get("id")}: feature already ran in {os.path.basename(f)}')
 # Trend of the week (written Mondays, carried forward the rest of the week)
 t = d.get('trend')
 if 'morning' in d.get('edition', '').lower() and not t: err.append('missing trend (trend of the week; carry it forward if not Monday)')
@@ -102,18 +111,29 @@ if len(etr) > 6: err.append(f'{len(etr)} ET reads, want 0-6')
 n, fin = len(core), sum(1 for s in core if s.get('section') in FIN)
 soc = sum(1 for s in stories if s.get('section') == 'social')
 if 'morning' in d.get('edition', '').lower():
-    if not 58 <= n <= 65: err.append(f'{n} core stories, want 58-65 in the morning edition')
-    if fin < 29: err.append(f'{fin} markets/economy stories, want at least 29')
-    if not 5 <= soc <= 8: err.append(f'{soc} social stories, want 5-8')
+    if not 40 <= n <= 48: err.append(f'{n} core stories, want 40-48 in the morning edition')
+    if not 15 <= fin <= 19: err.append(f'{fin} markets/economy stories, want 15-19')
+    if not 2 <= soc <= 4: err.append(f'{soc} social stories, want 2-4')
+    st = [s for s in core if s.get('section') == 'startups']
+    if not 4 <= len(st) <= 6: err.append(f'{len(st)} startups stories, want 4-6')
+    for s in st:
+        if s.get('angle') not in ANGLES: err.append(f'{s.get("id")}: startups story needs an angle, one of {sorted(ANGLES)}')
+    raised = sum(1 for s in st if s.get('angle') == 'funding')
+    if raised > 2: err.append(f'{raised} startups stories about funding, max 2; put the rest in the funding table')
     jobs = sum(1 for s in core if s.get('section') == 'jobs')
     if not 2 <= jobs <= 5: err.append(f'{jobs} jobs stories, want 2-5 (RUNBOOK step 3k)')
     nb = sum(1 for s in stories if s.get('section') == 'notable')
-    if not 2 <= nb <= 6: err.append(f'{nb} also-notable stories, want 2-6 (RUNBOOK step 3l)')
+    if not 2 <= nb <= 4: err.append(f'{nb} also-notable stories, want 2-4 (RUNBOOK step 3l)')
 # What's on today: list of {time, where, what}
 if 'today' not in d: err.append('missing top-level key today (use [] only if nothing is scheduled)')
 for e in d.get('today', []):
     if not e.get('time') or not e.get('what'): err.append(f'today entry missing time/what: {e}')
     if e.get('where') not in (None, 'India', 'Global', 'US', 'Europe', 'Asia'): err.append(f'today entry bad where: {e.get("where")}')
+# Weekday market holiday: the page needs marketHoliday, or the brief says the market is open
+hol = d.get('marketHoliday')
+shut = any(e.get('where') == 'India' and re.search(r'\b(NSE|BSE|stock markets?|stock exchanges?)\b.*\b(closed|shut)\b', e.get('what', ''), re.I) for e in d.get('today', []))
+if shut and not hol: err.append('today says Indian markets are closed: set marketHoliday to the holiday name (RUNBOOK step 3c)')
+if hol and not shut: err.append('marketHoliday is set but today does not list the NSE/BSE closure: remove it or add the entry')
 # Explainers
 ex = d.get('explainers') or []
 if not 3 <= len(ex) <= 6: err.append(f'{len(ex)} explainers, want 3-6')
@@ -195,5 +215,5 @@ if wk:
     for x in wk.get('numbers', []):
         if not x.get('label') or not x.get('value'): err.append(f'week number missing label/value: {x}')
     if not 2 <= len(wk.get('next', [])) <= 6: err.append('week: next wants 2-6 dated items for the coming week')
-print('\n'.join(err) or f'OK: {n} core stories ({fin} finance) + {soc} social, 10 top, {len(ex)} explainers, {len(d.get("today", []))} today, {len(d.get("coverage") or [])} leads, {len(etp)} ET picks, {len(etr)} ET reads, {len(deep)} deep dives, trend {"yes" if t else "no"}, {len(mv)} big moves, {len(rv)} week-in-review')
+print('\n'.join(err) or f'OK: {n} core stories ({fin} finance) + {soc} social, 10 top, {len(ex)} explainers, {len(d.get("today", []))} today, {len(d.get("coverage") or [])} leads, {len(etp)} ET picks, {len(etr)} ET reads, {len(deep)} features, trend {"yes" if t else "no"}, {len(mv)} big moves, {len(rv)} week-in-review')
 sys.exit(1 if err else 0)
