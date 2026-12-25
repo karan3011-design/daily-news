@@ -4,6 +4,7 @@ SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startup
 FIN = ('markets', 'econ-in', 'econ-gl')
 KINDS = {'Trend', 'Company story', 'Tech and AI', 'World', 'Wildcard'}
 ANGLES = {'funding', 'company', 'trend', 'shutdown', 'product', 'people', 'policy'}
+STOCK = {'the details', 'details', 'background', 'the background', 'the numbers', 'what it means', 'the bigger picture', 'context', 'why it matters'}
 d = json.load(open(sys.argv[1]))
 err = []
 for k in ('updated','edition','markets','calendar','stories','glossary'):
@@ -14,8 +15,7 @@ for s in stories:
     sid = s.get('id', '?')
     if sid in ids: err.append(f'duplicate id {sid}')
     ids.add(sid)
-    for k in ('section','time','headline','gist','what','bullets','why','sources','addedAt'):
-        if k == 'why' and s.get('section') in FIN and s.get('forYou'): continue  # forYou replaces why on finance cards
+    for k in ('section','time','headline','gist','what','bullets','sources','addedAt'):
         if not s.get(k): err.append(f'{sid}: missing {k}')
     if s.get('section') not in SECS: err.append(f'{sid}: bad section {s.get("section")}')
     if len(s.get('headline','').split()) > 16: err.append(f'{sid}: headline too long')
@@ -24,10 +24,15 @@ for s in stories:
     more = s.get('more') or []
     if isinstance(more, str): more = [more]
     mw = sum(len(p.split()) for p in more)
+    labels = [m.group(1).strip() for p in more if (m := re.match(r'\*\*(.+?)[.?:]?\*\*', p))]
+    for l in labels:
+        if l.lower() in STOCK: err.append(f'{sid}: "{l}" says nothing, write a label for this paragraph (RUNBOOK section 5)')
+        if len(l) > 40: err.append(f'{sid}: label "{l}" is over 40 characters')
     if s.get('section') == 'deep':
+        if len(labels) > 2: err.append(f'{sid}: a feature reads as a story, max 2 labels')
         # features: free ones need a full read-more; paywalled ones only have a free preview, so it is optional
-        if mw > 280: err.append(f'{sid}: feature read-more has {mw} words, max 280')
-        if s.get('paywall') is False and mw < 140: err.append(f'{sid}: free feature read-more has {mw} words, want 150-280')
+        if mw > 420: err.append(f'{sid}: feature read-more has {mw} words, max 400')
+        if s.get('paywall') is False and mw < 230: err.append(f'{sid}: free feature read-more has {mw} words, want 250-400')
         if not isinstance(s.get('paywall'), bool): err.append(f'{sid}: feature needs paywall true/false')
         st, q = s.get('stat'), s.get('quote')
         if st is not None and not (isinstance(st, dict) and 0 < len(str(st.get('value') or '')) <= 10 and 0 < len(str(st.get('label') or '').split()) <= 10):

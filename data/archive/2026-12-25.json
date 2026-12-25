@@ -137,8 +137,8 @@
    "id": "sensex-dec24",
    "section": "markets",
    "time": "Thu, Dec 24 close",
-   "headline": "Sensex drops 786 points as every sector ends lower",
-   "gist": "IT, consumer and property stocks fell about 2%; banks held steady.",
+   "headline": "Every sector falls as the Sensex drops 786 points",
+   "gist": "IT, consumer and property stocks fell about 2%; banks barely moved.",
    "what": "The Sensex fell **786 points, or 0.95%, to 82,179**, and the Nifty 50 lost 0.96% to 25,280. Every sector index ended in the red as sticky US inflation raised fears of another Fed rate hike.",
    "bullets": [
     "Nifty IT −2.38%, FMCG −2.09%, Realty −1.95%.",
@@ -146,10 +146,10 @@
     "Nifty Bank slipped only 0.02%."
    ],
    "more": [
-    "**The details.** The Nifty never traded above Wednesday's close. It opened at 25,490 and finished near the day's low of 25,253. Tech Mahindra was the biggest loser in the index at 3.6%, followed by Hindustan Unilever at 2.9%. Adani Enterprises, Grasim and Bajaj Auto were the few gainers.",
-    "**Background.** US core inflation came in at 3.4% for November, which strengthened bets on another Fed rate rise in January. HDFC Sky said IT stocks were also hit by worries over how much American clients will spend on technology.",
-    "**The numbers.** On the NSE, 2,100 stocks fell and 1,518 rose. New 52-week lows beat new highs by 199 to 56. Yet the fear gauge, India VIX, eased 3.2% to 12.66. Foreign funds had bought a net ₹14 crore of shares on Wednesday, so they were almost neutral going into the fall.",
-    "**What it means.** Analysts cited by HDFC Sky see the market moving sideways for now, with support at 25,200 and then 25,000, and resistance at 25,500. Trading is closed today for Christmas. December-quarter results start next month and are the next real test."
+    "**The low came near the close.** The Nifty never traded above Wednesday's close. It opened at 25,490 and finished near the day's low of 25,253. Tech Mahindra was the biggest loser in the index at 3.6%, followed by Hindustan Unilever at 2.9%. Adani Enterprises, Grasim and Bajaj Auto were the few gainers.",
+    "**Why now: US inflation.** US core inflation came in at 3.4% for November, which strengthened bets on another Fed rate rise in January. HDFC Sky said IT stocks were also hit by worries over how much American clients will spend on technology.",
+    "**Not everything looked nervous.** On the NSE, 2,100 stocks fell and 1,518 rose. New 52-week lows beat new highs by 199 to 56. Yet the fear gauge, India VIX, eased 3.2% to 12.66. Foreign funds had bought a net ₹14 crore of shares on Wednesday, so they were almost neutral going into the fall.",
+    "**What analysts watch next.** Analysts cited by HDFC Sky see the market moving sideways for now, with support at 25,200 and then 25,000, and resistance at 25,500. Trading is closed today for Christmas. December-quarter results start next month and are the next real test."
    ],
    "sources": [
     {
@@ -181,14 +181,14 @@
    "watch": "Markets reopen Monday, December 28",
    "top": true,
    "rank": 1,
-   "must": "Sensex fell **786 points to 82,179** as all sectors dropped; IT was hit hardest."
+   "must": "Fear of another US rate rise pulled the Sensex down **786 points** to 82,179."
   },
   {
    "id": "us-stocks-dec24",
    "section": "markets",
    "time": "Thu, Dec 24 close",
-   "headline": "Wall Street rises on Christmas Eve after US-China truce extension",
-   "gist": "The S&P 500 gained 0.7% and the Dow 0.9% in a short session.",
+   "headline": "Wall Street rises as the US and China extend their truce",
+   "gist": "The Dow closed above 50,000 for a second day running.",
    "what": "US stocks climbed in a half-day session, with the **S&P 500 up 0.7% to 7,430.93** and the Dow up 433 points to 50,539. The six-month extension of the US-China trade truce lifted the mood.",
    "bullets": [
     "Nasdaq rose 0.6% to 25,187.",
@@ -196,10 +196,10 @@
     "The 10-year Treasury yield stayed near 5.03%."
    ],
    "more": [
-    "**The details.** Trading ended at 1 pm New York time, and markets are shut today. The Dow closed above 50,000 for a second day running. The VIX, which measures how much investors expect stocks to swing, fell to 14.86 from 15.68.",
-    "**Background.** Washington and Beijing pushed the end of their trade truce from January 10 to July 10. It caps tariffs and keeps Chinese critical minerals flowing to the US. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced it, and China's commerce ministry confirmed it.",
-    "**The numbers.** The S&P 500 gained 1.8% over the four-session week and the Dow 1.9%. The S&P is still 5% below its October 6 peak. Borrowing costs have not come down with the rally, and the average 30-year mortgage rate is 7.21%.",
-    "**What it means.** The truce faces an early test. Beijing is reportedly weighing broad limits on rare earth exports if President Trump signs a chip-export bill, and he now says he will. The next big economic release is the US jobs report on January 8."
+    "**A short, calm session.** Trading ended at 1 pm New York time, and markets are shut today. The VIX, which measures how much investors expect stocks to swing, fell to 14.86 from 15.68.",
+    "**What the truce does.** Washington and Beijing pushed the end of their trade truce from January 10 to July 10. It caps tariffs and keeps Chinese critical minerals flowing to the US. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced it, and China's commerce ministry confirmed it.",
+    "**Still 5% below the peak.** The S&P 500 gained 1.8% over the four-session week and the Dow 1.9%. The S&P is still 5% below its October 6 peak. Borrowing costs have not come down with the rally, and the average 30-year mortgage rate is 7.21%.",
+    "**The truce faces an early test.** Beijing is reportedly weighing broad limits on rare earth exports if President Trump signs a chip-export bill, and he now says he will. The next big economic release is the US jobs report on January 8."
    ],
    "sources": [
     {
@@ -227,7 +227,7 @@
    "watch": "US markets reopen Monday; jobs report on January 8",
    "top": true,
    "rank": 8,
-   "must": "S&P 500 rose **0.7%** and the Dow stayed above 50,000 on the China truce extension."
+   "must": "The S&P 500 rose **0.7%** after the US and China extended their trade truce."
   },
   {
    "id": "oil-dec24",
@@ -599,8 +599,8 @@
    "id": "gst-bills",
    "section": "econ-in",
    "time": "Thu, Dec 24",
-   "headline": "Lok Sabha passes GST bills that end tax officers' power to arrest",
-   "gist": "The Rajya Sabha is next; it meets again on Monday.",
+   "headline": "Tax officers would lose the power to arrest over GST",
+   "gist": "The Lok Sabha has passed the bills; the Rajya Sabha is next.",
    "what": "The Lok Sabha passed three GST bills that **end tax officers' power to arrest**. Prosecution would still be possible, but only for evasion above ₹5 crore and through a court.",
    "bullets": [
     "The six-month minimum jail term goes for some offences.",
@@ -608,10 +608,10 @@
     "Tax rates do not change."
    ],
    "more": [
-    "**The details.** The bills amend the central, integrated and union territory GST laws of 2017. Courts would be able to impose a fine alone in cases where they now have to order at least six months in jail.",
-    "**Background.** The changes come from the GST Council's meeting on October 8. Finance Minister Nirmala Sitharaman introduced the bills on Monday. High courts have disagreed on whether officers can send one notice covering several years. Some said each year needs its own notice.",
+    "**Fines instead of jail.** The bills amend the central, integrated and union territory GST laws of 2017. Courts would be able to impose a fine alone in cases where they now have to order at least six months in jail.",
+    "**Where this came from.** The changes come from the GST Council's meeting on October 8. Finance Minister Nirmala Sitharaman introduced the bills on Monday. High courts have disagreed on whether officers can send one notice covering several years. Some said each year needs its own notice.",
     "**The catch for some businesses.** One clause settles that dispute in the government's favour. It makes combined notices valid going back to July 1, 2017, the day GST began. Companies that hoped to escape on that technical point would have to fight on the substance. Such cases \"would thus be adjudicated on its merits\", Sitharaman said.",
-    "**What it means.** Honest businesses get less fear of arrest and fewer tiny notices. Mint reported her saying that officers were told in October not to arrest taxpayers. The Rajya Sabha still has to take up the bills, and Parliament's session is due to end on December 30."
+    "**Not law yet.** The Rajya Sabha still has to take up the bills. It meets again on Monday, and Parliament's session is due to end on December 30. Mint reported Sitharaman saying that officers were told in October not to arrest taxpayers."
    ],
    "sources": [
     {
@@ -642,14 +642,14 @@
    "watch": "Rajya Sabha vote; session ends December 30",
    "top": true,
    "rank": 4,
-   "must": "Lok Sabha passed GST bills ending arrest powers; prosecution only for evasion **above ₹5 crore**."
+   "must": "Lok Sabha votes to end arrests by GST officers; prosecution only **above ₹5 crore**."
   },
   {
    "id": "boi-cyber",
    "section": "econ-in",
    "time": "Thu, Dec 24",
-   "headline": "Bank of India shuts online banking after repeated cyberattack attempts",
-   "gist": "The mobile app is view-only, and there is no date for full service.",
+   "headline": "Bank of India switches off online banking after attack attempts",
+   "gist": "You can see your balance in the app but not send money.",
    "what": "State-owned Bank of India has **suspended internet banking for retail and business customers** \"until further notice\". It called the step a precaution after persistent attempts to attack its systems.",
    "bullets": [
     "The mobile app shows balances but cannot send money.",
@@ -657,10 +657,10 @@
     "The bank gave no restart date."
    ],
    "more": [
-    "**The details.** The bank told customers on Thursday that Omni Retail and Omni Biz internet banking are unavailable. \"The concerned technical teams are actively working to resolve the issue and restore the services at the earliest,\" it said.",
-    "**Background.** This follows a run of incidents at state banks. Fraudsters took ₹92.54 crore from Bank of Maharashtra between December 14 and 17, through 1,113 transfers to accounts at 57 banks. Indian Bank switched off online banking for three days after a flood of traffic from bots. Punjab & Sind Bank reported an attempted attack.",
-    "**Earlier trouble at the bank.** Bank of India had already suspended a mobile app at one of its African units after an unauthorised access attempt. PSU Watch says this was in Kenya, while PTI says Uganda. The bank said the Kenya incident did not affect its operations in India in any material way.",
-    "**What it means.** The bank has not said that customer money or data was lost. Customers who need to pay bills or salaries will have to use a branch, an ATM or another account until service returns."
+    "**What is switched off.** The bank told customers on Thursday that Omni Retail and Omni Biz internet banking are unavailable. \"The concerned technical teams are actively working to resolve the issue and restore the services at the earliest,\" it said.",
+    "**Trouble at other state banks.** This follows a run of incidents at state banks. Fraudsters took ₹92.54 crore from Bank of Maharashtra between December 14 and 17, through 1,113 transfers to accounts at 57 banks. Indian Bank switched off online banking for three days after a flood of traffic from bots. Punjab & Sind Bank reported an attempted attack.",
+    "**Earlier trouble abroad.** Bank of India had already suspended a mobile app at one of its African units after an unauthorised access attempt. PSU Watch says this was in Kenya, while PTI says Uganda. The bank said the Kenya incident did not affect its operations in India in any material way.",
+    "**What the bank has not said.** It has not said that customer money or data was lost. It has not given a restart date either, so bills and salaries will need a branch or another account until service returns."
    ],
    "sources": [
     {
@@ -682,13 +682,13 @@
    ],
    "top": true,
    "rank": 6,
-   "must": "Bank of India **suspended internet banking and app payments** after persistent cyberattack attempts; no restart date."
+   "must": "Bank of India **switched off online banking and app payments** after attack attempts; no restart date."
   },
   {
    "id": "rbi-bulletin-dec",
    "section": "econ-in",
    "time": "Thu, Dec 24",
-   "headline": "RBI warns that price rises are becoming entrenched",
+   "headline": "RBI says high prices are settling in",
    "gist": "Growth is strong, but inflation is seen above 6% until March.",
    "what": "The RBI's December bulletin says inflation pressures are **\"becoming more entrenched and broad-based\"**. It still calls the economy resilient, with growth above 7% for five quarters in a row.",
    "bullets": [
@@ -697,10 +697,10 @@
     "Economists expect it to reach 6.25% to 6.50%."
    ],
    "more": [
-    "**The details.** Food is a growing worry. Prices picked up in cereals, pulses, milk, eggs, sugar, cooking oils and spices. The summer grain crop is estimated to have shrunk for the first time after ten record years, and winter sowing is behind last year because soils are dry.",
-    "**Background.** Inflation has been above the RBI's 6% upper limit for two months. The central bank raised its rate by half a point this month. It expects inflation to stay above 6% until March and to ease to 5.8% in the April to June quarter.",
-    "**The numbers.** Bank loans grew 20.3% in November from a year earlier, and deposits only 16.8%. That gap is one reason banks are short of cash. The current account deficit was 2% of GDP in the July to September quarter. Reserves of $702 billion cover ten months of goods imports.",
-    "**What it means.** The language points to more rate rises rather than a pause. Economists expect another 0.25 to 0.50 points. Easing global commodity prices \"may provide some respite\", the bulletin says."
+    "**Food is the growing worry.** Prices picked up in cereals, pulses, milk, eggs, sugar, cooking oils and spices. The summer grain crop is estimated to have shrunk for the first time after ten record years, and winter sowing is behind last year because soils are dry.",
+    "**Two months above the limit.** Inflation has been above the RBI's 6% upper limit for two months. The central bank raised its rate by half a point this month. It expects inflation to stay above 6% until March and to ease to 5.8% in the April to June quarter.",
+    "**Loans are outrunning deposits.** Bank loans grew 20.3% in November from a year earlier, and deposits only 16.8%. That gap is one reason banks are short of cash. The current account deficit was 2% of GDP in the July to September quarter. Reserves of $702 billion cover ten months of goods imports.",
+    "**More rate rises, not a pause.** The language points to more rate rises rather than a pause. Economists expect another 0.25 to 0.50 points. Easing global commodity prices \"may provide some respite\", the bulletin says."
    ],
    "sources": [
     {
@@ -732,13 +732,13 @@
    "watch": "RBI policy meeting, February 3–5",
    "top": true,
    "rank": 5,
-   "must": "RBI says inflation is **\"more entrenched\"** at 6.17%, which points to further rate rises."
+   "must": "RBI calls inflation **\"more entrenched\"** at 6.17%, a hint of more rate rises."
   },
   {
    "id": "net-fdi-oct",
    "section": "econ-in",
    "time": "Thu, Dec 24",
-   "headline": "Foreign direct investment edges back into the black in October",
+   "headline": "Foreign firms put slightly more into India than they took out in October",
    "gist": "Net inflow was just $42 million, but fewer investors pulled money out.",
    "what": "India's net foreign direct investment was **a positive $42 million in October**, after an outflow of $3.98 billion in September. Money taken out by foreign investors almost halved from a year earlier.",
    "bullets": [
@@ -1323,7 +1323,7 @@
    "id": "kathpalia-collegium",
    "section": "india",
    "time": "Thu, Dec 24",
-   "headline": "Retiring Delhi judge attacks the way judges are promoted",
+   "headline": "Retiring judge says promotion came 'despite the Collegium system'",
    "gist": "He said some passed-over trial judges had thought of suicide.",
    "what": "Justice Girish Kathpalia used his farewell from the Delhi High Court to criticise its collegium, the group of senior judges that picks new ones. **\"I am here not because of the Collegium system, but despite the Collegium system,\"** he said.",
    "bullets": [
@@ -1335,7 +1335,7 @@
     "**The details.** Kathpalia said he and other trial judges were passed over without explanation, and that some of those affected had considered ending their lives. He made the remarks on Thursday as he retired.",
     "**Background.** He alleged that the yearly performance reports of three passed-over judges, including his own, were marked down for 2019. He said this was done by an \"illegally constituted\" committee. He did eventually become a high court judge.",
     "**His wider point.** \"This is a gross underutilisation amid judge shortages and heavy dockets,\" he said. The Indian Express reported that he called the collegium opaque and arbitrary.",
-    "**What it means.** The heart of the complaint is secrecy: a judge who is passed over may never learn why. A few senior judges make these choices, and their decisions shape careers and the courts for years. These are Kathpalia's claims, and the reports we read did not carry a reply from the collegium."
+    "**The heart of it is secrecy.** A few senior judges make these choices, and their decisions shape careers and the courts for years. These are Kathpalia's claims, and the reports we read did not carry a reply from the collegium."
    ],
    "sources": [
     {
@@ -1348,7 +1348,7 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "How judges are picked affects how quickly and fairly courts settle disputes, including business ones."
+   "why": "A judge who is passed over may never learn why."
   },
   {
    "id": "surat-riot-acquittal",
@@ -1385,7 +1385,7 @@
    "id": "nhrc-christmas",
    "section": "india",
    "time": "Tue, Dec 22",
-   "headline": "Rights body withdraws order on consent for school Christmas events",
+   "headline": "Schools no longer have to follow the Christmas consent order",
    "gist": "The NHRC's full bench reversed a single member's directions.",
    "what": "The National Human Rights Commission has **set aside an order that non-Christian children need parental consent** to join Christmas events at school. It gave no reasons in its statement.",
    "bullets": [
@@ -1562,8 +1562,7 @@
      "url": "https://rss-parrot.net/u/indianexpress.com"
     }
    ],
-   "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "Continued violence in Manipur is a test for both the state and the Centre before the 2027 election."
+   "addedAt": "2026-12-25T07:15:00+05:30"
   },
   {
    "id": "nc-nominated-mlas",
@@ -1629,18 +1628,18 @@
    "section": "world",
    "time": "Thu, Dec 24",
    "headline": "Trump weighs military strikes on Cuba as advisers urge caution",
-   "gist": "No decision has been made; Rubio is among the sceptics.",
-   "what": "President Trump is **considering military strikes on Cuba**, from targeting senior leaders to destroying weapons, The Wall Street Journal reports. He has not decided, and top advisers including Marco Rubio are urging caution.",
+   "gist": "Options run from targeting leaders to destroying weapons.",
+   "what": "President Trump is **considering military strikes on Cuba**, The Wall Street Journal reports. He has not decided, and top advisers including Marco Rubio are urging caution.",
    "bullets": [
     "Trump says Cuba is \"in a very weakened state\".",
     "Hundreds of Marines are going to Guantanamo Bay.",
     "Cuba's leader warns of \"hell on earth\"."
    ],
    "more": [
-    "**The details.** Military planners have outlined ideas for what one person called a \"warning shot\". Other options include squeezing leaders' sources of money and widening the US trade embargo. Trump also said Rubio is talking to Cuba, Reuters reported.",
-    "**Background.** Washington has raised the pressure all year, with a fuel blockade and threats of tariffs on countries that supply oil to the island. Cuba has suffered repeated nationwide blackouts. In January, US forces captured Venezuela's president Nicolás Maduro, but The New York Times says a repeat of that in Cuba is less likely for now.",
+    "**The options on the table.** Military planners have outlined ideas for what one person called a \"warning shot\". Other options include squeezing leaders' sources of money and widening the US trade embargo. Trump also said Rubio is talking to Cuba, Reuters reported.",
+    "**A year of pressure.** Washington has raised the pressure all year, with a fuel blockade and threats of tariffs on countries that supply oil to the island. Cuba has suffered repeated nationwide blackouts. In January, US forces captured Venezuela's president Nicolás Maduro, but The New York Times says a repeat of that in Cuba is less likely for now.",
     "**The doubters.** Rubio reportedly warned that the US could end up feeding Cuba and running its water system. Some in Congress say force needs their approval, and the administration has shown no evidence of an immediate threat. A former senior intelligence official sees the build-up as pressure rather than a plan to invade.",
-    "**What it means.** The US is already in a conflict with Iran. A second front would add to the uncertainty that has unsettled oil and markets. UN chief António Guterres has urged dialogue."
+    "**A second front.** It would add to the uncertainty that has unsettled oil and markets. UN chief António Guterres has urged dialogue."
    ],
    "sources": [
     {
@@ -1657,29 +1656,29 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "A new US conflict could push investors toward the dollar and away from markets like India.",
+   "why": "The US is already in a conflict with Iran. This would be a second front.",
    "reportedBy": "The Wall Street Journal",
    "top": true,
    "rank": 9,
-   "must": "Trump is **weighing military strikes on Cuba**; Rubio and other advisers urge caution."
+   "must": "Trump is **weighing strikes on Cuba**; Marco Rubio and other advisers urge caution."
   },
   {
    "id": "ukraine-truce",
    "section": "world",
    "time": "Thu, Dec 24",
-   "headline": "Christmas truce mostly holds in Ukraine, but both sides trade blame",
-   "gist": "Zelensky wants it extended to January 7; Moscow is not keen.",
+   "headline": "Ukraine's Christmas truce mostly holds, and ends tonight",
+   "gist": "Two more short pauses are already agreed, over New Year and Orthodox Christmas.",
    "what": "A 48-hour, US-brokered truce between Russia and Ukraine has been **in force since Wednesday night and ends tonight**. President Zelensky wants it stretched to two weeks, but the Kremlin says there has been no talk of that.",
    "bullets": [
     "Ukraine reported no missile strikes on Thursday.",
     "Russia alleged 337 Ukrainian drone launches.",
-    "Two more short truces are agreed."
+    "The next pause covers New Year."
    ],
    "more": [
-    "**The details.** Zelensky said there had been no Russian missile strikes and no mass drone attacks since the start of Thursday. Russia's defence ministry said its troops had \"strictly respected\" the deal and accused Ukraine of hundreds of violations. In Ukraine, some told the BBC that the sudden quiet was unsettling.",
-    "**Background.** Trump arranged the pauses in separate calls with Vladimir Putin and Zelensky on December 11. The next covers New Year, and the third runs from January 5 to 7, for Orthodox Christmas. Russian attacks just before the truce killed at least five people in Kyiv and 11 in Zaporizhzhia.",
-    "**The diplomacy.** Ukraine and its European partners have asked Russia to keep the guns silent into January. EU foreign policy chief Kaja Kallas said the \"world will be watching how Russia respects\" the agreement.",
-    "**What it means.** A quiet Christmas is not a peace deal. Talks to end the war have made little progress, and Putin has recently hardened his demands. If the guns stay silent until tonight, the New Year truce becomes easier to trust."
+    "**A quiet that felt strange.** Zelensky said there had been no Russian missile strikes and no mass drone attacks since the start of Thursday. Russia's defence ministry said its troops had \"strictly respected\" the deal and accused Ukraine of hundreds of violations. In Ukraine, some told the BBC that the sudden quiet was unsettling.",
+    "**Three pauses, agreed by phone.** Trump arranged the pauses in separate calls with Vladimir Putin and Zelensky on December 11. The next covers New Year, and the third runs from January 5 to 7, for Orthodox Christmas. Russian attacks just before the truce killed at least five people in Kyiv and 11 in Zaporizhzhia.",
+    "**Europe is watching.** Ukraine and its European partners have asked Russia to keep the guns silent into January. EU foreign policy chief Kaja Kallas said the \"world will be watching how Russia respects\" the agreement.",
+    "**Not a peace deal.** Talks to end the war have made little progress, and Putin has recently hardened his demands."
    ],
    "sources": [
     {
@@ -1696,11 +1695,11 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "Progress toward peace could ease energy and grain prices; a collapse would do the opposite.",
+   "why": "If the guns stay silent until tonight, the New Year truce becomes easier to trust.",
    "watch": "The truce ends about 2:30 am IST on Saturday",
    "top": true,
    "rank": 10,
-   "must": "The Ukraine **Christmas truce** ends tonight; Zelensky wants two weeks, Moscow has not agreed."
+   "must": "Ukraine's Christmas truce **ends tonight**; Zelensky wants two weeks, Moscow has not agreed."
   },
   {
    "id": "pakistan-funeral-bomb",
@@ -1726,8 +1725,7 @@
      "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan"
     }
    ],
-   "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "Rising violence next door affects India's security planning and the region's stability."
+   "addedAt": "2026-12-25T07:15:00+05:30"
   },
   {
    "id": "bangladesh-j10",
@@ -1813,15 +1811,14 @@
      "url": "https://rss-parrot.net/u/indianexpress.com"
     }
    ],
-   "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "It shows how badly heavy rain can hit a fast-growing city with weak drainage."
+   "addedAt": "2026-12-25T07:15:00+05:30"
   },
   {
    "id": "chip-controls",
    "section": "tech",
    "time": "Thu, Dec 24",
-   "headline": "Trump says he will sign the AI chip export bill",
-   "gist": "He adds that \"a lot of the details are up to the president\".",
+   "headline": "Trump will sign the bill limiting AI chip sales to China",
+   "gist": "It would bar Nvidia's advanced Blackwell chips, but he hints at room to decide the details.",
    "what": "President Trump said he **will sign the bill that tightens exports of AI chips to China**, ending days of doubt. \"You know I'll sign it. But a lot of the details are up to the president,\" he said on Thursday.",
    "bullets": [
     "Nvidia's advanced Blackwell chips would be barred for China.",
@@ -1829,10 +1826,10 @@
     "China is reported to be weighing curbs on rare earths."
    ],
    "more": [
-    "**The details.** The Export Controls Modernization Act creates two groups. For \"restricted\" chips, no licences could be given to firms in China. For \"covered\" chips, the government could approve sales after giving Congress 15 days' notice. The bill also targets Chinese firms that rent powerful chips through the cloud.",
-    "**Background.** The Senate and the House both passed it without opposition this week. Lawmakers were angered by the case of Megaspeed, a Singapore company accused of diverting Nvidia chips to China. Until Thursday, Trump had said only \"We'll see\".",
-    "**The risk.** He told The Wall Street Journal on Tuesday that the bill \"could drive these stocks down very substantially\". The US and China have only just extended their trade truce to July, and Beijing opposes the law. Japan and the Netherlands have also objected.",
-    "**What it means.** The remaining question is how strictly it is applied. His comment suggests he wants room to decide which chips are caught. US markets reopen on Monday, when investors get their first real chance to respond."
+    "**Two lists of chips.** The Export Controls Modernization Act creates two groups. For \"restricted\" chips, no licences could be given to firms in China. For \"covered\" chips, the government could approve sales after giving Congress 15 days' notice. The bill also targets Chinese firms that rent powerful chips through the cloud.",
+    "**The case that angered Congress.** The Senate and the House both passed it without opposition this week. Lawmakers were angered by the case of Megaspeed, a Singapore company accused of diverting Nvidia chips to China. Until Thursday, Trump had said only \"We'll see\".",
+    "**What Trump fears.** He told The Wall Street Journal on Tuesday that the bill \"could drive these stocks down very substantially\". The US and China have only just extended their trade truce to July, and Beijing opposes the law. Japan and the Netherlands have also objected.",
+    "**How strict will it be.** The remaining question is how strictly it is applied. His comment suggests he wants room to decide which chips are caught."
    ],
    "sources": [
     {
@@ -1853,30 +1850,30 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "US tech shares held through Indian funds, and the wider AI trade, could swing on Monday.",
+   "why": "If you hold US tech shares through an Indian fund, Monday is the first real chance for the market to respond.",
    "since": "Trump said on Thursday that he will sign the bill.",
    "watch": "The signing, due by January 1",
    "top": true,
    "rank": 3,
-   "must": "Trump says he **will sign** the AI chip export bill, risking a new clash with China."
+   "must": "Trump says he **will sign** the bill limiting AI chip sales to China."
   },
   {
    "id": "meity-ai-paper",
    "section": "tech",
    "time": "Thu, Dec 24",
-   "headline": "India opens talks on how to regulate AI",
-   "gist": "The IT ministry has put 26 questions to the public.",
+   "headline": "India asks the public how it should regulate AI",
+   "gist": "The paper leans against one blanket AI law.",
    "what": "The IT ministry has published a consultation paper on **how India should regulate artificial intelligence**. People and companies have until January 31 to respond to 26 questions.",
    "bullets": [
     "Topics include harms, liability and remedies.",
-    "It leans against one blanket AI law.",
+    "Moneycontrol says it favours innovation with safeguards.",
     "A separate paper covers online safety."
    ],
    "more": [
-    "**The details.** The paper is titled \"Regulatory Framework for Artificial Intelligence in India\". Its questions cover risks, existing laws, what companies must do, who is accountable when things go wrong, protection for individuals, and how the rules would be run. Moneycontrol says the draft favours innovation with safeguards over blanket regulation.",
-    "**Background.** The ministry says it wants India to allow \"responsible and inclusive\" use of AI while keeping public trust. The paper also looks at improving the rules and institutions that already exist, so a brand-new regulator is not the only option.",
-    "**Online safety.** A second paper on online harms came out at the same time. The Hindu says it asks about registering VPN services. IT minister Ashwini Vaishnaw said platforms must take responsibility for the services and content they carry.",
-    "**What it means.** Nothing changes yet, but this is the stage when the shape of a law gets decided. Startups will want light rules, while victims of deepfakes and scams will want quicker remedies."
+    "**What the 26 questions cover.** The paper is titled \"Regulatory Framework for Artificial Intelligence in India\". Its questions cover risks, existing laws, what companies must do, who is accountable when things go wrong, protection for individuals, and how the rules would be run.",
+    "**A new regulator is not certain.** The ministry says it wants India to allow \"responsible and inclusive\" use of AI while keeping public trust. The paper also looks at improving the rules and institutions that already exist, so a brand-new regulator is not the only option.",
+    "**The second paper: online safety.** A second paper on online harms came out at the same time. The Hindu says it asks about registering VPN services. IT minister Ashwini Vaishnaw said platforms must take responsibility for the services and content they carry.",
+    "**Who will push for what.** Nothing changes yet, because the paper only asks for views. Startups will want light rules, while victims of deepfakes and scams will want quicker remedies."
    ],
    "sources": [
     {
@@ -1893,11 +1890,11 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "The final rules will affect every Indian company that builds or uses AI, including the big IT firms.",
+   "why": "This is the stage when the shape of a law gets decided, and anyone can respond.",
    "watch": "Comments close January 31",
    "top": true,
    "rank": 7,
-   "must": "India asks the public **26 questions** on regulating AI; responses are due by January 31."
+   "must": "India asks the public how to regulate AI; you have until **January 31** to answer."
   },
   {
    "id": "meta-glasses-dutch",
@@ -2018,7 +2015,6 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "Nvidia is a large holding in many global tech funds, and new findings could move its shares.",
    "watch": "Court hearing on Monday, December 28"
   },
   {
@@ -2045,8 +2041,7 @@
      "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/"
     }
    ],
-   "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "More early money for AI and deeptech widens the pool of future Indian listings and jobs."
+   "addedAt": "2026-12-25T07:15:00+05:30"
   },
   {
    "id": "scripbox-ipo",
@@ -2073,7 +2068,6 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "It is a bet that more Indian families will pay for help with their investments.",
    "reportedBy": "Mint"
   },
   {
@@ -2100,8 +2094,7 @@
      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026"
     }
    ],
-   "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "It shows investors backing Indian-made components and not only consumer brands."
+   "addedAt": "2026-12-25T07:15:00+05:30"
   },
   {
    "id": "shoffr-halt",
@@ -2163,8 +2156,7 @@
      "url": "https://feeder.co/hi/discover/d4c7fa6eb8/economictimes-indiatimes-com-tech-articlelist-13357270-cms"
     }
    ],
-   "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "Demand for cyber defence is rising fast, including at the banks that hold your money."
+   "addedAt": "2026-12-25T07:15:00+05:30"
   },
   {
    "id": "puchkaman-seed",
@@ -2190,26 +2182,25 @@
      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026"
     }
    ],
-   "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "It is a small test of whether Indian street food can become a national chain."
+   "addedAt": "2026-12-25T07:15:00+05:30"
   },
   {
    "id": "trump-offshoring-review",
    "section": "jobs",
    "time": "Wed, Dec 23",
-   "headline": "Trump orders review of US office jobs moved overseas",
-   "gist": "It singles out global capability centres, where 23.6 lakh Indians work.",
-   "what": "President Trump has ordered **a review of white-collar jobs that US companies move abroad**, with a focus on global capability centres. Nothing is banned yet, but India has more than 2,100 such centres.",
+   "headline": "Trump orders a review of office jobs moved abroad",
+   "gist": "The target is global capability centres, the back offices that big companies run abroad.",
+   "what": "President Trump has ordered **a review of white-collar jobs that US companies move abroad**. It focuses on global capability centres (GCCs), the offices where big companies run work such as finance and technology from another country, and India has more than 2,100 of them.",
    "bullets": [
     "The first report is due by February 6.",
     "A second looks at curbs on federal contractors, by March 23.",
     "Indian centres earned $98.4 billion last year."
    ],
    "more": [
-    "**The details.** The White House economic council has 45 days to work out how many jobs have moved, why, and what it cost American workers. A separate 90-day review will ask whether companies with government contracts can be discouraged or stopped from sending work abroad. That could lead to an executive order.",
-    "**Background.** The memo names one company, the grocer Kroger. It is cutting about 3,000 office jobs over three years, and some staff were asked to train their replacements, some of whom would work in India. A job advert showed that Kroger is setting up a finance team in Bengaluru.",
-    "**The numbers.** Nasscom and Zinnov count 2,117 centres in India with 23.6 lakh staff. The White House counts about 1,800 US-owned centres worldwide, up 27% in four years. India exported $221.4 billion of software services last year, and 54% went to the US.",
-    "**What it means.** The memo does not mention India, set a tax or fix a limit. But it puts a large part of India's tech job market under review, and some companies could hold back on new centres until they know the outcome."
+    "**Two reports, 45 and 90 days.** The White House economic council has 45 days to work out how many jobs have moved, why, and what it cost American workers. A separate 90-day review will ask whether companies with government contracts can be discouraged or stopped from sending work abroad. That could lead to an executive order.",
+    "**Why one grocer is named.** The memo names one company, the grocer Kroger. It is cutting about 3,000 office jobs over three years, and some staff were asked to train their replacements, some of whom would work in India. A job advert showed that Kroger is setting up a finance team in Bengaluru.",
+    "**How much of this work sits in India.** Nasscom and Zinnov count 2,117 centres in India with 23.6 lakh staff. The White House counts about 1,800 US-owned centres worldwide, up 27% in four years. India exported $221.4 billion of software services last year, and 54% went to the US.",
+    "**Nothing is banned yet.** The memo does not mention India, set a tax or fix a limit. For now it only asks questions, and the first answers are due by February 6."
    ],
    "sources": [
     {
@@ -2222,11 +2213,11 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "These centres employ 23.6 lakh people in India, so any US limits would be felt here quickly.",
+   "why": "Work at these centres is a big part of India's tech job market. Some companies could hold back on new ones until they know the outcome.",
    "watch": "First report due by February 6",
    "top": true,
    "rank": 2,
-   "must": "Trump ordered a review of offshored office jobs; India's **23.6 lakh** GCC workers are exposed."
+   "must": "Trump ordered a review of office jobs moved abroad; the sector employs **23.6 lakh** in India."
   },
   {
    "id": "infosys-bench",
@@ -2289,14 +2280,13 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "The station hosts research from many countries, and its ageing hardware needs riskier repairs.",
    "watch": "Second spacewalk on Saturday, December 26"
   },
   {
    "id": "cuet-pg-papers",
    "section": "notable",
    "time": "Thu, Dec 24",
-   "headline": "CUET PG drops 43 subject papers for 2027",
+   "headline": "43 subjects lose their own paper in the 2027 PG entrance test",
    "gist": "Papers with fewer than 500 candidates are going.",
    "what": "The exam agency NTA has **removed 43 papers from CUET PG 2027**, the common test for postgraduate courses. Each had fewer than 500 registered candidates in 2026.",
    "bullets": [
@@ -2352,7 +2342,6 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "A holiday hit matters for cinema chains, which depend on a few big films a year.",
    "platform": "X, India"
   },
   {
@@ -2360,18 +2349,18 @@
    "section": "social",
    "time": "Thu, Dec 24",
    "headline": "A live map of India's trains, built in a day, goes viral",
-   "gist": "TrainRadar drew over 8.5 lakh visits in four days.",
-   "what": "An engineer's side project, **TrainRadar, shows Indian trains on an interactive map** and has become a hit on X. It passed 8.5 lakh visits by December 21, four days after launch.",
+   "gist": "Think of Flightradar24, but for trains.",
+   "what": "It took Sarthak Aggarwal about a day to build. Four days after launch, **TrainRadar had drawn 8.5 lakh visits**.",
    "bullets": [
     "It covers 12,411 train services.",
     "It maps 8,414 stations.",
     "The launch post got over 14,000 likes."
    ],
    "more": [
-    "**What it is.** Sarthak Aggarwal built the site as a personal project and launched it on December 17. He says it took about a day. It works much like Flightradar24, the site that plots aircraft, but for the Indian railway network.",
-    "**Who made it.** Aggarwal is co-founder and technology head of Decawork, a startup that sells AI tools to companies and is backed by the American accelerator Y Combinator. The train map is separate from that business.",
-    "**Why it caught on.** The idea is easy to understand, and millions of Indians use trains. The launch post on X did most of the work, with more than 14,000 likes. YourStory featured it in Thursday's startup roundup.",
-    "**What it means.** A single developer can now build in a day something that reaches lakhs of people within a week. Keeping it running, and accurate, is the harder part. The report did not say where the train data comes from or whether there are plans to earn money from it."
+    "**Like Flightradar24, for trains.** Flightradar24 plots aircraft on a live map. This does the same for the Indian railway network. Aggarwal made it as a personal project and launched it on December 17.",
+    "**A side project.** Aggarwal is co-founder and technology head of Decawork, a startup that sells AI tools to companies and is backed by the American accelerator Y Combinator. The train map is separate from that business.",
+    "**One post did most of the work.** The idea is easy to understand, and millions of Indians use trains. The launch post on X did most of the work, with more than 14,000 likes. YourStory featured it in Thursday's startup roundup.",
+    "**The open question.** The report did not say where the train data comes from, or whether there are plans to earn money from it. A single developer can now build in a day something that reaches lakhs of people within a week. Keeping it running, and accurate, is the harder part."
    ],
    "sources": [
     {
@@ -2380,7 +2369,6 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "It is a handy free tool, and a sign of how fast small teams can now build products.",
    "platform": "X, India"
   },
   {
@@ -2412,7 +2400,6 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "It shows how deeply ten-minute delivery has become part of city spending.",
    "platform": "Online, India"
   },
   {
@@ -2444,7 +2431,6 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "It is a useful reminder that even expensive restaurants can fail basic hygiene checks.",
    "platform": "Online, India"
   },
   {
@@ -2480,7 +2466,6 @@
     }
    ],
    "addedAt": "2026-12-25T07:15:00+05:30",
-   "why": "A light story for Christmas morning, and a reminder of how quickly weather can swing.",
    "platform": "Social media, Australia"
   },
   {
