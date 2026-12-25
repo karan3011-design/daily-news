@@ -192,7 +192,7 @@ Karan asked (Dec 9) for long reads in **their own section**, not inside Startups
 | World | A place, policy or conflict seen through a reported story |
 | Wildcard | Science, culture, sport, books, health, history or design |
 
-- **Free first.** At most **one** paywalled piece a day; the others need `paywall: false` and a `more` of 150 to 280 words written from the article you opened. No outlet more than twice a day.
+- **Free first.** At most **one** paywalled piece a day; the others need `paywall: false` and a `more` of 250 to 400 words written from the article you opened. No outlet more than twice a day.
 - Where to look (tested Dec 25 with WebFetch unless noted). Open 3 listing pages a day and rotate:
   - **Inc42 features** `https://inc42.com/features/`: dated, several a day, full text. Best for Company story and Trend. Skip trackers and rankings.
   - **YourStory** `https://yourstory.com/`: founder and trend stories; month in the URL. Skip brand-sponsored pieces.
@@ -203,7 +203,7 @@ Karan asked (Dec 9) for long reads in **their own section**, not inside Startups
 - For Trend and Wildcard, one WebSearch `mode: "extended"` each, such as "how Indians are spending changing habits <month year>" (Business Standard and Business Today came up on Dec 25).
 - **Age:** up to 60 days old is fine if it has not run before; prefer the last two weeks. `time` is the publication date ("Dec 22" or "December"), never today's. The validator checks every past edition for a repeated id or link.
 - Pick what Karan would tell a friend about: a surprising idea, real people, real numbers. No more than 2 of the 5 may be about money or markets. Skip news already covered today, listicles, "where to invest" pieces and sponsored content.
-- Write it as a story, not a news note: `headline` carries the idea, `gist` makes the reader want to open it, `why` says why it is worth the time.
+- **Write it as a story, not a news note.** `headline` carries the idea and `gist` makes the reader want to open it. `what` opens with a person, a scene or a surprise that is in the article. `more` is 4 to 6 short paragraphs in an order that pulls the reader on, with no labels (at most 2, where the subject turns), and ends on the open question or the most telling fact, not a summary. `why` is optional. A scene, a feeling or a detail that the article does not give is never added.
 - **Paywalls: never bypass.** For the one paywalled piece set `paywall: true` and write only from the headline, the dek and free preview text. Then `what` says what the piece argues and that the full read is paid, `bullets` are 2 to 3 points from that free text, and leave `more` out unless the free preview is long.
 - **The number (`stat`).** The page has no photos; a feature's own number is its picture. Give each feature `stat: {value, label}` when the piece has one that carries the idea: `value` is at most 10 characters ("72%", "₹1,200 cr", "3 in 5"), `label` says what it counts in at most 8 words, and both come from the text you opened. Leave `stat` out when no number is central: the page then shows a larger headline, which looks right too. Never make one up or use a word count.
 - **A quote (`quote`, optional).** `{text, by}`: one line of at most 25 words, copied exactly from the article, with the speaker's name and role.
@@ -295,12 +295,16 @@ Note: MCX gold sits well above dollar spot × rupee rate (about $4,340/oz equiva
 ```
 id: short-kebab-id (stable across runs for the same story)
 section: one of the ids above
-time, headline (max 12 words, plain, factual)
-gist: one line for the headline list
-what: two sentences; wrap the key number in **double asterisks**
+time, headline (max 12 words): says what changed for people, in everyday words, not
+  the procedure ("Foreign firms put slightly more into India than they took out",
+  not "FDI edges back into the black"). Factual, no teasing.
+gist: one line for the headline list. Adds a fact that the headline does not have.
+what: two sentences that move on from the headline and gist; wrap the key number in **double asterisks**
 bullets: exactly 3 one-line facts
-why: one line on why it matters to an Indian reader interested in markets and economy
-  (finance stories use forYou instead; why is then optional)
+why (optional): one line on why it matters, only when it adds something the card
+  has not said. Never a fixed duty: leave it out for a light story, and don't
+  bend a world or politics story towards markets to fill it. Finance stories
+  use forYou instead.
 forYou (required for markets, econ-in, econ-gl): "Why it matters to you", 8 to 32
   words, written for Karan as an Indian investor and earner: what it does to
   interest rates and EMIs, the rupee, his stocks or a named sector, prices he
@@ -314,14 +318,17 @@ hits (with forYou): 1 to 4 tags for what it moves: [{on: "Rupee", dir: "down"}],
   the direction is unclear. Shown as chips on the card and as "Moves:" in lists.
 more: 3 or 4 paragraphs, 150 to 250 words in total (validator: 140 to 280).
   This is the "Read more" text and must add what the collapsed card does not
-  say. Start each paragraph with a bold lead-in and cover, in this order:
-  "**The details.**" fuller account: who did what, exact figures, quotes;
-  "**Background.**" how we got here: earlier decisions, trend, prior numbers;
-  "**The numbers.**" key figures in context (vs last time, vs estimates,
-  vs peers), skip only for non-numeric stories;
-  "**What it means.**" impact on India, markets, sectors or the reader,
-  and the view of named analysts or officials where sources give one.
-  Do not repeat the bullets. Every fact still follows section 4.
+  say. Start each paragraph with a bold label of at most 40 characters that says
+  what this paragraph says, so a reader can skim the labels alone:
+  "**Nothing is banned yet.**", "**Food is the growing worry.**". Never a stock
+  label ("The details", "Background", "The numbers", "What it means"; the
+  validator rejects them). Cover what the story needs, in the order that suits
+  it: who did what with exact figures, how it got here, the numbers in context,
+  what is still open and who says so.
+  Do not repeat the bullets. Each fact appears once on a card: headline, gist, what,
+  bullets and more each add something new.
+  Explain a short form or a term of trade in plain words the first time (GCC, FII,
+  repo rate), in every field that can be read alone, `must` included. Every fact still follows section 4.
   The collapsed card (headline, what, bullets, why) stays crisp and short.
   Stories with only one thin source: either find a second source or keep
   the story out; do not pad.
