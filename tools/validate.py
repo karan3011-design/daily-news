@@ -1,7 +1,10 @@
 """Check data/today.json before publishing. Usage: python3 -I tools/validate.py data/today.json"""
 import json, sys, os, glob, re
-SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','jobs','notable','social','review','etpicks','deep'}
+SECS = {'markets','econ-in','econ-gl','india','politics','world','tech','startups','jobs','sport','culture','health','climate','notable','social','review','etpicks','deep'}
 FIN = ('markets', 'econ-in', 'econ-gl')
+LIFE = ('sport', 'culture', 'health', 'climate')
+# Sites too small or too machine-made to carry a story alone (RUNBOOK section 4)
+WEAK = {'multibagg ai', 'nation press', 'tech times', 'indian opinion', 'asia daily', 'lapaas voice', 'news minimalist', 'briev', 'discovery alert'}
 KINDS = {'Trend', 'Company story', 'Tech and AI', 'World', 'Wildcard'}
 ANGLES = {'funding', 'company', 'trend', 'shutdown', 'product', 'people', 'policy'}
 STOCK = {'the details', 'details', 'background', 'the background', 'the numbers', 'what it means', 'the bigger picture', 'context', 'why it matters'}
@@ -71,6 +74,16 @@ for s in tops:
     if len(outs) == 1: _solo.setdefault(outs.pop(), []).append(s.get('id'))
 for _o, _ids in _solo.items():
     if len(_ids) > 2: err.append(f"top 10 leans on {_o}: {len(_ids)} top stories sourced only from it ({', '.join(_ids)}); max 2")
+# Sources: markets/economy stories and the news in the top 10 need two outlets; few others may rest on one
+one = []
+for s in stories:
+    if s.get('section') in ('deep', 'etpicks', 'review', 'social'): continue
+    outs = {_outlet(x.get('name', '')) for x in s.get('sources', [])}
+    if outs and outs <= WEAK: err.append(f'{s.get("id")}: rests only on {", ".join(sorted(outs))}, add a known outlet or a primary source')
+    if len(outs) > 1: continue
+    one.append(s.get('id'))
+    if s.get('section') in FIN or s.get('top'): err.append(f'{s.get("id")}: one source, want a second independent outlet (RUNBOOK section 4)')
+if len(one) > 15: err.append(f'{len(one)} news stories rest on one source, max 15: {", ".join(one)}')
 # What changed since yesterday: repeated ids need `since`
 here = os.path.dirname(os.path.abspath(sys.argv[1]))
 day = d.get('updated', '')[:10]
@@ -90,6 +103,17 @@ for f in prev:
         for s in deep:
             if s.get('id') == o.get('id') or ou & {x.get('url') for x in s.get('sources', [])}:
                 err.append(f'{s.get("id")}: feature already ran in {os.path.basename(f)}')
+# Features stay fresh: published at most 30 days ago, the one in the top 10 at most 14
+import datetime as _d
+for s in deep:
+    try:
+        ed = _d.date.fromisoformat(day)
+        pub = _d.datetime.strptime(f'{s.get("time", "")} {ed.year}', '%b %d %Y').date()
+        if pub > ed + _d.timedelta(days=1): pub = pub.replace(year=ed.year - 1)
+    except ValueError:
+        err.append(f'{s.get("id")}: feature time must be its publication date, like "Dec 22"'); continue
+    age, cap = (ed - pub).days, 14 if s.get('top') else 30
+    if age > cap: err.append(f'{s.get("id")}: feature is {age} days old, max {cap}{" in the top 10" if s.get("top") else ""}')
 # Trend of the week (written Mondays, carried forward the rest of the week)
 t = d.get('trend')
 if 'morning' in d.get('edition', '').lower() and not t: err.append('missing trend (trend of the week; carry it forward if not Monday)')
@@ -115,7 +139,7 @@ for m in mv:
     if m.get('storyId') and m['storyId'] not in ids: err.append(f'move: points to missing story {m["storyId"]}')
     if not m.get('storyId') and not str(m.get('url', '')).startswith('https://'): err.append(f'move: needs storyId or https url: {m.get("what")}')
 # Story count: one morning edition a day
-core = [s for s in stories if s.get('section') not in ('review', 'social', 'etpicks', 'deep', 'notable')]
+core = [s for s in stories if s.get('section') not in ('review', 'social', 'etpicks', 'deep', 'notable') + LIFE]
 etr = [s for s in stories if s.get('section') == 'etpicks']
 if len(etr) > 6: err.append(f'{len(etr)} ET reads, want 0-6')
 n, fin = len(core), sum(1 for s in core if s.get('section') in FIN)
@@ -133,7 +157,11 @@ if 'morning' in d.get('edition', '').lower():
     jobs = sum(1 for s in core if s.get('section') == 'jobs')
     if not 2 <= jobs <= 5: err.append(f'{jobs} jobs stories, want 2-5 (RUNBOOK step 3k)')
     nb = sum(1 for s in stories if s.get('section') == 'notable')
-    if not 2 <= nb <= 4: err.append(f'{nb} also-notable stories, want 2-4 (RUNBOOK step 3l)')
+    if not 1 <= nb <= 3: err.append(f'{nb} also-notable stories, want 1-3 (RUNBOOK step 3l)')
+    life = [s.get('section') for s in stories if s.get('section') in LIFE]
+    if not 4 <= len(life) <= 6: err.append(f'{len(life)} sport, culture, health and climate stories, want 4-6 (RUNBOOK step 3m)')
+    for x in ('sport', 'climate'):
+        if x not in life: err.append(f'no {x} story, want at least one a day (RUNBOOK step 3m)')
 # What's on today: list of {time, where, what}
 if 'today' not in d: err.append('missing top-level key today (use [] only if nothing is scheduled)')
 for e in d.get('today', []):
@@ -161,6 +189,8 @@ f = d.get('funding')
 if not f: err.append('missing funding block (startup money)')
 else:
     if not f.get('period') or not f.get('sources'): err.append('funding: needs period and sources')
+    sw = len(f.get('summary', '').split())
+    if not 8 <= sw <= 30: err.append(f'funding: summary has {sw} words, want one sentence of 8-30; single deals go in the list')
     deals = f.get('deals', [])
     if not 8 <= len(deals) <= 15: err.append(f'funding: {len(deals)} deals, want 8-15')
     for x in deals:

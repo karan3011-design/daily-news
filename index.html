@@ -426,12 +426,12 @@ const SECTIONS=[
  {id:'tech',name:'Tech',d:'AI, chips, products',c:'var(--c-tech)',of:['tech']},
  {id:'startups',name:'Startups',d:'Companies, then funding',c:'var(--c-startups)',of:['startups']},
  {id:'jobs',name:'Jobs',d:'Hiring, pay, campuses',c:'var(--c-jobs)',of:['jobs']},
- {id:'social',name:'Trending',d:'What people are sharing',c:'var(--c-social)',of:['social','notable']},
+ {id:'life',name:'Life',d:'Sport, culture, health, climate',c:'var(--c-social)',of:['sport','culture','health','climate','notable','social']},
  {id:'review',name:'Week in review',d:'The big threads',c:'var(--c-neutral)',of:['review']},
  {id:'saved',name:'Saved',d:'Kept on this device',c:'var(--c-neutral)',of:[]}];
 const TAB={};SECTIONS.forEach(s=>{TAB[s.id]=s.id;s.of.forEach(x=>TAB[x]=s.id)});
 const tabOf=x=>TAB[x]||'top';
-const SUB={markets:'Markets','econ-in':'India','econ-gl':'Global',politics:'Politics',notable:'Also notable',etpicks:'ET read'};
+const SUB={markets:'Markets','econ-in':'India','econ-gl':'Global',politics:'Politics',sport:'Sport',culture:'Culture',health:'Health',climate:'Climate',notable:'Also notable',social:'Trending',etpicks:'ET read'};
 const ANGLE={funding:'Funding',company:'Company',trend:'Trend',shutdown:'Shutdown',product:'Product',people:'People',policy:'Policy'};
 const subOf=s=>s.section==='startups'?ANGLE[s.angle]||'':SUB[s.section]||'';
 const FIXED=['top','money','deep','saved'];
@@ -475,6 +475,7 @@ function storiesFor(id,all){
   let a=id==='top'?D.stories.filter(s=>s.top):id==='saved'?[...saved].map(byId).filter(Boolean):D.stories.filter(s=>inTab(s,id)&&(all||id!=='money'||finf==='all'||s.section===finf));
   if(id!=='saved')a=a.filter(s=>!skip.has(s.id));
   if(id==='top'){a.sort((x,y)=>(x.section==='deep')-(y.section==='deep')||(x.rank??99)-(y.rank??99));return a}
+  if(id==='life'){const o=secOf(id).of;a.sort((x,y)=>o.indexOf(x.section)-o.indexOf(y.section))}
   if(id!=='saved')a=a.filter(s=>s.top).sort((x,y)=>(x.rank??99)-(y.rank??99)).concat(a.filter(s=>!s.top));
   const un=a.filter(s=>!read.has(s.id)),rd=a.filter(s=>read.has(s.id));
   return un.filter(nw).concat(un.filter(s=>!nw(s)),rd);
@@ -584,7 +585,7 @@ function explSheet(id){const e=(D.explainers||[]).find(x=>x.id===id);if(!e)retur
    (e.next?'<p><b>Next:</b> '+esc(e.next)+'</p>':'')+(rel.length?'<div class="lab"><span class="lbl">In this edition</span></div><ul class="list">'+rel.map(s=>rowHtml(s,true)).join('')+'</ul>':'')+
    '<div class="src">Sources: '+(e.sources||[]).map(x=>'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+'</a>').join(' · ')+'</div><button class="close">Close</button>')}
 function fundHtml(f){if(!f||!(f.deals||[]).length)return '';const sec=f.sectors||[],usd=sec.length&&sec.every(s=>+s.usdM>0),val=s=>+(usd?s.usdM:s.deals)||0,mx=Math.max(...sec.map(val),1);
-  const dl=d=>'<li><b>'+(d.url?'<a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+esc(d.company)+'</a>':esc(d.company))+'</b><span class="amt">'+esc(d.amount||'')+'</span><small>'+[d.where,d.sector,d.stage,d.investors].filter(Boolean).map(esc).join(' · ')+'</small></li>',rest=f.deals.slice(3);
+  const dl=d=>'<li><b>'+(d.url?'<a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+esc(d.company)+'</a>':esc(d.company))+'</b><span class="amt">'+esc(d.amount||'')+'</span><small>'+[d.where,d.sector,d.stage,d.investors].filter(x=>x&&x!=='—').map(esc).join(' · ')+'</small></li>',rest=f.deals.slice(3);
   return '<div class="lab"><span class="lbl">Who raised money</span><small>'+esc(f.period||'')+'</small></div><div class="panel fund">'+
   (f.summary?'<p class="sum">'+md(esc(f.summary))+'</p>':'')+
   (sec.some(val)?'<div class="barsl">'+(usd?'By amount raised':'By number of deals')+'</div><ul class="bars">'+sec.map(s=>'<li><span>'+esc(s.sector)+'</span><i style="width:'+Math.max(4,val(s)/mx*100)+'%"></i><em>'+[s.usdM!=null?'$'+esc(s.usdM)+'M':'',s.deals?esc(s.deals)+(+s.deals===1?' deal':' deals'):''].filter(Boolean).join(' · ')+'</em></li>').join('')+'</ul>':'')+

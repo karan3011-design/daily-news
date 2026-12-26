@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26T06:54:51+05:30",
+ "updated": "2026-12-26T23:40:00+05:30",
  "edition": "Morning edition",
  "brief": [
   "Finland says the object it shot down was likely an **armed Russian cruise missile**.",
   "China threatens **supply chain “chaos”** and countermeasures if Trump signs the AI chip law.",
   "From January 1 you have **five days** to report bank fraud and lose nothing.",
   "A blast in an illegal Meghalaya coal mine has killed **at least eight** workers from Assam.",
-  "Russia fired missiles at Kyiv about **an hour after** the Christmas truce ran out."
+  "Russia hit Kyiv **an hour after the truce ended**, killing one and cutting power and water."
  ],
  "marketsAsOf": "Indian indices, MCX gold, ₹ fut: Thu Dec 24 close (Kite) · GIFT Nifty: Sat 2:45 am close (Kite) · US indices, US 10Y: Thu close (short session) · Nikkei: Fri close (FMP) · Brent: Thu settlement (Global Oil Shock) · Gold $ spot: Sat 6:54 am (Alpha Vantage)",
  "markets": [
@@ -132,20 +132,28 @@
    "section": "markets",
    "time": "Week to Thu, Dec 24",
    "headline": "Nifty has its worst week in two months",
-   "gist": "Foreign funds sold over ₹10,000 crore in four days.",
+   "gist": "Foreign funds sold nearly ₹14,000 crore in four days.",
    "what": "The Nifty 50 finished the short Christmas week at 25,280, **its lowest close in more than a month**. Technology and government bank shares led the fall, and both main indices are down 3.3% in December so far.",
    "bullets": [
     "IT stocks lost 3.4% over the week.",
     "State-owned banks fell 3.6%.",
-    "Foreign investors sold ₹10,332 crore of shares, net."
+    "Foreign investors sold ₹13,804 crore of shares, net."
    ],
    "more": [
-    "**Local money was not enough this time.** Domestic funds bought a net ₹11,146 crore in the same four sessions, slightly more than foreigners sold. The benchmarks fell anyway. Mid-sized companies did worse than large ones, losing 2.6% over the week, while small caps slipped 1.3%.",
+    "**Local money was not enough this time.** Domestic funds bought a net ₹13,357 crore in the same four sessions, almost as much as foreigners sold. The benchmarks fell anyway. Mid-sized companies did worse than large ones, losing 2.6% over the week, while small caps slipped 1.3%.",
     "**America is setting the tone.** US inflation came in at 3.8% for November and the 10-year US bond yield is above 5%. Higher US rates can hurt the budgets of the American clients who buy Indian IT services. They also strengthen the dollar, whose index touched a 21-month high of 106.22.",
     "**Banks have a worry of their own.** State bank shares fell on concern that a parliamentary review could delay a higher limit for foreign ownership.",
     "**Company results are the next test.** The October-December season comes next. Until then, analysts are watching oil, which briefly passed $93 a barrel this week, the rupee and whether foreign selling eases. Trading resumes on Monday."
    ],
    "sources": [
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/sensex-falls-1475-points-to-82179-as-fiis-sell-rs13805-crore-in-christmas-week"
+    },
+    {
+     "name": "Marketcalls",
+     "url": "https://marketcalls.in/futures-and-options/weekly-market-roundup-26-december-2026.html"
+    },
     {
      "name": "Multibagg AI",
      "url": "https://www.multibagg.ai/market-pulse/articles/indian-markets-global-rate-fears"
@@ -253,7 +261,7 @@
    "id": "gold-2026-slump",
    "section": "markets",
    "time": "Week",
-   "headline": "Gold heads for its worst year in over a decade",
+   "headline": "Gold heads for its worst year since 2013",
    "gist": "It was at a record in January. By November it had lost more than a third.",
    "what": "Gold is ending 2026 in reverse. After **a record near $5,595 an ounce in January**, it fell below $3,500 in November and has recovered only to about $3,650.",
    "bullets": [
@@ -263,7 +271,7 @@
    ],
    "more": [
     "**The rupee hid much of the pain.** Ten grams of 24-carat gold cost ₹1,33,195 on January 1 and ₹1,25,090 on December 21, by the jewellers' association IBJA's rates. Someone who bought at the peak of ₹1,75,340 on January 29 has had a much worse year.",
-    "**Interest rates did the damage.** Gold pays no income, so it loses appeal when bonds pay more. The US Federal Reserve raised its rate again in December, to a range of 4 to 4.25%.",
+    "**Interest rates did the damage.** Gold pays no income, so it loses appeal when bonds pay more. The US Federal Reserve raised its rate again in December, to a range of 4 to 4.25%, after a first rise in September.",
     "**Central banks kept buying.** They took about 675 tonnes in the first nine months. Demand for bars and coins also rose, particularly in Asia.",
     "**The rebound case has conditions.** Analysts' base case is $3,800 to $4,100, and an optimistic one reaches $5,100. The $4,450 figure would mean about ₹1.51 lakh for ten grams. Lasting inflation, more US rate rises and a strong dollar could all drag the slump out."
    ],
@@ -271,6 +279,14 @@
     {
      "name": "Nation Press",
      "url": "https://www.nationpress.com/business/golds-2026-slump-will-2027-bring-a-rebound"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/business/markets/uae-gold-prices-head-for-worst-year-since-2013-will-2027-bring-more-relief-1.500795692"
+    },
+    {
+     "name": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/business/gold-loses-over-16-in-2026-worst-year-since-2013/story"
     }
    ],
    "forYou": "Jewellery is **well below January's price**, which helps wedding buyers. As an investment, gold still depends on US rates.",
@@ -345,6 +361,10 @@
     {
      "name": "Tech Times",
      "url": "https://www.techtimes.com/articles/332995/20261225/bank-india-cyber-incident-halts-online-transfers-customer-logins-suspected-compromised.htm"
+    },
+    {
+     "name": "Outlook Money",
+     "url": "https://www.outlookmoney.com/banking/what-should-you-do-if-your-bank-account-is-hit-by-cyber-fraud-know-rbis-refund-rules"
     }
    ],
    "since": "Transfers are still off; details emerged on what customers are owed, and on a rule change from January 1.",
@@ -385,6 +405,10 @@
     {
      "name": "Business Standard",
      "url": "https://www.business-standard.com/industry/auto/indian-auto-industry-logs-record-growth-in-2026-what-lies-ahead-in-2027-126122400494_1.html"
+    },
+    {
+     "name": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/business/india-sees-record-vehicle-sales-in-2026-crosses-3-crore-mark-so-far-fada"
     }
    ],
    "forYou": "Auto stocks face a **tougher comparison in 2027** as growth cools and loans cost more. Buyers may see better deals.",
@@ -425,6 +449,10 @@
     {
      "name": "Millennium Post (PTI)",
      "url": "https://www.millenniumpost.in/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment-688333"
+    },
+    {
+     "name": "The Pioneer",
+     "url": "https://dailypioneer.com/business/new-investment-treaty-aims-to-boost-foreign-inflows"
     }
    ],
    "forYou": "Easier treaties could bring in more long-term foreign money, which **supports the rupee** and jobs. The effect would take years, not weeks.",
@@ -461,6 +489,10 @@
     {
      "name": "Business Standard",
      "url": "https://www.business-standard.com/companies/news/omcs-face-1-4-trn-funding-need-in-fy27-debt-may-rise-careedge-126122401365_1.html"
+    },
+    {
+     "name": "BW Businessworld",
+     "url": "https://www.businessworld.in/article/oil-marketing-companies-face-rs-1-4-lakh-cr-funding-need-in-fy27-careedge-639964"
     }
    ],
    "forYou": "Heavier debt leaves **less room for fuel price cuts** and for dividends if you hold state oil company shares.",
@@ -497,6 +529,10 @@
     {
      "name": "Business Standard",
      "url": "https://www.business-standard.com/economy/news/cea-pitches-outcome-based-scheme-assessment-ai-safeguards-in-governance-126122500713_1.html"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://businesstoday.in/latest/economy/story/the-best-form-is-one-no-one-has-to-fill-cea-nageswaran-says-admin-processes-must-be-simplified-before-digitisation-575689-2026-12-25"
     }
    ],
    "forYou": "It hints at the Budget's mood: **tighter checks on scheme spending** rather than new giveaways. There is no direct market effect.",
@@ -523,12 +559,20 @@
     "**The complaint is about exports.** \"If there are no exports, farmers will not get remunerative prices for their produce,\" said Bharat Dighole, who heads the state's onion growers' association. He wants Delhi to talk to Bangladesh about buying again. He also wants hurdles removed for shipments to Sri Lanka, the Gulf and Southeast Asia.",
     "**Costs have gone the other way.** Farmers say they are paying more for labour, fertiliser, pesticides, transport and irrigation. They want cash help for those who sold cheaply over the past month.",
     "**It would start at the markets.** The protest is planned for wholesale yards, including the big one at Lasalgaon, where Dighole watched the auctions on Tuesday. The group is campaigning village by village first.",
-    "**A big crop, fewer buyers.** India produced about 307 lakh tonnes last year. The association blames uncertain export rules for scaring off foreign buyers."
+    "**A big crop, fewer buyers.** India produced about 307 lakh tonnes last year. The association blames uncertain export rules for scaring off foreign buyers. At Lasalgaon the average wholesale rate is now about ₹1,550 a quintal, against ₹4,400 a month ago."
    ],
    "sources": [
     {
      "name": "The Hans India (PTI)",
      "url": "https://www.thehansindia.com/mumbai/onion-farmers-threaten-statewide-agitation-in-maharashtra-over-falling-prices-1155672"
+    },
+    {
+     "name": "Rural Voice",
+     "url": "https://eng.ruralvoice.in/state/maharashtra-onion-farmers-threaten-statewide-protests-as-prices-plunge-65-percent-in-a-month.html"
+    },
+    {
+     "name": "The Free Press Journal",
+     "url": "https://www.freepressjournal.in/pune/nashik-onion-prices-slide-further-lasalgaon-average-rate-drops-to-1551"
     }
    ],
    "forYou": "Cheap onions **pull food inflation down** for now. A long protest at the wholesale yards could push prices back up.",
@@ -562,6 +606,10 @@
     {
      "name": "Daily Excelsior",
      "url": "https://www.dailyexcelsior.com/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports"
+    },
+    {
+     "name": "BW Businessworld",
+     "url": "https://www.businessworld.in/article/oil-industry-seeks-scrapping-of-windfall-tax-exemption-for-fuel-exports-to-nine-african-nations-639967"
     }
    ],
    "forYou": "Scrapping it would **help refiners such as Reliance** and Indian Oil. Pump prices would not change directly.",
@@ -902,6 +950,10 @@
     {
      "name": "The Week",
      "url": "https://www.theweek.in/news/india/2026/12/25/bhagwant-mann-punjab-cash-schemes-stay.html"
+    },
+    {
+     "name": "Zee News",
+     "url": "https://english.zeenews.com/india/article-punjab-haryana-high-court-stays-mawan-dheeyan-satkar-yojana-video-prize-scheme-3165768"
     }
    ],
    "must": "Punjab's High Court has frozen the state's **monthly cash payments to women** before elections.",
@@ -1019,9 +1071,13 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
     }
    ],
-   "must": "Finland says the object it shot down was likely an **armed Russian cruise missile**.",
+   "must": "Finland's jets brought it down after **35 minutes over the NATO country**; nobody was hurt.",
    "addedAt": "2026-12-26T06:54:51+05:30",
    "top": true,
    "rank": 1
@@ -1029,28 +1085,37 @@
   {
    "id": "ukraine-truce",
    "section": "world",
-   "time": "Today, 3:35 am",
+   "time": "Today",
    "headline": "Missiles hit Kyiv an hour after the Christmas truce ends",
-   "gist": "The 48-hour pause mostly spared cities. Two more are planned.",
-   "what": "Russia fired missiles at Kyiv just after midnight, about **an hour after the US-brokered truce expired**. The city's mayor, Vitali Klitschko, told people to stay in shelters.",
+   "gist": "One person was killed and 13 were hurt. Homes lost power and water.",
+   "what": "Russia fired missiles at Kyiv just after midnight, about **an hour after the US-brokered truce expired**. The city says one person was killed and 13 were injured in the Dniprovskyi district.",
    "bullets": [
-    "Explosions were heard at 12:05 am Kyiv time.",
-    "There was no early word on damage or casualties.",
-    "The next truce is set for December 30 to January 1."
+    "Power is back in 265,000 homes; part of the city is still dark.",
+    "Water was cut on the left bank and in parts of the right bank.",
+    "Ukraine says 73 drones came with the missiles; 56 were stopped."
    ],
    "more": [
-    "**Cities were quiet, the front was not.** The ceasefire held in most Ukrainian cities, the Kyiv Independent reported. Along the front line it did not. Ukrainian officials said strikes on Christmas Day killed at least one person and injured five in the Zaporizhzhia and Kherson regions. The army's General Staff said Russian troops kept up their assaults and tried to advance.",
-    "**The days before were deadly.** Two mass missile and drone attacks came just ahead of the pause. In Kyiv alone they killed at least seven people and injured 30.",
-    "**This was the first of three.** The United States negotiated the 48-hour ceasefire, which ran out at 11:01 pm on December 25 in Ukraine. The second is meant to cover New Year. The third runs from January 5 to 7, when Christmas is traditionally celebrated in Russia. After last night's launch, the question is whether either side still trusts the arrangement enough to hold to the next one."
+    "**Russia says it aimed at a power plant.** Its defence ministry said it struck Kyiv's Darnytsia plant, which it says supplies military industry, and a cargo ship bound for Odesa. Ukrainian officials have not confirmed either. Ukraine's energy ministry says power facilities were hit on purpose, and that three other regions lost supply too.",
+    "**Each side says the other broke the truce.** Ukraine's army counted 7,383 violations in 48 hours, most of them drone strikes. Russia accuses Ukraine of more than 3,000.  Cities were mostly quiet, but the front line was not.",
+    "**The days before were deadly.** Attacks on Kyiv just ahead of the pause killed at least seven people and injured 30.",
+    "**Two more pauses are planned.** The United States negotiated this 48-hour ceasefire, which ran out at 11:01 pm on December 25 in Ukraine. The second is meant to cover New Year. The third runs from January 5 to 7, when Christmas is traditionally celebrated in Russia. The Kremlin says Putin has not received \"any concrete proposals\" to extend the truce."
    ],
    "sources": [
     {
      "name": "The Kyiv Independent",
      "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/26/russia-says-it-hit-kyiv-power-plant-as-christmas-truce-expired/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
     }
    ],
-   "since": "The truce expired at 2:31 am IST and Russia launched missiles at Kyiv about an hour later.",
-   "must": "Russia fired missiles at Kyiv about **an hour after** the Christmas truce ran out.",
+   "since": "The truce expired at 2:31 am IST; Russia struck Kyiv about an hour later, killing one person and hitting the power supply.",
+   "must": "Russia hit Kyiv **an hour after the truce ended**, killing one and cutting power and water.",
    "addedAt": "2026-12-26T06:54:51+05:30",
    "top": true,
    "rank": 5
@@ -1565,6 +1630,10 @@
     {
      "name": "Tech Times",
      "url": "https://www.techtimes.com/articles/332997/20261225/nasa-moves-space-station-spacewalk-sunday-stuck-clamp-stalls-coolant-pump-swap.htm"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
     }
    ],
    "since": "The second spacewalk has moved from Saturday to Sunday while engineers work on the stuck line.",
@@ -1573,7 +1642,7 @@
   },
   {
    "id": "north-india-weather",
-   "section": "notable",
+   "section": "climate",
    "time": "Fri, Dec 25",
    "headline": "Rain and hail this weekend, then a sharp cold spell",
    "gist": "Temperatures in the north-west could drop 6–8°C after Monday.",
@@ -1660,45 +1729,41 @@
    "addedAt": "2026-12-26T06:54:51+05:30"
   },
   {
-   "id": "deep-row-ibm-relocate",
+   "id": "deep-inc42-instant-househelp",
    "section": "deep",
-   "time": "Nov 23",
-   "headline": "Keep the job, leave the country",
-   "gist": "IBM is ending visa sponsorship for most US consulting roles. Staff have three weeks to choose.",
-   "what": "IBM has told consultants who need a US visa that it will **stop sponsoring them for most roles**. They can move to a job abroad, often at a far lower salary, or leave with three months' pay.",
+   "time": "Dec 24",
+   "kind": "Trend",
+   "paywall": false,
+   "top": true,
+   "rank": 10,
+   "addedAt": "2026-12-26T23:40:00+05:30",
+   "headline": "The ₹114 house help that loses ₹279 a visit",
+   "gist": "Booking a helper in minutes became a habit this year. Someone still has to pay for it.",
+   "must": "Instant house-help apps are booming, but InstaHelp **loses ₹279 on every order**.",
+   "what": "In 2026, city homes learnt to book household help in a few taps. Urban Company's InstaHelp and its rival Snabbit each passed **one lakh bookings a day** in August. Every one of those visits costs more than the customer pays.",
    "bullets": [
-    "1,125 of the consulting jobs open abroad were in India.",
-    "Only 89 were in the United States.",
-    "For those who leave, the last day is December 31."
+    "Regular users now book about 3.4 to 4 times a month, up from 1 to 1.5.",
+    "Pronto, the third big app, gets 50,000 to 60,000 bookings a day.",
+    "Three apps together burned $16–17 million a month by June."
    ],
+   "stat": {
+    "value": "₹279",
+    "label": "InstaHelp's loss per order, July to September"
+   },
    "more": [
-    "The company will end sponsorship of visas and green cards for most consulting positions. Those affected get three weeks to decide, says Sunguk Moon, who runs Blind, an app where staff talk anonymously about their employers.",
-    "The first option is to take the job somewhere else. On November 19, IBM's careers page listed 1,278 consulting roles outside the US. Of those, 1,125 were in India. One IBM employee guessed on Blind that a move to India could mean a pay cut of about 80%. That is a single person's estimate and not a company figure.",
-    "The second is three months of severance and a final day on December 31.",
-    "To the company, the logic is plain. IBM says its use of skilled-worker visas has been falling for years. \"Rather than abandoning the talent, companies like IBM can move the work to where the talent is,\" says Lacey Kaelani, who heads the jobs platform Metaintro. Sponsorship is slow and costly, and its outcome is uncertain, adds Cassandra Fultz, an immigration adviser.",
-    "To the people involved, it is not a matter of work alone. \"Moving a position can mean uprooting a family,\" says George Carrillo, chief executive of the staffing firm HireMe. Zakaria Laaraj, who founded Global New Ventures, asks whether those who move will keep their access to the people who make decisions.",
-    "**Indians have the most to lose.** They usually receive about three-quarters of H-1B visas and make up most of the queue for green cards, where the wait can last decades. \"They built a life in a country that still lists them as temporary,\" says Abhijit Bhaduri, formerly of Microsoft. A job, he argues, can be moved overnight. A life and an identity take years to rebuild."
+    "The sum is simple, and it does not work yet. In the July to September quarter, an InstaHelp customer paid ₹114 on average. The company lost ₹279 on that same order, by the estimate of Samarth Patel, who follows the business at Equirus Securities. He thinks the service starts to make sense at around ₹300 a booking.",
+    "So the obvious answer is to charge more. The trouble is that customers are used to paying roughly ₹100 to ₹150 for a visit, with discounts and introductory offers. How many will stay when those end is the open question.",
+    "The other answer is to waste less of the worker's day. Someone who does two or three jobs spends much of the shift travelling or waiting. Rahul Sharma of Equity99 says that should rise to six or eight jobs, all within a kilometre or two. He reckons busier days could deliver 50 to 60% of the improvement these companies need.",
+    "Snabbit has gone that way. It works in fewer neighbourhoods and tries to fill each one before opening the next. Its founder, Aayush Agarwal, argues that a hundred jobs scattered over ten areas will never pay, while a hundred in one area can grow to a thousand. The company says it now spends 65% less to win a customer than it did in November 2025.",
+    "**Workers’ pay cannot be squeezed.** Patel says people need to earn ₹20,000 to ₹22,000 a month to stay on these apps. New rules on minimum wages or social security for gig workers could push that cost up further.",
+    "There is a hint of how it might end. In Singapore, more than 70% of Urban Company's cleaning sales come from subscriptions, and in the UAE about half do. Customers there book about 2.6 times as often as Indians. The test for 2027 is not another booking record. It is whether an Indian household will pay the real price."
    ],
    "sources": [
     {
-     "name": "Rest of World",
-     "url": "https://restofworld.org/2026/ibm-consulting-ends-us-visa-green-card-sponsorship/"
+     "name": "Inc42",
+     "url": "https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/"
     }
-   ],
-   "kind": "Company story",
-   "paywall": false,
-   "stat": {
-    "value": "1,125",
-    "label": "IBM consulting jobs open in India, November 19"
-   },
-   "quote": {
-    "text": "They built a life in a country that still lists them as temporary.",
-    "by": "Abhijit Bhaduri, former Microsoft executive"
-   },
-   "must": "IBM's visa-holders in America must choose: **move abroad, often for less pay**, or leave.",
-   "addedAt": "2026-12-26T06:54:51+05:30",
-   "top": true,
-   "rank": 10
+   ]
   },
   {
    "id": "deep-open-health-basket",
@@ -1846,6 +1911,166 @@
     "by": "Federica Spoto, on the largest fast-spinning asteroid"
    },
    "addedAt": "2026-12-26T06:54:51+05:30"
+  },
+  {
+   "id": "boxing-day-test",
+   "section": "sport",
+   "time": "Today, day one",
+   "headline": "New Zealand rattle Australia before rain ends Boxing Day early",
+   "gist": "Kyle Jamieson took his 100th Test wicket on a wet day in Melbourne.",
+   "what": "Australia were **81 for 3** when rain ended the first day of the Boxing Day Test in Melbourne. New Zealand lead the four-match series and are chasing their first Test series win in Australia since 1985-86.",
+   "bullets": [
+    "Travis Head top-scored with 48 from 68 balls.",
+    "Steve Smith is 14 not out, with Cameron Green on 4.",
+    "Only 29 overs were bowled."
+   ],
+   "more": [
+    "**Jamieson caught up with a legend.** He removed Jake Weatherald and Head to reach 100 wickets in his 25th Test. No New Zealander has got there faster. He shares the record with Richard Hadlee.",
+    "**The toss was a brave one.** Captain Tom Latham, playing his 100th Test, chose to bowl first, and his attack justified it. Weatherald went for 4. Jack Clayton made 1 before he edged Matt Henry to the slips, in a decision that brought an argument over a no-ball.",
+    "**Australia cannot afford to lose.** New Zealand won in Adelaide by 77 runs. The hosts need a win here to make the last match a decider. Pat Cummins and Josh Hazlewood are both in the side for this one, with Cummins back as captain.",
+    "**The crowd came anyway.** It was the biggest turnout for a day of Test cricket between these two teams, Onmanorama reported, even though the start was delayed and lunch was taken early because of the weather."
+   ],
+   "watch": "Day two, Sunday, December 27",
+   "sources": [
+    {
+     "name": "Onmanorama",
+     "url": "https://www.onmanorama.com/sports/cricket/2026/12/26/boxing-day-test-melbourne-kyle-jamieson-hundred-wickets.html"
+    },
+    {
+     "name": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/australia/new-zealand-hold-australia-to-81-3-at-tea-in-rain-affected-boxing-day-test"
+    },
+    {
+     "name": "WION",
+     "url": "https://www.wionews.com/sports/aus-vs-nz-boxing-day-test-day-1-rain-early-stumps-kyle-jamieson-equals-hadlee-record-1798267499406"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"
+    }
+   ],
+   "addedAt": "2026-12-26T23:40:00+05:30"
+  },
+  {
+   "id": "india-zimbabwe-odi-squad",
+   "section": "sport",
+   "time": "Wed, Dec 23",
+   "headline": "Shreyas Iyer to lead India against Zimbabwe in January",
+   "gist": "Kohli and Rohit play. Gill sits out to prepare for Australia.",
+   "what": "Shreyas Iyer will captain India in **three one-day matches against Zimbabwe** from January 3. Shubman Gill and KL Rahul are skipping the series to get ready for the Tests against Australia.",
+   "bullets": [
+    "January 3: Kolkata, 2 pm.",
+    "January 6: Hyderabad, 2 pm.",
+    "January 9: Mumbai, 2 pm."
+   ],
+   "more": [
+    "**Two old hands stay on.** Virat Kohli and Rohit Sharma are both in the squad of 15. Ishan Kishan is vice-captain and keeps wicket, with Kumar Kushagra as the second keeper.",
+    "**The Australia Tests shape the squad.** The Border-Gavaskar Trophy comes next. Mohammed Siraj and Kuldeep Yadav will play only the first two matches. They then leave for a Test camp in Bengaluru, and Anshul Kamboj and Harsh Dubey take their places for the third.",
+    "**The 15-year-old has to wait.** Vaibhav Sooryavanshi was left out despite strong scores in the Emerging Men's Asia Cup and in domestic one-day cricket. Jasprit Bumrah is not in the squad either.",
+    "**Who else is in.** Ruturaj Gaikwad, Tilak Varma, Axar Patel and Nitish Kumar Reddy are in, as are Arshdeep Singh, Prasidh Krishna, Gurnoor Brar and Naman Dhir. The board announced the squad on December 23."
+   ],
+   "watch": "First match, January 3, Kolkata",
+   "sources": [
+    {
+     "name": "Sports Tak",
+     "url": "https://thesportstak.com/cricket/story/bcci-announces-indias-15-member-odi-squad-for-zimbabwe-series-shreyas-iyer-named-captain-abste-3572140-2026-12-23"
+    },
+    {
+     "name": "Asia Daily",
+     "url": "https://asiadaily.org/news/23630/"
+    }
+   ],
+   "addedAt": "2026-12-26T23:40:00+05:30"
+  },
+  {
+   "id": "king-box-office",
+   "section": "culture",
+   "time": "Today",
+   "headline": "Shah Rukh Khan’s King nears ₹190 crore, and may get shorter",
+   "gist": "It is behind Jawan and Pathaan at home, but ahead of Pathaan abroad.",
+   "what": "King has taken about **₹188 crore worldwide in two days**. The film is also reportedly being trimmed, only days after its release.",
+   "bullets": [
+    "India: about ₹95 crore net in two days.",
+    "Overseas: ₹75 crore.",
+    "Christmas Day fell about 7–8% from the opening day."
+   ],
+   "more": [
+    "**The comparison is a tough one.** Jawan had made ₹239.52 crore worldwide after two days and Pathaan ₹219.60 crore, The Week reports. Both had passed ₹100 crore in India by then. King was expected to get there on its third day.",
+    "**It is holding steadier than Jawan.** That film dropped 29% at home on its second day. King slipped much less, and it is doing well abroad: Pathaan had made ₹69.15 crore overseas at the same stage.",
+    "**About 15 minutes may go.** The film runs for roughly 197 minutes. Bollywood Hungama reports that 15 to 17 minutes are being cut, with the shorter version expected in cinemas from December 27.",
+    "**It is a family launch too.** Siddharth Anand directs, and this is the first cinema release for Khan's daughter, Suhana. The India figures are estimates by the trade site Sacnilk, and the two reports we read differ by about ₹50 lakh for Friday."
+   ],
+   "sources": [
+    {
+     "name": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/26/king-movie-global-and-domestic-box-office-day-2.html"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/trending/box-office/story/king-box-office-collection-day-2-shah-rukh-khans-film-gets-christmas-boost-worldwide-haul-nears-rs200-crore-575712-2026-12-26"
+    }
+   ],
+   "addedAt": "2026-12-26T23:40:00+05:30"
+  },
+  {
+   "id": "tamiflu-critical-flu",
+   "section": "health",
+   "time": "Dec 16",
+   "headline": "Common flu drug fails to save the sickest patients, trial finds",
+   "gist": "Advice for ordinary flu has not changed.",
+   "what": "Tamiflu, the drug doctors reach for in bad flu, **did not help critically ill patients survive** in the first randomised trial to test it. More people died with the drug than without, though the researchers stop short of saying that it does harm.",
+   "bullets": [
+    "14% died within 90 days without the drug.",
+    "About 20% died with it.",
+    "442 patients took part, in 18 countries."
+   ],
+   "more": [
+    "**Why nobody knew.** The drug, also called oseltamivir, has long been given to flu patients in intensive care. Earlier studies that showed a benefit only observed patients, and most of those people were less ill or were treated within two days of falling sick. This trial, published in The Lancet, chose at random who got the drug.",
+    "**Read the death rates with care.** Patients who got Tamiflu were sicker at the start. Some in the other group had also received a dose. The main analysis put a 98% chance on the drug raising the risk of death, yet the most direct comparison rests on only 41 deaths. The lead researchers say more work is needed before anyone calls the drug harmful.",
+    "**It applies to intensive care only.** Almost all the patients were adults who needed machines to support their organs. The guidance for people treated at home, or in hospital with milder flu, stays the same.",
+    "**The lesson is about timing.** Timothy Uyeki of the US health agency CDC, who was not part of the study, says the drug cannot be counted on once someone is critically ill. That puts the focus on treating people earlier."
+   ],
+   "sources": [
+    {
+     "name": "The Lancet (via EurekAlert)",
+     "url": "https://www.eurekalert.org/news-releases/1156152"
+    },
+    {
+     "name": "CIDRAP",
+     "url": "https://www.cidrap.umn.edu/influenza-general/sickest-flu-patients-have-long-been-given-tamiflu-now-randomized-trial-shows-no"
+    }
+   ],
+   "addedAt": "2026-12-26T23:40:00+05:30"
+  },
+  {
+   "id": "first-month-2c",
+   "section": "climate",
+   "time": "December",
+   "headline": "The world has had its first month more than 2°C too warm",
+   "gist": "India had its second-warmest November since 1901.",
+   "what": "November was **2.05°C warmer than before the industrial age**, the first month ever to pass 2°C, says Europe's climate service Copernicus. This year is now likely to match or beat 2024 as the hottest on record.",
+   "bullets": [
+    "The odds of a new or equal record: about 75%.",
+    "The peak was 2.3°C, on November 28.",
+    "Sea temperatures set a record for the fifth month running."
+   ],
+   "more": [
+    "**The whole year will be lower.** Copernicus expects 2026 to end up 1.58 to 1.62°C above the pre-industrial level. It says the year is virtually certain to pass 1.5°C. November alone had 15 days above 2°C, which is also a record.",
+    "**El Niño is adding heat.** This is the natural warming of the Pacific that comes every few years. The patch of ocean used to measure it was 3.3°C warmer than normal in November, a record. The World Meteorological Organization expects it to peak around now and last until at least March.",
+    "**India feels it as a mild winter.** The average temperature in November was 23.25°C, according to the India Meteorological Department. It forecasts warmer nights than usual across most of the country from December to February. Delhi, Punjab, Haryana and Rajasthan were expected to have two or three fewer cold-wave days this month.",
+    "**Warmer does not mean no cold.** The Himalayas and the north-east may get more cold-wave days than normal, and a sharp dip is forecast for the north-west next week."
+   ],
+   "sources": [
+    {
+     "name": "Copernicus",
+     "url": "https://climate.copernicus.eu/surface-air-temperature-november-2026"
+    },
+    {
+     "name": "India.com",
+     "url": "https://www.india.com/news/india/november-weather-el-nino-imd-updates-winters-delhi-punjab-himachal-pradesh-rajasthan-punjab-bihar-west-bengal-pollution-level-8549383/"
+    }
+   ],
+   "addedAt": "2026-12-26T23:40:00+05:30"
   }
  ],
  "glossary": {
@@ -2182,7 +2407,7 @@
  ],
  "funding": {
   "period": "Week to Dec 19, plus deals to Dec 25",
-  "summary": "Indian startups raised about **$340 million** across 28 deals in Dec 14–19, down 13% from about $390.47 million, Entrackr said. New since then: Zouk (₹135 crore), Atomberg Innovation (₹81.99 crore), Mainrōse (₹15 crore), Five Lasercut (₹20 crore) and Puchkaman (₹1.85 crore). Earlier this week: Bounce ($27 million), Traya (₹500 crore, mostly from share sales by existing holders), HOCCO (₹460 crore) and Metafin (₹150 crore). Globally, Databricks led the week to December 18 with $4 billion.",
+  "summary": "Indian startups raised about **$340 million** across 28 deals in the week to December 19, down 13% on the week before, says Entrackr.",
   "sectors": [
    {
     "sector": "Deep tech",
@@ -2226,7 +2451,6 @@
     "where": "Global",
     "sector": "Robotics AI",
     "stage": "Funding round",
-    "investors": "—",
     "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
    },
    {
@@ -2235,7 +2459,6 @@
     "where": "Global",
     "sector": "Cybersecurity",
     "stage": "Series H",
-    "investors": "—",
     "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
    },
    {
@@ -2298,7 +2521,6 @@
     "where": "India",
     "sector": "Cookware",
     "stage": "First round",
-    "investors": "—",
     "url": "https://entrackr.com/decoding/decoding-bergner-india-founder-and-family-retain-2636-stake-after-27-mn-maiden-round-12946848"
    },
    {
@@ -2334,7 +2556,6 @@
     "where": "India",
     "sector": "Consumer",
     "stage": "Funding round",
-    "investors": "—",
     "url": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/"
    }
   ],
