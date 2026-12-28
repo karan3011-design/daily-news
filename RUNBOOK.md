@@ -448,3 +448,5 @@ On the brief, rank 1 opens the page as a large headline, so it needs a strong `h
 Readers sign in, and the page reads the news from the Supabase project `daily-news`, not from `data/` directly. The database copies `data/today.json`, `data/search.json` and today's archive file from `main` by itself (every 5 minutes from 6:30 to 8:25 am IST, then hourly) and re-checks all past editions daily at 9 am IST, so a run only has to push as in step 6. To publish at once, or to resend a corrected past edition, run in the Supabase SQL editor:
 `select private.sync_news();` or `select private.sync_file('2026-12-28','archive/2026-12-28.json');`
 Setup is in `supabase/migrations/`, the sign-in screens and syncing in `account.js`.
+Usage and feedback: `Acct.track()` sends events to the database, `usage_report()` feeds the Readers page, and only accounts listed in `private.owners` can open it. If you record anything new, update `privacy.html` in the same change.
+Google sign-in: a new web address must be added to the Google client's Authorized JavaScript origins and to Supabase's redirect URLs first.

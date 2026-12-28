@@ -400,7 +400,30 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--
 .or{display:flex;align-items:center;gap:12px;margin:var(--s3) 0;color:var(--sub);font-size:14px}.or:before,.or:after{content:"";flex:1;border-top:1px solid var(--line)}
 .gin .legal{font-size:14px;color:var(--sub);margin:var(--s3) 0}.gin .alt{margin:var(--s2) 0 0;font-size:15px;color:var(--sub)}
 .gin .alt button{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;min-height:44px}
-.acct{margin:0 0 var(--s2);overflow-wrap:anywhere}.acts{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px}.acts .linkbtn{margin:0;display:inline-flex;align-items:center}
+.acct{margin:0 0 var(--s2);overflow-wrap:anywhere}.aacts{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px}.aacts .linkbtn{margin:0;display:inline-flex;align-items:center}
+.gslot{min-height:50px;color-scheme:light}.gslot.wait{visibility:hidden}
+/* thumbs up: grey and wordless until used */
+.like{margin-left:auto;width:44px;height:44px;display:grid;place-items:center;color:var(--sub);border-radius:var(--r1)}.like svg{width:18px;height:18px}
+.like:hover{color:var(--ink)}.like[aria-pressed=true]{color:var(--ink)}.like[aria-pressed=true] path{fill:var(--hl)}
+@media (max-width:379px){.card .acts{gap:6px}.card .acts .btn2{padding:0 9px}.like{width:36px}}
+@media (max-width:420px){header{gap:0;padding-right:4px}.ib{width:39px}}
+@media (max-width:379px){.ed{display:none}}
+/* profile, feedback, readers */
+#ownRow[hidden]{display:none}
+.me{display:flex;align-items:center;gap:14px;margin:0 0 var(--s3)}.me img,.me .ini{width:56px;height:56px;border-radius:50%;flex:none;object-fit:cover}
+.me .ini{display:grid;place-items:center;background:var(--soft);font:800 26px/1 var(--disp)}
+.me b{display:block;font-size:18px;line-height:1.3;overflow-wrap:anywhere}.me span{font-size:14px;color:var(--sub);overflow-wrap:anywhere}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 var(--s3)}
+.facts div{padding:10px 0 10px 12px;border-left:1px solid var(--line)}.facts div:first-child{padding-left:0;border-left:0}
+.facts b{display:block;font:600 18px/1.35 var(--mono);letter-spacing:-.04em}.facts span{font-size:13px;color:var(--sub)}.facts.f4{grid-template-columns:repeat(4,1fr)}
+.sheet textarea{width:100%;min-height:120px;font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r1);background:var(--card);color:var(--ink);resize:vertical;margin:0 0 var(--s2)}
+.days{display:flex;align-items:flex-end;gap:2px;height:96px;border-bottom:1px solid var(--line)}.days div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font:500 12px/1.4 var(--mono);color:var(--sub)}
+.days i{width:100%;max-width:24px;background:var(--ink);border-radius:4px 4px 0 0}.days div:hover i{background:var(--sub)}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--sub);margin-top:4px}
+.tb{width:100%;border-collapse:collapse;font-size:14px}.tb th{font:400 13px var(--sans);color:var(--sub);text-align:right;padding:6px 0 6px 10px;vertical-align:bottom}.tb td{border-top:1px solid var(--line);padding:9px 0 9px 10px;text-align:right;font-family:var(--mono);vertical-align:top}
+.tb th:first-child,.tb td:first-child{text-align:left;padding-left:0;font-family:var(--sans);width:99%;overflow-wrap:anywhere}.tb small{display:block;color:var(--sub);font-size:13px}
+.fbk{border-bottom:1px solid var(--line);padding:10px 0}.fbk p{margin:0 0 2px;white-space:pre-wrap;overflow-wrap:anywhere}.fbk small{color:var(--sub);font-size:13px}
+.endfb{display:block;margin:var(--s3) auto 0}
 .danger{background:var(--dn);color:var(--bg);width:100%}
 @media (min-width:980px){
  .app{grid-template-columns:236px 1fr;grid-template-areas:"nav head" "nav main"}
@@ -438,6 +461,7 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--
     </button>
     <button class="ib" id="searchBtn" aria-label="Search (/)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
     <button class="ib" id="aaBtn" aria-label="Reading settings">Aa</button>
+    <button class="ib" id="meBtn" aria-label="Your profile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"/></svg></button>
     <div class="note" id="note" role="status"></div>
   </header>
   <main id="main"><div class="pane"><div class="wrap" aria-busy="true" aria-label="Loading today's edition">
@@ -487,7 +511,7 @@ const RM=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 const DESK=matchMedia('(min-width:980px)');
 let D=null,TODAY=null,archived=false,offline=false;
 let cur=tabOf(store.get('sec','top')),finf='all',mode=store.get('mode','list');
-let read=new Set(store.get('read',[])),skip=new Set(store.get('skip',[])),saved=new Set(store.get('saved',[])),picked=new Set();
+let read=new Set(store.get('read',[])),skip=new Set(store.get('skip',[])),saved=new Set(store.get('saved',[])),liked=new Set(store.get('liked',[])),picked=new Set();
 let prefs=store.get('prefs',{});
 let only=null,startAt=0,lastRow=null,newIds=new Set();
 // "since you last read": a story is new until its row or card has been on screen ~1s; a developing story is new again when its since line changes
@@ -505,7 +529,7 @@ const edDate=u=>new Date(new Date(u).getTime()+5.5*36e5).toISOString().slice(0,1
 function whenLbl(ts){const iso=new Date(ts).toISOString(),same=fmtDay(iso)===fmtDay(new Date().toISOString());return (same?'today':fmtDay(iso,{day:undefined,month:undefined}))+', '+fmtTime(iso)}
 const DIR={up:'▲',down:'▼',mixed:'▲▼'};
 const hitsTxt=h=>(h||[]).map(x=>esc(x.on)+(DIR[x.dir]?' '+DIR[x.dir]:'')).join(' · ');
-const save=k=>{if(k)store.set(k+'At',Date.now());Acct.later();store.set('read',[...read].slice(-800));store.set('skip',[...skip].slice(-800));store.set('saved',[...saved]);store.set('savedStories',savedStories)};
+const save=k=>{if(k)store.set(k+'At',Date.now());Acct.later();store.set('read',[...read].slice(-800));store.set('skip',[...skip].slice(-800));store.set('saved',[...saved]);store.set('savedStories',savedStories);store.set('liked',[...liked].slice(-2000))};
 let savedStories=store.get('savedStories',{});
 const secOf=id=>SECTIONS.find(s=>s.id===tabOf(id))||SECTIONS[0];
 const byId=id=>D.stories.find(s=>s.id===id)||savedStories[id];
@@ -613,7 +637,7 @@ function rowHtml(s,mixed,rank,first){
    '<button class="pick" aria-label="Pick to read" aria-pressed="'+picked.has(s.id)+'"><i>'+(picked.has(s.id)?'✓':'')+'</i></button></div></li>'}
 function caughtUp(){const secs=orderedSecs().filter(s=>!['top','saved'].includes(s.id)).map(s=>[s,unreadIn(s.id)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,6);
   return '<div class="done"><h2><i></i>You\'re caught up</h2><p>'+(archived?'That was a past edition.':'Next edition '+nextEdition()+'.')+(secs.length?' Still unread in other sections:':'')+'</p>'+
-  (secs.length?'<div class="chips">'+secs.map(([s,n])=>'<button class="chip" data-go="'+s.id+'">'+esc(s.name)+' <small>'+n+'</small></button>').join('')+'</div>':'')+'</div>'}
+  (secs.length?'<div class="chips">'+secs.map(([s,n])=>'<button class="chip" data-go="'+s.id+'">'+esc(s.name)+' <small>'+n+'</small></button>').join('')+'</div>':'')+'</div><button class="linkbtn endfb" id="fbBtn">Something missing? Tell us</button>'}
 function mustHtml(a){
   const left=a.filter(s=>!read.has(s.id)),cls=s=>read.has(s.id)?'read':wasSeen(s)?'seen':'',nb=s=>nw(s)?' <span class="new">New</span>':'';
   return '<div class="bhead"><span class="lbl">'+a.length+' things to know</span><span class="lbl">'+briefMin(a)+' min</span></div><ol class="must">'+a.map((s,i)=>s.section==='deep'?'':
@@ -712,6 +736,8 @@ function mlabel(s){return 'Full story · '+fullMin(s)+' min ↓'}
 const BM='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
 const SH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v8h14v-8"/></svg>';
 const saveBtn=on=>'<button class="btn2 save" aria-pressed="'+on+'">'+BM+(on?'Saved':'Save')+'</button>';
+const TH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M7 11v9H3.5v-9zM7 11l4-7.5c1.6 0 2.6 1.2 2.3 2.8L12.7 9.5H19a1.8 1.8 0 0 1 1.8 2.2l-1.5 6.8A2 2 0 0 1 17.4 20H7"/></svg>';
+const likeBtn=id=>'<button class="like" aria-pressed="'+liked.has(id)+'" aria-label="Good story" title="Good story">'+TH+'</button>';
 function cardHtml(s,i,n){
   const sec=secOf(s.section);used=new Set();
   const pts=(s.bullets||[]).map(b=>'<li>'+glossify(esc(b))+'</li>').join('');
@@ -730,7 +756,7 @@ function cardHtml(s,i,n){
   (s.figures?'<div class="figs">'+esc(s.figures)+'</div>':'')+(s.watch?'<p><b>What to watch:</b> '+esc(s.watch)+'</p>':'')+'</div></div>':'')+
   '<div class="src">'+(s.reportedBy?'Reported by '+esc(s.reportedBy)+'. ':'')+'Sources: '+src+'</div></div>'+
   (x?'<button class="rs" data-x="'+esc(x.id)+'"><span class="lbl">Running story</span><b>'+esc(x.title)+'</b><span>→</span></button>':'')+
-  '<div class="acts">'+saveBtn(saved.has(s.id))+'<button class="btn2 share">'+SH+'Share</button>'+(u?'<a class="btn2" href="'+esc(u)+'" target="_blank" rel="noopener">'+'Original ↗</a>':'')+'</div>'+
+  '<div class="acts">'+saveBtn(saved.has(s.id))+'<button class="btn2 share">'+SH+'Share</button>'+(u?'<a class="btn2" href="'+esc(u)+'" target="_blank" rel="noopener">'+'Original ↗</a>':'')+likeBtn(s.id)+'</div>'+
   '<div class="pos"><span><span class="num">'+String(i+1).padStart(2,'0')+' / '+String(n).padStart(2,'0')+'</span><span class="hint"> · J/K next story · S save · ? shortcuts</span></span><span>'+fullMin(s)+' min</span></div></div></article>'}
 function featCard(s,i,n,pts,src,u){
   const more=(s.more||[]).map(p=>'<p>'+glossify(esc(p),true)+'</p>'),q=s.quote,fs=feats(),nx=fs.length>1?fs[(fs.findIndex(x=>x.id===s.id)+1)%fs.length]:null;
@@ -738,7 +764,7 @@ function featCard(s,i,n,pts,src,u){
   return '<article class="card ft" data-id="'+esc(s.id)+'" style="--cc:var(--c-deep)" aria-label="'+esc(s.headline)+'"><div class="sheetc fe"><div class="slab'+(statOf(s)?'':' nonum')+'">'+bigNum(s)+'<h2 tabindex="-1">'+esc(s.headline)+'</h2><span class="gist">'+esc(s.gist)+'</span></div>'+
   '<p class="byl">'+fby(s)+' · '+fullMin(s)+' min summary</p><div class="body"><p>'+glossify(esc(s.what))+'</p>'+(pts?'<ul class="pts">'+pts+'</ul>':'')+more.join('')+
   (s.why?'<div class="why"><span class="lbl">Why it is worth your time</span>'+glossify(esc(s.why))+'</div>':'')+'<div class="src">'+(s.paywall?'Paywalled at '+esc(srcName(s))+': summary from its free headline and preview. ':'')+'Sources: '+src+'</div></div>'+
-  '<div class="acts">'+saveBtn(saved.has(s.id))+'<button class="btn2 share">'+SH+'Share</button></div>'+(u?'<a class="full" href="'+esc(u)+'" target="_blank" rel="noopener">Read the full piece at '+esc(srcName(s))+' ↗</a>':'')+
+  '<div class="acts">'+saveBtn(saved.has(s.id))+'<button class="btn2 share">'+SH+'Share</button>'+likeBtn(s.id)+'</div>'+(u?'<a class="full" href="'+esc(u)+'" target="_blank" rel="noopener">Read the full piece at '+esc(srcName(s))+' ↗</a>':'')+
   (nx?'<div class="lab"><span class="lbl">Next read</span></div><ul class="list">'+featRow(nx)+'</ul>':'')+
   '<div class="pos"><span class="num">'+String(i+1).padStart(2,'0')+' / '+String(n).padStart(2,'0')+'</span></div></div></article>'}
 function renderCards(){
@@ -751,14 +777,19 @@ function renderCards(){
   const c=$('cards');const cards=[...c.children];
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.6){const id=e.target.dataset.id;
     $('prog').style.width=((cards.indexOf(e.target)+1)/cards.length*100)+'%';
-    if(id){store.set('at',{sec:cur,only,id});markSeen(id);if(!read.has(id)){read.add(id);save();tabs();header()}}
+    if(id){opened(id);store.set('at',{sec:cur,only,id});markSeen(id);if(!read.has(id)){read.add(id);save();tabs();header()}}
     const top=storiesFor('top'),left=top.filter(s=>!read.has(s.id));$('pc').textContent=brief?(left.length?(top.length-left.length)+' of '+top.length+' · '+briefMin(left)+' min left':'All '+top.length+' read'):''}}),{root:c,threshold:[.6]});
   cards.forEach(x=>io.observe(x));
   let t=0;if(startAt){t=Math.max(0,cards.findIndex(x=>x.dataset.id===startAt));c.scrollTop=t*c.clientHeight;startAt=0}
   const h=cards[t]&&cards[t].querySelector('h2');if(h)h.focus({preventScroll:true});
 }
 function render(){header();tabs();if(only||(mode==='swipe'&&cur!=='top'&&cur!=='saved'))renderCards();else renderList()}
-function go(id){cur=tabOf(id);finf='all';only=null;picked.clear();store.set('sec',cur);store.set('at',null);closeAll();render();const h=$('h1');if(h)h.focus({preventScroll:true})}
+// usage events: each story counts once per visit
+const openedNow=new Set(),secName=id=>{const s=byId(id);return s?tabOf(s.section):cur};
+function opened(id){if(openedNow.has(id))return;openedNow.add(id);Acct.track('story',secName(id),id)}
+function visit(){openedNow.clear();Acct.track('visit')}
+const TAPS={mast:'Editions list',aaBtn:'Reading settings',meBtn:'Profile',readTop:'Read as cards',shareBrief:'Share brief'};
+function go(id){Acct.track('section',tabOf(id));cur=tabOf(id);finf='all';only=null;picked.clear();store.set('sec',cur);store.set('at',null);closeAll();render();const h=$('h1');if(h)h.focus({preventScroll:true})}
 function step(d){const v=orderedSecs();let i=v.findIndex(s=>s.id===cur)+d;if(i<0||i>=v.length)return;go(v[i].id)}
 function curCard(){const c=$('cards');if(!c)return null;return c.children[Math.round(c.scrollTop/c.clientHeight)]}
 function backToList(){only=null;picked.clear();mode=store.get('mode','list');store.set('at',null);render();
@@ -774,10 +805,11 @@ function popover(btn){const k=btn.dataset.t,p=$('pop');p.innerHTML='<b>'+esc(k)+
   const left=Math.max(12,Math.min(r.left,innerWidth-w-12));p.style.left=left+'px';
   const below=r.bottom+8+p.offsetHeight<innerHeight-80;p.style.top=(below?r.bottom+8:Math.max(12,r.top-8-p.offsetHeight))+'px'}
 function toggleSave(id,btn){const was=saved.has(id);
-  if(was){saved.delete(id)}else{saved.add(id);const s=byId(id);if(s)savedStories[id]=Object.assign({},s,{_ed:s._ed||D.updated})}
+  if(was){saved.delete(id)}else{saved.add(id);Acct.track('save',secName(id),id);const s=byId(id);if(s)savedStories[id]=Object.assign({},s,{_ed:s._ed||D.updated})}
   save('saved');if(btn)btn.outerHTML=saveBtn(!was);tabs();
   toast(was?'Removed from Saved':'Saved for later',()=>{if(was){saved.add(id)}else{saved.delete(id)}save('saved');const b=document.querySelector('.card[data-id="'+CSS.escape(id)+'"] .save');if(b)b.outerHTML=saveBtn(saved.has(id));tabs()})}
-function share(s){const url=location.origin+location.pathname+'#s='+encodeURIComponent(s.id);const text=s.headline+'\n'+(s.gist||'');
+function toggleLike(id,b){liked.has(id)?liked.delete(id):liked.add(id);save('liked');b.setAttribute('aria-pressed',liked.has(id))}
+function share(s){Acct.track('share',secName(s.id),s.id);const url=location.origin+location.pathname+'#s='+encodeURIComponent(s.id);const text=s.headline+'\n'+(s.gist||'');
   if(navigator.share)navigator.share({title:s.headline,text,url}).catch(()=>{});else navigator.clipboard&&navigator.clipboard.writeText(text+'\n'+url).then(()=>toast('Link copied'))}
 function shareBrief(){const a=storiesFor('top');const text='Daily brief, '+fmtDay(D.updated)+'\n\n'+a.map((s,i)=>(i+1)+'. '+(s.must||s.headline).replace(/\*\*/g,'')).join('\n');
   if(navigator.share)navigator.share({title:'Daily brief',text,url:location.origin+location.pathname}).catch(()=>{});else navigator.clipboard&&navigator.clipboard.writeText(text).then(()=>toast('Brief copied'))}
@@ -787,10 +819,39 @@ function aaSheet(){const o=(k,v,l)=>'<button data-pref="'+k+'" data-v="'+v+'" ar
   sheet('<h3>Reading</h3><span class="lbl">Text size</span><div class="opts">'+o('size','s','<span style="font-size:14px">Aa</span>')+o('size','m','<span style="font-size:17px">Aa</span>')+o('size','l','<span style="font-size:21px">Aa</span>')+'</div>'+
    '<h4 class="lbl">Theme</h4><div class="opts">'+o('theme','light','Light')+o('theme','dark','Dark')+o('theme','system','System')+'</div>'+
    '<h4 class="lbl">Story text</h4><div class="opts">'+o('body','sans','Sans')+o('body','serif','<span style="font-family:\'Source Serif 4\',Georgia,serif">Serif</span>')+'</div>'+
-   '<h4 class="lbl">Account</h4><p class="acct">'+esc(Acct.email()||'Signed in')+'</p><div class="acts"><button class="btn2" id="signOut">Sign out</button><button class="linkbtn" id="delAcct">Delete account</button><a class="linkbtn" href="privacy.html">Privacy</a></div><button class="close">Done</button>','Reading settings')}
+   '<button class="close">Done</button>','Reading settings')}
+const dayOf=iso=>iso?fmtDay(iso,{weekday:undefined,year:'numeric'}):'';
+function meSheet(){const u=Acct.profile();
+  sheet('<h3>Profile</h3><div class="me">'+(u.photo?'<img src="'+esc(u.photo)+'" alt="" referrerpolicy="no-referrer">':'<span class="ini" aria-hidden="true">'+esc((u.name||u.email||'?')[0].toUpperCase())+'</span>')+'<div><b>'+esc(u.name||'Add your name')+'</b><span>'+esc(u.email)+'</span></div></div>'+
+   '<div class="facts"><div><b>'+read.size+'</b><span>Stories read</span></div><div><b>'+saved.size+'</b><span>Saved</span></div><div><b>'+liked.size+'</b><span>Liked</span></div></div>'+
+   (u.since?'<p class="asof">Reading since '+esc(dayOf(u.since))+'</p>':'')+
+   '<ul class="seclist"><li><button class="go" id="nameBtn">Change name</button></li><li><button class="go" id="fbBtn">Send feedback</button></li><li id="ownRow" hidden><button class="go" id="repBtn">Readers<small>Only you can see this</small></button></li></ul>'+
+   '<div class="aacts" style="margin-top:var(--s3)"><button class="btn2" id="signOut">Sign out</button><a class="linkbtn" href="privacy.html">Privacy</a><button class="linkbtn" id="delAcct">Delete account</button></div><button class="close">Close</button>','Your profile');
+  Acct.isOwner().then(y=>{const r=$('ownRow');if(y===true&&r)r.hidden=false})}
+function nameSheet(){sheet('<h3>Your name</h3><input id="nm" maxlength="60" autocomplete="name" aria-label="Your name" value="'+esc(Acct.profile().name)+'"><button class="btn" id="nmSave" style="width:100%">Save</button><button class="close">Cancel</button>','Your name');$('nm').focus()}
+function fbSheet(){sheet('<h3>Feedback</h3><textarea id="fb" maxlength="2000" aria-label="Your feedback" placeholder="What is working, what is not, what is missing?"></textarea><button class="btn" id="fbSend" style="width:100%">Send</button><button class="close">Cancel</button>','Feedback');$('fb').focus()}
+// the owner's page: the database refuses the report to anyone else
+async function repSheet(){sheet('<h3>Readers</h3><p class="asof">Loading…</p><button class="close">Close</button>','Readers');let r,ix;
+  try{[r,ix]=await Promise.all([Acct.report(),loadIdx()])}catch(e){if($('sheet').classList.contains('on'))$('sheetIn').innerHTML='<h3>Readers</h3><p>Could not load this. Check your connection and try again.</p><button class="close">Close</button>';return}
+  if(!$('sheet').classList.contains('on'))return;
+  const H={};((ix&&ix.items)||[]).forEach(x=>H[x.id]=H[x.id]||x.h);if(TODAY)TODAY.stories.forEach(s=>H[s.id]=s.headline);
+  const ds=r.days||[],mx=Math.max(1,...ds.map(d=>d.readers)),d1=d=>fmtDay(d+'T12:00:00+05:30',{weekday:undefined}),none='<p class="asof">Nothing yet.</p>';
+  const works=s=>s.more+s.source+s.saves+s.shares+s.likes,st=r.stories||[];
+  const tbl=(h,rows)=>rows.length?'<table class="tb"><thead><tr>'+h.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(c=>'<tr>'+c.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>':none;
+  const list=a=>a.length?a.map(s=>'<div class="fbk"><p>'+esc(H[s.id]||s.id)+'</p><small>'+[[s.opens,'opened'],[s.more,'read in full'],[s.source,'went to the source'],[s.saves,'saved'],[s.shares,'shared'],[s.likes,'liked']].filter(x=>x[0]).map(x=>x.join(' ')).join(' · ')+'</small></div>').join(''):none;
+  const best=st.filter(works).sort((a,b)=>works(b)-works(a)||b.opens-a.opens).slice(0,8);
+  $('sheetIn').innerHTML='<h3>Readers</h3><div class="facts f4"><div><b>'+r.people+'</b><span>Accounts</span></div><div><b>'+r.new7+'</b><span>New, 7 days</span></div><div><b>'+r.active1+'</b><span>Today</span></div><div><b>'+r.active7+'</b><span>Last 7 days</span></div></div>'+
+   '<h4 class="lbl">Readers a day</h4><div class="days" role="img" aria-label="'+esc(ds.map(d=>d1(d.d)+': '+d.readers).join(', '))+'">'+ds.map((d,i)=>'<div title="'+esc(d1(d.d))+': '+d.readers+' readers, '+d.stories+' stories opened">'+(d.readers&&(d.readers===mx||i===ds.length-1)?d.readers:'')+'<i style="height:'+Math.round(d.readers/mx*74)+'px"></i></div>').join('')+'</div><div class="axis"><span>'+(ds[0]?esc(d1(ds[0].d)):'')+'</span><span>Today</span></div>'+
+   '<h4 class="lbl">What is working, last 7 days</h4><p class="asof">Stories people did something with, not only opened.</p>'+list(best)+
+   '<h4 class="lbl">Most opened, last 7 days</h4>'+list(st.slice(0,12))+
+   '<h4 class="lbl">Sections, last 7 days</h4>'+tbl(['Section','Visits','Stories opened'],(r.sections||[]).map(x=>[esc((SECTIONS.find(s=>s.id===x.id)||{name:x.id}).name),x.opens,x.stories]))+
+   '<h4 class="lbl">Buttons, last 7 days</h4>'+tbl(['Button','Taps'],(r.taps||[]).map(x=>[esc(x.name),x.n]))+
+   '<h4 class="lbl">Feedback</h4>'+((r.feedback||[]).map(f=>'<div class="fbk"><p>'+esc(f.message)+'</p><small>'+esc(f.name||f.email)+' · '+esc(dayOf(f.at))+'</small></div>').join('')||none)+
+   '<h4 class="lbl">People</h4>'+tbl(['Name','Last here','Stories'],(r.readers||[]).map(x=>[esc(x.name||x.email)+(x.name?'<small>'+esc(x.email)+'</small>':''),x.last?esc(fmtDay(x.last,{weekday:undefined})):'–',x.stories]))+'<button class="close">Close</button>'}
 function delSheet(){sheet('<h3>Delete account?</h3><p>This removes your account, saved stories and reading history for good. It can\'t be undone.</p><button class="btn danger" id="delYes">Delete my account</button><button class="close">Keep my account</button>','Delete account')}
 function keysSheet(){sheet('<h3>Shortcuts</h3><div class="kbd"><kbd>J / ↓</kbd><span>Next story</span><kbd>K / ↑</kbd><span>Previous story</span><kbd>← →</kbd><span>Previous / next section</span><kbd>S</kbd><span>Save the open story</span><kbd>/</kbd><span>Search</span><kbd>Esc</kbd><span>Close, or back to the list</span><kbd>?</kbd><span>This list</span></div><button class="close">Close</button>','Shortcuts')}
-function searchSheet(){const rec=store.get('recent',[]);
+document.addEventListener('click',e=>{const a=e.target.closest('.card a[target=_blank]');if(a){const id=a.closest('.card').dataset.id;Acct.track('source',secName(id),id)}});
+function searchSheet(){Acct.track('search');const rec=store.get('recent',[]);
   sheet('<h3>Search</h3><input id="q" type="search" placeholder="Nifty, RBI, Trump, funding…" autocomplete="off" aria-label="Search today and past editions"><div id="res"></div><div id="pres"></div><button class="close">Close</button>','Search');
   const q=$('q'),res=$('res');q.focus();
   const recent=()=>{const r=store.get('recent',[]);res.innerHTML=r.length?'<span class="lbl">Recent</span><div class="chips" style="margin-top:8px">'+r.map(x=>'<button class="chip" data-q="'+esc(x)+'">'+esc(x)+'</button>').join('')+'</div>':'<p class="asof">Searches today\'s '+D.stories.length+' stories and every past edition.</p>'};
@@ -818,11 +879,12 @@ async function archiveSheet(){sheet('<h3>Editions</h3><p class="asof">Looking fo
   else ok=[];
   if(!$('sheet').classList.contains('on'))return;
   $('sheetIn').innerHTML='<h3>Editions</h3><ul class="seclist"><li><button class="go" data-today="1">Today\'s edition<small>'+esc(TODAY?fmtDay(TODAY.updated):'')+'</small></button></li>'+ok.filter(d=>!TODAY||d!==new Date(new Date(TODAY.updated).getTime()+5.5*36e5).toISOString().slice(0,10)).map(d=>'<li><button class="go" data-arch="'+d+'">'+esc(new Date(d+'T12:00:00+05:30').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'short'}))+(wk[d]?'<small>Week in review</small>':'')+'</button></li>').join('')+'</ul>'+(ok.length?'':'<p class="asof">No past editions found (offline?).</p>')+'<button class="close">Close</button>'}
-function loadArchive(d,openId){if(TODAY&&d===edDate(TODAY.updated)){D=TODAY;archived=false;computeNew();closeAll();if(openId)return openStories([openId],openId);return render()}
+function loadArchive(d,openId){Acct.track('edition');if(TODAY&&d===edDate(TODAY.updated)){D=TODAY;archived=false;computeNew();closeAll();if(openId)return openStories([openId],openId);return render()}
   Acct.file(d).then(j=>{D=j;archived=true;newIds=new Set();cur='top';only=null;closeAll();render();if(openId&&D.stories.some(s=>s.id===openId))openStories([openId],openId)}).catch(()=>toast('Could not load that edition'))}
 document.addEventListener('click',e=>{
   if(!e.target.closest('.pop')&&!e.target.closest('.term'))$('pop').classList.remove('on');
   const t=e.target.closest('button');if(!t)return;
+  if(TAPS[t.id])Acct.track('tap',TAPS[t.id]);
   if(t.id==='undo'){$('toast').classList.remove('on');return toast.undo&&toast.undo()}
   if(t.classList.contains('tab')||t.classList.contains('tab2')){if(t.dataset.s==='__secs')return sectionsSheet();return go(t.dataset.s)}
   if(t.dataset.go)return go(t.dataset.go);
@@ -836,7 +898,7 @@ document.addEventListener('click',e=>{
   if(t.id==='retry')return load();
   if(t.id==='mast')return archiveSheet();
   if(t.dataset.m){mode=t.dataset.m;store.set('mode',mode);only=null;return render()}
-  if(t.dataset.x)return explSheet(t.dataset.x);
+  if(t.dataset.x){Acct.track('tap','Running story');return explSheet(t.dataset.x)}
   if(t.classList.contains('mustgo'))return openStories(storiesFor('top').map(s=>s.id),t.dataset.id);
   if(t.id==='readTop'){const a=storiesFor('top');return openStories(a.map(s=>s.id),(a.find(s=>!read.has(s.id))||a[0]).id)}
   if(t.id==='shareBrief')return shareBrief();
@@ -848,7 +910,8 @@ document.addEventListener('click',e=>{
   if(t.id==='readPicked')return openStories([...picked],[...picked][0]);
   if(t.id==='backList')return backToList();
   if(t.id==='unskip'){D.stories.filter(s=>inTab(s,cur)).forEach(s=>skip.delete(s.id));save('skip');return render()}
-  if(t.classList.contains('morebtn')){const c=t.closest('.card');c.classList.toggle('x');const x=c.classList.contains('x');t.setAttribute('aria-expanded',x);t.textContent=x?'Show less ↑':t.dataset.l;return}
+  if(t.classList.contains('morebtn')){const c=t.closest('.card');c.classList.toggle('x');const x=c.classList.contains('x');t.setAttribute('aria-expanded',x);t.textContent=x?'Show less ↑':t.dataset.l;if(x)Acct.track('more',secName(c.dataset.id),c.dataset.id);return}
+  if(t.classList.contains('like'))return toggleLike(t.closest('.card').dataset.id,t);
   if(t.classList.contains('save'))return toggleSave(t.closest('.card').dataset.id,t);
   if(t.classList.contains('share')){const s=byId(t.closest('.card').dataset.id);return s&&share(s)}
   if(t.id==='cUp')return cardStep(-1);
@@ -856,6 +919,12 @@ document.addEventListener('click',e=>{
   if(t.classList.contains('term')){e.stopPropagation();return popover(t)}
   if(t.classList.contains('close'))return closeAll();
   if(t.id==='aaBtn')return aaSheet();
+  if(t.id==='meBtn')return meSheet();
+  if(t.id==='nameBtn')return nameSheet();
+  if(t.id==='fbBtn')return fbSheet();
+  if(t.id==='repBtn')return repSheet();
+  if(t.id==='nmSave'){const n=$('nm').value.trim();if(!n)return $('nm').focus();t.disabled=true;return Acct.rename(n).then(meSheet).catch(()=>{t.disabled=false;toast('Could not save it. Check your connection and try again.')})}
+  if(t.id==='fbSend'){const m=$('fb').value.trim();if(!m)return $('fb').focus();t.disabled=true;return Acct.feedback(m).then(()=>{closeAll();toast('Sent. Thank you.')}).catch(()=>{t.disabled=false;toast('Could not send it. Check your connection and try again.')})}
   if(t.id==='signOut'){t.disabled=true;t.textContent='Signing out…';return Acct.out()}
   if(t.id==='delAcct')return delSheet();
   if(t.id==='delYes'){t.disabled=true;t.textContent='Deleting…';return Acct.remove().catch(()=>{t.disabled=false;t.textContent='Delete my account';toast('Could not delete it. Check your connection and try again.')})}
@@ -931,18 +1000,19 @@ function load(){offline=false;Acct.file('today',true).then(j=>{try{localStorage.
   .catch(()=>{offline=true;if(D)return header();$('main').innerHTML='<div class="err"><div class="empty"><b>No connection</b>This device has no saved copy of an edition yet. Connect and try again.</div><button class="btn" id="retry">Try again</button></div>'})}
 applyPrefs();
 // what follows a reader to their other devices
-const acctIO={read:()=>({read:[...read],seen:seen?[...seen]:store.get('seen',[]),skip:[...skip],skipAt:store.get('skipAt',0),saved:[...saved],savedAt:store.get('savedAt',0),savedStories}),
+const acctIO={read:()=>({read:[...read],seen:seen?[...seen]:store.get('seen',[]),skip:[...skip],skipAt:store.get('skipAt',0),saved:[...saved],savedAt:store.get('savedAt',0),savedStories,liked:[...liked],likedAt:store.get('likedAt',0)}),
  write(m){const was=[read.size,skip.size,[...saved].join()].join();
-  read=new Set(m.read);skip=new Set(m.skip);saved=new Set(m.saved);savedStories=m.savedStories;if(seen)m.seen.forEach(k=>seen.add(k));
-  ['read','skip','skipAt','saved','savedAt','savedStories','seen'].forEach(k=>store.set(k,m[k]));
+  read=new Set(m.read);skip=new Set(m.skip);saved=new Set(m.saved);savedStories=m.savedStories;liked=new Set(m.liked);if(seen)m.seen.forEach(k=>seen.add(k));
+  ['read','skip','skipAt','saved','savedAt','savedStories','seen','liked','likedAt'].forEach(k=>store.set(k,m[k]));
   if(D&&was!==[read.size,skip.size,[...saved].join()].join()){if($('cards')){header();tabs()}else render()}}};
 Acct.start(()=>{
   // Acct may have cleared another reader's data from this device, so read it again
-  read=new Set(store.get('read',[]));skip=new Set(store.get('skip',[]));saved=new Set(store.get('saved',[]));savedStories=store.get('savedStories',{});
+  read=new Set(store.get('read',[]));skip=new Set(store.get('skip',[]));saved=new Set(store.get('saved',[]));savedStories=store.get('savedStories',{});liked=new Set(store.get('liked',[]));visit();
   try{const c=localStorage.getItem('dn.ed');if(c)boot(JSON.parse(c),true)}catch(e){}
   Acct.sync(acctIO).then(load)});
 document.addEventListener('visibilitychange',()=>{
   if(document.hidden){hiddenAt=Date.now();store.set('lastVisit',hiddenAt);return}
+  if(hiddenAt&&Date.now()-hiddenAt>30*6e4)visit();
   if(hiddenAt&&Date.now()-hiddenAt>30*6e4&&seen&&D&&!archived){prevVisit=hiddenAt;seenBefore=new Set(seen);computeNew();if(!$('cards'))render()}});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&TODAY&&Date.now()-new Date(TODAY.updated).getTime()>6*36e5)load()});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
