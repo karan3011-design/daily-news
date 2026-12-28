@@ -94,6 +94,8 @@ for s in stories:
     for k in ('forYou', 'why'):
         m = re.search(r"\b(you|your|yours|you['\u2019]\w+)\b", s.get(k) or '', re.I)
         if m: err.append(f'{s.get("id")}: {k} says "{m.group(0)}", write it for any reader ("Large-cap funds slipped", not "Your funds slipped")')
+flat = [s.get('id') for s in stories if re.search(r'(little|no) (direct )?(effect|impact)', s.get('forYou') or s.get('why') or '', re.I)]
+if len(flat) > 2: err.append(f'"little direct effect" on {len(flat)} stories, at most 2: say who is affected and how ({", ".join(map(str, flat))})')
 if re.search(r'\bzerodha kite\b|\(kite\)|\bkite data\b|kite\.zerodha|\bon kite\b', json.dumps(d), re.I): err.append('names the market connector: write "exchange data"')
 # What the best briefings do: why it matters on every top story, the other side on disputed ones
 for s in tops:

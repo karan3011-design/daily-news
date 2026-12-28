@@ -361,7 +361,17 @@ forYou (required for markets, econ-in, econ-gl): "Why it matters", 8 to 32
   "you" or "your", and never as if the reader owns something**: "Large-cap funds
   slipped", not "Your funds slipped"; "Yes Bank shareholders could get an
   offer", not "If you hold Yes Bank". The same goes for `why`. The validator
-  rejects both. Concrete and honest ("little direct effect for India"
+  rejects both. **The quality bar** (`forYou` and `why`):
+  neutral must not mean bland. Each line (1) names who is affected, (2) says how
+  the effect reaches them, and (3) ends on a number, date or choice that helps.
+  It adds a thought that the card does not already have. Test: if the line would
+  fit another story, or only says "could affect the rupee", rewrite it.
+  Weak: "Cheaper crude eases pressure on the rupee and inflation."
+  Good: "India imports most of its oil, so crude feeds straight into the rupee
+  and inflation. **Near $90 there is little room to cut pump prices**, and one
+  bad day in Hormuz could undo this dip."
+  Read all of them together at the end and rewrite the three weakest. At most 2
+  a day may say "little direct effect"; the validator counts. Concrete and honest ("little direct effect for India"
   is fine). One **bold** phrase allowed. Same accuracy rules: say "could" or
   "analysts expect" unless a source states the effect. No extra research: write
   it from what you already read for the story.
