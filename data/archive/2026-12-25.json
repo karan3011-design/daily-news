@@ -1,0 +1,3135 @@
+{
+ "updated": "2026-12-25T14:41:00+05:30",
+ "edition": "Morning edition, refreshed",
+ "brief": [
+  "Seven Indian banks have now reported cyber incidents, and Bank of India’s online transfers are still off.",
+  "Trump rules out a veto of the AI chip bill, and China promises countermeasures.",
+  "The Ukraine truce is largely holding and ends early on Saturday, India time.",
+  "India proposes that WhatsApp should work with rival chat apps, and that VPN firms register users.",
+  "Bangladesh deploys about 10,000 personnel as Sheikh Hasina plans her return."
+ ],
+ "marketHoliday": "Christmas",
+ "marketsAsOf": "Indian indices, MCX gold, ₹ fut: Thu Dec 24 close (exchange data) · GIFT Nifty: Fri 2:33 pm (exchange data) · US indices, US 10Y: Thu close (short session) · Nikkei: Fri (FMP) · Brent: Thu settlement (Global Oil Shock) · Gold $ spot: Fri 2:34 pm (Alpha Vantage)",
+ "markets": [
+  {
+   "name": "Nifty 50",
+   "value": "25,280.4",
+   "pct": -0.96
+  },
+  {
+   "name": "Sensex",
+   "value": "82,179.2",
+   "pct": -0.95
+  },
+  {
+   "name": "Bank Nifty",
+   "value": "62,977.1",
+   "pct": -0.02
+  },
+  {
+   "name": "GIFT Nifty",
+   "value": "25,454",
+   "pct": 0.35
+  },
+  {
+   "name": "₹ per $",
+   "value": "92.99 (fut)",
+   "pct": null
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,430.9",
+   "pct": 0.71
+  },
+  {
+   "name": "Nasdaq",
+   "value": "25,187.2",
+   "pct": 0.63
+  },
+  {
+   "name": "Dow",
+   "value": "50,539.2",
+   "pct": 0.86
+  },
+  {
+   "name": "US 10Y",
+   "value": "5.03%",
+   "pct": null
+  },
+  {
+   "name": "Nikkei",
+   "value": "60,245.0",
+   "pct": -0.61
+  },
+  {
+   "name": "Brent $",
+   "value": "90.80 (Thu)",
+   "pct": 0.17
+  },
+  {
+   "name": "Gold ₹/10g",
+   "value": "1,25,400 (MCX fut)",
+   "pct": 0.91
+  },
+  {
+   "name": "Gold $/oz",
+   "value": "3,637 (spot)",
+   "pct": null
+  }
+ ],
+ "watchlist": [],
+ "today": [
+  {
+   "time": "All day",
+   "where": "India",
+   "what": "Christmas: the NSE, BSE and the currency market are closed until Monday"
+  },
+  {
+   "time": "All day",
+   "where": "Global",
+   "what": "US stock markets and Brent crude trading are closed for Christmas"
+  },
+  {
+   "time": "All day",
+   "where": "India",
+   "what": "Srinagar airport: all flights cancelled because of snow"
+  },
+  {
+   "time": "Morning",
+   "where": "Asia",
+   "what": "Japan’s cabinet approved a record budget; Tokyo core inflation came in at 3.1%"
+  },
+  {
+   "time": "2:31 am Sat",
+   "where": "Europe",
+   "what": "The US-brokered Christmas truce between Russia and Ukraine runs out"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Sat 26",
+   "what": "Sheikh Hasina’s planned arrival in Kolkata; second space station spacewalk; Boxing Day Test, Australia v New Zealand, Melbourne"
+  },
+  {
+   "when": "Mon 28",
+   "what": "Indian and US markets reopen; Oswal Cables, Shriram Food and Utazzo IPOs open (to Dec 30); Singapore charges Megaspeed"
+  },
+  {
+   "when": "Wed 30",
+   "what": "Sagar Defence shares list; Parliament's scheduled last day; February Brent contract expires"
+  },
+  {
+   "when": "Thu 31",
+   "what": "Deadline for the FAST-DS foreign asset scheme; New Year truce between Russia and Ukraine begins"
+  },
+  {
+   "when": "Fri Jan 1",
+   "what": "Trump's deadline to act on the AI chip export bill"
+  }
+ ],
+ "stories": [
+  {
+   "id": "sensex-dec24",
+   "section": "markets",
+   "time": "Thu, Dec 24 close",
+   "headline": "Every sector falls as the Sensex drops 786 points",
+   "gist": "IT, consumer and property stocks fell about 2%; banks barely moved.",
+   "what": "The Sensex fell **786 points, or 0.95%, to 82,179**, and the Nifty 50 lost 0.96% to 25,280. Every sector index ended in the red as sticky US inflation raised fears of another Fed rate hike.",
+   "bullets": [
+    "Nifty IT −2.38%, FMCG −2.09%, Realty −1.95%.",
+    "Bharti Airtel, HDFC Bank and Infosys did the most damage.",
+    "Nifty Bank slipped only 0.02%."
+   ],
+   "more": [
+    "**The low came near the close.** The Nifty never traded above Wednesday's close. It opened at 25,490 and finished near the day's low of 25,253. Tech Mahindra was the biggest loser in the index at 3.6%, followed by Hindustan Unilever at 2.9%. Adani Enterprises, Grasim and Bajaj Auto were the few gainers.",
+    "**Why now: US inflation.** US core inflation came in at 3.4% for November, which strengthened bets on another Fed rate rise in January. HDFC Sky said IT stocks were also hit by worries over how much American clients will spend on technology.",
+    "**Not everything looked nervous.** On the NSE, 2,100 stocks fell and 1,518 rose. New 52-week lows beat new highs by 199 to 56. Yet the fear gauge, India VIX, eased 3.2% to 12.66. Foreign funds had bought a net ₹14 crore of shares on Wednesday, so they were almost neutral going into the fall.",
+    "**What analysts watch next.** Analysts cited by HDFC Sky see the market moving sideways for now, with support at 25,200 and then 25,000, and resistance at 25,500. Trading is closed today for Christmas. December-quarter results start next month and are the next real test."
+   ],
+   "sources": [
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+    },
+    {
+     "name": "DSIJ",
+     "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-800-points-nifty-50-ends-below-25300-it-and-fmcg-stocks-lead-losses-61198"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "forYou": "Index funds lost about **1% in a day**. IT and consumer holdings fell twice as much, while bank stocks barely moved.",
+   "hits": [
+    {
+     "on": "IT stocks",
+     "dir": "down"
+    },
+    {
+     "on": "FMCG stocks",
+     "dir": "down"
+    },
+    {
+     "on": "Bank stocks",
+     "dir": "mixed"
+    }
+   ],
+   "figures": "Sensex 82,179 · Nifty 25,280 · Bank Nifty 62,977",
+   "watch": "Markets reopen Monday, December 28",
+   "top": true,
+   "rank": 3,
+   "must": "Fear of another US rate rise pulled the Sensex down **786 points** to 82,179."
+  },
+  {
+   "id": "us-stocks-dec24",
+   "section": "markets",
+   "time": "Thu, Dec 24 close",
+   "headline": "Wall Street rises as the US and China extend their truce",
+   "gist": "The Dow closed above 50,000 for a second day running.",
+   "what": "US stocks climbed in a half-day session, with the **S&P 500 up 0.7% to 7,430.93** and the Dow up 433 points to 50,539. The six-month extension of the US-China trade truce lifted the mood.",
+   "bullets": [
+    "Nasdaq rose 0.6% to 25,187.",
+    "The S&P 500 is up 8.6% this year.",
+    "The 10-year Treasury yield stayed near 5.03%."
+   ],
+   "more": [
+    "**A short, calm session.** Trading ended at 1 pm New York time, and markets are shut today. The VIX, which measures how much investors expect stocks to swing, fell to 14.86 from 15.68.",
+    "**What the truce does.** Washington and Beijing pushed the end of their trade truce from January 10 to July 10. It caps tariffs and keeps Chinese critical minerals flowing to the US. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced it, and China's commerce ministry confirmed it.",
+    "**Still 5% below the peak.** The S&P 500 gained 1.8% over the four-session week and the Dow 1.9%. The S&P is still 5% below its October 6 peak. Borrowing costs have not come down with the rally, and the average 30-year mortgage rate is 7.21%.",
+    "**The truce faces an early test.** Beijing is reportedly weighing broad limits on rare earth exports if President Trump signs a chip-export bill, and he now says he will. The next big economic release is the US jobs report on January 8."
+   ],
+   "sources": [
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "forYou": "A calmer Wall Street could help **Indian stocks on Monday**, but US yields near 5% still pull foreign money away from India.",
+   "hits": [
+    {
+     "on": "US stocks",
+     "dir": "up"
+    },
+    {
+     "on": "FII flows",
+     "dir": "mixed"
+    }
+   ],
+   "figures": "S&P 500 7,430.93 · Dow 50,539 · Nasdaq 25,187",
+   "watch": "US markets reopen Monday; jobs report on January 8"
+  },
+  {
+   "id": "straive-ipo",
+   "section": "markets",
+   "time": "Today, 12:39 pm",
+   "headline": "Two services firms line up IPOs worth nearly ₹13,800 crore",
+   "gist": "Straive filed today, a day after Quest Global. Existing owners take most of the money.",
+   "what": "AI and data services firm Straive has filed for an **IPO of up to ₹3,000 crore**. Engineering services company Quest Global filed for up to ₹10,766 crore on Thursday.",
+   "bullets": [
+    "Straive will issue no new shares at all.",
+    "Its revenue was ₹3,483 crore last year, up from ₹2,894 crore.",
+    "Quest will raise ₹4,800 crore in new shares."
+   ],
+   "more": [
+    "**Straive’s owner is cashing out.** The Singapore-based company is backed by EQT, and two EQT-backed entities are the only sellers. SPI Global Content Holding will sell shares worth up to ₹2,051 crore and Starnmeer BV up to ₹949 crore. None of that money goes into the business.",
+    "**What Straive does.** It helps banks, manufacturers and healthcare companies build AI into their daily work. The revenue figures are for the year to March 2026. Axis Bank, IIFL Capital, BofA Securities and Goldman Sachs are managing the issue. No price or date has been given.",
+    "**Quest needs some of the money.** It plans to use ₹2,941 crore to repay loans, out of borrowings of ₹4,530 crore on November 20. The other ₹5,966 crore of the issue is sales by existing holders, including True North and Carlyle. Quest does engineering, research and development work for other companies.",
+    "**What to look for.** When owners sell this much, the asking price matters as much as the growth story. Quest’s papers still need clearance from Sebi, the market regulator, before a price is set."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard (Reuters)",
+     "url": "https://www.business-standard.com/companies/news/eqt-backed-ai-services-firm-straive-files-for-3-000-crore-ipo-in-india-126122500181_1.html"
+    },
+    {
+     "name": "TheReader (Moneycontrol)",
+     "url": "https://thereader.ai/news/market/true-north-carlyle-backed-quest-global-files-ipo-papers-to-raise-rs-10766-crore-6b2d43348d467c95401cf5d2"
+    }
+   ],
+   "forYou": "Two **large services IPOs** could arrive in 2027. Compare their prices with listed IT and engineering firms before applying.",
+   "hits": [
+    {
+     "on": "IPO market",
+     "dir": "mixed"
+    },
+    {
+     "on": "IT stocks"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "oil-dec24",
+   "section": "markets",
+   "time": "Thu, Dec 24 close",
+   "headline": "Brent ends at $90.80 as tankers are hit off Oman",
+   "gist": "Prices barely moved despite new attacks near Hormuz.",
+   "what": "Brent crude settled at **$90.80 a barrel, up 15 cents**, in thin trading before Christmas. Fresh attacks on ships off Oman and near the Strait of Hormuz were offset by Trump's remark that no immediate strike on Iran is planned.",
+   "bullets": [
+    "US WTI crude slipped 0.4% to $80.93.",
+    "Brent rose 0.9% over the week.",
+    "Oil markets are closed today."
+   ],
+   "more": [
+    "**Three ships reported trouble.** Britain's maritime agency UKMTO reported a projectile strike off Shinas in Oman and another on a tanker north of Sohar. A third ship reported an attack near Khasab, on the Strait of Hormuz. Kuwait's army said its air defences had engaged drones.",
+    "**Supply has mostly recovered.** Brent had fallen 3.5% on Wednesday after Trump said there was no \"immediate plan\" to act against Iran. Reuters reported that Gulf oil exports have nearly returned to pre-war levels, which has weighed on prices in recent months.",
+    "**A volatile month.** In the past 30 days Brent has moved between $83.17 and $96.57. It is on course to end 2026 about 49% higher, according to Reuters. US crude stocks rose by 828,000 barrels last week, when analysts had expected a fall.",
+    "**Traders wait for real shortages.** Traders are waiting to see whether the attacks actually cut supply. \"Yet latent supply risks remain,\" said Richard Price of Energy Aspects, pointing to Houthi claims of new strikes on Saudi energy sites. Brent trades again on Monday, and the February contract expires on December 30."
+   ],
+   "sources": [
+    {
+     "name": "Global Oil Shock",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+    },
+    {
+     "name": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "forYou": "Oil stuck near **$90** keeps pressure on the rupee and inflation, and leaves little room for cheaper petrol.",
+   "hits": [
+    {
+     "on": "Oil prices",
+     "dir": "mixed"
+    },
+    {
+     "on": "Rupee",
+     "dir": "down"
+    },
+    {
+     "on": "Inflation",
+     "dir": "up"
+    }
+   ],
+   "figures": "Brent $90.80 · WTI $80.93",
+   "watch": "Trading resumes Monday, December 28"
+  },
+  {
+   "id": "rupee-dec24",
+   "section": "markets",
+   "time": "Thu, Dec 24 close",
+   "headline": "Rupee slides to 93 a dollar as stocks fall",
+   "gist": "It lost 21 paise, PTI said, on a firm dollar and weak shares.",
+   "what": "The rupee closed at **93.00 against the US dollar**, down 21 paise, according to PTI's provisional figure. A strong dollar and the fall in Indian shares weighed on it.",
+   "bullets": [
+    "It opened at 92.81 and touched 92.71.",
+    "December futures ended at 92.99.",
+    "Forex reserves were $702 billion on December 11."
+   ],
+   "more": [
+    "**It gave up early gains.** The day began well, with the rupee firming as oil eased. It then gave up those gains and ended at its low for the day. Traders told PTI that high US bond yields, bets on more rate rises and demand for dollars could keep it under pressure.",
+    "**A strong run has ended.** The currency had a strong run before this. The RBI's December bulletin says it rose nearly 3% in November, helped by softer crude, returning foreign money and the central bank's own measures. It kept gaining until about December 17 and has weakened since.",
+    "**Reports differ on the close.** Reports differ slightly on the close: HDFC Sky put it at 92.93. The dollar index was a touch lower at 106.28. India's foreign exchange reserves cover about 10 months of goods imports, according to the RBI.",
+    "**US yields still pull money away.** Cheaper crude would help, because India pays for oil in dollars. But as long as the US 10-year yield stays near 5%, holding dollars pays well. The currency market is closed today and trading resumes on Monday."
+   ],
+   "sources": [
+    {
+     "name": "Free Press Kashmir (PTI)",
+     "url": "https://freepresskashmir.news/2026/12/24/indian-rupee-closes-at-93-against-dollar-as-markets-weaken/"
+    },
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "forYou": "A weaker rupee makes **foreign travel, study abroad and imported gadgets** costlier. IT exporters gain a little.",
+   "hits": [
+    {
+     "on": "Rupee",
+     "dir": "down"
+    },
+    {
+     "on": "Import costs",
+     "dir": "up"
+    },
+    {
+     "on": "IT stocks",
+     "dir": "up"
+    }
+   ],
+   "figures": "₹/$ 93.00 · Dollar index 106.28"
+  },
+  {
+   "id": "gold-dec24",
+   "section": "markets",
+   "time": "Thu, Dec 24",
+   "headline": "Gold climbs back above $3,650 before easing",
+   "gist": "The dollar's rally paused; MCX gold gained 0.9%.",
+   "what": "Spot gold rose about 1% to **$3,657 an ounce** on Thursday as the dollar's rally paused, then slipped back to about $3,637. In India, MCX gold futures closed 0.9% higher at ₹1,25,400 per 10 grams.",
+   "bullets": [
+    "Silver rose 1.1% to $42.51.",
+    "Gold is down more than 15% this year.",
+    "Its worst year since 2013 is in sight."
+   ],
+   "more": [
+    "**A softer dollar helped.** A softer dollar makes gold cheaper for buyers using other currencies. Silver bounced from a four-week low of about $40.71 set on Wednesday. Platinum gained 2.6% and palladium 2.4%.",
+    "**Rising US rates hurt gold.** Gold has struggled because the US is raising interest rates. It pays no interest, so it looks less attractive when bonds pay more. The Federal Reserve lifted its rate to between 4% and 4.25% this month, and US core inflation of 3.4% has kept bets on another rise in January above 80%.",
+    "**Central banks keep buying.** February gold futures in New York were up 1.5% at $3,672.90 when spot gold was at its high. Central banks bought 675 tonnes in the first nine months of 2026, 6% more than a year earlier. The World Gold Council expects nearly 1,000 tonnes for the full year.",
+    "**Dates that could move it.** Steady central-bank buying puts a floor under demand, but rate fears limit any rally. The next markers are the US jobs report on January 8 and the Fed's decision on January 27."
+   ],
+   "sources": [
+    {
+     "name": "FX Broker Trust",
+     "url": "https://www.fxbrokertrust.com/insights/spot-gold-rebounds-above-us3650-as-us-dollar-rally-pauses"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "forYou": "For holders of **gold or gold funds**: Thursday brought a small gain in a poor year. Higher US rates remain the main threat.",
+   "hits": [
+    {
+     "on": "Gold",
+     "dir": "up"
+    },
+    {
+     "on": "Silver",
+     "dir": "up"
+    }
+   ],
+   "figures": "Spot $3,637 · MCX ₹1,25,400"
+  },
+  {
+   "id": "boi-cyber",
+   "section": "econ-in",
+   "time": "Today, 11:19 am",
+   "headline": "Seven Indian banks have now reported cyber incidents",
+   "gist": "CSB Bank found unauthorised transactions on Thursday; Bank of India transfers are still off.",
+   "what": "Bank of India and Kerala’s CSB Bank are the latest lenders to disclose cyber incidents, taking the count to **seven banks in recent months**. Bank of India suspects some customers’ login details were compromised, and has stopped online fund transfers.",
+   "bullets": [
+    "CSB Bank’s suspended services are back.",
+    "Bank of Maharashtra lost ₹92.54 crore in 1,113 transfers.",
+    "The incidents are not known to be connected."
+   ],
+   "more": [
+    "**What Bank of India customers cannot do.** Transfers and adding new payees are suspended across retail internet banking, the mobile app and corporate internet banking. The bank found the problem in the transaction flow of its Universal Application. It says there has been no material effect on its domestic operations or finances.",
+    "**The list is long.** State Bank of India said in October that 3,897 customer records had appeared on the dark web. Kotak Mahindra Bank spotted suspicious cloud activity on December 14 and briefly shut net banking, mobile banking and UPI. It found no evidence of lost data or money.",
+    "**Two more this week.** Indian Bank restored internet banking on December 23 after bot attacks that affected over 1.2 crore users. Punjab & Sind Bank reported an attempted attack on December 22, with no financial loss.",
+    "**Is AI behind it?** Industry observers cited in the reports point to criminals’ growing use of AI. No direct cause has been made public, and Bank of India’s investigation is still going on."
+   ],
+   "sources": [
+    {
+     "name": "Outlook India",
+     "url": "https://www.outlookindia.com/national/bank-cyberattacks-india-boi-csb-bank-services-suspended-seven-lenders"
+    },
+    {
+     "name": "The Daily Jagran",
+     "url": "https://www.thedailyjagran.com/business/news/indian-banking-sector-cyberattacks-boi-csb-bank-bom-among-7-reported-security-breach-10341282"
+    }
+   ],
+   "forYou": "Keep a **second account at another bank** so bills can still be paid, and check statements for unknown transfers.",
+   "hits": [
+    {
+     "on": "Bank stocks",
+     "dir": "down"
+    }
+   ],
+   "top": true,
+   "rank": 1,
+   "must": "Seven Indian banks have reported **cyber incidents** in recent months; Bank of India transfers remain off.",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "gst-bills",
+   "section": "econ-in",
+   "time": "Thu, Dec 24",
+   "headline": "Tax officers would lose the power to arrest over GST",
+   "gist": "The Lok Sabha has passed the bills; the Rajya Sabha is next.",
+   "what": "The Lok Sabha passed three GST bills that **end tax officers' power to arrest**. Prosecution would still be possible, but only for evasion above ₹5 crore and through a court.",
+   "bullets": [
+    "The six-month minimum jail term goes for some offences.",
+    "Notices must involve at least ₹10,000.",
+    "Tax rates do not change."
+   ],
+   "more": [
+    "**Fines instead of jail.** The bills amend the central, integrated and union territory GST laws of 2017. Courts would be able to impose a fine alone in cases where they now have to order at least six months in jail.",
+    "**Where this came from.** The changes come from the GST Council's meeting on October 8. Finance Minister Nirmala Sitharaman introduced the bills on Monday. High courts have disagreed on whether officers can send one notice covering several years. Some said each year needs its own notice.",
+    "**The catch for some businesses.** One clause settles that dispute in the government's favour. It makes combined notices valid going back to July 1, 2017, the day GST began. Companies that hoped to escape on that technical point would have to fight on the substance. Such cases \"would thus be adjudicated on its merits\", Sitharaman said.",
+    "**Not law yet.** The Rajya Sabha still has to take up the bills. It meets again on Monday, and Parliament's session is due to end on December 30. Mint reported Sitharaman saying that officers were told in October not to arrest taxpayers."
+   ],
+   "sources": [
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/latest/economy/story/lok-sabha-passes-three-gst-amendment-bills-arrest-powers-prosecution-threshold-and-tax-notices-in-focus-575574-2026-12-24"
+    },
+    {
+     "name": "Mint (via feeder.co)",
+     "url": "https://feeder.co/de/discover/a949867156/livemint-com-rss-news"
+    },
+    {
+     "name": "Outlook India",
+     "url": "https://outlookindia.com/national/breaking-news-live-updates-parliament-winter-session-delhi-ncr-fog-smog-alert-up-election-2027-dec-24"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "forYou": "For people who run a business or freelance with GST: a mistake would no longer carry the **threat of arrest**. Old combined notices stay valid.",
+   "hits": [
+    {
+     "on": "Small businesses",
+     "dir": "up"
+    },
+    {
+     "on": "Tax rates"
+    }
+   ],
+   "since": "The Lok Sabha passed all three bills on Thursday after Wednesday's debate.",
+   "watch": "Rajya Sabha vote; session ends December 30",
+   "top": true,
+   "rank": 7,
+   "must": "Lok Sabha votes to end arrests by GST officers; prosecution only **above ₹5 crore**."
+  },
+  {
+   "id": "rbi-bulletin-dec",
+   "section": "econ-in",
+   "time": "Thu, Dec 24",
+   "headline": "RBI says high prices are settling in",
+   "gist": "Growth is strong, but inflation is seen above 6% until March.",
+   "what": "The RBI's December bulletin says inflation pressures are **\"becoming more entrenched and broad-based\"**. It still calls the economy resilient, with growth above 7% for five quarters in a row.",
+   "bullets": [
+    "Retail inflation was 6.17% in November.",
+    "The repo rate is 6%, up 0.75 points since October.",
+    "Economists expect it to reach 6.25% to 6.50%."
+   ],
+   "more": [
+    "**Food is the growing worry.** Prices picked up in cereals, pulses, milk, eggs, sugar, cooking oils and spices. The summer grain crop is estimated to have shrunk for the first time after ten record years, and winter sowing is behind last year because soils are dry.",
+    "**Two months above the limit.** Inflation has been above the RBI's 6% upper limit for two months. The central bank raised its rate by half a point this month. It expects inflation to stay above 6% until March and to ease to 5.8% in the April to June quarter.",
+    "**Loans are outrunning deposits.** Bank loans grew 20.3% in November from a year earlier, and deposits only 16.8%. That gap is one reason banks are short of cash. The current account deficit was 2% of GDP in the July to September quarter. Reserves of $702 billion cover ten months of goods imports.",
+    "**More rate rises, not a pause.** The language points to more rate rises rather than a pause. Economists expect another 0.25 to 0.50 points. Easing global commodity prices \"may provide some respite\", the bulletin says."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html"
+    },
+    {
+     "name": "Policy Circle",
+     "url": "https://www.policycircle.org/economy/banking-liquidity-deficit-rbi/"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "forYou": "Expect **home-loan EMIs to rise further** before they fall. New fixed deposits could pay a little more in the coming months.",
+   "hits": [
+    {
+     "on": "Interest rates",
+     "dir": "up"
+    },
+    {
+     "on": "EMIs",
+     "dir": "up"
+    },
+    {
+     "on": "Food prices",
+     "dir": "up"
+    }
+   ],
+   "figures": "CPI 6.17% · Repo 6%",
+   "watch": "RBI policy meeting, February 3–5"
+  },
+  {
+   "id": "mundra-order",
+   "section": "econ-in",
+   "time": "Today, 12:58 pm",
+   "headline": "Tata Power’s big coal plant told to run flat out until May",
+   "gist": "The order extends one first issued in March, as power demand keeps climbing.",
+   "what": "The government has ordered Tata Power’s **4,000-megawatt Mundra plant** in Gujarat to keep running at full capacity until the end of May 2027. The plant burns imported coal.",
+   "bullets": [
+    "The order is dated December 24.",
+    "It uses Section 11 of the Electricity Act.",
+    "Demand has surged this year amid El Niño conditions."
+   ],
+   "more": [
+    "**An emergency power, used again.** Section 11 lets the government tell power companies how to run their plants in extraordinary circumstances. A similar order was issued in March, and this one carries it through next May. Reuters saw the document, which cites prevailing electricity demand.",
+    "**Why coal is working so hard.** India’s power demand has jumped this year under El Niño, the Pacific warming pattern that upsets weather around the world. Coal plants have been pushed to run at high capacity to keep supplies adequate.",
+    "**The contrast with solar.** India is adding clean power quickly, but the grid cannot always take it. More than 8 terawatt-hours of solar output was turned away between April and June because it came at midday, when there was too much. Batteries and power lines have to catch up before plants like Mundra can ease off.",
+    "**What the report does not say.** It gives no detail on the price Tata Power will be paid for this electricity, which is what will matter most to its shareholders."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard (Reuters)",
+     "url": "https://business-standard.com/industry/news/govt-extends-tata-power-s-mundra-plant-full-capacity-order-until-may-2027-126122500257_1.html"
+    },
+    {
+     "name": "Deccan Herald (PTI)",
+     "url": "https://www.deccanherald.com/india/india-needs-rs-25-lakh-crore-annual-investment-in-renewables-from-2027-to-meet-500-gw-target-4267244"
+    }
+   ],
+   "forYou": "It lowers the risk of **power cuts next summer**. For Tata Power holders, the tariff it is paid matters more than the order.",
+   "hits": [
+    {
+     "on": "Power stocks"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "luxury-homes-kf",
+   "section": "econ-in",
+   "time": "Today, 11:42 am",
+   "headline": "Delhi’s luxury home prices rise 8.2%, fourth fastest in the world",
+   "gist": "Mumbai is fifth and Bengaluru 14th; Tokyo has dropped from first to 43rd.",
+   "what": "Prime home prices in New Delhi rose **8.2% in the year to September**, the fourth-fastest pace among 47 cities tracked by Knight Frank. Mumbai came fifth with 7.7%.",
+   "bullets": [
+    "Bengaluru rose 3.5%.",
+    "The average across the 47 cities was 1.7%.",
+    "Manila led with 16.4%."
+   ],
+   "more": [
+    "**India is moving against the tide.** Growth across the 47 cities slowed from 2.5% the previous quarter, and is now the weakest since the third quarter of 2023. Prices rose in 33 of the 47 cities, so 14 had no growth to show.",
+    "**Tokyo shows how fast it can turn.** The Japanese capital led the previous ranking. Its prime prices have now fallen 4.6% in a year. Nairobi, at 10.1%, and Singapore, at 9.1%, took second and third place behind Manila.",
+    "**Mumbai over the longer run.** Prices there are up 45.2% over five years, which places the city fourth in the world on that measure. Only Dubai, Tokyo and Manila have done better.",
+    "**Read it with care.** The index covers only the most expensive homes, so it says little about ordinary flats. It also comes from a property consultant that works in this market. Its India chairman, Shishir Baijal, says the rankings reflect the strength of the country’s luxury segment."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard (PTI)",
+     "url": "https://www.business-standard.com/industry/news/delhi-4th-globally-in-prime-home-price-growth-mumbai-5th-knight-frank-126122500175_1.html"
+    }
+   ],
+   "forYou": "Prices at the top are still climbing in **Delhi and Mumbai**. This says little about the price of a regular flat.",
+   "hits": [
+    {
+     "on": "Property prices",
+     "dir": "up"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "renewables-250k",
+   "section": "econ-in",
+   "time": "Today, 12:21 pm",
+   "headline": "India needs ₹2.5 lakh crore a year for its clean power goal",
+   "gist": "Building solar farms is no longer the hard part. Storing and moving the power is.",
+   "what": "India needs about **₹2.5 lakh crore of investment every year** from 2027 to meet its 2030 clean power target, PTI reports. It also has to add at least 50 gigawatts (GW) of renewable capacity a year.",
+   "bullets": [
+    "The 2030 goal is 500 GW of non-fossil capacity.",
+    "It had reached 318 GW, the minister said.",
+    "About 52 GW was added from January to November."
+   ],
+   "more": [
+    "**The pace is already there.** India added 49.26 GW in 2025 and has passed that this year, according to New and Renewable Energy Minister Pralhad Joshi. Nearly 50 GW of this year’s total is expected to be solar.",
+    "**Power is being thrown away.** More than 8 terawatt-hours of solar output was turned off between April and June because the grid could not absorb the midday surplus, says Ateesh Samant of Oyster Renewable. That is why the focus for 2027 shifts to supply that works round the clock.",
+    "**Batteries are the bright spot.** Working battery storage jumped from about 0.8 gigawatt-hours in December 2025 to 18.3 in November 2026. A new phase of the national green power lines, with another 50 gigawatt-hours of storage, has been approved.",
+    "**On your roof.** The PM Surya Ghar scheme has passed 65 lakh rooftop installations. From June 2028, solar projects will also have to meet approved-list rules for ingots and wafers, the early stages of making a panel."
+   ],
+   "sources": [
+    {
+     "name": "Deccan Herald (PTI)",
+     "url": "https://www.deccanherald.com/india/india-needs-rs-25-lakh-crore-annual-investment-in-renewables-from-2027-to-meet-500-gw-target-4267244"
+    }
+   ],
+   "forYou": "The next wave of spending could favour **batteries, cables and grid companies** over plain solar farms.",
+   "hits": [
+    {
+     "on": "Power stocks",
+     "dir": "up"
+    },
+    {
+     "on": "Grid stocks",
+     "dir": "up"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "maharashtra-loan-bill",
+   "section": "econ-in",
+   "time": "Thu, Dec 24",
+   "headline": "Microlenders ask RBI for help over Maharashtra's tough recovery law",
+   "gist": "The state's bill threatens up to ten years in jail for harassing borrowers.",
+   "what": "Microfinance lenders have asked the RBI for guidance on **Maharashtra's strict new curbs on loan recovery**, Mint reports. The state assembly passed the bill on December 18.",
+   "bullets": [
+    "It covers loans of up to ₹5 lakh.",
+    "The worst offences carry 5 to 10 years in jail.",
+    "Fines go up to ₹15 lakh."
+   ],
+   "more": [
+    "**Tough rules for lenders.** The bill bans coercive recovery \"regardless of whether a loan is overdue, disputed, or time-barred\". Lenders would have to register with the state, keep an office there, display information in Marathi and appoint an officer to handle complaints. Finance companies licensed by the RBI would have to inform the state and send updates.",
+    "**What borrowers complained of.** The bill cites complaints from women in self-help groups, farmers and daily-wage earners. They described threats, late-night visits, public shaming, and the seizure of livestock, vehicles and even Aadhaar cards. It was passed by voice vote without a debate.",
+    "**Who enforces it.** A committee led by the District Collector would watch over each district. Courts could order compensation and the return of property. A first breach of the general rules carries a fine of up to ₹50,000, rising to ₹2 lakh for a repeat.",
+    "**Small loans could get scarcer.** Borrowers get stronger protection. Lenders now face state rules on top of the RBI's, which is why they want clarity. If they decide the risk is too high, small loans in Maharashtra could become harder to get."
+   ],
+   "sources": [
+    {
+     "name": "Ten News (IANS)",
+     "url": "https://tennews.in/maha-assembly-passes-bill-barring-coercive-recovery-tactics-by-microfinance-companies/"
+    },
+    {
+     "name": "Mint (via feeder.co)",
+     "url": "https://feeder.co/de/discover/a949867156/livemint-com-rss-news"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "forYou": "Shares of **microfinance lenders and small-finance banks** could face pressure if collections in Maharashtra slow down.",
+   "hits": [
+    {
+     "on": "Microfinance stocks",
+     "dir": "down"
+    },
+    {
+     "on": "Small loans",
+     "dir": "down"
+    }
+   ],
+   "reportedBy": "Mint"
+  },
+  {
+   "id": "us-china-truce",
+   "section": "econ-gl",
+   "time": "Thu, Dec 24",
+   "headline": "US and China keep tariffs frozen until July 10",
+   "gist": "The truce was due to end on January 10. It does not cover AI chips.",
+   "what": "The US and China have **extended their trade truce by six months, to July 10, 2027**. It caps tariffs and keeps Chinese rare earths, the metals used in magnets and electronics, flowing to America.",
+   "bullets": [
+    "The first truce was agreed in Busan in October 2025.",
+    "Export controls were left out.",
+    "The yuan weakened on Friday over the chip dispute."
+   ],
+   "more": [
+    "**Buying time.** Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced it on Wednesday and Beijing confirmed it the next day. They said it “avoids unnecessary disruption to the economy” while the US works to restore critical industries. A senior US official told Reuters the deal is narrow.",
+    "**One pause is still due to lapse.** A US rule that would extend curbs to companies at least half-owned by blacklisted firms was put on hold under the original deal. The Next Web says that pause ends on January 10.",
+    "**Rare earths are the pressure point.** China is weighing wider limits on exports, possibly even a ban, if President Trump signs the chip bill, Reuters reported. He says he will.",
+    "**The tone is souring.** Hours after the extension, Beijing published a report accusing Washington of breaking World Trade Organization rules and abusing export controls. Its foreign ministry has promised “resolute countermeasures” if the chip law goes ahead."
+   ],
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+    }
+   ],
+   "since": "China confirmed the extension on Thursday, then accused Washington of breaking trade rules.",
+   "forYou": "A calm tariff front helps **global markets, including India’s**. A rare earth ban would hit carmakers and electronics firms first.",
+   "hits": [
+    {
+     "on": "Global stocks",
+     "dir": "up"
+    },
+    {
+     "on": "Auto stocks",
+     "dir": "mixed"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "china-spending-2027",
+   "section": "econ-gl",
+   "time": "Today",
+   "headline": "China promises to spend more in 2027 to support growth",
+   "gist": "Jobs, childcare and pensions get priority. No figure was given.",
+   "what": "China’s finance ministry plans to **increase government spending in 2027**, saying it wants to give “strong support” to economic growth. The pledge came after a two-day conference on fiscal policy.",
+   "bullets": [
+    "Policy will be “more proactive and effective”.",
+    "Basic pensions will get “reasonable” increases.",
+    "Local governments will receive more money from Beijing."
+   ],
+   "more": [
+    "**Getting people to spend.** The ministry wants stronger measures to lift household consumption and private investment. Its list includes promoting employment, childcare subsidies and higher basic pensions. It also promised closer coordination between government spending and the central bank.",
+    "**Local debt still needs cleaning up.** Many local governments carry hidden debt that does not appear on their books. The ministry said work to resolve it will continue, and that new borrowing limits will be handed out in a measured way.",
+    "**Why Beijing is doing this.** Exports drove the economy in 2026 while the property slump and weak investment dragged on, according to a Wall Street Journal summary of the year. That leaves China exposed if trade tensions with Washington get worse.",
+    "**What is missing.** The statement gives no amount and no deficit target, so its size cannot be judged yet. That makes it a signal of direction for now."
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/china-plans-boost-spending-next-043244656.html"
+    },
+    {
+     "name": "WSJ (headline)",
+     "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    }
+   ],
+   "forYou": "If China does spend more, **metal prices** could rise, which helps Indian miners and steelmakers and raises costs for builders.",
+   "hits": [
+    {
+     "on": "Metal stocks",
+     "dir": "up"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "tokyo-cpi-dec",
+   "section": "econ-gl",
+   "time": "Fri, Dec 25",
+   "headline": "Tokyo inflation hits 3.1%, the highest in 18 months",
+   "gist": "It supports more rate rises, though perhaps not in January.",
+   "what": "Core consumer prices in Tokyo rose **3.1% in December from a year earlier**, up from 2.9% in November. It is the fastest rise since June 2025, though slightly below the 3.2% that economists expected.",
+   "bullets": [
+    "The Bank of Japan's target is 2%.",
+    "Its policy rate is 1.5%, a 31-year high.",
+    "The next decision is on January 22."
+   ],
+   "more": [
+    "**An early signal for Japan.** Tokyo's figures come out before the national data, so they are watched as an early signal. A narrower measure that leaves out fresh food and fuel rose 2.6%, compared with 2.5% in November. The central bank sees that as the better guide to the trend.",
+    "**Rates have risen three times.** The Bank of Japan has raised rates three times this year, most recently this month. That is faster than in 2024 and 2025, when it moved about twice a year. Governor Kazuo Ueda says he is ready to keep going until rates no longer push the economy along.",
+    "**Where rates may go.** A Reuters poll sees the rate at 1.75% by the end of March and 2% before 2028. Many analysts expect no change at the January 21–22 meeting, but the bank will publish new growth and inflation forecasts then.",
+    "**Energy and a weak yen.** High energy costs and a weak yen are pushing up import prices. The yen is trading around 162 to the dollar. Reuters said the figures cement the case for another increase in the near term."
+   ],
+   "sources": [
+    {
+     "name": "WNCY (Reuters)",
+     "url": "https://wncy.com/2026/12/24/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes/"
+    },
+    {
+     "name": "WKZO (Reuters)",
+     "url": "https://wkzo.com/2026/12/24/japans-cabinet-approves-record-budget-raising-sustainability-questions/"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "forYou": "Costlier yen loans could prompt some global investors to **pull money from markets like India**. The effect so far is small.",
+   "hits": [
+    {
+     "on": "Yen"
+    },
+    {
+     "on": "FII flows",
+     "dir": "mixed"
+    }
+   ],
+   "figures": "Tokyo core CPI 3.1% · BOJ rate 1.5%",
+   "watch": "Bank of Japan decision, January 22"
+  },
+  {
+   "id": "japan-budget",
+   "section": "econ-gl",
+   "time": "Fri, Dec 25",
+   "headline": "Japan approves a record $937 billion budget",
+   "gist": "Higher tax receipts keep new borrowing just under 40 trillion yen.",
+   "what": "Japan's cabinet approved a **record 151.7 trillion yen ($937 billion) budget** for the year from April. It is nearly 30 trillion yen bigger than this year's first plan.",
+   "bullets": [
+    "New bonds are capped at 39.5 trillion yen.",
+    "Tax income is forecast at 99.8 trillion yen.",
+    "Interest and debt costs: a record 34.7 trillion yen."
+   ],
+   "more": [
+    "**Where the money goes.** Prime Minister Sanae Takaichi wants to lift growth through public investment, defence spending and temporary tax relief. The sales tax on food will be cut for two years from April. Despite that, the government expects tax income to rise by nearly 6 trillion yen.",
+    "**Investors watch the borrowing.** Reuters says the record size raises questions about whether Japan's finances can be sustained. Keeping new borrowing under 40 trillion yen honours a pledge by Takaichi, and analysts told Reuters this could calm investors for now.",
+    "**Interest costs keep climbing.** Debt costs were 31.3 trillion yen this year. The budget assumes an interest rate of 3.9%. The finance ministry has said the bill could reach 41.3 trillion yen by the 2029 financial year. Koji Hamada of Daiwa Securities called the tax projection \"a considerably bullish forecast\".",
+    "**If growth slows.** If growth slows, tax income could fall short and Japan would have to borrow more. \"We're in a relatively fortunate position right now, with tax revenue rising first,\" a senior official told Reuters."
+   ],
+   "sources": [
+    {
+     "name": "WKZO (Reuters)",
+     "url": "https://wkzo.com/2026/12/24/japans-cabinet-approves-record-budget-raising-sustainability-questions/"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "forYou": "Little direct effect today. If **Japanese bond yields** climb, borrowing costs could rise worldwide, including for India.",
+   "hits": [
+    {
+     "on": "Bond yields",
+     "dir": "up"
+    },
+    {
+     "on": "Yen"
+    }
+   ]
+  },
+  {
+   "id": "rafale-hyderabad",
+   "section": "india",
+   "time": "Thu, Dec 24",
+   "headline": "Hyderabad may build 96 Rafale jets for the Air Force",
+   "gist": "India and France are in the last round of price talks for 114 fighters.",
+   "what": "India and France have entered final price talks on **114 Rafale fighter jets worth ₹3.25 lakh crore**. Of these, 96 would be made in India, most likely on an assembly line in Hyderabad.",
+   "bullets": [
+    "The other 18 would come ready to fly from France.",
+    "Signing is likely by March.",
+    "Indian-built jets are expected from 2032."
+   ],
+   "more": [
+    "**Who would build them.** Dassault Aviation, which makes the Rafale, would work with the Tata Group. Other pairings are planned for missiles, electronics and engines, including Safran with Hindustan Aeronautics. Sources quoted in the report say Indian firms’ share of the work could approach 80% over the aircraft’s life.",
+    "**India wants freedom to upgrade.** A key part of the talks would let the Air Force fit Indian weapons, such as the Astra missile, without asking Dassault each time. It would not get full access to the jet’s source code.",
+    "**Why so many.** The Air Force is short of fighter squadrons. It also plans to bring in about 180 Tejas Mk1A jets and up to 200 of the newer Mk2.",
+    "**Not settled yet.** The final round of price talks is expected in the first half of January, and a decision on the site by the middle of the month. The proposal then goes to the Cabinet Committee on Security. Much of this comes from unnamed sources."
+   ],
+   "sources": [
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/india/story/indias-rs3-25-lakh-crore-rafale-deal-114-jets-80-local-contribution-indian-weapons-and-more-575474-2026-12-24"
+    },
+    {
+     "name": "Mint (via feeder.co)",
+     "url": "https://feeder.co/de/discover/a949867156/livemint-com-rss-news"
+    }
+   ],
+   "why": "It could make Hyderabad a place where fighter jets are built, and give the Air Force more say over its own upgrades.",
+   "top": true,
+   "rank": 8,
+   "must": "Hyderabad may build **96 of 114 Rafale jets** in a ₹3.25 lakh crore deal.",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "asansol-mine",
+   "section": "india",
+   "time": "Today, 1:19 am",
+   "headline": "Three miners identified by DNA were not on the company’s list",
+   "gist": "Unions say the official count of men underground at Asansol is wrong.",
+   "what": "DNA tests have identified **34 of the 36 miners** whose bodies were recovered from the Chinakuri mine in Asansol. Three of them were not on the list of 58 names reportedly given by Eastern Coalfields.",
+   "bullets": [
+    "32 bodies have gone home to families.",
+    "Six more are visible behind deep water.",
+    "About 20 others are feared trapped."
+   ],
+   "more": [
+    "**Who the missing names are.** Akash Sahish, Sanjay Kumar Singh and Biseswar Singh were matched to relatives’ blood samples. Union leader Sudipta Pal said the results prove that “the ECL list was incorrect”. The report carried no response from the authorities on this point.",
+    "**Why DNA was needed.** The explosion on December 13 was followed by a fire that left the remains beyond recognition. Families had to give samples and wait before they could hold last rites.",
+    "**The arrests.** All ten people named in the police case are in custody. They include Alok Agarwal, owner of Innovative Mining Projects, who was caught at Kolkata airport and sent to eight days of police custody. Two others are accused of removing CCTV recorders and hiding attendance logs.",
+    "**The water comes first.** About 68 feet of it stands between rescuers and the six bodies they can see. Teams from the coal companies, the Army and the national disaster force have been setting up pumps."
+   ],
+   "sources": [
+    {
+     "name": "Millennium Post",
+     "url": "https://www.millenniumpost.in/big-stories/mine-rescue-ops-12th-day-34-of-36-bodies-identified-32-handed-over-688270"
+    },
+    {
+     "name": "The Hindu (via rss-parrot)",
+     "url": "https://rss-parrot.net/web/feeds/www.thehindu.com.news.national"
+    }
+   ],
+   "since": "34 bodies are now identified, and three were not on the company’s list of workers.",
+   "why": "If the list is wrong, nobody knows for certain how many men are still down there.",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "mahadev-agrawal",
+   "section": "india",
+   "time": "Today, 10:57 am",
+   "headline": "CBI brings Mahadev betting app accused back from Dubai",
+   "gist": "Anil Agrawal is alleged to have run the technology behind the betting sites.",
+   "what": "The CBI has brought back **Anil Agrawal, a key accused in the Mahadev betting case**, from Dubai. The Enforcement Directorate (ED) estimates the network’s illegal proceeds at more than ₹92,000 crore.",
+   "bullets": [
+    "He left India in August 2022.",
+    "The UAE acted on an Interpol Red Notice.",
+    "He will go before a special court in Raipur."
+   ],
+   "more": [
+    "**His alleged role.** Investigators say Agrawal, also known as Atul Agrawal, headed the technical team. It built the betting websites and created the digital coins that players used to bet. He is named in a CBI chargesheet for conspiracy, cheating, forgery and corruption.",
+    "**How the network worked.** The syndicate allegedly took bets on cricket, football and card games through “panels” and “branches” across India, all run from abroad. The money is said to have moved through borrowed bank accounts and hawala, an informal transfer system. Public servants were allegedly paid for protection.",
+    "**The second big return in two months.** In November the CBI brought back one of the syndicate’s promoters, Sourabh Chandrakar, from Oman. In March the ED attached ₹1,700 crore of assets in Dubai.",
+    "**What comes next.** After a medical examination he is to be taken to Raipur. The ED has separately asked a court to declare him a fugitive economic offender. The allegations have not been proved in court."
+   ],
+   "sources": [
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/india/story/rs92000-crore-mahadev-app-betting-case-cbi-brings-back-key-accused-anil-agrawal-from-dubai-575656-2026-12-25"
+    },
+    {
+     "name": "The Hindu (via rss-parrot)",
+     "url": "https://rss-parrot.net/web/feeds/www.thehindu.com.news.national"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "srinagar-snow",
+   "section": "india",
+   "time": "Today, 11:30 am",
+   "headline": "Snow shuts Srinagar airport on Christmas Day",
+   "gist": "Every flight in and out was cancelled. Airlines are handling refunds and new dates.",
+   "what": "**All flights to and from Srinagar were cancelled on Friday** after fresh snow fell across many parts of Kashmir. Airport officials said no aircraft could operate in the weather.",
+   "bullets": [
+    "The Air Force issued a snow notice to pilots.",
+    "Passengers should contact their airline.",
+    "Heavy rain is also forecast in Himachal."
+   ],
+   "more": [
+    "**If you were booked to fly.** The airport asked passengers to speak to their airlines about rescheduling and refunds. “All flight operations to and from Srinagar International Airport stand cancelled for today,” officials said. The report did not say when flights would restart.",
+    "**The Air Force made the call.** It issued a SNOWTAM, a formal warning to pilots about snow on a runway, soon after the snowfall began. The airport shared the notice on X.",
+    "**The cold is wider than Kashmir.** The weather office forecast severe cold and fog over parts of north India through the Christmas weekend, with heavy rain likely in Jammu and Kashmir and Himachal Pradesh, Mint reported. Delhi woke to fog and “very poor” air on Friday morning, according to The Hindu.",
+    "**Before you travel.** Fog in the north can delay flights far beyond the hills. Check your flight’s status before leaving for the airport this weekend."
+   ],
+   "sources": [
+    {
+     "name": "Millennium Post",
+     "url": "https://www.millenniumpost.in/nation/all-flights-to-and-from-srinagar-airport-cancelled-as-fresh-snowfall-hits-kashmir-688307"
+    },
+    {
+     "name": "Mint (via feeder.co)",
+     "url": "https://feeder.co/de/discover/a949867156/livemint-com-rss-news"
+    },
+    {
+     "name": "The Hindu (via rss-parrot)",
+     "url": "https://rss-parrot.net/web/feeds/www.thehindu.com.news.national"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "sc-judge-bindu",
+   "section": "india",
+   "time": "Thu, Dec 24",
+   "headline": "Supreme Court makes a trademark examiner a judge, just this once",
+   "gist": "Bindu cleared every stage of the exam but fell short of a rule on years in practice.",
+   "what": "The Supreme Court has used its special powers to order that **Bindu, a Scheduled Caste woman, be appointed a district judge in Delhi**. She had passed the 2022 exam but was turned away over her work history.",
+   "bullets": [
+    "The rule asks for seven years of legal practice.",
+    "Her work examining trademarks was not counted.",
+    "The appointment order is due within four weeks."
+   ],
+   "more": [
+    "**A rule and a grey area.** The judges agreed with the Delhi High Court that examining trademarks is not legal practice. But they said a “grey area” had led her to believe in good faith that it would count. The Bar Council of Delhi had supported her view.",
+    "**Article 142.** This part of the Constitution lets the Supreme Court step in when the ordinary rules fall short. “The facts of the present matter are very peculiar,” said the bench of Justices M M Sundresh and Vijay Bishnoi. It noted that she would have qualified but for this one restriction.",
+    "**She chose this path.** Deccan Herald reports that she had made it to the UPSC and picked a career in the courts instead.",
+    "**What she does not get.** There will be no back pay, and no seniority over judges already appointed. She must also complete the mandatory training. The court also said the decision cannot be used as a precedent by others in her position."
+   ],
+   "sources": [
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/india/she-chose-judiciary-over-upsc-supreme-court-invokes-article-142-to-appoint-sc-woman-as-delhi-district-judge-4266171"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "seafarers-oman",
+   "section": "india",
+   "time": "Thu, Dec 24",
+   "headline": "Two Indian sailors missing after tanker is hit off Oman",
+   "gist": "Thirteen Indians were on board; three are hurt.",
+   "what": "Two Indian seafarers are **missing after a projectile struck the tanker MT Al Tarf** off Shinas in Oman on Thursday. The ship was at anchor with 13 Indians on board.",
+   "bullets": [
+    "Eight Indians were brought ashore safely.",
+    "Three injured sailors are being treated.",
+    "Oman's coast guard is searching."
+   ],
+   "more": [
+    "**The search goes on.** The tanker sails under Nicaragua's flag. A Bangladeshi crew member was also rescued. The Indian embassy in Oman is helping the sailors. \"I am deeply concerned to report that 2 Indian seafarers remain missing,\" said shipping minister Sarbananda Sonowal.",
+    "**A month of attacks.** Ships in and around the Gulf have been attacked repeatedly this month as the conflict involving Iran spread. On the same day, other vessels were hit north of Sohar and near Khasab, close to the Strait of Hormuz. It was not clear whether the tanker near Sohar was the same ship.",
+    "**India condemned it.** The foreign ministry condemned the attack. \"These attacks must end and unimpeded and safe navigation through international waterways must be restored at the earliest,\" it said. The reports do not say who fired the projectile.",
+    "**Sailors caught in the conflict.** Indian sailors are in the line of fire in a conflict that India is not part of. The government is asking for safe passage, but the attacks have continued, and Thursday's strikes came close to the Strait of Hormuz."
+   ],
+   "sources": [
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/world/west-asia/2-indian-seafarers-missing-after-oil-tanker-struck-by-projectile-off-oman-coast-4266576"
+    },
+    {
+     "name": "Global Oil Shock",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "why": "Attacks near the Strait of Hormuz put Indian sailors at risk and can push up oil prices.",
+   "watch": "Oman's search for the two sailors"
+  },
+  {
+   "id": "jarange-fast",
+   "section": "politics",
+   "time": "Today, 12:26 pm",
+   "headline": "Jarange refuses treatment on day seven; ministers may visit",
+   "gist": "It would be the first official visit since the Maratha quota fast began.",
+   "what": "Manoj Jarange Patil has **refused check-ups and treatment for two days** as his fast for Maratha reservation enters its seventh day. The Maharashtra government may finally send a team to persuade him to stop.",
+   "bullets": [
+    "Minister Shambhuraj Desai may lead the talks.",
+    "Doctors are watching him at the protest site.",
+    "The fast began on December 19."
+   ],
+   "more": [
+    "**A long silence from the state.** No government representative had met him since the strike began, Pune Prime News reports. MLA Prasad Lad may join Desai if the visit goes ahead.",
+    "**What he wants.** Jarange is asking for Kunbi caste certificates, which bring quota benefits, for Marathas linked to 58 lakh old records. He also wants police cases against past protesters withdrawn and money for the families of those who died in the agitation.",
+    "**How it came to this.** The state asked for three months in September and let the deadline pass. Minister Radhakrishna Vikhe Patil, who heads the cabinet panel on the issue, has pointed to legal hurdles. Jarange called that a three-year-old refrain.",
+    "**The political stakes.** He has aimed his anger at the BJP and named Prime Minister Modi and Amit Shah. “If we withdraw our support, your political game will come to an end,” he said on the second day of the fast. Beed district shut down in his support on Thursday."
+   ],
+   "sources": [
+    {
+     "name": "Pune Prime News",
+     "url": "https://puneprimenews.com/state/manoj-jarange-hunger-strike-seventh-day-refuses-medical-treatment-government-delegation-maratha-reservation/"
+    },
+    {
+     "name": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/nation/jarange-urges-modi-shah-to-intervene-in-maratha-quota-issue-2015867"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "places-of-worship-bill",
+   "section": "politics",
+   "time": "Thu, Dec 24",
+   "headline": "Shiv Sena MP moves to scrap the law that froze temple disputes",
+   "gist": "The 1991 Act keeps places of worship as they stood at Independence.",
+   "what": "Shiv Sena MP Naresh Mhaskey has introduced a private member’s bill in the Lok Sabha to **repeal the Places of Worship Act of 1991**. The law keeps the character of religious sites as it was on August 15, 1947.",
+   "bullets": [
+    "Mhaskey’s party is part of the ruling NDA.",
+    "18 civil suits are pending in various courts.",
+    "Uttar Pradesh votes next year."
+   ],
+   "more": [
+    "**Why the law exists.** The P.V. Narasimha Rao government passed it at the height of the Ayodhya dispute. It was meant to keep every place of worship as it stood on the day India became independent.",
+    "**Mathura is the backdrop.** The BJP has put the dispute between the Krishna Janmabhoomi temple and the Shahi Idgah mosque at the centre of its Uttar Pradesh campaign, The Hindu reports. “Ayodhya has become ours; now it’s Mathura’s turn,” said Deputy Chief Minister Keshav Prasad Maurya. One of the cases is before the Supreme Court, which will examine whether the 1991 law applies there.",
+    "**What Mhaskey argues.** He says repeal would let courts settle existing disputes and would promote harmony between communities. He claims support “from all sides”.",
+    "**How seriously to take it.** A private member’s bill comes from an individual MP and not from the government, so its introduction does not show that the government backs it. RSS chief Mohan Bhagwat has said in the past that the organisation would not support another movement like the one for the Ram temple."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu (via KhanList)",
+     "url": "https://khanlist.com/story/sena-mp-introduces-private-bill-to-repeal-places-of-worship-074a93f4"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "rahul-traitor-row",
+   "section": "politics",
+   "time": "Thu, Dec 24",
+   "headline": "Modi mocks Rahul Gandhi for calling allies 'traitors'",
+   "gist": "Gandhi says he will keep using the word.",
+   "what": "Prime Minister Modi told NDA MPs that a **\"my way or the highway\" approach** does not work in politics. He was responding to Rahul Gandhi, who called allies traitors for backing the women's quota and delimitation bill.",
+   "bullets": [
+    "Gandhi: \"I will use the traitor word again.\"",
+    "NCP (SP), DMK and RJD MPs backed the bill.",
+    "Akhilesh Yadav blamed \"circumstances\"."
+   ],
+   "more": [
+    "**Modi spoke at an NDA meeting.** Modi's remarks at Thursday's NDA meeting were reported by people who were there. They said he argued that allies of many decades should not be branded traitors for supporting women's reservation. Home Minister Amit Shah told Congress to accept the quota \"or be isolated within your party\".",
+    "**What the row is about.** The law reserves 33% of seats for women in the Lok Sabha and state assemblies, and links this to redrawing constituencies. Seven of NCP (SP)'s eight Lok Sabha members voted for it, and so did three of the RJD's four, although their party opposed it.",
+    "**Akhilesh sees it differently.** Samajwadi Party leader Akhilesh Yadav is in seat-sharing talks with Congress for Uttar Pradesh. Asked about the word, he said: \"I would say circumstances are the biggest villain.\" PTI said he objected to the label.",
+    "**Seat deals get harder.** Congress needs partners in Uttar Pradesh, Maharashtra and Bihar. Harsh words make seat deals harder just as state elections approach, and the BJP has every reason to keep the row going."
+   ],
+   "sources": [
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/india/my-way-or-highway-approach-wont-work-in-politics-says-pm-modi-on-rahul-gandhi-labelling-allies-as-gaddars-4266255"
+    },
+    {
+     "name": "The Pioneer (PTI)",
+     "url": "https://dailypioneer.com/india/rahul-gandhi-traitor-remark-akhilesh-yadav-pm-modi-jibe"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "why": "A split opposition would change the odds in the 2027 state elections, which shape policy and spending."
+  },
+  {
+   "id": "up-women-voters",
+   "section": "politics",
+   "time": "Thu, Dec 24",
+   "headline": "Cash for women becomes the main contest in Uttar Pradesh",
+   "gist": "The BJP has begun paying ₹10,000; the SP-Congress side promises ₹40,000 a year.",
+   "what": "Parties in Uttar Pradesh are competing for **7.2 crore women voters** before the 2027 state election. The BJP government paid a first ₹10,000 to one crore women on December 22.",
+   "bullets": [
+    "The BJP plan offers up to ₹20,000, plus loans.",
+    "The SP and Congress promise ₹40,000 a year for five years.",
+    "Akhilesh Yadav calls the BJP plan a \"debt trap\"."
+   ],
+   "more": [
+    "**Cash first, then loans.** The BJP's CM Kamal Yojana aims to reach three crore women. Those who start businesses can also borrow ₹5 lakh to ₹10 lakh without security. Prime Minister Modi released the first payment in Varanasi under a ₹60,000 crore programme.",
+    "**The other side raises the bid.** The SP has also promised up to 10 grams of gold on the birth of a girl, as well as laptops and bicycles for students. SP MP Dimple Yadav said women \"will not fall for pre-poll ₹10,000 cash soaps\". Yadav wants half of all seats kept for women, compared with the 33% in the new law.",
+    "**What it would cost.** Paying ₹40,000 a year to even one crore women would cost ₹40,000 crore annually. The SP has not said how many would qualify beyond \"economically weaker\" women.",
+    "**The budget pays either way.** Uttar Pradesh sends 80 MPs to the Lok Sabha, so ideas that work here tend to matter for 2029 too. The bill for these promises will land on the state budget whoever wins."
+   ],
+   "sources": [
+    {
+     "name": "Outlook India",
+     "url": "https://www.outlookindia.com/national/up-polls-2027-how-bjp-sp-congress-are-wooing-women-voters-welfare-schemes-cash-transfers"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "why": "Large cash promises can widen state deficits and push up state borrowing costs."
+  },
+  {
+   "id": "ukraine-truce",
+   "section": "world",
+   "time": "Today",
+   "headline": "Ukraine truce holds on its final day; Crimea bridge reopens",
+   "gist": "Both sides allege violations. The Kremlin has not discussed an extension.",
+   "what": "The 48-hour Christmas truce between Russia and Ukraine **appears to be largely holding and ends at 2:31 am IST on Saturday**. President Zelensky said there were no major Russian air strikes, though smaller attacks killed and injured people.",
+   "bullets": [
+    "Ukraine counted 99 Russian attacks in 24 hours.",
+    "Moscow claimed 346 Ukrainian violations.",
+    "The next pause covers New Year."
+   ],
+   "more": [
+    "**Quiet, not silent.** Two people were killed by Ukrainian drones in Russia’s Rostov region and one in Bryansk. Vladimir Putin spoke of “some minor violations” that he called insignificant.",
+    "**Cars cross to Crimea again.** Russia reopened the road on the 19-kilometre Crimean Bridge on Friday. Ukrainian attacks in November had brought its main span down into the sea. Cars, motorcycles and minibuses can use it, but trucks and electric vehicles cannot.",
+    "**A message from the Vatican.** “May this peace of Christmas grow and spread throughout the world today,” Pope Leo XIV said at his Christmas Eve Mass.",
+    "**What Europe wants.** Britain, France, Germany, Italy and Poland have called for a “full and continuous ceasefire” on land, in the air and at sea. The US has so far brokered three short pauses. The last one covers Orthodox Christmas on January 7. Just before this truce, Russian attacks killed at least 16 people, nine of them in Zaporizhzhia."
+   ],
+   "sources": [
+    {
+     "name": "MyJoyOnline (BBC)",
+     "url": "https://www.myjoyonline.com/pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds/"
+    },
+    {
+     "name": "Malay Mail (AFP)",
+     "url": "https://www.malaymail.com/news/world/2026/12/25/crimean-bridge-reopens-after-ukrainian-attacks-caused-damage-says-russia/248462"
+    }
+   ],
+   "top": true,
+   "rank": 4,
+   "must": "Ukraine’s Christmas truce is **largely holding** and ends early Saturday, India time.",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "hasina-return",
+   "section": "world",
+   "time": "Today, 12:13 pm",
+   "headline": "Bangladesh deploys 10,000 personnel ahead of Hasina’s planned return",
+   "gist": "Her party talks of Kolkata, a flight to Dhaka, or a road crossing on Monday.",
+   "what": "Bangladesh has sent out **about 10,000 security personnel** as ousted prime minister Sheikh Hasina says she will return within days. Dhaka calls the plan “political drama” and has refused her travel papers.",
+   "bullets": [
+    "At least 26 people have died in clashes since November.",
+    "She may try to fly from Kolkata to Dhaka.",
+    "The backup is the Petrapole border on December 28."
+   ],
+   "more": [
+    "**The plan, as her party tells it.** A tentative schedule has her reaching Kolkata on Saturday evening and then trying to board an IndiGo flight. “We are definitely going,” said former aide Abu Obaidha Arin, who has asked supporters to gather at the border.",
+    "**What waits for her.** Hasina fled to India in August 2024 after a student-led uprising. A court sentenced her to death in her absence in November 2025 for crimes against humanity, which she denies. Dhaka says she can come back only through extradition.",
+    "**Trouble on the ground.** At least nine people were killed in unrest in Gopalganj and Madaripur. Protesters have blocked highways, and five coaches of an express train derailed after track was removed in Natore.",
+    "**India’s position.** Foreign ministry spokesperson Randhir Jaiswal says travel documents are Bangladesh’s responsibility. India has urged all sides to avoid violence and has not confirmed whether she will travel."
+   ],
+   "sources": [
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/world/homecoming-or-political-drama-bangladesh-on-high-alert-borders-fortified-ahead-of-sheikh-hasinas-impending-return"
+    },
+    {
+     "name": "Dhaka Tribune",
+     "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/428283/india-calls-for-calm-says-hasina-travel-papers-up"
+    }
+   ],
+   "since": "Bangladesh has deployed about 10,000 personnel, and a possible flight from Kolkata has emerged.",
+   "why": "India has hosted her for more than two years, so any attempt from Kolkata puts Delhi in the middle.",
+   "watch": "Saturday, December 26: her planned arrival in Kolkata",
+   "top": true,
+   "rank": 6,
+   "must": "Bangladesh deploys **10,000 personnel** as Sheikh Hasina plans to return from India within days.",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "trump-cuba-strikes",
+   "section": "world",
+   "time": "Today",
+   "headline": "Trump says he will decide on Cuba within two weeks",
+   "gist": "He calls the island a “failed nation” and will not rule out regime change.",
+   "what": "President Trump says he will decide in the **“next couple of weeks”** whether military action against Cuba is needed. Asked if he wants to change its government, he said: “We’ll see what happens.”",
+   "bullets": [
+    "Secretary of State Marco Rubio is talking to Havana.",
+    "The US has announced exercises near Cuba.",
+    "Cuba says it is open to dialogue."
+   ],
+   "more": [
+    "**What worried people.** The US military’s Southern Command announced sea and landing exercises in the Caribbean, including near Cuba and the American base at Guantanamo Bay. The Wall Street Journal had already reported that Trump was weighing strikes while advisers urged caution.",
+    "**Trump’s line on Christmas Eve.** Speaking at his Florida estate, he said Cuba should not have weapons or a military that could threaten the US. He called the country “very weakened” and noted that Venezuela, once its backer, no longer supports it.",
+    "**Cuba’s answer.** Its top diplomat in Washington, Lianys Torres Rivera, told Al Jazeera that the island is no threat. She said it remains ready to talk despite sanctions and a US fuel blockade.",
+    "**Life on the island.** The United Nations has warned of a “fuel emergency” that is straining hospitals amid nationwide blackouts. Trump has not said what would tip his decision either way."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"
+    },
+    {
+     "name": "WSJ (headline)",
+     "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    }
+   ],
+   "top": true,
+   "rank": 9,
+   "must": "Trump will decide on **military action in Cuba** within the “next couple of weeks”.",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "sudan-ethiopia",
+   "section": "world",
+   "time": "Today",
+   "headline": "Sudan says paramilitary fighters attacked from Ethiopian soil",
+   "gist": "It opens a possible new front, a day after Ethiopia said it would not allow this.",
+   "what": "Sudan’s army says it is **fighting Rapid Support Forces (RSF) units that crossed from Ethiopia** to attack its positions in Gedaref state. The two sides have been at war for three years.",
+   "bullets": [
+    "A resident on the Ethiopian side heard heavy gunfire.",
+    "The RSF and Ethiopia have not commented.",
+    "The G7 had urged restraint last week."
+   ],
+   "more": [
+    "**Ethiopia had promised otherwise.** Prime Minister Abiy Ahmed said on Thursday that the RSF had been told to move away from the border, and that no attacks would be launched on Sudan from Ethiopian territory.",
+    "**The warning signs.** Sudan’s military-led government had said for weeks that the RSF was gathering on the Ethiopian side. Drones struck the city of Gedaref around December 16, and the army’s allies sent reinforcements three days later.",
+    "**Two neighbours trading blame.** Sudan accuses Ethiopia of backing the RSF. Ethiopia accuses Sudan of helping Ethiopian rebel groups. Each denies the other’s claim.",
+    "**The risk now.** The civil war has already killed tens of thousands of people and forced millions from their homes. If the fighting spreads across the border, the two neighbours could be pulled into a direct confrontation. For the moment, the claim of a crossing comes only from the Sudanese army."
+   ],
+   "sources": [
+    {
+     "name": "Arab News (Reuters)",
+     "url": "https://www.arabnews.pk/middle-east/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues-3011027"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "pakistan-funeral-bomb",
+   "section": "world",
+   "time": "Thu, Dec 24",
+   "headline": "Suicide bomber kills at least 27 at a funeral in Pakistan",
+   "gist": "Police blame the Pakistani Taliban, which denies it.",
+   "what": "A suicide bomber killed **at least 27 people and wounded 37** at a funeral in Khyber Pakhtunkhwa, in north-western Pakistan, on Thursday. Officials called it one of the country's deadliest attacks in recent years.",
+   "bullets": [
+    "It happened as prayers ended, around 11 am.",
+    "The funeral was for a local peace mediator.",
+    "No group has claimed the attack."
+   ],
+   "more": [
+    "**The victims were mourners.** The mediator had worked with a peace committee and was shot dead on Wednesday night together with a police guard. The bomber set off an explosive vest among the mourners. Umar Khan, 25, was thrown several metres by the blast and was treated in Peshawar.",
+    "**Violence has been rising.** Violence has surged in Pakistan in recent years, much of it blamed on the Pakistani Taliban, or TTP. The group is allied with the Taliban who have ruled Afghanistan since 2021.",
+    "**Who did it.** Provincial police blamed the TTP and other militant groups. The TTP condemned the bombing and said its targets are the security forces and those who work with them. Interior minister Mohsin Naqvi expressed \"deep grief and sorrow\".",
+    "**Tension with Kabul.** Pakistan accuses Kabul of sheltering TTP fighters, which the Afghan Taliban deny. Pakistan bombed targets in Afghanistan only this week, and India condemned those strikes. An attack on this scale raises the risk of further action across that border."
+   ],
+   "sources": [
+    {
+     "name": "Euronews (AP, AFP)",
+     "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30"
+  },
+  {
+   "id": "kinshasa-floods",
+   "section": "world",
+   "time": "Thu, Dec 24",
+   "headline": "Floods in Kinshasa kill at least 115 people",
+   "gist": "Most died in a single day; officials fear cholera.",
+   "what": "Days of heavy rain have killed **at least 115 people in Kinshasa**, capital of the Democratic Republic of Congo. The health ministry says 81 of them died between Wednesday and Thursday.",
+   "bullets": [
+    "Twelve people are missing.",
+    "At least 5,600 households are affected.",
+    "Ten health centres are damaged."
+   ],
+   "more": [
+    "**Walls and hillsides gave way.** The flooding began on Monday. \"The primary causes are collapsing walls, landslides and rivers overflowing,\" said the city's governor, Daniel Bumba. In the Mont-Ngafula district, a footbridge fell into a river while people were crossing it.",
+    "**A city built on riverbanks.** The Ndjili River runs through the city, and poor drainage makes flooding worse. Kinshasa has more than 15 million people. Its rapid growth has pushed many to build homes along the riverbanks, where flash floods hit hardest.",
+    "**It has happened before.** The city has seen this before. At least 120 people died in floods in December 2022, and about 30 in April 2025. This week's toll could still rise, because people are missing and officials were still assessing the damage.",
+    "**Disease is the next danger.** The next danger is disease. Wells and latrines were damaged, and the health ministry has called for water purification supplies and disinfection to prevent a cholera outbreak."
+   ],
+   "sources": [
+    {
+     "name": "ABC News Australia (AP, Reuters)",
+     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"
+    },
+    {
+     "name": "The Indian Express (via rss-parrot)",
+     "url": "https://rss-parrot.net/u/indianexpress.com"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30"
+  },
+  {
+   "id": "chip-controls",
+   "section": "tech",
+   "time": "Today",
+   "headline": "China warns of countermeasures as Trump prepares to sign chip bill",
+   "gist": "Trump says he will not veto it and expects relations to stay good.",
+   "what": "President Trump says he is **“not going to do a veto”** on a bill that keeps advanced AI chips out of China. Beijing accuses Washington of turning trade into a weapon and promises “resolute countermeasures”.",
+   "bullets": [
+    "Nvidia’s Blackwell chips stay banned for at least 18 months.",
+    "The House passed the bill 331–0.",
+    "Trump has until January 1 to act."
+   ],
+   "more": [
+    "**What the bill does.** The Export Controls Modernization Act covers Blackwell and similarly powerful processors, and requires safeguards to track where exported chips end up. The Senate passed it without objection on Sunday.",
+    "**Trump is playing it down.** He told NBC News the bill could cause problems, but added: “I think we’re going to be in good shape. China and I have a good relationship.” Earlier he told The Wall Street Journal it could set off a large trade war.",
+    "**How China could respond.** Reuters says Beijing is weighing wider limits on rare earths, the metals used in magnets and electronics. The yuan weakened against the dollar on Friday.",
+    "**Allies are uneasy too.** Japan and the Netherlands, which make chip-making machines, object to the bill. American officials would get 150 days to seek agreement with them, Bloomberg reported. One senator has suggested lower tariffs for allies if China retaliates."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill"
+    },
+    {
+     "name": "Bloomberg (headline)",
+     "url": "https://www.bloomberg.com/india/llms.txt"
+    }
+   ],
+   "since": "Trump has ruled out a veto, and China has promised countermeasures.",
+   "why": "For holders of US tech shares through an Indian fund: Monday is the first chance for the market to respond.",
+   "watch": "Trump’s signature, due by January 1",
+   "top": true,
+   "rank": 2,
+   "must": "Trump **rules out a veto** of the AI chip bill; China promises “resolute countermeasures”.",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "online-safety-paper",
+   "section": "tech",
+   "time": "Thu, Dec 24",
+   "headline": "India wants WhatsApp to open up to rival chat apps",
+   "gist": "The same paper would make VPN companies register every user.",
+   "what": "The IT ministry has proposed that **messages should be able to travel between WhatsApp and other apps**, including Indian ones. The idea is part of a consultation paper on online safety, open for comment until January 31.",
+   "bullets": [
+    "VPN firms would have to register individual users.",
+    "Children would get age checks and parental controls.",
+    "AI-made content would carry labels."
+   ],
+   "more": [
+    "**Why open up WhatsApp.** Smaller apps such as Zoho’s Arattai struggle because everyone’s contacts are already on WhatsApp. If the apps could talk to each other, you could switch without persuading your friends to move. IT minister Ashwini Vaishnaw said it should be mandatory where the technology allows.",
+    "**The VPN part will be contested.** VPNs hide a user’s location and traffic, and many people use them for privacy. A 2022 government order already requires registration, but most providers have not complied. Vaishnaw said they “must assist the law enforcement agencies”.",
+    "**The numbers behind the push.** The minister cited more than 66 lakh cyber fraud complaints in five years, with losses of around ₹55,000 crore. He also wants criminal punishment for adults who groom children online.",
+    "**Staying anonymous.** The paper suggests user verification, but says a genuine, good-faith pseudonym would still be allowed. Another idea is a way to opt out of algorithmic recommendations. After the deadline, the government will decide whether it needs a new law."
+   ],
+   "sources": [
+    {
+     "name": "Matrix News",
+     "url": "https://web.matrixnews.in/news/c7gfdtwzjgk3e/india-seeks-public-views-on-online-safety-measures-including-vpn-registration"
+    },
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/"
+    }
+   ],
+   "why": "It could change how you message, prove your age and browse privately, and anyone can send in a view.",
+   "top": true,
+   "rank": 5,
+   "must": "India proposes making **WhatsApp work with rival apps** and VPN firms register their users.",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "korea-customs-hack",
+   "section": "tech",
+   "time": "Today",
+   "headline": "Suspected AI hack exposes 860,000 travellers to South Korea",
+   "gist": "Names, birth dates and part of passport numbers may have leaked.",
+   "what": "South Korea’s customs service says a suspected AI-powered attack on its online declaration system may have **exposed the data of about 860,000 people**. It noticed unusual access on Tuesday and blocked it.",
+   "bullets": [
+    "Only the first three passport characters are at risk.",
+    "The agency will notify everyone affected.",
+    "It has not named any suspects."
+   ],
+   "more": [
+    "**What was in the system.** The system handles travellers’ customs declarations online. The exposed records may include names, dates of birth, customs declarations, the number of family members travelling together and whether someone was airline crew.",
+    "**Was it really AI?** The agency did not explain why it thinks so. Experts have warned that AI agents can now carry out attacks in several stages with little human help, which makes hackers faster and lets them reach more targets.",
+    "**South Korea has been hit repeatedly.** Recent attacks have targeted banks and other financial firms, the state utility and the justice ministry. The customs service will ask the country’s spy agency and cybersecurity agency to inspect its systems jointly.",
+    "**If you visited recently.** Wait for an official notice, and be wary of emails or calls that quote your travel details and ask for more. The exact scale of the breach is still being investigated."
+   ],
+   "sources": [
+    {
+     "name": "Free Malaysia Today (AFP)",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers"
+    },
+    {
+     "name": "Reuters (via feeder.co)",
+     "url": "https://feeder.co/hi/discover/4b75daacfb/reuters-com"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "meity-ai-paper",
+   "section": "tech",
+   "time": "Thu, Dec 24",
+   "headline": "India asks the public how it should regulate AI",
+   "gist": "The paper leans against one blanket AI law.",
+   "what": "The IT ministry has published a consultation paper on **how India should regulate artificial intelligence**. People and companies have until January 31 to respond to 26 questions.",
+   "bullets": [
+    "Topics include harms, liability and remedies.",
+    "Moneycontrol says it favours innovation with safeguards.",
+    "A separate paper covers online safety."
+   ],
+   "more": [
+    "**What the 26 questions cover.** The paper is titled \"Regulatory Framework for Artificial Intelligence in India\". Its questions cover risks, existing laws, what companies must do, who is accountable when things go wrong, protection for individuals, and how the rules would be run.",
+    "**A new regulator is not certain.** The ministry says it wants India to allow \"responsible and inclusive\" use of AI while keeping public trust. The paper also looks at improving the rules and institutions that already exist, so a brand-new regulator is not the only option.",
+    "**The second paper: online safety.** A second paper on online harms came out at the same time. The Hindu says it asks about registering VPN services. IT minister Ashwini Vaishnaw said platforms must take responsibility for the services and content they carry.",
+    "**Who will push for what.** Nothing changes yet, because the paper only asks for views. Startups will want light rules, while victims of deepfakes and scams will want quicker remedies."
+   ],
+   "sources": [
+    {
+     "name": "The Hans India (PTI)",
+     "url": "https://www.thehansindia.com/business/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-1155376"
+    },
+    {
+     "name": "Moneycontrol (via feeder.co)",
+     "url": "https://feeder.co/discover/cc03ebb98f/moneycontrol-com"
+    },
+    {
+     "name": "The Hindu (via rss-parrot)",
+     "url": "https://rss-parrot.net/web/feeds/www.thehindu.com.news.national"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "why": "This is the stage when the shape of a law gets decided, and anyone can respond.",
+   "watch": "Comments close January 31"
+  },
+  {
+   "id": "meta-glasses-dutch",
+   "section": "tech",
+   "time": "Thu, Dec 24",
+   "headline": "Dutch court bans Meta's smart glasses over secret filming",
+   "gist": "Meta says it will appeal.",
+   "what": "A court in Amsterdam has **banned the sale of Meta's smart glasses in the Netherlands**. It said the glasses can lead to large-scale invasion of privacy, because people can be filmed without knowing it.",
+   "bullets": [
+    "The ban covers Meta and Dutch shops.",
+    "Fines run up to €100,000 a day.",
+    "Meta cannot train AI on recordings of residents."
+   ],
+   "more": [
+    "**Women were filmed in secret.** The court found it \"sufficiently plausible that the glasses are also used to record others unnoticed\". It cited evidence that hundreds of women had been filmed in secret, and that the images were shared with thousands of people in a Telegram group.",
+    "**The warning light was not enough.** Privacy groups brought the case. Meta argued that a white light shows when the glasses are recording and that users are responsible for how they behave. The court rejected the argument about users. Critics say the light does not warn people well enough.",
+    "**Meta will appeal.** A spokesperson told TechCrunch that the ruling rests on an \"incorrect assessment\" and that the company will appeal. The ban stays a national one for now.",
+    "**Other makers should take note.** Other makers of camera glasses should take note. If a court holds the company responsible, and not only the wearer, a small warning light may no longer be enough. A report by 404 Media says at least two US state attorneys general are looking at always-listening gadgets."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+    },
+    {
+     "name": "ET (via feeder.co)",
+     "url": "https://feeder.co/hi/discover/d4c7fa6eb8/economictimes-indiatimes-com-tech-articlelist-13357270-cms"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "why": "India is now writing its own rules on AI and online harm, and cases like this offer a model.",
+   "since": "The court ruled on Thursday: sales are banned, and Meta will appeal."
+  },
+  {
+   "id": "pilgrim-fy26",
+   "section": "startups",
+   "time": "Today, 12:21 pm",
+   "headline": "Beauty brand Pilgrim grows 69%, and its loss barely moves",
+   "gist": "Revenue is up more than nine times in three years, to ₹691 crore.",
+   "what": "Pilgrim’s revenue rose to **₹691 crore in the year to March 2026**, from ₹408 crore a year earlier. Its loss edged up to ₹73 crore from ₹69 crore, filings show.",
+   "bullets": [
+    "It spent ₹1.12 to earn each rupee.",
+    "It made ₹73 crore of revenue in FY23.",
+    "Cash and bank balances were ₹83 crore."
+   ],
+   "more": [
+    "**Growth without a bigger hole.** Costs rose 59%, to ₹773 crore, more slowly than sales. That is why the loss barely moved while the business became much larger. Buying materials was the biggest single cost, at ₹235 crore.",
+    "**Beyond the app.** The Mumbai company was founded in 2019 by Anurag Kedia. It sells more than 90 skincare, haircare and fragrance products through its own site, online marketplaces, general stores, salons and exports. It claims to reach more than 25,000 pin codes.",
+    "**Who has backed it.** Pilgrim has raised over $50 million. A deal in March 2025 valued it at around ₹3,000 crore, with Vertex Ventures and Fireside Ventures among the investors.",
+    "**A crowded shelf.** India’s beauty market could grow from $27 billion to $39 billion by the 2030 financial year, according to research firm 1Lattice. The filings do not show whether Pilgrim can hold on to buyers once it spends less to win them."
+   ],
+   "sources": [
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017"
+    }
+   ],
+   "angle": "company",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "littl-cashfree",
+   "section": "startups",
+   "time": "Wed, Dec 23",
+   "headline": "An Indian AI assistant can now pay your bills",
+   "gist": "You set the limits. Most people say they still want to approve each payment.",
+   "what": "Littl, an AI assistant made in India, can now **pay bills on its own within limits you set**. It uses a wallet from payments company Cashfree, or UPI.",
+   "bullets": [
+    "It cannot see your card or bank details.",
+    "Electricity and FASTag are the top payments.",
+    "You can stop it at any time."
+   ],
+   "more": [
+    "**Setting it up.** You connect Cashfree, confirm with a one-time password and write the rules: bills only, a monthly cap, a maximum number of payments and an end date. If a payment fails, the money returns to the wallet. The companies say users are never charged twice.",
+    "**Who is behind it.** Littl’s founder is Aprameya Radhakrishna. “The whole idea behind Littl is to take cognitive load off you,” he says. Close to half of those who have paid through it have set up a repeating payment.",
+    "**Trust is the hurdle.** In surveys this year, 27% of people said they would let an AI pay regular bills. But 59% still want to approve every purchase. Mastercard says only about 0.4% of online shopping worldwide goes through such agents today.",
+    "**Forecasts run far ahead.** McKinsey expects between $3 trillion and $5 trillion by 2030. Juniper Research puts this year’s figure at $8 billion."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/cashfree-littl-bringing-agentic-payments-indian-households"
+    }
+   ],
+   "angle": "product",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "pratilipi-story",
+   "section": "startups",
+   "time": "Wed, Dec 9",
+   "headline": "How Pratilipi turned online fiction into six businesses",
+   "gist": "More than 20 lakh people a day read stories by 7.2 lakh writers.",
+   "what": "Storytelling platform Pratilipi now spans **fiction, comics, audio, podcasts, books and licensing**. It expects to turn profitable from January and is preparing to list on the stock market.",
+   "bullets": [
+    "It carries stories in 12 languages.",
+    "About 5 lakh users pay ₹150 a month.",
+    "Women are 70% of readers, up from 40%."
+   ],
+   "more": [
+    "**“YouTube, but fiction.”** That is how co-founder Ranjeet Pratap Singh describes it, with long stories in place of long videos. The company began in 2014 and hosts 2.1 crore stories. It now also owns IVM Podcasts and the publisher Westland Books.",
+    "**Stories that travel.** Its writers’ work has been licensed for nine television shows and more than 150 micro-dramas, the short serials made for phones.",
+    "**AI does the first draft.** An in-house tool helps adapt stories to new languages, with an editor in charge. A comic chapter that took eight days by hand now takes about five hours, the company says.",
+    "**A humbler price tag.** Its $20 million Series E round valued Pratilipi at $100 million, down from $265 million in 2021. It has raised $80 million in all. Overseas sales are 6% to 7% of revenue, and Singh wants the US alone to bring in at least 20% in the 2028 financial year."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/pratilipi-storytelling-platform-regional-languages-ipo"
+    }
+   ],
+   "angle": "company",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "ev-beyond-sales",
+   "section": "startups",
+   "time": "Thu, Dec 24",
+   "headline": "Why electric vehicle makers want to sell you subscriptions",
+   "gist": "Ather already earns 15% of its revenue from things other than scooters.",
+   "what": "India’s electric vehicle companies are looking for **income that continues after the sale**, through software, charging and battery rental. Ather is furthest along, with 15% of revenue from such sources.",
+   "bullets": [
+    "Over 90% of Ather buyers take its paid software pack.",
+    "A battery is 35% to 40% of an EV’s cost.",
+    "Yulu wants 2 lakh vehicles in two years."
+   ],
+   "more": [
+    "**The scooter is the start.** Ather’s share from products and services was 12% a year earlier. Its AtherStack Pro software pack brings in more than half of that money. The company also runs a fast-charging network and offers a 10-year battery warranty, built on its data about how batteries age.",
+    "**Renting the battery.** JSW MG Motor sells the Windsor for less by leaving the battery out and charging for each kilometre. The rate has risen from ₹3.50 to ₹4.30 on standard models. The company says 12% to 15% of its electric buyers choose this, but across the market it is only 2% to 3%.",
+    "**Yulu shows another model.** It earns over 90% of its revenue from vehicles used to move goods and services.",
+    "**The question for buyers.** A cheaper sticker price can hide a monthly bill. Add up the software, battery and charging costs over the years you plan to keep the vehicle."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales"
+    }
+   ],
+   "angle": "trend",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "parkobot",
+   "section": "startups",
+   "time": "Fri, Dec 11",
+   "headline": "A Kolkata startup rents out your empty parking spot",
+   "gist": "A battery-run barrier guards the space, and drivers book it by the hour.",
+   "what": "Parkobot lets people **list unused private parking spaces and earn from them**. Founder Amrit Choudhury calls it “the Airbnb of private parking spaces”, and about 3,000 are live.",
+   "bullets": [
+    "Hourly rates run from ₹10 to ₹99.",
+    "The barrier costs ₹10,000 to ₹25,000.",
+    "Kolkata has over 1,500 of the listed spaces."
+   ],
+   "more": [
+    "**How it works.** The owner fixes a small robotic barrier to the ground with three fasteners. A driver books through the app, and the barrier responds over Bluetooth, so it does not need the internet. The batteries last six months or more. Owners can also list a space without the hardware and handle arrivals themselves.",
+    "**The idea behind it.** Choudhury argues that cities are not short of parking. The trouble, he says, is how private spaces are used.",
+    "**Offices are the bigger prize.** The company says about 60,000 more spaces are on the way, and 40,000 of them are in tech parks. It already operates in Guwahati and is expanding to Bengaluru, Chennai, Mumbai, Delhi and Hyderabad.",
+    "**A gap you could ride through.** A motorbike can squeeze in beside the barrier. A version for two-wheelers is being developed. The company was founded in 2023 and raised ₹2.09 crore in July 2025."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/parkobot-rent-private-parking-spaces-robotic-barrier-app-kolkata"
+    }
+   ],
+   "angle": "product",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "trump-offshoring-review",
+   "section": "jobs",
+   "time": "Wed, Dec 23",
+   "headline": "Trump orders a review of office jobs moved abroad",
+   "gist": "The target is global capability centres, the back offices that big companies run abroad.",
+   "what": "President Trump has ordered **a review of white-collar jobs that US companies move abroad**. It focuses on global capability centres (GCCs), the offices where big companies run work such as finance and technology from another country, and India has more than 2,100 of them.",
+   "bullets": [
+    "The first report is due by February 6.",
+    "A second looks at curbs on federal contractors, by March 23.",
+    "Indian centres earned $98.4 billion last year."
+   ],
+   "more": [
+    "**Two reports, 45 and 90 days.** The White House economic council has 45 days to work out how many jobs have moved, why, and what it cost American workers. A separate 90-day review will ask whether companies with government contracts can be discouraged or stopped from sending work abroad. That could lead to an executive order.",
+    "**Why one grocer is named.** The memo names one company, the grocer Kroger. It is cutting about 3,000 office jobs over three years, and some staff were asked to train their replacements, some of whom would work in India. A job advert showed that Kroger is setting up a finance team in Bengaluru.",
+    "**How much of this work sits in India.** Nasscom and Zinnov count 2,117 centres in India with 23.6 lakh staff. The White House counts about 1,800 US-owned centres worldwide, up 27% in four years. India exported $221.4 billion of software services last year, and 54% went to the US.",
+    "**Nothing is banned yet.** The memo does not mention India, set a tax or fix a limit. For now it only asks questions, and the first answers are due by February 6."
+   ],
+   "sources": [
+    {
+     "name": "Open Magazine",
+     "url": "https://openthemagazine.com/business/explained-trump-wants-white-collar-jobs-back-in-the-us-what-does-it-mean-for-indias-236-lakh-gcc-workers"
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/trump-targets-white-collar-job-offshoring-is-indias-booming-gcc-sector-at-risk"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "why": "Work at these centres is a big part of India's tech job market. Some companies could hold back on new ones until they know the outcome.",
+   "watch": "First report due by February 6"
+  },
+  {
+   "id": "accenture-iit-ministry",
+   "section": "jobs",
+   "time": "Today, 11:06 am",
+   "headline": "Government asks IITs about job offers Accenture took back",
+   "gist": "Roughly 80 students at more than ten institutes lost their offers.",
+   "what": "The education ministry has asked every IIT for details of **job offers withdrawn by Accenture**. The company pulled back about 80 offers, alleging that students used unfair means in its online test.",
+   "bullets": [
+    "Most had been picked for one engineering role.",
+    "Accenture made over 1,000 campus offers in all.",
+    "The IIT Council is expected to discuss it."
+   ],
+   "more": [
+    "**What went wrong.** The “regret letters” came just days after the results. Students and placement offices complained that the evidence was unclear, and several IITs have set up committees and asked Accenture for proof.",
+    "**What the directors say.** One said a small number of students had allegedly used AI and digital communication tools in the exam. Another said the institute was still waiting for clear evidence, and that it has barred students from placements in the past when cheating was proved.",
+    "**Why the ministry stepped in.** It does not normally oversee campus hiring. Officials acted out of concern for the institutes’ reputation, according to The Economic Times, which first reported the letter. The education minister chairs the council that will take it up.",
+    "**The bigger problem.** Online tests are easy to run at scale and, with AI tools within reach, hard to trust. The row turns on what counts as proof, and the reports so far do not say what evidence Accenture has shared."
+   ],
+   "sources": [
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/education/accenture-iit-placement-row-education-ministry-seeks-details-of-withdrawn-job-offers-4267231"
+    }
+   ],
+   "reportedBy": "The Economic Times",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "job-incentives-20-lakh",
+   "section": "jobs",
+   "time": "Today, 11:30 am",
+   "headline": "Nearly 20 lakh first-time workers have received the government’s job bonus",
+   "gist": "Employers have received far more than the new workers have.",
+   "what": "About **19.84 lakh first-time employees** have been paid ₹1,120 crore under the government’s job incentive scheme. Employers received ₹4,051 crore for creating new jobs, data presented in the Rajya Sabha shows.",
+   "bullets": [
+    "1.1 lakh businesses have been paid.",
+    "The scheme’s budget is ₹99,446 crore.",
+    "Registration closes on July 31, 2027."
+   ],
+   "more": [
+    "**Two halves of one scheme.** The first part pays people entering formal work for the first time. The second pays companies that add jobs, with a special focus on manufacturing. It is called the Pradhan Mantri Viksit Bharat Rojgar Yojana and began on August 15, 2025.",
+    "**A long way from the target.** The plan is to reach 1.92 crore new employees and support about 2.59 crore extra jobs. So the number of workers paid so far is roughly a tenth of the goal. About 5% of the money has gone out, with seven months left to register.",
+    "**Worth checking if you qualify.** The labour ministry runs a portal with the rules and answers to common questions. Officials from the provident fund and state insurance offices are holding workshops for employers.",
+    "**What the figures leave out.** They count payments. They do not show how many of these jobs would have been created anyway, or how many people stayed in them."
+   ],
+   "sources": [
+    {
+     "name": "Asianet Newsable (ANI)",
+     "url": "https://newsable.asianetnews.com/business/nearly-20-lakh-first-time-employees-benefit-from-new-employment-scheme-articleshow-fhaixad"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "neet-pg-cutoff",
+   "section": "notable",
+   "time": "Today, 1:33 pm",
+   "headline": "Medical PG cut-off may drop as 20,000 seats lie empty",
+   "gist": "The third round of counselling is on hold until the government decides.",
+   "what": "The government is considering a **lower qualifying mark for NEET-PG**, the entrance test for postgraduate medical courses. Nearly 20,000 seats are vacant in government and private colleges.",
+   "bullets": [
+    "The usual bar is the 50th percentile.",
+    "Surgery and paediatrics seats are among those empty.",
+    "The decision is likely soon, sources say."
+   ],
+   "more": [
+    "**Where the seats are.** About 12,000 are in the all-India quota and 8,000 in the state quota. Even sought-after fields such as general medicine, anaesthesia and obstetrics have places left.",
+    "**This happens almost every year.** The bar for general candidates fell to the 35th percentile in 2021 and the 25th in 2022, and to zero for everyone in 2023. In January this year, general candidates needed only the 7th percentile, or 103 marks out of 800, for the 2025 exam.",
+    "**Why nobody takes them.** Experts blame high fees at private colleges, doubts about the quality of training and the length of the courses. They also point to compulsory service bonds, which range from ₹10 lakh to ₹1.5 crore.",
+    "**Until it is official.** The National Medical Commission has drafted the proposal with the health ministry. As recently as December 3 the counselling committee called reports of a cut false, so candidates should rely only on its notices."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard (PTI)",
+     "url": "https://www.business-standard.com/amp/education/news/govt-weighs-lowering-neet-pg-qualifying-percentile-as-20k-seats-lie-vacant-126122500278_1.html"
+    },
+    {
+     "name": "ShikshaMed",
+     "url": "https://shikshamed.com/neet-pg-2026-cut-off-reduction-mcc-notice/"
+    }
+   ],
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "us-christmas-storm",
+   "section": "notable",
+   "time": "Today",
+   "headline": "Storm delays over 7,400 US flights on Christmas Eve",
+   "gist": "It struck in the busiest US holiday air season in 20 years.",
+   "what": "A winter storm **delayed more than 7,400 US flights and cancelled 749** on Thursday. More than 195,000 electricity customers lost power, with Maine the worst hit.",
+   "bullets": [
+    "New Jersey declared a state of emergency.",
+    "Flood warnings covered New York City.",
+    "Airlines are waiving change fees."
+   ],
+   "more": [
+    "**A scare on the runway.** A Delta aircraft slid off a snowy runway at Minneapolis–St Paul. Passengers got off and were taken to the terminal by bus, and no injuries were reported.",
+    "**The roads were worse.** Minnesota’s state police counted one fatal crash, 290 vehicles off the road and 20 crashed trucks over 41 hours of peak travel.",
+    "**So many people were moving.** Nearly 50,000 flights were scheduled for Wednesday alone, and more than 305,000 between December 21 and 27, according to Transportation Secretary Sean Duffy.",
+    "**The forecast.** The National Weather Service said heavy snow, wind, rain and flooding would affect the Great Lakes and the eastern states through Christmas. Forecasters expected Christmas Day itself to look clearer. Connecticut was the second worst hit by the power cuts, after Maine. If you or your family have a connection through New York this weekend, check it before leaving."
+   ],
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled"
+    },
+    {
+     "name": "BBC (via feeder.co)",
+     "url": "https://feeder.co/hi/discover/005c4382e0/bbc-co-uk-news-world"
+    }
+   ],
+   "since": "The storm delayed more than 7,400 flights on Thursday and cut power to over 195,000 customers.",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "iss-spacewalk",
+   "section": "notable",
+   "time": "Thu, Dec 24",
+   "headline": "Christmas Eve spacewalk to fix space station cooling hits a snag",
+   "gist": "A stuck connector slowed two astronauts; another walk is planned for Saturday.",
+   "what": "Two astronauts went outside the International Space Station on Thursday to begin **replacing a failed cooling pump**. A stubborn connector on a coolant line held up the work, the BBC reported.",
+   "bullets": [
+    "The pump failed on Monday.",
+    "The station is down to one cooling loop.",
+    "The old pump weighs 780 pounds on Earth."
+   ],
+   "more": [
+    "**Two astronauts, two walks.** NASA's Anil Menon and Canada's Joshua Kutryk started at 7:22 am US Eastern time. The first walk was meant to unhook power, data and ammonia lines from the dead pump. On Saturday, they are due to take it out and fit a spare that is already stored outside.",
+    "**How the pump failed.** The station normally uses two loops of ammonia to carry heat from its electronics to radiators. On Monday one pump stopped suddenly and tripped a circuit breaker. Engineers could not restart it. Similar repairs took three spacewalks in 2010 and two in 2013.",
+    "**How serious is it?** Some equipment has to be switched off to stop overheating. If the second loop also failed, the crew could have to shut most of the American side and might return to Earth early. NASA is not calling it an emergency, but it is treating the job as urgent.",
+    "**The crew is safe for now.** The crew is safe while the second loop works. Menon has now done several of these trips and had over 33 hours outside before this one, so the repair is in experienced hands."
+   ],
+   "sources": [
+    {
+     "name": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
+    },
+    {
+     "name": "BBC (via feeder.co)",
+     "url": "https://feeder.co/hi/discover/005c4382e0/bbc-co-uk-news-world"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "watch": "Second spacewalk on Saturday, December 26"
+  },
+  {
+   "id": "social-king-film",
+   "section": "social",
+   "time": "Today",
+   "headline": "King takes ₹49 crore on day one, and the arguments continue",
+   "gist": "Early estimates make it Shah Rukh Khan’s third-biggest opening.",
+   "what": "Shah Rukh Khan’s King earned about **₹49.25 crore net in India on its first day**, trade site Sacnilk estimates. Viewers on X remain split between the action and the story.",
+   "bullets": [
+    "Worldwide, it made about ₹99 crore.",
+    "Jawan and Pathaan opened bigger.",
+    "Saturday’s advance sales are over ₹16 crore."
+   ],
+   "more": [
+    "**Where the money came from.** Hindi shows brought in 98% of the Indian total. Telugu and Tamil versions added about ₹1 crore between them. Overseas audiences contributed roughly ₹40 crore, which is 40% of the worldwide figure.",
+    "**What people are saying.** Fans are sharing Khan’s entry scene, the action and the music. Others say the story loses pace as it goes on. Mint’s review said the film “runs out of juice”. Suhana Khan’s first big-screen role has divided viewers as well.",
+    "**It is squeezing out Hollywood.** Avengers: Doomsday has earned ₹500 crore but lost 10,000 screens to King, according to The Indian Express.",
+    "**Treat the figures as estimates.** Sacnilk compiles them from several sources, and producers often announce different numbers. The film had 18,232 shows on Thursday and filled about 45% of the seats, so the Christmas weekend is the real test."
+   ],
+   "sources": [
+    {
+     "name": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_2"
+    },
+    {
+     "name": "The Indian Express (via rss-parrot)",
+     "url": "https://rss-parrot.net/u/indianexpress.com"
+    },
+    {
+     "name": "Mint (via feeder.co)",
+     "url": "https://feeder.co/hi/discover/945a0f603b/livemint-com"
+    },
+    {
+     "name": "The Pioneer",
+     "url": "https://dailypioneer.com/entertainment/shah-rukh-khan-king-day-1-box-office-collection-reviews"
+    }
+   ],
+   "platform": "X, India",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "social-kerala-teacher",
+   "section": "social",
+   "time": "Today",
+   "headline": "Kerala teacher takes the wheel when the school bus driver feels dizzy",
+   "gist": "She had recently trained to drive heavy vehicles.",
+   "what": "A teacher in Kerala is winning praise online after she **drove a school bus full of children** when its driver fell ill. A video of her at the wheel has spread widely.",
+   "bullets": [
+    "It happened at Nilambur in Malappuram district.",
+    "Every student and teacher got home safely.",
+    "A post on X says she holds a heavy vehicle licence."
+   ],
+   "more": [
+    "**What happened.** The group was on its way to visit students’ homes at the start of the Christmas holidays. The driver began to slow down and told the teachers that he felt dizzy. Baby, who teaches at the PMSA UP School in Ramamkuthu, asked if she could take over.",
+    "**Nervous at first.** She followed the driver’s instructions and grew more comfortable as she went. She then dropped off all the students and teachers.",
+    "**She was better prepared than most.** A post on X names her as Baby Shaji. It says she had recently finished heavy vehicle training at the state transport corporation’s driving school in Nilambur and earned her licence.",
+    "**The other side of the debate.** The Indian Express reports that the clip has also set off an argument about safety. It calls her the headmistress, while other reports say teacher."
+   ],
+   "sources": [
+    {
+     "name": "Kalinga TV",
+     "url": "https://kalingatv.com/offbeat/kerala-teacher-takes-over-school-bus-after-driver-feels-dizzy/"
+    },
+    {
+     "name": "The Indian Express (via rss-parrot)",
+     "url": "https://rss-parrot.net/u/indianexpress.com"
+    }
+   ],
+   "platform": "X, India",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "social-trainradar",
+   "section": "social",
+   "time": "Thu, Dec 24",
+   "headline": "A live map of India's trains, built in a day, goes viral",
+   "gist": "Think of Flightradar24, but for trains.",
+   "what": "It took Sarthak Aggarwal about a day to build. Four days after launch, **TrainRadar had drawn 8.5 lakh visits**.",
+   "bullets": [
+    "It covers 12,411 train services.",
+    "It maps 8,414 stations.",
+    "The launch post got over 14,000 likes."
+   ],
+   "more": [
+    "**Like Flightradar24, for trains.** Flightradar24 plots aircraft on a live map. This does the same for the Indian railway network. Aggarwal made it as a personal project and launched it on December 17.",
+    "**A side project.** Aggarwal is co-founder and technology head of Decawork, a startup that sells AI tools to companies and is backed by the American accelerator Y Combinator. The train map is separate from that business.",
+    "**One post did most of the work.** The idea is easy to understand, and millions of Indians use trains. The launch post on X did most of the work, with more than 14,000 likes. YourStory featured it in Thursday's startup roundup.",
+    "**The open question.** The report did not say where the train data comes from, or whether there are plans to earn money from it. A single developer can now build in a day something that reaches lakhs of people within a week. Keeping it running, and accurate, is the harder part."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026"
+    }
+   ],
+   "addedAt": "2026-12-25T07:15:00+05:30",
+   "platform": "X, India"
+  },
+  {
+   "id": "deep-row-iphone-talent",
+   "section": "deep",
+   "time": "Dec 14",
+   "headline": "The tug of war over the people who build India’s iPhones",
+   "gist": "Tata and Foxconn make the same phone for the same client, and keep hiring each other’s workers.",
+   "what": "A former HR executive at Tata Electronics sums it up: they **“hire people left and right and lose people left and right”**. Apple’s move from China to India has set its two main manufacturers fighting over a small pool of skilled workers.",
+   "bullets": [
+    "Tata has offered raises of up to 70%.",
+    "Foxconn offers up to 40% to those who return.",
+    "Tata loses 6% to 7% of its staff a month."
+   ],
+   "more": [
+    "When Tata began assembling iPhones in 2024, it had a problem that money alone could not fix. Foxconn had been doing the work for years, and its people knew how. Tata’s first attempts struggled, the former executive told Rest of World, because it did not hire from its rival.",
+    "So it started to. Workers were drawn from Chennai to Tata’s plant in Hosur with big raises and permanent jobs in place of contracts. Three people who spoke to the site said at least 40% of Tata’s current staff and technicians came from Foxconn. One woman who repairs and tests phones said half of her team’s leaders did.",
+    "Then the traffic began to run both ways. Foxconn offered raises to engineers willing to come back. Tata offered general managers bonuses of up to ₹5 lakh if they stayed for a year. “It is easy for workers to move,” said a former production manager, because both companies serve the same customer.",
+    "**The knowledge that cannot be bought.** Amit Basole, an economist at Azim Premji University, says the contest shows how hard it is to move an industry. Government incentives and capital can put up a factory quickly. They cannot create what he calls tacit knowledge, the feel for the work that Chinese managers built over decades.",
+    "The churn has a cost. A senior Tata employee said the constant movement of engineers is delaying shipments. A normal rate of departures would be about 2% a month, a third of what Tata is said to see. Both companies are still hiring, and each recruitment drive loses several of its new people and pushes salaries up across the Chennai cluster. Foxconn did not respond to the site’s questions, and Tata declined to comment."
+   ],
+   "sources": [
+    {
+     "name": "Rest of World",
+     "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/"
+    }
+   ],
+   "kind": "Company story",
+   "paywall": false,
+   "stat": {
+    "value": "40%+",
+    "label": "of Tata’s staff came from Foxconn, workers say"
+   },
+   "quote": {
+    "text": "It is easy for workers to move [between firms] as both cater to the same client.",
+    "by": "Former production manager, Tata Electronics"
+   },
+   "top": true,
+   "rank": 10,
+   "must": "At least **40% of Tata’s iPhone staff** came from Foxconn, workers say. Inside the fight.",
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "deep-bs-study-abroad",
+   "section": "deep",
+   "time": "Dec 22",
+   "headline": "The year Indian students stopped dreaming and started calculating",
+   "gist": "Going abroad to study has fallen by almost a third in two years.",
+   "what": "In 2023, about 9.08 lakh Indians left to study overseas. **By 2025 it was 6.26 lakh.** Students have not given up on foreign degrees, but they now treat them like an investment that has to pay back.",
+   "bullets": [
+    "Britain will cut its post-study visa to 18 months.",
+    "Canada has capped study permits.",
+    "Germany had 69,816 Indian students, up 17.5%."
+   ],
+   "more": [
+    "For years the path was familiar. Pick a well-ranked university in Canada, Britain, Australia or the US, find a job afterwards, and hope for permanent residency. In 2026, Business Standard reports, each step of that plan became less certain.",
+    "Canada limited study permits and tightened the rules on who can work after graduating. Australia began to look harder at student visas. Britain restricted dependants, and from January 2027 graduates will be able to stay for 18 months to work, down from two years. In the US, the worry is visa processing and what comes after the degree.",
+    "Fees rose and currencies swung at the same time. “Studying abroad remains a valuable investment, but it is becoming a more considered one,” says Stephen Roach of OneStep Global, whose firm cited the government’s figures.",
+    "**The map is being redrawn.** Germany, France, Ireland and Italy are drawing students with lower costs, specialised courses and job prospects. Arnav Kumar, co-founder of the study-abroad company Leap, says 80% of the students who discussed Britain also asked about another country, most often Germany or Ireland. The first question used to be where to go. Now it is what the time after the degree will give them.",
+    "Families are doing the sums on rent, insurance and flights, and on how long a realistic salary would take to repay it all. Some of those sums end at home. Roach argues that coming back to India should be seen as a proper career path and not as a fallback. The people quoted here sell services to students, so they have a stake in the answer. The fall in numbers suggests that many families have already reached their own."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/immigration/study-abroad-in-2026-indians-put-jobs-costs-and-visa-certainty-first-126122200471_1.html"
+    }
+   ],
+   "kind": "Trend",
+   "paywall": false,
+   "stat": {
+    "value": "−31%",
+    "label": "Indians leaving to study abroad, 2023 to 2025"
+   },
+   "quote": {
+    "text": "What matters is whether that time helps you gain the experience you need.",
+    "by": "Arnav Kumar, co-founder, Leap"
+   },
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "deep-row-character-ai",
+   "section": "deep",
+   "time": "Dec 4",
+   "headline": "You told a chatbot your secrets. Now it is being sold.",
+   "gist": "Character.AI’s bankruptcy auction would hand private chats to a brand-new company.",
+   "what": "People have used Character.AI as a therapist, a friend and a boyfriend. Now the company is bankrupt, and **a sale awaiting a judge’s approval would transfer those chats** to a new owner, along with profile names and IP addresses.",
+   "bullets": [
+    "The price is $32 million in cash, plus other terms.",
+    "The app has over 5 crore downloads.",
+    "42 US attorneys general object to the sale."
+   ],
+   "more": [
+    "The buyer is called Smirks and Pangs Acquisition. It is a new company backed by a New York investment firm, Octave Advisors, and it says it will keep the platform running. Disney has separately won a bid for some intellectual property, for $20 million.",
+    "Character Technologies, which makes the app, insists that this is “not a sale of user data to a data buyer”. It says accounts belonging to under-18s are excluded. The attorneys general argue that handing over the rest breaks the promises in the app’s own terms of service.",
+    "More than half of the downloads came from Asia, Africa and Latin America. Rest of World, writing on December 4, found no government that had publicly objected. Confidence Osein of Internet Safe Kids Africa says children there turn to the app in moments of crisis and loneliness, and that some form intimate bonds with the bots. The company and Google have already settled five lawsuits over alleged harm to users, including minors.",
+    "**An old kind of deal.** Ulises Mejias, a communication professor in New York state, compares it to colonial powers selling territory without asking the people who lived there. In the 1800s, Denmark sold its Indian settlements to Britain in just that way.",
+    "India has few protections when sensitive data is sold abroad, says Anita Gurumurthy of the non-profit IT for Change. Kenya, Nigeria and South Africa have strong laws, but enforcing them is harder. She wants Indian law to require a warning before any transfer, and a chance to erase your data first. For now, users have little say in who gets to read what they typed, and no share of the money."
+   ],
+   "sources": [
+    {
+     "name": "Rest of World",
+     "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/"
+    }
+   ],
+   "kind": "Tech and AI",
+   "paywall": false,
+   "stat": {
+    "value": "$32M",
+    "label": "cash price for the app and its chats"
+   },
+   "quote": {
+    "text": "When extractivism is normalized, the intimate, the sacred, the human – all are devalued,",
+    "by": "Anita Gurumurthy, executive director, IT for Change"
+   },
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "deep-quanta-snow-flies",
+   "section": "deep",
+   "time": "Dec 4",
+   "headline": "The insect that runs across snow when it should be dead",
+   "gist": "Most insects sleep through winter. The snow fly prefers it below zero.",
+   "what": "In the early 2000s, Marco Gallio was skiing across northern Sweden when he saw **tiny black specks running over the snow**. They were snow flies, and the neurobiologist wanted to know how they stay alive.",
+   "bullets": [
+    "They keep moving down to about −8°C.",
+    "They shed a frozen leg to stop ice spreading.",
+    "Their antifreeze genes resemble those of Antarctic fish."
+   ],
+   "more": [
+    "Cold kills insects because of ice. Crystals grow inside the body, tear through cell walls and burst them. So most species shut down for the winter. “They should be dead, by all accounts,” says Marcus Stensmyr, a geneticist at Lund University in Sweden, of the snow fly.",
+    "Other insects have extreme ways of coping. The larvae of the emerald ash borer fill their blood with glycerol, a natural antifreeze, and can survive −52°C in Winnipeg. An Antarctic midge gives up about 70% of its water. An Alaskan beetle larva goes further: the water left in its body turns to something like glass. It can be frozen, warmed up and still live. “It’s like something out of a horror movie,” says physicist Chris Benmore.",
+    "But all of those animals lie still. **The snow fly keeps walking**, and given a choice it picks temperatures below zero. When one of its legs freezes, it cuts the leg off before the ice can reach the rest of its body.",
+    "Gallio, Stensmyr and their colleagues read the fly’s DNA and used an AI tool, AlphaFold, to work out what its proteins look like. They found several that resemble the antifreeze in Antarctic fish. Insect versions can be up to 100 times more potent. The fly may also feel the cold less, because a key warning sensor in its cells is about 35 times less sensitive than ours.",
+    "Then came the test. The team put the snow fly’s antifreeze genes into ordinary fruit flies, and those flies survived freezing temperatures better. Not everyone is convinced. Critics such as Katie Marshall say the claims still need direct testing. John Tuthill of the University of Washington argues that the snow fly is no more cold-tolerant than other insects. Its real trick may be the one Gallio noticed from his skis, which is that it does not stop."
+   ],
+   "sources": [
+    {
+     "name": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
+    }
+   ],
+   "kind": "Wildcard",
+   "paywall": false,
+   "stat": {
+    "value": "−8°C",
+    "label": "roughly when a snow fly finally freezes"
+   },
+   "quote": {
+    "text": "They should be dead, by all accounts.",
+    "by": "Marcus Stensmyr, geneticist, Lund University"
+   },
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  },
+  {
+   "id": "deep-ys-asha-kalyani",
+   "section": "deep",
+   "time": "Dec 24",
+   "headline": "The health worker who asks husbands to go first",
+   "gist": "In a village in Uttar Pradesh, Kalyani talks to men about vasectomy.",
+   "what": "Kalyani, 45, is a community health worker in Pakkekuan, a village in Bahraich district. Family planning advice there has traditionally been aimed at women. **She decided to start asking the men.**",
+   "bullets": [
+    "She has persuaded nine men in two years.",
+    "She has advised about 200 couples.",
+    "She has done the job since 2006."
+   ],
+   "more": [
+    "A post for an ASHA, the village health workers who link families to the public health system, opened up in 2006, and a local nurse named Gyanmati encouraged her to apply. For years the work was pregnancies, births and vaccinations. Counselling pregnant women taught her about anaemia and the precautions they needed.",
+    "In 2023 she joined Umeed, a programme run by the Population Foundation of India with the state government in more than 6,000 villages. The training covered contraceptives and their side effects. It also made something plain. Women were the ones using contraception, and they often needed their husbands’ permission to do it.",
+    "The men, she found, hardly knew that a simple procedure existed for them. Those who did were afraid it would leave them weak or end their sex lives. With her husband’s support, Kalyani began to talk to them, first one by one and then together with their wives. “I explain that there will be no incision and no stitches,” she says of the no-scalpel vasectomy.",
+    "**They did not all welcome it.** Some villagers criticised her for roaming around. She says the same people now greet her with respect. A travelling van campaign on spacing births helped too, by making the subject easier to raise in public.",
+    "Nine men in two years is a small number, and YourStory notes that few men choose the operation even now. Kalyani keeps going. After twenty years, she says, one phone call is enough to get something done anywhere in the district. She hopes more men will step forward, and her message to them has not changed: “Family planning is the responsibility of both partners.”"
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/herstory/2026/12/how-this-asha-worker-is-getting-men-to-take-responsibility-for-family-planning"
+    }
+   ],
+   "kind": "World",
+   "paywall": false,
+   "stat": {
+    "value": "9 men",
+    "label": "persuaded to have a vasectomy in two years"
+   },
+   "quote": {
+    "text": "A woman cannot adopt a contraceptive method without her husband’s permission.",
+    "by": "Kalyani, ASHA worker, Bahraich"
+   },
+   "addedAt": "2026-12-25T14:41:00+05:30"
+  }
+ ],
+ "glossary": {
+  "Repo rate": "The interest rate at which the RBI lends to banks; it guides loan and deposit rates.",
+  "Core inflation": "Price rises without the items that swing most, such as food and energy.",
+  "Settlement price": "The official closing price of a futures contract, such as Brent crude, for the day.",
+  "Offer for sale": "The part of an IPO where existing owners sell shares; the money goes to them, not the company.",
+  "GCC": "Global capability centre: an office a foreign company runs, often in India, for its own technology, finance or support work.",
+  "Rare earths": "A group of metals needed for magnets, electronics and defence gear; China dominates the supply.",
+  "Interoperability": "Letting different apps work with each other, so a message sent from one can arrive in another.",
+  "VPN": "Virtual private network: a service that hides your location and scrambles your internet traffic.",
+  "Red Notice": "A request from Interpol asking police worldwide to find and hold a wanted person.",
+  "Private member’s bill": "A bill brought by an individual MP and not by the government.",
+  "Percentile": "Your rank out of 100: the 50th percentile means you did better than half the people who took the test.",
+  "Attrition": "The share of staff who leave a company in a given period.",
+  "Article 142": "The part of the Constitution that lets the Supreme Court pass any order needed for complete justice in a case."
+ },
+ "explainers": [
+  {
+   "id": "x-rbi-inflation",
+   "title": "India's inflation fight",
+   "dek": "Inflation is above the RBI's 6% ceiling for a second month, so rates are going up again.",
+   "storyIds": [
+    "rbi-bulletin-dec",
+    "rupee-dec24",
+    "sensex-dec24"
+   ],
+   "timeline": [
+    {
+     "when": "Thu, Dec 17",
+     "what": "Bank cash deficit hits **₹2.85 lakh crore**, the widest since January 2025; RBI injects ₹75,004 crore via a 14-day repo."
+    },
+    {
+     "when": "Fri, Dec 18",
+     "what": "Net direct tax up **12.16% to ₹19.07 lakh crore**; rupee steady near 92.27; Nifty snaps a three-day fall on a PSU-bank FDI plan."
+    },
+    {
+     "when": "Sat, Dec 19",
+     "what": "Forex reserves rise **$3.45 billion to $702 billion**; RBI governor asks banks to resolve cyber-fraud complaints on time."
+    },
+    {
+     "when": "Mon, Dec 21",
+     "what": "MPC minutes show a **5–1 vote** for the 50 bp hike; bank cash deficit near ₹2.85 lakh crore keeps one-year CD rates at 2018 highs."
+    },
+    {
+     "when": "Tue, Dec 22",
+     "what": "Bank cash deficit passes **₹3 lakh crore**; RBI offers ₹1.25 lakh crore for 28 days. The Centre seeks ₹1.10 lakh crore of extra spending."
+    },
+    {
+     "when": "Wed, Dec 23",
+     "what": "Banks take only **41%** of the RBI's 28-day cash offer; the Lok Sabha clears ₹1.10 lakh crore of extra spending; the rupee falls a fifth day to 92.79."
+    },
+    {
+     "when": "Thu, Dec 24",
+     "what": "The RBI takes just **₹3,625 crore** of a planned ₹23,000 crore in T-bills as investors ask for more; the rupee falls a sixth day to 92.83."
+    },
+    {
+     "when": "Fri, Dec 25",
+     "what": "The RBI's bulletin calls inflation **\"more entrenched\"** with retail prices up 6.17%; the rupee ends at 93.00 and the Sensex falls 786 points."
+    }
+   ],
+   "next": "Whether year-end government spending eases the cash shortage; next RBI policy Feb 3–5.",
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html"
+    },
+    {
+     "name": "Policy Circle",
+     "url": "https://www.policycircle.org/economy/banking-liquidity-deficit-rbi/"
+    },
+    {
+     "name": "Free Press Kashmir (PTI)",
+     "url": "https://freepresskashmir.news/2026/12/24/indian-rupee-closes-at-93-against-dollar-as-markets-weaken/"
+    },
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://business-standard.com/amp/finance/news/rbi-rejects-bids-for-two-t-bills-as-liquidity-crunch-pushes-yields-higher-126122301119_1.html"
+    },
+    {
+     "name": "The Pioneer (PTI)",
+     "url": "https://dailypioneer.com/business/rupee-ends-1-paisa-lower-at-9283-against-us-dollar"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/govt-collects-1-24-trillion-in-petroleum-excise-duty-in-april-october-126122300423_1.html"
+    },
+    {
+     "name": "bne IntelliNews",
+     "url": "https://www.intellinews.com/indias-banks-swing-from-cash-glut-to-cash-squeeze-in-three-months/"
+    },
+    {
+     "name": "Daily Excelsior (PTI)",
+     "url": "https://www.dailyexcelsior.com/ls-passes-supplementary-demands-for-grants-authorising-govt-to-spend-additional-rs-1-10-lakh-cr"
+    },
+    {
+     "name": "Upstox (PTI)",
+     "url": "https://upstox.com/news/market-news/latest-updates/rupee-vs-dollar-dec-22-domestic-currency-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79/article-205466/"
+    }
+   ]
+  },
+  {
+   "id": "x-ai-selloff",
+   "title": "What is moving AI stocks",
+   "dek": "Bad news for AI hardware sank the sector; a rebound since mid-December now faces new US chip curbs.",
+   "storyIds": [
+    "chip-controls",
+    "us-china-truce",
+    "us-stocks-dec24"
+   ],
+   "timeline": [
+    {
+     "when": "Thu, Dec 17",
+     "what": "Nasdaq **+4.1%**, S&P 500 +3.2% as Nvidia jumps 11.9%; Lutnick tells senators 127,000 H200 chips went to China."
+    },
+    {
+     "when": "Fri, Dec 18",
+     "what": "Micron **−6.2%** on a slower forecast, but the S&P 500 gains 1.46% for a third straight day; Nasdaq +1.92%."
+    },
+    {
+     "when": "Sat, Dec 19",
+     "what": "S&P 500 ends the week **up 3.3%** after its best three days since April 2025; Indian IT falls 4.4% for the week."
+    },
+    {
+     "when": "Mon, Dec 21",
+     "what": "Senate passes **AI chip export controls**; OpenAI halts its EIM1 agents; Nasdaq ended Friday up 1.92%."
+    },
+    {
+     "when": "Tue, Dec 22",
+     "what": "House clears the chip curbs **331–0**; the S&P 500 rises a fourth day, but chip stocks slip 0.67% and Anthropic falls 4.2%."
+    },
+    {
+     "when": "Wed, Dec 23",
+     "what": "Nasdaq **−1.08%** and chip stocks −4.6% after S&P cuts Nvidia to AA-; China vows to retaliate, and Trump says the chip bill may hurt US firms."
+    },
+    {
+     "when": "Thu, Dec 24",
+     "what": "Nasdaq **+1.14%** and chip stocks +1.8% as Trump casts doubt on the chip bill; Anthropic jumps 10.9%, back above $2 trillion."
+    },
+    {
+     "when": "Fri, Dec 25",
+     "what": "Trump **rules out a veto** of the chip bill and China promises countermeasures. The S&P 500 gained 0.7% and the Nasdaq 0.6% in Thursday’s half-day session."
+    }
+   ],
+   "next": "Trump's signature on the chip bill, due by January 1; US markets reopen on Monday; Anthropic's share unlock on January 5.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    },
+    {
+     "name": "Bloomberg (headline)",
+     "url": "https://www.bloomberg.com/india/llms.txt"
+    },
+    {
+     "name": "Yahoo News (AFP)",
+     "url": "https://www.yahoo.com/news/world/articles/singapore-says-megaspeed-charged-nvidia-080607946.html"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+    },
+    {
+     "name": "WHTC (Reuters)",
+     "url": "https://whtc.com/2026/12/23/explainer-after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions/"
+    },
+    {
+     "name": "Eurasia Business News",
+     "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+    },
+    {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/"
+    },
+    {
+     "name": "Eurasia Business News",
+     "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+    }
+   ]
+  },
+  {
+   "id": "x-iran-oil",
+   "title": "War in the Gulf and the price of oil",
+   "dek": "Attacks on tankers and Gulf energy sites pushed Brent from about $83 in mid-December to nearly $94; it is now near $90.80.",
+   "storyIds": [
+    "oil-dec24",
+    "seafarers-oman"
+   ],
+   "timeline": [
+    {
+     "when": "Thu, Dec 17",
+     "what": "Iran hits at least eight tankers in a day; Brent **+4% to $89.66**; ship with 12 Indian crew attacked off Djibouti."
+    },
+    {
+     "when": "Fri, Dec 18",
+     "what": "Iran's Guards announce a \"new phase\" of controlling Hormuz traffic; Brent heads for a **5.5%** weekly gain at $90.02."
+    },
+    {
+     "when": "Sat, Dec 19",
+     "what": "Iran targets ship-to-ship transfers; about **30** tankers hit since early December. Brent ends the week up 6.2%."
+    },
+    {
+     "when": "Mon, Dec 21",
+     "what": "**Four tankers set ablaze** in Hormuz, 14 ships hit in a week; Brent closed Friday at $90.02, early Monday quotes differ."
+    },
+    {
+     "when": "Tue, Dec 22",
+     "what": "Saudi port of Jazan hit, with the Houthis blamed; a tanker is struck off Oman. Brent settles at **$90.61**, up for a fourth day."
+    },
+    {
+     "when": "Wed, Dec 23",
+     "what": "Brent settles at **$93.90**, up 3.6%, after tankers are hit off Iraq and the UAE; Iran fires at a US battery in Kuwait. Trump and Eisenkot have \"no immediate plan\" to strike Iran."
+    },
+    {
+     "when": "Thu, Dec 24",
+     "what": "Brent settles at **$90.65**, down 3.5%, on Trump's \"no immediate plan\" remark and a rise in US stocks of crude; drones hit three tankers off Basra."
+    },
+    {
+     "when": "Fri, Dec 25",
+     "what": "Brent settles at **$90.80**, up 0.2%. A projectile hits the tanker MT Al Tarf off Oman and two Indian sailors are missing."
+    }
+   ],
+   "next": "Whether the attacks cut supply; Brent trading resumes on Monday, December 28.",
+   "sources": [
+    {
+     "name": "Global Oil Shock",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+    },
+    {
+     "name": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+    },
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/world/west-asia/2-indian-seafarers-missing-after-oil-tanker-struck-by-projectile-off-oman-coast-4266576"
+    },
+    {
+     "name": "Global Oil Shock",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/govt-collects-1-24-trillion-in-petroleum-excise-duty-in-april-october-126122300423_1.html"
+    },
+    {
+     "name": "Global Oil Shock",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-iran-claims-strike-on-us-base-in-kuwait-saudi-port-attack-kills-one-1.500792090"
+    },
+    {
+     "name": "WBRC (AP)",
+     "url": "https://www.wbrc.com/2026/12/23/trump-israels-eisenkot-discuss-iran-gaza-syria-their-first-face-to-face-talks/"
+    },
+    {
+     "name": "Global Oil Shock",
+     "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "x-hasina",
+   "title": "Sheikh Hasina’s planned return",
+   "dek": "Bangladesh’s former prime minister says she is going home, where a death sentence waits.",
+   "storyIds": [
+    "hasina-return"
+   ],
+   "timeline": [
+    {
+     "when": "Aug 2024",
+     "what": "Hasina **flees to India** after a student-led uprising."
+    },
+    {
+     "when": "Nov 2025",
+     "what": "A court sentences her **to death in her absence** for crimes against humanity. She denies the charges."
+    },
+    {
+     "when": "Tue, Dec 22",
+     "what": "India urges calm after at least **nine people** are killed in clashes, and says travel papers are Dhaka’s responsibility."
+    },
+    {
+     "when": "Fri, Dec 25",
+     "what": "Dhaka deploys about **10,000 personnel** and calls the plan “political drama”."
+    }
+   ],
+   "next": "Her party says she will reach Kolkata on Saturday, December 26, with a road crossing on December 28 as the backup.",
+   "sources": [
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/world/homecoming-or-political-drama-bangladesh-on-high-alert-borders-fortified-ahead-of-sheikh-hasinas-impending-return"
+    },
+    {
+     "name": "Dhaka Tribune",
+     "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/428283/india-calls-for-calm-says-hasina-travel-papers-up"
+    }
+   ]
+  }
+ ],
+ "funding": {
+  "period": "Week to Dec 19, plus deals to Dec 25",
+  "summary": "Indian startups raised about **$340 million** across 28 deals in Dec 14–19, down 13% from about $390.47 million, Entrackr said. New since then: Atomberg Innovation (₹81.99 crore), Mainrōse (₹15 crore), Five Lasercut (₹20 crore) and Puchkaman (₹1.85 crore). Earlier this week: Bounce ($27 million), Traya (₹500 crore, mostly from share sales by existing holders), HOCCO (₹460 crore) and Metafin (₹150 crore). Globally, Databricks led the week to December 18 with $4 billion.",
+  "sectors": [
+   {
+    "sector": "Deep tech",
+    "deals": 8
+   },
+   {
+    "sector": "Ecommerce",
+    "deals": 6
+   },
+   {
+    "sector": "Healthtech",
+    "deals": 3
+   },
+   {
+    "sector": "Fintech",
+    "deals": 3
+   }
+  ],
+  "deals": [
+   {
+    "company": "Databricks",
+    "amount": "$4B",
+    "where": "Global",
+    "sector": "Data and AI",
+    "stage": "Funding round",
+    "investors": "TPG and others",
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   },
+   {
+    "company": "Ramp",
+    "amount": "$3B",
+    "where": "Global",
+    "sector": "Fintech",
+    "stage": "Funding round",
+    "investors": "Coatue, Thrive and others",
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   },
+   {
+    "company": "Physical Intelligence",
+    "amount": "$1.5B",
+    "where": "Global",
+    "sector": "Robotics AI",
+    "stage": "Funding round",
+    "investors": "—",
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   },
+   {
+    "company": "Cyera",
+    "amount": "$1B",
+    "where": "Global",
+    "sector": "Cybersecurity",
+    "stage": "Series H",
+    "investors": "—",
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   },
+   {
+    "company": "Skillmatics",
+    "amount": "₹600 crore",
+    "where": "India",
+    "sector": "Consumer (toys)",
+    "stage": "Funding round",
+    "investors": "Premji Invest, Asiana, Sofina",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+   },
+   {
+    "company": "Constl",
+    "amount": "~$60M",
+    "where": "India",
+    "sector": "—",
+    "stage": "Funding round",
+    "investors": "360 ONE",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+   },
+   {
+    "company": "Traya",
+    "amount": "₹500 crore",
+    "where": "India",
+    "sector": "Consumer health",
+    "stage": "Mostly secondary",
+    "investors": "Verlinvest",
+    "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/"
+   },
+   {
+    "company": "HOCCO",
+    "amount": "₹460 crore ($49.5M)",
+    "where": "India",
+    "sector": "Consumer (ice cream)",
+    "stage": "Primary and secondary",
+    "investors": "Sofina",
+    "url": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/"
+   },
+   {
+    "company": "Prozo",
+    "amount": "₹330 crore",
+    "where": "India",
+    "sector": "Logistics",
+    "stage": "Series C",
+    "investors": "L Catterton",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+   },
+   {
+    "company": "Bounce",
+    "amount": "$27M (~₹243 crore)",
+    "where": "India",
+    "sector": "EV scooter rental",
+    "stage": "Funding round",
+    "investors": "Sofina, Eicher Motors, Accel, B Capital, Razor Capital",
+    "url": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/"
+   },
+   {
+    "company": "Bergner India",
+    "amount": "$27M",
+    "where": "India",
+    "sector": "Cookware",
+    "stage": "First round",
+    "investors": "—",
+    "url": "https://entrackr.com/decoding/decoding-bergner-india-founder-and-family-retain-2636-stake-after-27-mn-maiden-round-12946848"
+   },
+   {
+    "company": "SOLARA",
+    "amount": "₹250 crore (~$27M)",
+    "where": "India",
+    "sector": "Consumer (D2C)",
+    "stage": "Funding round",
+    "investors": "Faering Capital",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+   },
+   {
+    "company": "Country Delight",
+    "amount": "$25M",
+    "where": "India",
+    "sector": "Dairy D2C",
+    "stage": "Funding round",
+    "investors": "Temasek",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+   },
+   {
+    "company": "Metafin",
+    "amount": "₹150 crore ($16.2M)",
+    "where": "India",
+    "sector": "Solar lending",
+    "stage": "Series B",
+    "investors": "Lightrock",
+    "url": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/"
+   },
+   {
+    "company": "Atomberg Innovation",
+    "amount": "₹81.99 crore",
+    "where": "India",
+    "sector": "Appliance components",
+    "stage": "Series A",
+    "investors": "Mirae Asset Venture Investments, Jungle Ventures, Aar EM, Inflexor",
+    "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026"
+   }
+  ],
+  "sources": [
+   {
+    "name": "YourStory",
+    "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026"
+   },
+   {
+    "name": "Entrackr",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+   },
+   {
+    "name": "Inc42",
+    "url": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/"
+   },
+   {
+    "name": "Crunchbase News",
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   },
+   {
+    "name": "Inc42 (Bounce)",
+    "url": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/"
+   },
+   {
+    "name": "Entrackr (latest)",
+    "url": "https://entrackr.com/"
+   }
+  ]
+ },
+ "trend": {
+  "week": "Week of Dec 21",
+  "title": "India's trade deals move from signing to selling",
+  "dek": "With deals done with the US, Canada and the EU, the focus shifts to prices, tariffs and refunds.",
+  "numbers": [
+   {
+    "label": "Share of world economy covered by the deals",
+    "value": "45%"
+   },
+   {
+    "label": "Biggest Mercedes import price cut",
+    "value": "₹65 lakh"
+   },
+   {
+    "label": "Customs duty slabs, now vs planned",
+    "value": "8 → 5–6"
+   },
+   {
+    "label": "US extra duty on Indian goods now refundable",
+    "value": "25%"
+   },
+   {
+    "label": "Estimated refund class",
+    "value": ">$30 billion"
+   }
+  ],
+  "body": [
+   "**From deals to delivery.** India has now signed trade pacts with the US, Canada and the EU, which Prime Minister Modi told the BJP's national executive cover markets making up 45% of the world economy. The party has been asked to explain the gains to voters, from zero duty on Indian tea, coffee and spices in Europe to Canada's zero duty on 90% of Indian farm and food lines.",
+   "**Prices start to move.** Mercedes-Benz India has cut prices of imported models by up to ₹65 lakh, citing the EU deal and a stronger rupee. The government may cut customs duty slabs from eight to five or six in the 2027-28 Budget, Business Today reported, pushing average tariffs toward single digits.",
+   "**Money coming back.** A US trade court has widened its refund system to cover the extra 25% duty Trump put on Indian goods, in a class where refunds could exceed $30 billion, IANS reported. Exporters who paid those duties may now claim them back.",
+   "**What to watch.** The US deal may be less generous than it looks. The Global Trade Research Initiative estimates that about 53% of India's exports to the US could still face an extra 17% duty. The next test is whether cheaper imports and new export orders show up in trade data in the coming months."
+  ],
+  "storyIds": [],
+  "sources": [
+   {
+    "name": "The Week",
+    "url": "https://www.theweek.in/news/india/2026/12/20/pm-modi-lauds-india-trade-deals.html"
+   },
+   {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/industry/auto/mercedes-benz-cuts-imported-car-prices-by-up-to-65-lakh-after-eu-fta-126121801090_1.html"
+   },
+   {
+    "name": "Business Today",
+    "url": "https://www.businesstoday.in/union-budget/story/union-budget-2027-will-the-govt-cut-basic-customs-duty-slabs-to-five-or-six-574161-2026-12-18"
+   },
+   {
+    "name": "Morung Express (IANS)",
+    "url": "https://www.morungexpress.com/us-court-widens-refund-relief-on-indian-goods"
+   },
+   {
+    "name": "BW Businessworld (headline)",
+    "url": "https://www.businessworld.in/article/india-s-53-us-exports-may-face-17-additional-duty-under-proposed-deal-gtri-639468"
+   }
+  ]
+ },
+ "moves": [
+  {
+   "kind": "IPO filing",
+   "where": "India",
+   "what": "**Straive** files for an IPO of up to ₹3,000 crore, all of it share sales by EQT-backed owners",
+   "storyId": "straive-ipo"
+  },
+  {
+   "kind": "IPO filing",
+   "where": "India",
+   "what": "**Quest Global** files draft papers for an IPO of up to ₹10,766 crore",
+   "storyId": "straive-ipo"
+  },
+  {
+   "kind": "IPO filing",
+   "where": "India",
+   "what": "**Scripbox** files for an IPO through Sebi’s confidential route",
+   "url": "https://inc42.com/buzz/accel-backed-scripbox-files-ipo-papers-via-confidential-route/"
+  },
+  {
+   "kind": "Acquisition",
+   "where": "Global",
+   "what": "**Palo Alto Networks** is buying Terra Security, reportedly for $550 million",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+  },
+  {
+   "kind": "Shutdown",
+   "where": "India",
+   "what": "**Shoffr**, which halted its electric cabs this week, faces a founder dispute at the NCLT",
+   "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026"
+  }
+ ],
+ "coverage": [
+  {
+   "outlet": "ET",
+   "lead": "Government weighs lower NEET-PG percentile",
+   "status": "covered",
+   "storyId": "neet-pg-cutoff"
+  },
+  {
+   "outlet": "ET",
+   "lead": "Mundra plant to run at full capacity",
+   "status": "covered",
+   "storyId": "mundra-order"
+  },
+  {
+   "outlet": "ET",
+   "lead": "South Korea probes AI-linked data breach",
+   "status": "covered",
+   "storyId": "korea-customs-hack"
+  },
+  {
+   "outlet": "ET",
+   "lead": "Seven banks and a wave of cyber incidents",
+   "status": "covered",
+   "storyId": "boi-cyber"
+  },
+  {
+   "outlet": "ET",
+   "lead": "Korean president’s daughter wins ₹6,565 crore in divorce",
+   "status": "dropped",
+   "reason": "celebrity divorce; little effect for readers in India"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "860,000 travellers caught in Korea hack",
+   "status": "covered",
+   "storyId": "korea-customs-hack"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "US-China tech war escalates over chip bill",
+   "status": "covered",
+   "storyId": "chip-controls"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "Hyderabad may get Rafale assembly line",
+   "status": "covered",
+   "storyId": "rafale-hyderabad"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "Severe cold and fog in north India",
+   "status": "covered",
+   "storyId": "srinagar-snow"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "Poland looks to India for ammunition",
+   "status": "dropped",
+   "reason": "minor; headline only in the feed"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "Bank of India suspends digital services",
+   "status": "covered",
+   "storyId": "boi-cyber"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "Quest Global files IPO papers",
+   "status": "covered",
+   "storyId": "straive-ipo"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "Vaishnaw: platforms must take responsibility",
+   "status": "covered",
+   "storyId": "online-safety-paper"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "AI paper favours innovation with safeguards",
+   "status": "covered",
+   "storyId": "meity-ai-paper"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "Oswal Cables and Transline anchor money",
+   "status": "dropped",
+   "reason": "covered this morning, no new facts"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Why Hasina’s planned return is contentious",
+   "status": "covered",
+   "storyId": "hasina-return"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Traffic resumes on the Crimea bridge",
+   "status": "covered",
+   "storyId": "ukraine-truce"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Sudan says RSF crossed from Ethiopia",
+   "status": "covered",
+   "storyId": "sudan-ethiopia"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Straive files for India IPO",
+   "status": "covered",
+   "storyId": "straive-ipo"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Former Ugandan military chief released",
+   "status": "dropped",
+   "reason": "minor for readers in India"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Trump weighs force against Cuba",
+   "status": "covered",
+   "storyId": "trump-cuba-strikes"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "US-China truce extended to July",
+   "status": "covered",
+   "storyId": "us-china-truce"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Trump will reluctantly sign chip bill",
+   "status": "covered",
+   "storyId": "chip-controls"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Russia and Ukraine begin fragile truce",
+   "status": "covered",
+   "storyId": "ukraine-truce"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Megaspeed charged in Singapore",
+   "status": "dropped",
+   "reason": "covered this morning, no new facts"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "China says chip curbs will backfire",
+   "status": "covered",
+   "storyId": "chip-controls"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "China pledges faster fiscal spending",
+   "status": "covered",
+   "storyId": "china-spending-2027"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "Russia reopens Crimea bridge",
+   "status": "covered",
+   "storyId": "ukraine-truce"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "Japan’s record budget",
+   "status": "covered",
+   "storyId": "japan-budget"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "Bank of India halts transfers",
+   "status": "covered",
+   "storyId": "boi-cyber"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Miners’ bodies identified by DNA",
+   "status": "covered",
+   "storyId": "asansol-mine"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Bill to repeal the Places of Worship Act",
+   "status": "covered",
+   "storyId": "places-of-worship-bill"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Banking cyberattacks mount",
+   "status": "covered",
+   "storyId": "boi-cyber"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Snow hits Srinagar airport",
+   "status": "covered",
+   "storyId": "srinagar-snow"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Mahadev accused brought back from Dubai",
+   "status": "covered",
+   "storyId": "mahadev-agrawal"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Avengers loses screens to King",
+   "status": "covered",
+   "storyId": "social-king-film"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Kerala headmistress and the school bus",
+   "status": "covered",
+   "storyId": "social-kerala-teacher"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Haridwar spur to cut travel time",
+   "status": "dropped",
+   "reason": "minor; regional road explainer"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Teenager killed in East Delhi",
+   "status": "dropped",
+   "reason": "local crime report"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Pune airport baggage delays",
+   "status": "dropped",
+   "reason": "local story"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Pope prays for peace as truce holds",
+   "status": "covered",
+   "storyId": "ukraine-truce"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Fear of violence before Hasina’s return",
+   "status": "covered",
+   "storyId": "hasina-return"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Christmas Eve storms bring US flight chaos",
+   "status": "covered",
+   "storyId": "us-christmas-storm"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Spacewalk held up by a connector",
+   "status": "covered",
+   "storyId": "iss-spacewalk"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Canadian banks and cash",
+   "status": "dropped",
+   "reason": "covered this morning, no new facts"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "Trump orders review of offshoring through GCCs",
+   "status": "covered",
+   "storyId": "trump-offshoring-review"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "Vaishnaw on platform responsibility",
+   "status": "covered",
+   "storyId": "online-safety-paper"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "Dutch court bans Meta glasses",
+   "status": "covered",
+   "storyId": "meta-glasses-dutch"
+  },
+  {
+   "outlet": "Mint Startups",
+   "lead": "Tech startup funding: week in numbers",
+   "status": "dropped",
+   "reason": "in the funding table"
+  },
+  {
+   "outlet": "Mint Startups",
+   "lead": "How India’s biggest spenders shopped on Zepto",
+   "status": "dropped",
+   "reason": "covered this morning, no new facts"
+  },
+  {
+   "outlet": "Mint Startups",
+   "lead": "Mint companies page",
+   "status": "dropped",
+   "reason": "stale feed copy this morning; used Mint’s news feeds instead"
+  },
+  {
+   "outlet": "Moneycontrol Startups",
+   "lead": "Quest Global IPO",
+   "status": "covered",
+   "storyId": "straive-ipo"
+  },
+  {
+   "outlet": "Moneycontrol Startups",
+   "lead": "Startup desk items",
+   "status": "dropped",
+   "reason": "no startup items in the free feed today"
+  },
+  {
+   "outlet": "Inc42",
+   "lead": "New-age tech stocks’ divided 2026",
+   "status": "dropped",
+   "reason": "market round-up; stock moves covered on earlier days"
+  },
+  {
+   "outlet": "Inc42",
+   "lead": "WhatsApp interoperability proposal",
+   "status": "covered",
+   "storyId": "online-safety-paper"
+  },
+  {
+   "outlet": "Inc42",
+   "lead": "The missing key in India’s toy story",
+   "status": "dropped",
+   "reason": "read, but features already had enough business stories"
+  },
+  {
+   "outlet": "Entrackr",
+   "lead": "Pilgrim’s FY26 results",
+   "status": "covered",
+   "storyId": "pilgrim-fy26"
+  },
+  {
+   "outlet": "Entrackr",
+   "lead": "Bergner India’s first round",
+   "status": "dropped",
+   "reason": "in the funding table"
+  },
+  {
+   "outlet": "Entrackr",
+   "lead": "INDmoney’s revenue grows 63%",
+   "status": "dropped",
+   "reason": "kept one results story; Pilgrim is newer"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "Dutch court bans Meta’s glasses",
+   "status": "covered",
+   "storyId": "meta-glasses-dutch"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "Altman proposes a federal AI agency",
+   "status": "dropped",
+   "reason": "covered this morning, no new facts"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "Tesla delivers first Cybercab to a customer",
+   "status": "dropped",
+   "reason": "minor for readers in India"
+  }
+ ],
+ "etpicks": [
+  {
+   "newsletter": "ET Home",
+   "item": "NEET-PG percentile may be lowered",
+   "status": "covered",
+   "storyId": "neet-pg-cutoff"
+  },
+  {
+   "newsletter": "ET Home",
+   "item": "What is changing for Indian students abroad",
+   "status": "covered",
+   "storyId": "deep-bs-study-abroad"
+  },
+  {
+   "newsletter": "ET Banking",
+   "item": "Seven banks, a wave of cyber incidents",
+   "status": "covered",
+   "storyId": "boi-cyber"
+  },
+  {
+   "newsletter": "ET Industry",
+   "item": "Mundra plant to run at full capacity",
+   "status": "covered",
+   "storyId": "mundra-order"
+  },
+  {
+   "newsletter": "ET Industry",
+   "item": "₹2.5 lakh crore a year for renewables",
+   "status": "covered",
+   "storyId": "renewables-250k"
+  },
+  {
+   "newsletter": "ET Industry",
+   "item": "Delhi and Mumbai luxury home prices",
+   "status": "covered",
+   "storyId": "luxury-homes-kf"
+  },
+  {
+   "newsletter": "ET News India",
+   "item": "Supreme Court uses Article 142 to appoint a judge",
+   "status": "covered",
+   "storyId": "sc-judge-bindu"
+  },
+  {
+   "newsletter": "ET News India",
+   "item": "CBI brings back Mahadev accused",
+   "status": "covered",
+   "storyId": "mahadev-agrawal"
+  },
+  {
+   "newsletter": "ET News India",
+   "item": "Job incentives for 20 lakh first-time workers",
+   "status": "covered",
+   "storyId": "job-incentives-20-lakh"
+  },
+  {
+   "newsletter": "ETtech",
+   "item": "Trump’s review of offshoring through GCCs",
+   "status": "covered",
+   "storyId": "trump-offshoring-review"
+  },
+  {
+   "newsletter": "ET Industry",
+   "item": "India’s 2026 weddings and a ₹7.5 lakh crore season",
+   "status": "dropped",
+   "reason": "searched; no free full text of this story found"
+  },
+  {
+   "newsletter": "ET Home",
+   "item": "Who pays for the next climate disaster",
+   "status": "dropped",
+   "reason": "long read; not opened"
+  },
+  {
+   "newsletter": "ET Prime",
+   "item": "The Indian rice that earns more than basmati",
+   "status": "dropped",
+   "reason": "paid; only the first line is free"
+  },
+  {
+   "newsletter": "ET Prime",
+   "item": "RBI’s new rules on a bank executive you should know",
+   "status": "dropped",
+   "reason": "paid; only the first line is free"
+  }
+ ]
+}

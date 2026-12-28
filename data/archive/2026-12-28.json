@@ -1,0 +1,3485 @@
+{
+ "updated": "2026-12-28T13:02:00+05:30",
+ "edition": "Morning edition",
+ "brief": [
+  "Japan's SMBC plans to take **control of Yes Bank** in a deal worth about ₹74,617 crore, Nikkei reports.",
+  "Trump will let new **AI chip curbs** on China become law without signing them.",
+  "Sheikh Hasina is due at the **Bangladesh border today**, where officials say they will arrest her.",
+  "Saraswat Bank has switched off online banking, one of **10 cyber incidents** in two weeks.",
+  "Asian shares are slightly lower and **Brent is just under $90** as Indian markets reopen."
+ ],
+ "marketsAsOf": "Indian indices, MCX gold, ₹ fut: Thu Dec 24 close (exchange data) · GIFT Nifty: today 6:52 am (exchange data) · US indices: Thu close · Nikkei: today 6:26 am (FMP) · US 10Y, Brent: early today (Bloomberg via swissinfo) · Gold $ spot: today 6:41 am (Alpha Vantage)",
+ "markets": [
+  {
+   "name": "Nifty 50",
+   "value": "25,280.4",
+   "pct": -0.96,
+   "at": "Dec 24"
+  },
+  {
+   "name": "Sensex",
+   "value": "82,179.2",
+   "pct": -0.95,
+   "at": "Dec 24"
+  },
+  {
+   "name": "Bank Nifty",
+   "value": "62,977.1",
+   "pct": -0.02,
+   "at": "Dec 24"
+  },
+  {
+   "name": "GIFT Nifty",
+   "value": "25,429.5",
+   "pct": 0.11,
+   "at": "6:52 am"
+  },
+  {
+   "name": "₹ per $",
+   "value": "92.99 (fut)",
+   "pct": null,
+   "at": "Dec 24"
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,430.9",
+   "pct": 0.71,
+   "at": "Dec 24"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "25,187.2",
+   "pct": 0.63,
+   "at": "Dec 24"
+  },
+  {
+   "name": "Dow",
+   "value": "50,539.2",
+   "pct": 0.86,
+   "at": "Dec 24"
+  },
+  {
+   "name": "US 10Y",
+   "value": "5.02%",
+   "pct": null,
+   "at": "early Dec 28"
+  },
+  {
+   "name": "Nikkei",
+   "value": "60,082.8",
+   "pct": -0.27,
+   "at": "6:26 am"
+  },
+  {
+   "name": "Brent $",
+   "value": "89.90",
+   "pct": -1.0,
+   "at": "early Dec 28"
+  },
+  {
+   "name": "Gold ₹/10g",
+   "value": "1,25,400 (MCX fut)",
+   "pct": 0.91,
+   "at": "Dec 24"
+  },
+  {
+   "name": "Gold $/oz",
+   "value": "3,640 (spot)",
+   "pct": null,
+   "at": "6:41 am"
+  }
+ ],
+ "watchlist": [],
+ "today": [
+  {
+   "time": "9:15 am",
+   "where": "India",
+   "what": "NSE and BSE reopen after the Christmas break; Yes Bank shares get their first chance to react to the SMBC report"
+  },
+  {
+   "time": "10:00 am",
+   "where": "India",
+   "what": "Oswal Cables, Shriram Food, Transline and Conceptia IPOs open; Anjali LabTech shares list"
+  },
+  {
+   "time": "During the day",
+   "where": "India",
+   "what": "November factory output, after 13.2% growth in October"
+  },
+  {
+   "time": "During the day",
+   "where": "Asia",
+   "what": "Sheikh Hasina's planned crossing into Bangladesh at Benapole"
+  },
+  {
+   "time": "During the day",
+   "where": "Asia",
+   "what": "Singapore is due to charge Megaspeed over the alleged smuggling of Nvidia chips"
+  },
+  {
+   "time": "Evening",
+   "where": "Global",
+   "what": "World Rapid chess ends in Istanbul; Praggnanandhaa and Arjun Erigaisi share the lead"
+  },
+  {
+   "time": "8:00 pm",
+   "where": "US",
+   "what": "Wall Street opens for the last week of the year"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Tue 29",
+   "what": "Monthly Nifty futures and options expire; Surat diamond bourse holds a rough stone sale; earliest date for the third space station repair; India women play South Africa in the second T20"
+  },
+  {
+   "when": "Wed 30",
+   "what": "Notes from the US Fed's December meeting; IPOs close; Sagar Defence, Supreet Chemicals and Krishna Buildspace list; Parliament's scheduled last day; Pune starts alternate-day water supply"
+  },
+  {
+   "when": "Thu 31",
+   "what": "Monthly Sensex contracts expire; US weekly jobless claims; last day to revise a tax return without the new fee"
+  },
+  {
+   "when": "Fri Jan 1",
+   "what": "Indian markets open, US markets closed; new bank and online shopping rules start; US chip curbs due to become law; EU ban on Russian gas by sea begins"
+  },
+  {
+   "when": "Mon Jan 4",
+   "what": "Oswal Cables, Shriram Food and Transline due to list; rooftop solar portal reopens"
+  }
+ ],
+ "stories": [
+  {
+   "id": "smbc-yes-bank",
+   "section": "markets",
+   "time": "Sun, Dec 27",
+   "headline": "Japan's SMBC plans to take control of Yes Bank",
+   "gist": "It would lift its stake from 24.99% to more than 51%, the Nikkei newspaper reports.",
+   "what": "Sumitomo Mitsui Banking Corporation is preparing a deal worth over 1.3 trillion yen, or about **₹74,617 crore**, counting the money it has already put in. Small shareholders would get an open offer, which is a chance to sell their shares to the buyer.",
+   "bullets": [
+    "SMBC may put up to ₹40,000 crore of fresh capital into the bank",
+    "The open offer would cover a further 26% held by minority shareholders",
+    "The RBI and other regulators still have to approve"
+   ],
+   "more": [
+    "**SMBC is already the largest owner.** SMBC has spent more than ₹16,300 crore buying shares from existing holders. State Bank of India, which led the rescue of Yes Bank in 2020, was one of the sellers.",
+    "**Its own branches would fold in.** SMBC plans to turn its existing Indian branches into a wholly owned local company and then combine that business with Yes Bank. One report puts the completion of that step at March 2027. The RBI has already given in-principle approval for the local company.",
+    "**Owning half does not mean half the votes.** Foreign investors together may hold up to 74% of a private Indian bank, but the voting rights of a single holder are capped at 26%. That rule matters for how much control SMBC would really get after paying for a majority.",
+    "**Yes Bank has not confirmed it.** The figures come from Nikkei. The bank told the stock exchange on Monday that the reports have no impact on it, and that it will disclose any material decision. Its board meets on December 30 to consider raising money. The shares were up about 4% at ₹20.49 by 10:25 am on Monday. The price for small shareholders in the open offer has not been given."
+   ],
+   "sources": [
+    {
+     "name": "Daijiworld",
+     "url": "https://www.daijiworld.com/news/newsDisplay?newsID=1340112"
+    },
+    {
+     "name": "Bombay Samachar",
+     "url": "https://english.bombaysamachar.com/business/japans-smfg-yes-bank-acquisition-rs-74000-crore-deal/"
+    },
+    {
+     "name": "Upstox",
+     "url": "https://upstox.com/news/market-news/trading/week-ahead-nifty-50-monthly-expiry-auto-sales-us-fed-minutes-and-fi-is-activity-among-key-market-triggers-to-watch/article-205643/"
+    },
+    {
+     "name": "Business Upturn",
+     "url": "https://businessupturn.com/business/yes-bank-addresses-media-report-on-potential-smbc-acquisition/"
+    },
+    {
+     "name": "Univest",
+     "url": "https://univest.in/blogs/yes-bank-share-price-jumps-smfg-stake-hike-fundraise-plan-28-december-2026"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "For Yes Bank shareholders, **an open offer could follow**, but no price is known. Other private bank shares could also move as investors ask who is next.",
+   "hits": [
+    {
+     "on": "Yes Bank",
+     "dir": "up"
+    },
+    {
+     "on": "Bank stocks",
+     "dir": "mixed"
+    }
+   ],
+   "watch": "The board meeting on December 30",
+   "reportedBy": "Nikkei",
+   "top": true,
+   "rank": 1,
+   "must": "The deal is valued at about **₹74,617 crore** and small shareholders would get an open offer."
+  },
+  {
+   "id": "fpi-2026",
+   "section": "markets",
+   "time": "Sun, Dec 27",
+   "headline": "Foreign investors took ₹1 lakh crore out of Indian shares in 2026",
+   "gist": "It is the second straight year of selling, but the last two months turned positive.",
+   "what": "Foreign portfolio investors, the overseas funds that buy Indian shares and bonds, were net sellers of **₹1.06 lakh crore** of equity up to December 24. The hole was close to ₹3 lakh crore only a few weeks ago.",
+   "bullets": [
+    "November alone brought in a record ₹1.56 lakh crore",
+    "2025 was worse, with ₹1.66 lakh crore withdrawn",
+    "They put more than ₹62,000 crore into Indian debt this year"
+   ],
+   "more": [
+    "**March did most of the damage.** Funds pulled out around ₹1.17 lakh crore that month. They sold in most months of the year, though July and August together brought ₹49,831 crore back.",
+    "**December can be counted two ways.** The full tally shows ₹31,958 crore coming in so far this month, close to the $3.3 billion HDFC Sky reports. Upstox, looking only at trades in the cash market, counts net selling of ₹4,664 crore, while Indian institutions bought ₹38,163 crore.",
+    "**Analysts blame the world more than India.** They told PTI that the bigger triggers this year were global. The rupee also touched a record low near 97 to the dollar during the year, which shrinks what a foreign holder takes home. It was at 92.93 on Thursday.",
+    "**Some expect a turn in 2027.** Venkatesh Balasubramaniam of JM Financial forecasts inflows of $10 billion to $15 billion. Himanshu Srivastava of Morningstar says it will depend on company earnings, share prices, world interest rates and a steady rupee. Sebi has also made it quicker for low-risk foreign funds to register."
+   ],
+   "sources": [
+    {
+     "name": "YourStory (PTI)",
+     "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026"
+    },
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-monday"
+    },
+    {
+     "name": "Upstox",
+     "url": "https://upstox.com/news/market-news/trading/week-ahead-nifty-50-monthly-expiry-auto-sales-us-fed-minutes-and-fi-is-activity-among-key-market-triggers-to-watch/article-205643/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "Domestic funds, fed by monthly SIPs, absorbed the selling. **A return of foreign money in 2027** could support large shares and the rupee, but it is only a forecast.",
+   "hits": [
+    {
+     "on": "FII flows",
+     "dir": "mixed"
+    },
+    {
+     "on": "Rupee",
+     "dir": "mixed"
+    }
+   ]
+  },
+  {
+   "id": "budget-fy28-growth",
+   "section": "econ-in",
+   "time": "Sun, Dec 27",
+   "headline": "The next Budget may assume the economy grows about 11%",
+   "gist": "That is growth before removing inflation, and it decides how much tax the government can count on.",
+   "what": "The Centre is likely to build the 2027-28 Budget on nominal growth, which includes rising prices, of **10.5% to 11%**, a senior official says. This year's Budget assumed 10%, and actual growth is now expected at 11% to 11.5%.",
+   "bullets": [
+    "Real growth, after inflation, is put at 6.5% to 7%",
+    "The deficit target may be 4.2% to 4.3% of GDP",
+    "EY is more hopeful, at 11.5% nominal growth"
+   ],
+   "more": [
+    "**Government pay is the hard part.** The Eighth Pay Commission, which sets salaries and pensions for central staff, is expected to report by May 2027, with raises counted from January 1, 2026. EY thinks this could add 0.3 to 0.5 percentage points of GDP to spending in 2027-28.",
+    "**The bill may be spread out.** EY expects arrears to be paid over time, so the weight would fall on both 2027-28 and 2028-29. It still expects this year's deficit to stay within the budgeted 4.3%.",
+    "**The aim is a smaller debt pile.** The Centre wants debt at about 50% of GDP by 2030-31. EY sees it easing from 57.4% last year to 55.3% this year and 53.6% next year. Total tax collections before the states' share grew 7.8% between April and October.",
+    "**Oil could upset the sums.** Sakshi Gupta of HDFC Bank calls the assumption realistic if crude averages $75 to $80 a barrel. Brent settled at $90.80 last Thursday. Garima Kapoor of Elara Securities expects nominal growth to slip to about 10.5% next year, from 12% to 13% this year."
+   ],
+   "sources": [
+    {
+     "name": "NTV English",
+     "url": "https://www.ntvenglish.com/business/union-budget-2027-fy28-nominal-gdp-growth-fiscal-deficit.html"
+    },
+    {
+     "name": "The Tribune (ANI)",
+     "url": "https://www.tribuneindia.com/news/eighth-pay-commission/eighth-pay-commission-may-complicate-centres-plan-to-cut-fiscal-deficit-to-4-per-cent-in-fy28-ey"
+    },
+    {
+     "name": "Upstox",
+     "url": "https://upstox.com/news/market-news/trading/week-ahead-nifty-50-monthly-expiry-auto-sales-us-fed-minutes-and-fi-is-activity-among-key-market-triggers-to-watch/article-205643/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "A lower deficit means less government borrowing, which **could help loan rates ease**. A large pay award would push the other way and leave less room for tax cuts.",
+   "hits": [
+    {
+     "on": "Bond yields",
+     "dir": "mixed"
+    },
+    {
+     "on": "Rates",
+     "dir": "mixed"
+    }
+   ],
+   "watch": "The Budget, likely in February"
+  },
+  {
+   "id": "bank-cyber-wave",
+   "section": "econ-in",
+   "time": "Sun, Dec 27",
+   "headline": "Saraswat Bank goes offline as cyber trouble spreads across Indian banks",
+   "gist": "At least seven banks and an insurer reported ten incidents in two weeks.",
+   "what": "India's largest urban cooperative bank switched off its website, mobile and internet banking on Sunday after a cyber incident. It says no customer account was hit, but it is part of a run of **10 incidents in a fortnight**, seven of them in the past week.",
+   "bullets": [
+    "Saraswat has not said what kind of incident it was",
+    "Karur Vysya Bank flagged a suspected event on its mobile app on December 26",
+    "Bank of Maharashtra is the costliest case, with ₹92.54 crore allegedly taken"
+   ],
+   "more": [
+    "**Customers noticed before the bank spoke.** An outage tracker logged more than 230 complaints in the 24 hours before the announcement. Some customers asked why it took about two days to tell them. Saraswat said on X that services were \"put on hold as a matter of precaution\" and would return shortly.",
+    "**The list is long and varied.** Bank of India stopped its app on December 24 after an attempted break-in, and customer login details were likely exposed. CSB Bank saw unauthorised transactions in some accounts the same day. SBI Life blocked a few addresses that were flooding one of its apps.",
+    "**Some were caught early.** Punjab & Sind Bank says an attempt on December 22 was contained with no loss in its first assessment. Kotak Mahindra Bank paused services on December 14 over odd activity in its cloud systems and found no sign that customer data was taken.",
+    "**Nobody has linked them.** Business Standard and PTI describe a growing list, not one campaign, and most banks have given little detail about how the attackers got in."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/banking/rising-cyber-incidents-put-banks-digital-defences-under-scrutiny-126122700409_1.html"
+    },
+    {
+     "name": "The Pioneer",
+     "url": "https://dailypioneer.com/business/saraswat-bank-suspends-digital-banking-services-after-cyber-incident"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "An app can go dark without warning, even when the money is safe. It helps to check recent payments and **keep a second way to pay**, such as another card.",
+   "hits": [
+    {
+     "on": "Bank stocks",
+     "dir": "down"
+    }
+   ],
+   "top": true,
+   "rank": 6,
+   "must": "Saraswat Bank shuts online banking, one of **10 cyber incidents** at Indian lenders in two weeks."
+  },
+  {
+   "id": "bom-arrests",
+   "section": "india",
+   "time": "Sun, Dec 27",
+   "headline": "Pune couple are the first arrests in the ₹92 crore bank hack",
+   "gist": "Police raided homes early on Sunday and want seven days to question them.",
+   "what": "Pune police have arrested Shruti Bafna and Mayur Bafna over the Bank of Maharashtra cyber fraud. Thieves allegedly moved **₹92.54 crore** out of company accounts in 1,113 transfers to 57 banks.",
+   "bullets": [
+    "Nine mobile phones and a dozen bank cards were seized",
+    "About ₹3.4 lakh in cash was found",
+    "Other agencies and technical experts are helping"
+   ],
+   "more": [
+    "**The bank's own safety check failed.** Banks use a \"maker-checker\" system, in which one person enters a payment and another approves it. Police say the fraudsters tampered with that step and with the one-time password to get into the accounts of corporate customers.",
+    "**Police found cards, papers and cash.** Police say Shruti Bafna had seven phones, seven debit cards, five Aadhaar cards, two PAN cards and five blank cheques. Mayur Bafna had two phones, five bank cards and ₹1,040 in cash. The two have been arrested, not convicted.",
+    "**The money trail is the next job.** Investigators are looking at mule accounts, which are bank accounts lent or sold to criminals so that stolen money can hop between them, and at who else was in the network. Police Commissioner Amitesh Kumar announced the arrests.",
+    "**It is the biggest loss in a bad month.** Bank of Maharashtra disclosed the theft on December 19. At least seven Indian banks and an insurer have reported cyber incidents in the past fortnight, though most say that customers lost nothing."
+   ],
+   "sources": [
+    {
+     "name": "The Federal",
+     "url": "https://thefederal.com/category/states/west/maharashtra/rs-9254-cr-bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-cards-seized-267609"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/banking/rising-cyber-incidents-put-banks-digital-defences-under-scrutiny-126122700409_1.html"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "china-profits-nov",
+   "section": "econ-gl",
+   "time": "Sun, Dec 27",
+   "headline": "China's factories barely grew their profits outside the AI boom",
+   "gist": "Profit growth fell to 4.9% in November from 20.1% in October.",
+   "what": "It was the weakest month for Chinese industrial profits since August. Makers of computers, phones and other electronics saw profits rise **103.1%** over eleven months, while carmakers and furniture makers went backwards.",
+   "bullets": [
+    "Profits for January to November are up 14.8% to 7.45 trillion yuan",
+    "Carmakers' profits fell 28.5%",
+    "Furniture makers' profits fell 41.7%"
+   ],
+   "more": [
+    "**One industry supplied most of the gain.** Electronics makers account for about two-thirds of this year's rise in industrial profit, IntelliNews calculates. Leave out electronics, metals, coal and chemicals and profits at the other 37 industries fell about 4.6%.",
+    "**Cars show the strain.** Carmakers now keep about 3.1% of sales as profit, down from 4.4%. Reuters ties the fall to weak demand at home. Steel, cement and power companies are also earning less than a year ago.",
+    "**Unsold goods are piling up.** Stocks of finished products were 13% higher at the end of November than a year earlier, while revenue rose 6.6%. Customers are also taking longer to pay, at 72.2 days on average.",
+    "**Beijing still expects to hit its target.** Strong exports keep China on course for growth of 4.5% to 5% this year. Leaders have promised to deal with weak spending, jobs and property, but the central bank has not moved its benchmark lending rates for 19 months. New US limits on AI chips are the next worry for the one industry that is booming."
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/economy/articles/chinas-industrial-profit-growth-slows-024207349.html"
+    },
+    {
+     "name": "IntelliNews",
+     "url": "https://www.intellinews.com/chinas-factory-profit-growth-slumps-to-4-9-as-electronics-carries-the-year-intellinews-lambda/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "Chinese factories with unsold stock tend to look for buyers abroad. That **could mean cheaper imports** and more pressure on Indian steel and chemical makers.",
+   "hits": [
+    {
+     "on": "Steel stocks",
+     "dir": "down"
+    },
+    {
+     "on": "Chemical stocks",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "id": "boj-weak-yen",
+   "section": "econ-gl",
+   "time": "Today, 5:50 am",
+   "headline": "Japan raised rates because it feared the weak yen",
+   "gist": "Notes from the December meeting show how much the currency worried the central bank.",
+   "what": "Bank of Japan board members argued that a falling yen pushes up the price of fuel and raw materials, a summary published today shows. They voted 7–2 this month to raise the main rate to **1.5%**, the highest in 31 years.",
+   "bullets": [
+    "One member said waiting carried \"considerable risk\"",
+    "Two comments favoured leaving rates alone",
+    "The next decision is on January 21 and 22"
+   ],
+   "more": [
+    "**The yen was the centre of the debate.** One member called its moves \"one of the most important factors that affect domestic prices\". Another said the currency was under pressure from rate rises in the US and Europe. A weak yen helps exporters but makes imports dearer.",
+    "**Nobody asked to hurry.** No comment called for back-to-back rises or a bigger step. This was the third increase of the year, after June and September, and the bank has signalled that more could follow.",
+    "**There were softer voices too.** One comment noted that inflation without fresh food and energy has slowed. Another said a cut in the consumption tax expected next spring could lower what households pay. Factory output rose just 0.2% in November, less than forecast.",
+    "**The summary hides who said what.** Comments are anonymous and edited by the governor, so they do not show how many members share a view. Fuller minutes come on January 27, after the January meeting, when the board will also update its forecasts."
+   ],
+   "sources": [
+    {
+     "name": "WKZO (Reuters)",
+     "url": "https://wkzo.com/2026/12/27/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows/"
+    },
+    {
+     "name": "investingLive",
+     "url": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "Higher Japanese rates **could pull some money home** from markets like India, though today's notes point to a slow pace. Little direct effect on Indian loans.",
+   "hits": [
+    {
+     "on": "FII flows",
+     "dir": "down"
+    },
+    {
+     "on": "Bond yields",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "id": "trump-taiwan-chips",
+   "section": "world",
+   "time": "Sun, Dec 27",
+   "headline": "Trump says new chip law makes a Chinese attack on Taiwan “inevitable”",
+   "gist": "He will let the bill become law anyway, but without signing it.",
+   "what": "In a message to Republican lawmakers, the White House said the chip export bill could lead to **World War III** and called for an emergency meeting. The bill tightens limits on selling advanced AI chips to China and passed both houses without opposition.",
+   "bullets": [
+    "It becomes law at the end of the year unless he vetoes it",
+    "On Thursday Trump had said that he would sign it",
+    "China has threatened to retaliate"
+   ],
+   "more": [
+    "**He has changed his mind twice in a week.** On Wednesday Trump said that the bill could cause a trade war. On Thursday he planned to sign it. On Sunday he posted that he would not sign, without promising a veto.",
+    "**His words on Taiwan break with policy.** \"Remember, Taiwan, which makes virtually all Chips, Worldwide, is China,\" the message said. Washington has long avoided saying who the island belongs to, so describing it as part of China is a break from that habit.",
+    "**He thinks a deal was close.** The message says Trump and Xi Jinping had dinner for more than three hours after this month's G20 summit. Xi was considering nearly doubling China's purchases of American farm goods, it says, and China expected to buy American chips, though not the most advanced.",
+    "**China's warning is about supplies.** Its commerce ministry said on December 25 that the law would \"inevitably cause severe disruption and chaos in global production and supply chains\". The two countries agreed only last week to extend their trade truce to July. Aju Press notes that the law also presses US allies to follow suit, which could hurt Korean chipmakers with plants in China."
+   ],
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+    },
+    {
+     "name": "Aju Press",
+     "url": "https://ajupress.com/view/20261228072813487"
+    },
+    {
+     "name": "WHTC (Reuters)",
+     "url": "https://whtc.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "watch": "January 1, when the bill becomes law",
+   "top": true,
+   "rank": 2,
+   "must": "Trump will let the AI chip curbs on China become law **without his signature**.",
+   "why": "The two countries extended their trade truce only last week. This law could put it at risk, and electronics everywhere depend on chips and parts that move between them."
+  },
+  {
+   "id": "hasina-return",
+   "section": "world",
+   "time": "Today",
+   "headline": "Hasina is due at the Bangladesh border today, facing a death sentence",
+   "gist": "Dhaka says that she will be arrested the moment she arrives.",
+   "what": "Former prime minister Sheikh Hasina, 79, plans to cross from India at Benapole on Monday, her Awami League party says. At least **26 people** have been killed in clashes since November, and officials have put sandbags on the road to the crossing.",
+   "bullets": [
+    "Bamboo poles have been planted to stop helicopters landing",
+    "Her party called a 48-hour shutdown for the weekend",
+    "About 70 party leaders have booked flights to Dhaka, The Indian Express reports"
+   ],
+   "more": [
+    "**The government is not softening.** \"She can only return home by extradition treaty, in handcuffs, and under strict surveillance,\" said Humaiun Kobir, the state minister for foreign affairs. The chief prosecutor, Aminul Islam, warned on Sunday that she faces immediate arrest.",
+    "**She was convicted without being there.** A tribunal in Dhaka sentenced her to death in 2025 for crimes against humanity. The UN estimates that about 1,400 people were killed in the 2024 crackdown on protesters, which ended with Hasina leaving for India by military helicopter.",
+    "**Politics has moved on without her.** The Bangladesh Nationalist Party won power earlier this year and the Awami League is banned. Thousands of its supporters have been arrested, and violence and arson have been reported in 28 districts since the middle of November.",
+    "**The trouble has spread beyond rallies.** Grameen Bank says 22 of its branches were attacked by arsonists in recent weeks. Nothing read for this story confirms that she has set out, so today will show whether the plan is real."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+    },
+    {
+     "name": "The Indian Express (via rss-parrot)",
+     "url": "https://indianexpress.com/article/world/70-awami-league-leaders-book-kolkata-dhaka-flights-sheikh-hasina-return-benapole-border-11023131/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "since": "Bangladesh's chief prosecutor now says she will be arrested at once, and the road to the crossing has been sandbagged.",
+   "top": true,
+   "rank": 3,
+   "must": "Bangladesh vows to **arrest Sheikh Hasina at once** if she crosses the border today.",
+   "why": "India has sheltered her since 2024 and shares the border that she plans to cross. Whatever happens there will land on Delhi's desk too.",
+   "other": {
+    "who": "Hasina and her party",
+    "text": "She calls the court that sentenced her a \"kangaroo court\" and says a death warrant does not frighten her. Her party argues that citizens have a right to come home. Al Jazeera's correspondent says most people doubt that she will."
+   }
+  },
+  {
+   "id": "serbia-election",
+   "section": "world",
+   "time": "Sun, Dec 27",
+   "headline": "A chemistry professor is set to become Serbia's president",
+   "gist": "The students who toppled the old government backed him, and a projection gives him a landslide.",
+   "what": "Radomir Saicic, 65, has about **83.7%** of the vote, according to the pollster Crta. The party of former strongman Aleksandar Vucic did not field anyone.",
+   "bullets": [
+    "Only three candidates ran, the fewest in nearly 25 years",
+    "The students' list won 140 of 250 seats in October's parliament vote",
+    "The job is largely ceremonial"
+   ],
+   "more": [
+    "**It completes the students' takeover.** Their movement began after a railway station canopy fell in Novi Sad in November 2024 and killed 16 people. Vucic resigned as president in September to try to become prime minister, and his coalition then lost the October election.",
+    "**Vucic's side saw no point in running.** \"I don't think there is any point in us running in the election,\" he said earlier this month. Saicic's rivals were Ivica Dacic, the outgoing interior minister and a long-time Vucic ally, and the businessman Bogoljub Karic.",
+    "**The vote took place in mourning.** On December 12 blasts at a state explosives factory in Baric, outside Belgrade, killed at least 20 people and injured nearly 1,800. All the candidates stopped campaigning. The New York Times reported that US intelligence blames Russian military intelligence. Moscow denies it, and Serbia has not established a cause.",
+    "**The real power sits elsewhere.** Serbia's president serves five years, commands the armed forces and nominates the prime minister, but the government runs the country. The figure is a projection, not the official count."
+   ],
+   "sources": [
+    {
+     "name": "Yahoo News (Reuters)",
+     "url": "https://www.yahoo.com/news/articles/serbias-saicic-set-win-presidential-200555917.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "since": "Voting is over, and a projection gives Radomir Saicic 83.7%."
+  },
+  {
+   "id": "ukraine-strikes-dec27",
+   "section": "world",
+   "time": "Sun, Dec 27",
+   "headline": "Russian strikes kill at least 13 across Ukraine after the Christmas truce",
+   "gist": "Drones also came down in Moldova and Poland.",
+   "must": "Russian strikes kill **at least 13 people across Ukraine**, days before the next planned truce.",
+   "what": "Officials say that **at least 13 people died** in attacks reported on Sunday, four each in the Donetsk and Kharkiv regions. In Kyiv a drone hit a five-storey apartment block and killed one person.",
+   "bullets": [
+    "Two high-rise blocks in Donetsk region were partly destroyed.",
+    "A pregnant woman was killed in Mykolaiv.",
+    "A Red Cross warehouse near Odesa was badly damaged."
+   ],
+   "why": "The last truce changed little on the ground. Stray drones and missiles keep drawing in the neighbours, two of them NATO members.",
+   "other": {
+    "who": "Russia",
+    "text": "The reports we read carry no Russian comment on these strikes. The governor of Bryansk says that Ukrainian attacks wounded four people there and damaged homes, schools and kindergartens."
+   },
+   "more": [
+    "**A heavy week, despite the truce.** President Zelensky says Russia launched more than 1,750 attack drones and nearly 1,000 guided bombs in seven days. That count includes the 48-hour ceasefire that ended on Christmas Day.",
+    "**The war keeps spilling over.** A drone crashed in northern Moldova, whose defence ministry says three entered its airspace. Nobody there has said who sent them. Poland says a drone that came down near its border was probably Russian and had been thrown off course by Ukrainian forces. Finland, which days earlier shot down what it believed was a Russian missile, says a Russian military aircraft may have crossed into its airspace.",
+    "**Ukraine used only its own missiles.** Zelensky says it struck a factory in Bryansk that makes electronic parts, and that it was the first such hit without any foreign missiles.",
+    "**Two more pauses are planned.** One runs from December 31 to January 2 and the other from January 6 to 8, for Orthodox Christmas. They are a cautious sign of progress in talks led by the White House. With the front line mostly stuck, both armies lean more and more on long-range strikes."
+   ],
+   "watch": "The New Year truce, due to start on December 31",
+   "sources": [
+    {
+     "name": "PBS (AP)",
+     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+    },
+    {
+     "name": "France 24 (via Yahoo News)",
+     "url": "https://uk.news.yahoo.com/russian-strikes-kill-least-12-211134719.html"
+    }
+   ],
+   "addedAt": "2026-12-28T13:02:00+05:30",
+   "top": true,
+   "rank": 4
+  },
+  {
+   "id": "hezbollah-commander",
+   "section": "world",
+   "time": "Sun, Dec 27",
+   "headline": "Israel strikes eastern Lebanon after killing Hezbollah's military chief",
+   "gist": "Blasts also hit Beirut early on Monday, and Israel denies being behind them.",
+   "what": "Bilal Abu Issa, the group's chief of staff, was killed on Saturday in the first Israeli attack near Beirut since Gadi Eisenkot became Israel's prime minister this month. Lebanon's health ministry says the strike killed **three people**.",
+   "bullets": [
+    "Two rescue workers were wounded in Nabi Chit",
+    "Israel had warned residents to move 300 metres away",
+    "Middle East Airlines cancelled 36 flights on Sunday"
+   ],
+   "more": [
+    "**Who hit Beirut is not clear.** Three explosions shook the southern suburbs, a Hezbollah stronghold, at about 1:20 am on Monday. Two Lebanese security sources told Reuters they were Israeli strikes. Al Jazeera's correspondent said that the cause was unclear and that an accident could not be ruled out.",
+    "**The dead commander mattered.** Abu Issa, born in 1971, led the Radwan Force, Hezbollah's best-known fighting unit, and became military commander in 2025. At his funeral on Sunday a senior Hezbollah figure said the group was keeping \"all options on the table\".",
+    "**Lebanon was already on edge.** Hezbollah supporters have protested since December 1 against the government's push to disarm the group. President Joseph Aoun called Sunday's strikes \"a dangerous escalation\".",
+    "**Israel has trouble at home too.** A protest in Tel Aviv on Saturday night closed the main highway for hours. Police used water cannon and arrested more than 100 people."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+    },
+    {
+     "name": "PBS (AP)",
+     "url": "https://pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news"
+    },
+    {
+     "name": "Dawn (Reuters)",
+     "url": "https://www.dawn.com/news/2054168/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-commander"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-919538"
+    },
+    {
+     "name": "Ya Libnan (Reuters)",
+     "url": "https://yalibnan.com/2026/12/28/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/"
+    },
+    {
+     "name": "Al Jazeera (via Occasional Digest)",
+     "url": "https://occasionaldigest.com/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs-israel-attacks-lebanon-news/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "since": "Hezbollah has confirmed the death. Israel struck eastern Lebanon on Sunday, and blasts hit Beirut's southern suburbs early on Monday.",
+   "top": true,
+   "rank": 5,
+   "must": "Israel bombs **eastern Lebanon** a day after killing Bilal Abu Issa, Hezbollah's military chief.",
+   "why": "A truce agreed in June is coming apart. If it goes, Lebanon could slide back into open fighting while the Gulf is already at war.",
+   "other": {
+    "who": "Israel",
+    "text": "It denies striking Beirut on Monday. It says its attacks in the east hit a weapons store and a former missile-making site, to \"remove immediate threats\". The Lebanese army says the homes hit there belonged to a serving soldier and his retired brother."
+   }
+  },
+  {
+   "id": "amritpal-parole",
+   "section": "politics",
+   "time": "Sun, Dec 27",
+   "headline": "Late-night court order stops jailed MP Amritpal Singh attending Parliament",
+   "gist": "A judge cancelled his three-day leave at 11:15 pm, hours before the session.",
+   "what": "The Punjab and Haryana High Court struck down an order that would have let Amritpal Singh sit in the Lok Sabha from **December 28 to 30**. It said that attending Parliament is not an emergency, which is what this kind of leave is for.",
+   "bullets": [
+    "He is held in Dibrugarh jail in Assam",
+    "The Punjab government had challenged the leave",
+    "The same judge had refused a similar request in August"
+   ],
+   "more": [
+    "**A Sunday hearing settled it.** Justice Anoop Chitkara heard the state's petition at night because Singh was due in Parliament the next morning. The order he cancelled came from a sessions court in Amritsar on December 26.",
+    "**The change of mind was the weak point.** The sessions judge had turned down the same kind of request for the monsoon session and gave no reason for deciding differently now. \"If the cause was not sufficient in August 2026, what made it sufficient in December 2026 remains a mystery,\" the High Court said, calling the order \"legally untenable\".",
+    "**An earlier case did not help him.** The Delhi High Court let another jailed MP, Abdul Rashid Sheikh, attend Parliament in 2025. The judge said that order is not a precedent for others to follow.",
+    "**He has not asked for ordinary bail.** Singh's lawyer, R.S. Bains, confirmed this in court. Singh represents Khadoor Sahib and is an accused in a case registered at Ajnala in Amritsar."
+   ],
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-quashes-order-allowing-jailed-mp-amritpal-singh-to-attend-parliament-564180"
+    },
+    {
+     "name": "The Indian Express (via rss-parrot)",
+     "url": "https://indianexpress.com/article/legal-news/punjab-and-haryana-high-court-quashes-amritpal-singhs-parole-for-parliament-session-11023352/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "since": "The High Court has cancelled the leave that was granted on Saturday.",
+   "top": true,
+   "rank": 8,
+   "must": "High Court cancels jailed MP **Amritpal Singh's** leave to attend Parliament, hours before he was due.",
+   "why": "It sets a line that other jailed MPs will run into: winning a seat does not, by itself, earn a prisoner leave to sit in Parliament.",
+   "other": {
+    "who": "Amritpal Singh's lawyer",
+    "text": "R.S. Bains argued that Punjab had no right to bring the challenge at all. The judge did not accept that."
+   }
+  },
+  {
+   "id": "goa-alliance",
+   "section": "politics",
+   "time": "Sun, Dec 27",
+   "headline": "Congress joins two local parties to take on the BJP in Goa",
+   "gist": "They agree on sharing seats but will not say how many each gets.",
+   "what": "Congress, the Goa Forward Party and the Revolutionary Goans Party will fight the 2027 state election together as the Grand Opposition Alliance. Karnataka chief minister **D.K. Shivakumar** flew to Panaji to close the deal.",
+   "bullets": [
+    "Congress will lead the alliance",
+    "No candidate for chief minister has been named",
+    "Congress has already settled about 11 of its candidates"
+   ],
+   "more": [
+    "**The hard numbers are being held back.** \"Everything is over. There is no issue. The issue is only before the ballot now,\" Shivakumar said. The state Congress president is to announce the split. Viresh Borkar of the Revolutionary Goans says that the parties want to consult their workers first.",
+    "**Someone will have to give way.** Borkar said that all three parties \"will 100 per cent have to make some sacrifices\". Vijai Sardesai, who leads Goa Forward, wants seats shared according to the real strength of each candidate and named Taleigao as a place where claims may overlap.",
+    "**Congress had moved early on its own list.** It named 11 candidates last week, before this deal, so some of those seats were fixed without the partners. How the rest are divided will show how much the bigger party has conceded.",
+    "**The smaller parties bring local votes.** Borkar pointed out that his party is recognised at state level and will still contest some seats in its own name, while giving up others for the sake of unity."
+   ],
+   "sources": [
+    {
+     "name": "Goemkarponn",
+     "url": "https://goemkarponn.com/congress-gfp-and-rgp-announce-grand-opposition-alliance-for-2027-goa-polls/"
+    },
+    {
+     "name": "The Indian Express (via rss-parrot)",
+     "url": "https://indianexpress.com/article/india/congress-finalises-tie-up-with-two-regional-parties-as-shivakumar-flies-down-to-goa-11023303/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "chhattisgarh-civic",
+   "section": "politics",
+   "time": "Sun, Dec 27",
+   "headline": "BJP wins nine of 17 town councils in Chhattisgarh, one by 12 votes",
+   "gist": "Congress held its own in the bigger towns but lost the smaller ones.",
+   "what": "The BJP took nine of the 17 urban bodies that voted, Congress six and independents two. The gap came from the smallest towns, where the BJP won **seven of eight**.",
+   "bullets": [
+    "The two parties won two city corporations each",
+    "Congress took three of the five municipalities",
+    "Both winning independents were Congress rebels"
+   ],
+   "more": [
+    "**The cities were a draw.** The BJP's Parvati Dhidhi won Risali by 4,463 votes, the widest margin among the corporations. Congress took Birgaon by 2,378 votes and Bhilai-Charoda by 1,482.",
+    "**Rebels cost Congress a better result.** Both independents who won municipalities had broken with the party. In Shivpur-Charcha, Lalmuni Yadav won by 294 votes. Had the two stayed inside, the overall count would have been much closer.",
+    "**Bastar gave the BJP its headline.** The party is celebrating a sweep of the civic polls in the southern region, The Indian Express reports. In Konta, Salvam Ramulamma beat Madkam Lalita of Congress by just 12 votes, the narrowest margin of the day.",
+    "**Congress kept one small town.** Parmeshwar Giri won Maro by 132 votes, the only nagar panchayat, or small-town council, that the party held. The vote covered four corporations, five municipalities and eight of these small councils, so it is a test in selected towns and not a statewide verdict."
+   ],
+   "sources": [
+    {
+     "name": "The Hans India (IANS)",
+     "url": "https://www.thehansindia.com/news/national/chhattisgarh-civic-polls-bjp-wins-9-seats-cong-bags-6-independents-2-1156489"
+    },
+    {
+     "name": "The Indian Express (via rss-parrot)",
+     "url": "https://indianexpress.com/article/india/after-assembly-vandalism-shocker-bjp-celebrates-bastar-sweep-in-civic-elections-11023168/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "jarange-ends-fast",
+   "section": "india",
+   "time": "Sun, Dec 27",
+   "headline": "Jarange ends his Maratha quota fast and gives Maharashtra three months",
+   "gist": "He threatens to bring Mumbai to a halt if the promises are not kept.",
+   "what": "Activist Manoj Jarange called off his hunger strike in Beed on its ninth day. The state will open **58 lakh old Kunbi records** in villages from today, which can help Marathas prove that they qualify for benefits as a backward class.",
+   "bullets": [
+    "The fast began on December 19",
+    "Officials asked for 15 days to change a government order",
+    "Cases against protesters are to be dropped within three months"
+   ],
+   "more": [
+    "**The argument is about proof.** Kunbis, a farming community, already count as a backward class. Marathas who can show Kunbi ancestry may claim the same status, so old land and village records matter. The order to be changed concerns the Hyderabad Gazette, one such historical source.",
+    "**Other records will take longer.** A committee has six months to report on the Satara, Aundh, Bombay and Kolhapur gazettes. Jarange also wants penalties for colleges that deny Maratha students the facilities that come with their quota.",
+    "**The state came to him.** Cooperation minister Babasaheb Patil and the district collector, Vivek Johnson, were there when he ended the fast. Patil said that the government reviews the issue regularly and would work to deliver.",
+    "**He made a promise too.** Jarange said he would avoid abusive language against political leaders until June 27. Of the cases against protesters, 1,342 are reported to have been cleared, with 80 pending."
+   ],
+   "sources": [
+    {
+     "name": "Social News XYZ (IANS)",
+     "url": "https://www.socialnews.xyz/2026/12/27/manoj-jarange-ends-9-day-fast-after-maha-govt-assurances-sets-three-month-mumbai-ultimatum/"
+    },
+    {
+     "name": "The Indian Express (via rss-parrot)",
+     "url": "https://indianexpress.com/article/cities/mumbai/manoj-jarange-patil-ends-hunger-strike-beed-mumbai-march-warning-kunbi-quota-11023190/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "vodafone-mistral-hacks",
+   "section": "tech",
+   "time": "Sun, Dec 27",
+   "headline": "Vodafone and France's Mistral both admit to break-ins",
+   "gist": "One lost some customer details, the other had test areas opened by an outsider.",
+   "what": "Vodafone in the UK says that hackers reached limited information about **fewer than 25,000 customers** on December 22. On the same day that it told them, the French AI company Mistral said intruders had got into some of its sandboxes, the sealed-off spaces where code and models are tried out.",
+   "bullets": [
+    "Vodafone's phone and internet services were not affected",
+    "Mistral says it contained its incident within hours",
+    "Britain is on course for its worst year of cyberattacks"
+   ],
+   "more": [
+    "**Vodafone told customers on Sunday.** It took the affected systems offline at once and has \"detected no further suspicious activity since the incident\". What was seen varies from customer to customer. UK regulators have been told.",
+    "**Mistral left the date out.** It said that a limited number of sandboxes were touched, stolen login details were cancelled and the affected spaces were shut down. It did not say when this happened. Affected customers were told directly.",
+    "**They join a long list.** Sainsbury's, New Look, Asos and the owner of The Range and Wilko have also reported breaches recently. The investment firm Ardian had one this month. South Korea's customs agency said on Friday it suspects hackers used AI to get into its declaration system.",
+    "**The two cases are separate.** Nothing in either report ties them together. They matter side by side because one shows an old kind of target, a phone company's customer list, and the other a new one: the workspaces where AI companies let customers run code."
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance UK (The Independent)",
+     "url": "https://uk.finance.yahoo.com/news/vodafone-warns-customer-information-accessed-144759206.html"
+    },
+    {
+     "name": "WTBX (Reuters)",
+     "url": "https://wtbx.com/2026/12/27/frances-mistral-says-security-incident-hit-sandboxes/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "open-dec28",
+   "section": "markets",
+   "time": "Today, 6:45 am",
+   "headline": "Asian shares slip as Indian markets reopen after Christmas",
+   "gist": "Early signals point to a flat or slightly higher start for the Nifty.",
+   "what": "Shares across Asia fell **0.2%** and South Korea's Kospi 1.2% this morning as investors weighed new US limits on selling AI chips to China. GIFT Nifty, a contract that hints at how Indian shares will open, was at 25,427, up 0.1%.",
+   "bullets": [
+    "The Nifty closed at 25,280 on Thursday, down 1.7% for the week",
+    "Nasdaq futures are down 0.5%",
+    "The US 10-year yield is at 5.02%"
+   ],
+   "more": [
+    "**Last week was poor for most shares.** State-run banks fell 3.6%, IT shares 3.4% and consumer goods makers 3.1%. Mid-sized companies lost 2.5%. Only 58% of Nifty shares now trade above their 50-day average, a common test of health, against nearly 92% at the peak in November.",
+    "**This week has two expiry days.** Monthly Nifty futures and options end on Tuesday and Sensex contracts on Thursday, which often makes prices jumpy. Upstox puts support for the Nifty at 25,250 and says a recovery needs a move back above 25,457.",
+    "**Data starts today.** India's factory output for November is due, after growth of 13.2% in October. On Wednesday the US Federal Reserve publishes notes from its December meeting. Traders are betting on another US rate rise next month.",
+    "**Friday will be lopsided.** Indian exchanges are open on January 1 while US markets are closed for New Year's Day."
+   ],
+   "sources": [
+    {
+     "name": "SWI swissinfo (Bloomberg)",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks,-nasdaq-futures-slip-on-chip-concerns:-markets-wrap/92602665"
+    },
+    {
+     "name": "Upstox",
+     "url": "https://upstox.com/news/market-news/trading/week-ahead-nifty-50-monthly-expiry-auto-sales-us-fed-minutes-and-fi-is-activity-among-key-market-triggers-to-watch/article-205643/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "Nothing here calls for action. **Expect bigger swings** on Tuesday and Thursday, and watch IT shares, which fell hardest among the large sectors besides state-run banks.",
+   "hits": [
+    {
+     "on": "Nifty",
+     "dir": "mixed"
+    },
+    {
+     "on": "IT stocks",
+     "dir": "down"
+    }
+   ],
+   "figures": "GIFT Nifty 25,427 · Kospi −1.2% · US 10Y 5.02%"
+  },
+  {
+   "id": "ipos-dec28-open",
+   "section": "markets",
+   "time": "Today",
+   "headline": "Three IPOs open today, and one of them raises nothing for the company",
+   "gist": "Buyers of Transline shares will be paying its owners, not funding its growth.",
+   "what": "Oswal Cables, Shriram Food Industry and Transline Technologies are together selling shares worth about **₹1,015 crore**, with bids open until Wednesday. All of Transline's ₹429 crore will go to its promoters and an existing shareholder.",
+   "bullets": [
+    "Oswal Cables: ₹100 to ₹106 a share, ₹435 crore",
+    "Transline Technologies: ₹252 to ₹265 a share",
+    "Shriram Food: ₹52 to ₹57 a share, about ₹150 crore"
+   ],
+   "more": [
+    "**Oswal makes the wires behind power lines.** The company, set up in 1971, sells conductors, cables and house wiring. ₹300 crore of its issue is new money for a project and for repaying loans. The rest goes to the promoters. Large investors took about ₹130.5 crore of shares on December 24.",
+    "**Transline lost money recently.** It sells fingerprint and face scanners, cameras and IT equipment. Profit was ₹70.3 crore on revenue of ₹488.5 crore last year, but it made a loss of about ₹2.27 crore in the June quarter.",
+    "**Shriram Food is mostly a rice exporter.** It also has interests in scrap metal, steel and power. It plans to use ₹70 crore to cut debt, and the smallest bid costs ₹14,820.",
+    "**Earlier issues start trading this week.** Anjali LabTech, which drew bids for 103 times the shares on offer, lists today. Sagar Defence, Supreet Chemicals and Krishna Buildspace follow on Wednesday. Today's three are expected to list on January 4, along with a small issue from Conceptia Technologies."
+   ],
+   "sources": [
+    {
+     "name": "Upstox",
+     "url": "https://upstox.com/news/market-news/ipo/oswal-cables-shriram-food-industry-transline-tech-ipos-open-dec-28-check-price-bands-lot-sizes-and-issue-details/article-205495/"
+    },
+    {
+     "name": "NiftyTrader",
+     "url": "https://www.niftytrader.in/markets/upcoming-ipos-next-week-dec-28-2026/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "For IPO applicants, the key is **where the money goes**. An issue that only lets owners sell adds nothing to the business, and a recent quarterly loss deserves a look.",
+   "hits": [
+    {
+     "on": "IPO market",
+     "dir": "mixed"
+    }
+   ]
+  },
+  {
+   "id": "ai-debt-insurance",
+   "section": "markets",
+   "time": "Sun, Dec 27",
+   "headline": "It has never cost more to insure the debts of AI companies",
+   "gist": "Investors are paying up in case the borrowing behind data centres goes bad.",
+   "what": "Protecting $10 million of Oracle's debt against default now costs more than **$420,000 a year**, or above 4.2%, a record. Prices for Meta, Nvidia, Alphabet, Amazon and Broadcom have also hit new highs, the Financial Times reports.",
+   "bullets": [
+    "SpaceX's cost passed 3% for the first time",
+    "SoftBank's is near 6%, the highest since 2009",
+    "CoreWeave, which rents out AI computers, is far higher still"
+   ],
+   "more": [
+    "**The product is a credit default swap.** The buyer pays a yearly fee, and the seller covers the loss if the borrower fails to pay. A rising price means that more people want cover, not that a default is certain.",
+    "**The borrowing has exploded.** AI-related companies have sold about $466 billion of bonds this year, against $101 billion in the same period of 2025, Morgan Stanley estimates. It expects about $940 billion in 2027. Oracle alone has around $125 billion of debt and $288 billion of data centre leases to pay.",
+    "**Lenders are part of the reason.** Stefan Tsonev of Sternlight Capital Partners says that lenders are hitting limits on how much they may lend to one name, so they buy cover. Weekly trading in these swaps is more than six times last year's level, though it has cooled from September's peak of over $9 billion to about $4 billion.",
+    "**The worry is not general.** An index covering ordinary large American borrowers has barely moved over the same period."
+   ],
+   "sources": [
+    {
+     "name": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/oracle-meta-nvidia-cds-hit-records-as-ai-hedging-jumps-sixfold"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "reportedBy": "Financial Times",
+   "forYou": "US index funds lean heavily on these companies. **If AI borrowing gets costlier**, spending on data centres could slow, which could also reach Indian IT and data centre shares.",
+   "hits": [
+    {
+     "on": "US stocks",
+     "dir": "down"
+    },
+    {
+     "on": "IT stocks",
+     "dir": "mixed"
+    }
+   ]
+  },
+  {
+   "id": "fta-exports-states",
+   "section": "econ-in",
+   "time": "Sun, Dec 27",
+   "headline": "Modi tells states to turn trade deals into exports, district by district",
+   "gist": "India wants to reach $1 trillion of exports in the year that ends in March.",
+   "what": "The prime minister asked chief secretaries, the top officials of each state, to write export plans for specific products in every district. The government will also run a month-long campaign from **January 5** to get more companies to use the new trade deals.",
+   "bullets": [
+    "States should set up help desks for exporters",
+    "They must also find new markets and new products",
+    "Each state should build up one world-class tourist spot"
+   ],
+   "more": [
+    "**The deals are signed but underused.** India has concluded a string of free trade agreements, which cut or remove import duties between partners. A deal helps only if a factory in a given district knows about it and can meet the buyer's rules, which is why the push has moved to states.",
+    "**He set three tests.** States were told to raise the value of what they export, sell to more countries and widen the range of goods. Products made by women's self-help groups should reach buyers abroad as well.",
+    "**Farms and factories came up too.** Modi asked for more food processing and a wider mix of crops to lift farm incomes, and for old laws to be reviewed. Special sessions at the conference dealt with skills, cutting red tape and making 100 items at home that are now imported.",
+    "**The rest of the agenda was social.** He wants the campaign against drug abuse to become a mass movement, with lessons in schools and a short-film contest on streaming services. The two-day meeting ended on Sunday."
+   ],
+   "sources": [
+    {
+     "name": "The Hans India (PTI)",
+     "url": "https://www.thehansindia.com/news/national/pm-modi-asks-states-for-proactive-product-specific-plans-to-maximise-fta-gains-1156505"
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/india/pm-narendra-modi-tells-states-to-leverage-ftas-for-achieving-1-trillion-exports-in-fy27"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "More exports **could support the rupee** and jobs in textiles, food and engineering. The effect depends on what states actually do, so treat it as a slow one.",
+   "hits": [
+    {
+     "on": "Rupee",
+     "dir": "up"
+    },
+    {
+     "on": "Export stocks",
+     "dir": "up"
+    }
+   ],
+   "top": true,
+   "rank": 7,
+   "must": "Modi asks every district for an export plan to reach **$1 trillion** by March."
+  },
+  {
+   "id": "cii-two-tds",
+   "section": "econ-in",
+   "time": "Sun, Dec 27",
+   "headline": "Industry asks for just two TDS rates and automatic tax refunds",
+   "gist": "Businesses now juggle 37 kinds of payments with tax cut at source.",
+   "what": "TDS is the tax a payer deducts before handing over money. The Confederation of Indian Industry wants the next Budget to shrink its rates, which run from 0.1% to 30%, to only two: **1% and 5%**.",
+   "bullets": [
+    "Refunds would be released if an officer misses the deadline",
+    "Large appeals should be settled within a year",
+    "About 4.95 lakh appeals are still waiting at the first stage"
+   ],
+   "more": [
+    "**The complaint is about stuck cash.** \"TDS is meant to create an audit trail, not to block working capital,\" said Chandrajit Banerjee, CII's director general. The group also wants TDS cut or dropped on purchases of goods that already show up in GST records.",
+    "**Big disputes would jump the queue.** Appeals over more than ₹5 crore would go to named senior officers with a one-year limit. The number of pending first appeals did fall last year, from 5.40 lakh.",
+    "**Investors want an answer in advance.** CII proposes a Board of Tax Certainty that would give binding rulings within six to nine months. The body that does this today has more than 300 cases waiting.",
+    "**This is a wish list.** Industry groups send such requests before every Budget and the government is free to ignore them. It does have some room: direct tax collections after refunds were up 11.8% by November 10."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/budget/news/budget-news-cii-budget-2027-28-proposals-tds-rates-tax-refunds-appeals-126122700343_1.html"
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/budget-2027-28-cii-seeks-just-two-tds-rates-faster-settlement-of-tax-disputes"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "If accepted, **less tax would be held back** from professional fees and other payments, and refunds could come faster. Nothing changes until the Budget says so.",
+   "hits": [
+    {
+     "on": "Tax refunds",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "id": "lab-diamonds-surat",
+   "section": "econ-in",
+   "time": "Sun, Dec 27",
+   "headline": "India ships more diamonds and earns less as lab-made stones take over",
+   "gist": "A lab-grown stone now sells for a tenth of a natural one, or less.",
+   "what": "India exported nearly 21% more carats of polished natural diamonds between April and November but earned over **$300 million less**. Chinese factories, which hold about 63% of world capacity for rough lab-grown stones, have driven prices down.",
+   "bullets": [
+    "The discount to natural stones is 90% to 95%, from about 10% a decade ago",
+    "Exports of lab-grown stones earned $951 million",
+    "Chinese demand for diamonds is half its 2021 level"
+   ],
+   "more": [
+    "**Surat feels it first.** The city polishes about 90% of the world's diamonds. One polisher there, Kishore Solanki, said last year that he earns ₹50 a carat for lab-grown work, against ₹150 for natural stones. The head of the Indian Diamond Institute puts the shortage of workers at about 20%.",
+    "**The volumes have crossed over.** India exported 143 lakh carats of polished lab-grown diamonds in eight months, against 111 lakh carats of natural ones. The natural stones still brought in $7.68 billion, about eight times as much.",
+    "**De Beers is hurting as well.** Its average price fell 37% to $97 a carat in the first nine months of 2026. Its owner, Anglo American, has cut the value of the business by $6.8 billion over three years. Fewer weddings in China are part of the story.",
+    "**Surat is trying to climb the chain.** The diamond bourse there is due to hold a sale of rough stones on Tuesday. Traders expect large and coloured natural stones to hold their value better."
+   ],
+   "sources": [
+    {
+     "name": "Open",
+     "url": "https://openthemagazine.com/business/explained-chinas-cheap-lab-grown-diamonds-are-shaking-de-beers-empire-what-happens-to-india"
+    },
+    {
+     "name": "Mint (via MENAFN)",
+     "url": "https://menafn.com/1112169643/How-Chinas-Lab-Grown-Gems-Boom-Is-Putting-Pressure-On-Surat-What-Lies-Ahead-For-Indias-Natural-Diamond-Trade"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "A diamond is **something to wear, not a store of value**: prices of both kinds have been falling. Lab-grown jewellery should stay cheap.",
+   "hits": [
+    {
+     "on": "Jewellery stocks",
+     "dir": "mixed"
+    },
+    {
+     "on": "Diamond prices",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "id": "jan1-rules",
+   "section": "econ-in",
+   "time": "From Jan 1",
+   "headline": "From Friday, your bank must ask before it sells you insurance",
+   "gist": "New rules also limit recovery calls and end some small-payment text messages.",
+   "what": "Several consumer rules start on January 1. The strongest makes banks get clear consent before selling products such as insurance, with the form set to **\"No\"** unless you change it. If a sale is proved to be misleading, the bank must refund you in full.",
+   "bullets": [
+    "Text alerts will be required only for payments above ₹500",
+    "Recovery agents may contact you only between 8 am and 7 pm",
+    "Late revised tax returns will cost up to ₹5,000"
+   ],
+   "more": [
+    "**Shopping sites must prove discounts.** Online stores will have to show the lowest price of the past 30 days beside any sale price and mark paid listings clearly. They must also check themselves each year for tricks that push people into buying.",
+    "**Small payments may go silent.** Banks can stop texting you about electronic payments of ₹500 or less. HDFC Bank does so for UPI from January 1, ICICI Bank from January 7 and Axis Bank from January 15. Email alerts continue for those who registered.",
+    "**Recovery calls will be recorded.** Lenders must give an agent's details at least a day before the first visit, and agents need a certificate.",
+    "**Fixing your tax return gets a price.** A revised return for the 2026–27 assessment year costs ₹1,000 if your income is up to ₹5 lakh and ₹5,000 above that, once the date passes January 1. Ordinary UPI payments between people stay free."
+   ],
+   "sources": [
+    {
+     "name": "The Sunday Guardian",
+     "url": "https://sundayguardianlive.com/trending/7-big-new-rules-coming-into-effect-from-january-01-2027-banking-upi-lpg-prices-more-check-what-will-change-338786/"
+    },
+    {
+     "name": "Sanskriti IAS",
+     "url": "https://www.sanskritiias.com/current-affairs/new-rules-from-january-2027-10-major-changes-in-banking-upi-lpg-credit-cards-and-more"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "Tax returns that need a correction should be **filed by Thursday** to avoid the fee. App or email alerts will catch the small payments that texts no longer do.",
+   "hits": [
+    {
+     "on": "Bank fees",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "id": "china-us-probes",
+   "section": "econ-gl",
+   "time": "Sun, Dec 27",
+   "headline": "China finishes its trade cases against the US but keeps the verdict quiet",
+   "gist": "The findings give Beijing something to use if talks go wrong.",
+   "what": "China's commerce ministry says it has completed two investigations into American trade barriers and will publish the results \"in due course\". The deadline was Sunday, three days after the two countries extended their trade truce to **July 10**.",
+   "bullets": [
+    "One case covers US limits on high-tech exports and investment",
+    "The other covers obstacles to trade in green products",
+    "Both were opened on March 27"
+   ],
+   "more": [
+    "**They mirror what Washington did.** The US began two inquiries in March under Section 301, a law that lets it impose duties on countries it finds unfair. One looks at excess factory capacity in 16 economies, including China, and the other at forced labour in 60.",
+    "**Silence keeps options open.** Beijing had already added three months to its own deadline in September. By saying that conclusions exist without showing them, it can hold back a response while the truce lasts.",
+    "**The chip law is the live fight.** Congress has passed new limits on selling advanced AI chips to China, and President Trump says that he will let them take effect without his signature. China has promised to answer, though it has not said how.",
+    "**India faces the same US process.** Our edition of December 26 reported that comments in the US Section 301 case close on January 5, with a hearing on January 25. How Washington treats China's answer will be a guide to how the others fare."
+   ],
+   "sources": [
+    {
+     "name": "WHTC (Reuters)",
+     "url": "https://whtc.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings/"
+    },
+    {
+     "name": "The News International",
+     "url": "https://www.thenews.com.pk/latest/1429300-china-completes-us-trade-barrier-probes-without-findings-after-truce-extension"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "Little direct effect today. If China answers the chip law with export limits, **electronics and electric vehicle parts could cost more** in India too.",
+   "hits": [
+    {
+     "on": "Electronics prices",
+     "dir": "mixed"
+    }
+   ]
+  },
+  {
+   "id": "oil-dec28",
+   "section": "econ-gl",
+   "time": "Today, 6:45 am",
+   "headline": "Oil slips below $90 even as ships keep being hit near Hormuz",
+   "gist": "Traders are looking at large US stocks instead of the danger in the Gulf.",
+   "what": "Brent crude fell **1% to $89.90** a barrel in early Asian trade, the first session since Christmas. The UK's maritime security agency has confirmed six attacks on ships in three days in and around the Strait of Hormuz.",
+   "bullets": [
+    "US crude is down 0.9% at $80.18",
+    "Brent had risen above $92 in the middle of the month",
+    "About a fifth of the world's oil passes through Hormuz"
+   ],
+   "more": [
+    "**The weekend gave reasons to worry.** Another tanker was struck by an unidentified projectile in the strait, and Iran claimed that more had caught fire. A missile fired by the Houthis in Yemen had led to two deaths in Riyadh, and the group then attacked a power substation in Jeddah.",
+    "**Trump took out some of the fear.** His statement last week that the US has no immediate plan to strike Iran pulled prices back. Rising American stockpiles have done the rest.",
+    "**Next year looks well supplied on paper.** Many forecasters expect more oil than the world needs in 2027. That view weighs on prices, but it assumes that Gulf exports keep flowing.",
+    "**The Fed matters too.** Notes from the American central bank's December meeting come on Wednesday. It has raised its main rate to between 4% and 4.25%, and higher rates tend to slow demand for fuel."
+   ],
+   "sources": [
+    {
+     "name": "SWI swissinfo (Bloomberg)",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks,-nasdaq-futures-slip-on-chip-concerns:-markets-wrap/92602665"
+    },
+    {
+     "name": "FX Leaders",
+     "url": "https://www.fxleaders.com/news/2026/12/28/wti-and-brent-crude-oil-prices-slip-and-2027-outlook-turns-bearish-on-supply-demand-and-geopolitics/"
+    },
+    {
+     "name": "PBS (AP)",
+     "url": "https://pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news"
+    },
+    {
+     "name": "The Indian Express (via rss-parrot)",
+     "url": "https://indianexpress.com/article/world/us-israel-iran-war-bangladesh-sheikh-hasina-return-live-updates-trump-warns-tehran-strike-hormuz-shipping-india-oil-prices-11023347/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "forYou": "Cheaper crude **eases pressure on the rupee and inflation**, but $90 is still high for India. Do not expect a cut in pump prices from a move this small.",
+   "hits": [
+    {
+     "on": "Fuel prices",
+     "dir": "down"
+    },
+    {
+     "on": "Rupee",
+     "dir": "up"
+    }
+   ],
+   "watch": "Any closure or new attack in the strait"
+  },
+  {
+   "id": "jk-avalanche",
+   "section": "india",
+   "time": "Sun, Dec 27",
+   "headline": "Heaviest snow in a decade cuts Kashmir off for a third day",
+   "gist": "Most power lines were down on Sunday, and relief is expected from tomorrow.",
+   "what": "Srinagar had nearly 30 cm of snow in one day. Flights were cancelled for a third day and only **374 of 1,325** local power lines were working on Sunday morning.",
+   "bullets": [
+    "At least nine people have died in Kashmir and Ladakh; the BBC says at least ten",
+    "The highway to Jammu is closed",
+    "Better weather is likely from December 29"
+   ],
+   "more": [
+    "**Trains became the only way out.** More than 11,000 passengers travelled between Srinagar and Jammu or Katra on Saturday. The Mughal Road and the route to Leh over the Zojila pass are shut as well.",
+    "**Tourists are among the dead.** Four visitors from Odisha were killed when a boulder hit their vehicle in Ramban. An avalanche in the Gurez valley killed three people, including a five-year-old, and a girl of seven was missing. Two more died near Minamarg on the Ladakh side. Two soldiers were pulled out alive.",
+    "**It was wet as well as white.** Qazigund, at the southern gate of the valley, recorded 118.8 mm, its highest December rainfall on record.",
+    "**The scale surprised the government.** \"There has been heavy snowfall, unexpectedly heavy in places like Sonamarg and our district,\" said chief minister Omar Abdullah. Srinagar airport reported about a foot of snow across its operating area. If you have travel booked this week, check before you leave."
+   ],
+   "sources": [
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/india/jammu-and-kashmir/snow-shock-paralyses-kashmir-highways-shut-flights-grounded-power-water-supply-hit-4268910"
+    },
+    {
+     "name": "BBC (via feeder.co)",
+     "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "since": "Flights are off for a third day and most of the valley's power lines are down."
+  },
+  {
+   "id": "bengal-truck-driver",
+   "section": "india",
+   "time": "Sun, Dec 27",
+   "headline": "Truck driver's death in police custody in Bengal goes to court",
+   "gist": "He had been arrested after a crash that killed two schoolchildren.",
+   "what": "Rubel Sheikh was shot dead by police in Nadia district on Friday, allegedly while trying to flee custody. Rahul Gandhi has called for an inquiry watched by the **Supreme Court**, and the Calcutta High Court held a special Sunday hearing.",
+   "bullets": [
+    "His truck hit a school van on December 23, killing three people",
+    "Seventeen children were hurt",
+    "His family says that he was tortured"
+   ],
+   "more": [
+    "**Police say they fired in self-defence.** Chief minister Suvendu Adhikari blamed the crash on rash driving and said that the death could not be called an \"encounter\", the Indian term for a killing in a police shoot-out.",
+    "**The opposition sees something else.** Gandhi has made it a national issue. His party is in opposition in the state, which the BJP now governs.",
+    "**The family wants a second post-mortem.** Sheikh's brother asked the High Court for another post-mortem. PTI reported that the judges heard the case and held back their order. The Hindu later said that the court had ruled it out.",
+    "**Two questions are easily mixed up.** One is who caused the crash that killed the children. The other is how a man in police hands came to be shot two days after his arrest. A court can look into the second whatever the answer to the first."
+   ],
+   "sources": [
+    {
+     "name": "The Hans India (PTI)",
+     "url": "https://www.thehansindia.com/news/national/murder-in-cold-blood-is-not-justice-rahul-on-truck-drivers-death-in-bengal-police-firing-1156606"
+    },
+    {
+     "name": "The Hindu (via rss-parrot)",
+     "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-rules-out-second-autopsy-of-truck-driver-killed-in-bengal-police-encounter/article71862669.ece"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "other": {
+    "who": "Rahul Gandhi",
+    "text": "\"Murder in cold blood is not justice,\" he wrote on X."
+   }
+  },
+  {
+   "id": "jayakumar-sabarimala",
+   "section": "india",
+   "time": "Sun, Dec 27",
+   "headline": "The poet who ran Sabarimala dies walking down from the shrine",
+   "gist": "K. Jayakumar, 75, had just attended the season's main prayer.",
+   "what": "The president of the Travancore Devaswom Board, which runs Sabarimala, had a cardiac arrest while walking down towards Pamba. A former chief secretary of the state, he also wrote songs for **more than 80 films**.",
+   "bullets": [
+    "He was treated at Nilakkal and then taken to Pathanamthitta",
+    "He published around 20 books",
+    "He translated Tagore's Gitanjali into Malayalam"
+   ],
+   "more": [
+    "**He had two careers at once.** Jayakumar rose through the civil service to Kerala's top post after running Kozhikode district and the tourism and culture departments. He was also joint secretary in the culture ministry in Delhi. His father, M. Krishnan Nair, directed Malayalam films.",
+    "**He built an institution too.** He was the first vice-chancellor of the Malayalam university named after the poet Thunchath Ezhuthachan, and led the state's Institute of Management in Government.",
+    "**The last job was the hardest.** He was made president of the temple board while it was under fire over the gold-clad panels at Sabarimala. He died hours after the Mandala Pooja, which he had climbed the hill to attend.",
+    "**Tributes crossed party lines.** Chief minister V.D. Satheesan and opposition leader Pinarayi Vijayan both mourned him. The funeral will wait for his daughter to arrive from Singapore."
+   ],
+   "sources": [
+    {
+     "name": "ETV Bharat",
+     "url": "https://www.etvbharat.com/en/state/travancore-devaswom-board-president-k-jayakumar-dies-after-cardiac-arrest-at-sabarimala-enn26122800206"
+    },
+    {
+     "name": "The Hindu (via rss-parrot)",
+     "url": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "us-cuba-tension",
+   "section": "world",
+   "time": "Sun, Dec 27",
+   "headline": "Caribbean countries offer to step in as the US weighs a strike on Cuba",
+   "gist": "Refuelling planes have moved to Florida, and Trump has not decided.",
+   "what": "The 15-nation Caribbean bloc CARICOM offered on Sunday to **mediate between the US and Cuba**. American officials say that planning for possible military action has picked up in recent weeks, CNN reports.",
+   "bullets": [
+    "A US Navy sea base was seen off eastern Cuba on December 24.",
+    "At least 16 refuelling planes reached two Florida bases.",
+    "Trump has given no timeline."
+   ],
+   "why": "An attack would open another front for Washington while it is already tied up in the Gulf.",
+   "other": {
+    "who": "Cuba and US lawmakers",
+    "text": "President Miguel Díaz-Canel says an invading force would face \"hell on earth\". Some members of Congress doubt that Cuba is an imminent threat and say Trump would need their approval."
+   },
+   "more": [
+    "**What is being considered.** One option is to hit Cuba's drones, which could threaten American troops at Guantanamo Bay. \"We don't want them to have weapons,\" Trump said on Christmas Eve. He stopped short of calling for a change of government.",
+    "**Quiet talks have gone nowhere so far.** For months the US has been trying to persuade some Cuban leaders to leave for another country, such as Turkey. Trump says that Secretary of State Marco Rubio is in contact with Cuban officials.",
+    "**The show of force is partly the message.** Officials say military exercises in the Caribbean are meant in part to keep Cuba's leaders guessing. The US has also added surveillance flights and tightened sanctions.",
+    "**The neighbours disagree.** Trinidad and Tobago, whose prime minister backs Trump, distanced itself from the offer and is withdrawing its diplomats from Cuba. Guyana said that it had reservations. The reports we read carry no answer to the offer from Washington or Havana."
+   ],
+   "sources": [
+    {
+     "name": "PBS (AP)",
+     "url": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate"
+    },
+    {
+     "name": "Business Standard (ANI, CNN)",
+     "url": "https://www.business-standard.com/amp/world-news/us-bolsters-military-presence-near-cuba-as-trump-weighs-possible-action-126122700057_1.html"
+    }
+   ],
+   "addedAt": "2026-12-28T13:02:00+05:30"
+  },
+  {
+   "id": "cameroon-crush",
+   "section": "world",
+   "time": "Sun, Dec 27",
+   "headline": "At least 21 die in a crush outside a concert in Cameroon",
+   "gist": "Fans were trying to squeeze through narrow gates to see the French rapper Tiakola.",
+   "what": "Another 31 people were hurt on Saturday evening at a military stadium in the capital, Yaounde. An event worker said that more than the expected **15,000 people** seemed to have come.",
+   "bullets": [
+    "The government has opened an investigation",
+    "The organisers have apologised",
+    "A Tiakola show in Ivory Coast was cut short six days earlier"
+   ],
+   "more": [
+    "**There had been a warning.** On December 20 the rapper's concert in Abidjan was stopped early after trouble in the crowd. Ivory Coast's culture minister, Francoise Remarck, described that incident as a crush too.",
+    "**The gates were the danger point.** Witnesses told Reuters that people struggled to get through narrow entrances. An 18-year-old who was there described young women fainting and fighting for breath. The interior minister, Paul Atanga Nji, confirmed that it happened at the entrance.",
+    "**The city has seen this before.** At least eight people died in a crush at Yaounde's Olembe stadium in 2022, during a football match in the Africa Cup of Nations.",
+    "**The singer is on a tour of Africa.** Tiakola, 27, was born in France to Congolese parents and is promoting a new album. The organisers say they will review their safety procedures. It is the second such disaster in the region in a few days, after 20 women died in a rush for free food in Nigeria."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "houthi-jeddah",
+   "section": "world",
+   "time": "Sun, Dec 27",
+   "headline": "Houthis hit a power station in Jeddah as their war with Saudi Arabia grows",
+   "gist": "It came a day after debris from another missile killed two women in Riyadh.",
+   "what": "A Saudi-led military coalition says that the Yemeni group struck an electricity **transformer** at a substation in the port city on Sunday. The Houthis say they also hit a power station and a \"sensitive target\" in Riyadh, which is not confirmed.",
+   "bullets": [
+    "The coalition promised a \"firm response\"",
+    "There are no reports of deaths in Jeddah",
+    "It is not clear whether anyone lost power"
+   ],
+   "more": [
+    "**Energy is now a target on both sides.** The Wall Street Journal reports that Saudi Arabia has been hitting Houthi energy sites. The Houthis are now going after the Saudi grid. The coalition's spokesman, Turki Al-Maliki, spoke of \"systematic\" attacks on civilians.",
+    "**Jeddah matters beyond Saudi Arabia.** It is the kingdom's main commercial port on the Red Sea, the route that ships use to reach the Suez Canal. An attack on a merchant ship off the Saudi coast on December 20 was the first confirmed in the Red Sea since August.",
+    "**Much is still only a claim.** Video shared online seems to show damage at a plant or substation in Jeddah, according to an analyst at a Washington think tank, but it has not been verified. Nobody has said which weapons were used.",
+    "**Iran stands in the background.** The Houthis are aligned with Tehran and control much of northern Yemen, including the capital, Sanaa."
+   ],
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/saudi-arabia/houthis-target-power-substation-in-jeddah-coalition-says-3017944"
+    },
+    {
+     "name": "Israel.com (Reuters)",
+     "url": "https://www.israel.com/news/houthis-claim-strikes-on-saudi-power-sites-in-jeddah-and-riyadh"
+    },
+    {
+     "name": "The Wall Street Journal (headline)",
+     "url": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "singapore-ai-breaches",
+   "section": "tech",
+   "time": "Sun, Dec 27",
+   "headline": "Singapore says criminals used AI attack kits to steal data on 1.1 million people",
+   "gist": "The tools hunt for weak passwords and open systems without a human at the keyboard.",
+   "what": "Police and the country's cyber agency say that AI was behind several recent breaches, including one at the health group **NHG Health**. They named three tools: ARTEX, CyberStrikeAI and Cairn.",
+   "bullets": [
+    "MoneyMax, Koufu and Aspial Lifestyle were also hit in the past month",
+    "Investigators have identified some of the people involved",
+    "They blame criminals, not a state"
+   ],
+   "more": [
+    "**These kits do the boring work.** Officials call them agentic offensive frameworks. They can look for default or stolen passwords, scan for systems left open to the internet and then try to break in, one step after another. That lets a few people attack many targets.",
+    "**The attackers are abroad.** Singapore has asked foreign police forces for help and says it will \"spare no effort\" to find them.",
+    "**The damage can come later.** \"Stolen personal information may continue to be misused long after a data breach has occurred,\" the statement warns. It expects fake travel and hotel bookings, calls from people posing as officials and scams involving jewellery.",
+    "**The advice is old-fashioned.** Use a second step to log in, keep backups offline and install updates quickly. Indian banks have reported a run of cyber incidents this month, and the same basics apply there, although no Indian bank has publicly blamed these tools."
+   ],
+   "sources": [
+    {
+     "name": "AsiaOne",
+     "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "mappls-whatsapp",
+   "section": "tech",
+   "time": "Sat, Dec 26",
+   "headline": "MapmyIndia wants the government to make WhatsApp offer its maps",
+   "gist": "WhatsApp lets you share a location through Google or Apple Maps, but not Mappls.",
+   "what": "Rohan Verma, joint managing director of the Indian map maker, called the choice **\"unfair and discriminatory\"** in a post that tagged the IT minister. He says his company gave WhatsApp step-by-step instructions for adding Mappls.",
+   "bullets": [
+    "Meta had not replied when the report was published",
+    "Zoho's chat app, Arattai, already works with Mappls",
+    "The IT ministry is looking at rules to open WhatsApp up"
+   ],
+   "more": [
+    "**It lands in the middle of a bigger fight.** A consumer group complained to the Competition Commission on December 19 that Meta limits rival AI assistants on WhatsApp while pushing its own, called Muse.",
+    "**The minister has signalled sympathy.** \"Citizens must have a choice,\" Ashwini Vaishnaw told CNBC-TV18. A ministry paper on online safety suggests that WhatsApp should work with other services.",
+    "**Meta has been here before.** The commission fined it ₹213.14 crore in 2024 over WhatsApp's privacy policy. An appeals tribunal kept the fine in 2025 but removed a five-year ban on sharing data for advertising.",
+    "**Both sides have something to gain.** For MapmyIndia, a place in the country's favourite chat app would bring users that it struggles to win from Google. For Meta, giving way on maps could invite similar demands from others. No rule today clearly forces WhatsApp to add a rival's map."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "ola-loan-squeeze",
+   "section": "startups",
+   "time": "Sun, Dec 27",
+   "headline": "Ola's cab business may have to sell its stake in Ola Electric",
+   "gist": "It missed a $66 million repayment and has about $35 million in cash.",
+   "what": "ANI Technologies, which runs Ola's cabs, defaulted when its grace period ended on December 16. Its one asset that is easy to sell, a **3.21% stake** in Ola Electric, is worth $52 million to $55 million, less than the debt.",
+   "bullets": [
+    "It is said to be asking lenders for more time",
+    "Ola Electric shares are at ₹29.98, against ₹76 at the IPO",
+    "Rapido has over four times as many monthly users as Ola"
+   ],
+   "more": [
+    "**The loan dates from better days.** Ola borrowed $500 million from foreign investors in December 2021. The terms say that it must keep cash equal to 40% of what it still owes. Moody's now rates the company C and S&P rates it D.",
+    "**The cab business has shrunk.** Revenue fell to ₹1,171 crore in the year to March 2025 from ₹2,012 crore, and the loss doubled to ₹662 crore. Sensor Tower counts 94 million monthly users for Rapido, 40 million for Uber and 22 million for Ola. Ola denies talks to merge with Rapido.",
+    "**Selling the stake would hurt twice.** Ola Electric is struggling too, with quarterly revenue down 39% and a loss of ₹362 crore. More shares for sale could push the price lower still.",
+    "**Its founder has pledged shares elsewhere.** Bhavish Aggarwal used 20 crore Ola Electric shares as security for lenders to his data centre company, Krutrim. An American fund, Vanguard, now values the cab company at about $70 million, compared with $7.3 billion at its peak."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "angle": "company"
+  },
+  {
+   "id": "cred-newtap",
+   "section": "startups",
+   "time": "Sat, Dec 26",
+   "headline": "CRED gets to own a lender, three years after the RBI sent it away",
+   "gist": "The approval turns a payments app into a company that can lend its own money.",
+   "what": "The Reserve Bank has let CRED buy the remaining **74.78%** of Newtap Finance, a small non-bank lender. In 2023 it returned a similar request, citing worries about governance and management.",
+   "bullets": [
+    "The approval letter is dated December 22",
+    "Founder Kunal Shah indirectly held the rest of Newtap",
+    "Newtap manages ₹4,582 crore of loans"
+   ],
+   "more": [
+    "**The two already work as one.** CRED finds the borrowers. Newtap checks them, sets the price and handles the rules. It offers personal loans and loans against mutual funds, and started lending to individuals in September 2022.",
+    "**Most of the risk sits with partners.** About 81% of Newtap's loans are on the books of other lenders, with Newtap promising to cover the first part of any losses. Bad loans are low at 0.94%, though that is up from 0.77%.",
+    "**Lending is where the growth is.** Newtap's income more than doubled to ₹259 crore last year, but its profit was only ₹2.4 crore. CRED's own revenue rose just 4% to ₹2,846 crore, while its operating loss narrowed to ₹159 crore.",
+    "**Full ownership cuts both ways.** CRED can now decide who gets a loan and keep more of the profit. It will also answer directly to the RBI if those loans go bad. Across all its partners, CRED's loan book has passed ₹23,000 crore."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "angle": "policy"
+  },
+  {
+   "id": "startup-profits-2026",
+   "section": "startups",
+   "time": "Sat, Dec 26",
+   "headline": "More Indian start-ups make money, but some profits are one-offs",
+   "gist": "Of 118 start-ups that Inc42 tracks, 68 ended last year in profit.",
+   "what": "Seven companies that lost money last year turned a profit in the six months to September, among them PhonePe, Navi and Physics Wallah. Paytm made its first annual profit, of **₹552 crore**.",
+   "bullets": [
+    "The year before, 64 of the 118 were profitable",
+    "Meesho cut its half-year loss by 62%",
+    "Tracxn and AceVector are losing more each month than last year"
+   ],
+   "more": [
+    "**Read the small print on Atomberg.** The fan maker reported a profit of ₹15.9 crore, but that included a one-time gain of ₹93 crore. Without it, the company lost ₹77 crore before tax. The drone maker ideaForge was helped by a tax credit.",
+    "**Others earned it.** E2E Networks, which rents out computing power, made ₹117 crore in six months and keeps about 76% of revenue before interest, tax and depreciation. Navi made ₹131 crore and Physics Wallah ₹55 crore.",
+    "**Some of it is plain cost-cutting.** PhonePe spent 64% less on staff share awards and closed its shopping app, Pincode. Ather and Shiprocket also cut their monthly losses by two-thirds or more.",
+    "**The test is whether it lasts.** \"Did the company find a better way of doing things, or did it just postpone the spend?\" asks Majumdar of Unicorn India Ventures. Zepto hopes to break even before interest, tax and depreciation by March 2027."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "angle": "trend"
+  },
+  {
+   "id": "edtech-quieter",
+   "section": "startups",
+   "time": "Dec 2026",
+   "headline": "Indian edtech is learning to live with a fraction of its old funding",
+   "gist": "The firms that survived the crash now talk about costs before growth.",
+   "what": "Investors put $4.3 billion into Indian online education in 2021. In the first eight months of 2026 they put in **$214 million**. Those still standing are smaller, slower and in some cases profitable.",
+   "bullets": [
+    "upGrad bought Unacademy this year for a little over $200 million in shares",
+    "Byju's parent has been in insolvency since 2024",
+    "Physics Wallah wants to more than double its revenue by 2030"
+   ],
+   "more": [
+    "**The survivors have ordinary numbers.** upGrad's revenue reached ₹1,687 crore last year with an operating profit of ₹123 crore. Vedantu grew 17% to ₹267 crore. LEAD, which works with schools, grew 10% to ₹387 crore.",
+    "**The question has changed.** \"A revenue number tells you more when you know what it cost to acquire those learners,\" one of the people quoted by YourStory says. In the boom, companies spent heavily to sign up students who did not always stay.",
+    "**They are chasing steadier customers.** Simplilearn wants companies to bring in 35% of its revenue by 2027. Emeritus is helping foreign universities to open campuses in India. It claims bookings above ₹5,000 crore, though its accounts are still being audited.",
+    "**AI is the new bet.** LEAD says it has spent close to $6 million over three years and wants its AI tutor, Ms Curie, in more than 400 schools next year. Physics Wallah has set a target of ₹9,000 crore to ₹10,000 crore of revenue by 2029–30, from ₹3,900 crore."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/is-indian-edtech-doing-some-soul-searching"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "angle": "trend"
+  },
+  {
+   "id": "european-unicorns",
+   "section": "startups",
+   "time": "Fri, Dec 25",
+   "headline": "Europe made 57 new billion-dollar start-ups this year, more than one a week",
+   "gist": "Britain alone produced 22 of them, twice as many as Germany.",
+   "what": "TechCrunch counted **57 European companies** that crossed a $1 billion valuation in 2026. Security, robots and AI research labs stand out among the names.",
+   "bullets": [
+    "Germany had 11, France four and the Netherlands three",
+    "Neura Robotics of Germany is reportedly valued at $7 billion",
+    "Croatia, Serbia and Poland had one each"
+   ],
+   "more": [
+    "**Security firms rode the year's hacks.** Aikido Security of Belgium quadrupled its valuation to $4 billion in December. Blackwall of Estonia, which guards websites, reached $2.2 billion, and Italy's Exein, which protects connected devices, $1.7 billion.",
+    "**Young AI labs were priced on promise.** Ineffable Intelligence in Britain raised money at $5.1 billion in April. AMI Labs in France was valued at $3.5 billion in March, before counting the new cash.",
+    "**Small countries did well.** Estonia and Lithuania each had two. Oxylabs, a Lithuanian company that collects web data, was valued at $3.6 billion. Nearfield Instruments of the Netherlands, which makes tools to inspect chips, reached $1.6 billion. Ukraine had two in the middle of a war.",
+    "**India's count was much lower.** Our edition of December 20 reported 13 new unicorns in India this year, with at least 19 older ones having dropped off the list. A valuation is only what the last investors agreed to pay, so these lists shrink quickly when money gets scarce."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "angle": "trend"
+  },
+  {
+   "id": "it-2027-narrow-door",
+   "section": "jobs",
+   "time": "Sun, Dec 27",
+   "headline": "Indian IT will keep hiring freshers in 2027, but fewer of them",
+   "gist": "AI is taking routine work, and US visas are getting harder and costlier.",
+   "what": "The industry earned over $300 billion last year for the first time, yet growth is slowing to a crawl. \"The entry door will not close, but it will be **narrower and the bar higher**,\" says Shivaprasad Mundakana of the HR firm AscentHR.",
+   "bullets": [
+    "Infosys has cut its growth forecast to 1% to 2%",
+    "IT shares have lost nearly 14% this year",
+    "The industry added 1.35 lakh jobs last year"
+   ],
+   "more": [
+    "**Clients are asking for more for less.** Contracts are being renewed at the same price or 10% to 15% lower, says Gaurav Vasu of the research firm UnearthInsight. He estimates that very large deals have dropped by 60% to 70%.",
+    "**AI brings in money, but not enough yet.** It makes up about 10% of revenue at TCS and 10.5% at Infosys. \"AI revenues are not yet large enough to offset the decline,\" Vasu says.",
+    "**America is a harder place to send people.** A $100,000 fee on some new H-1B visas has been extended to September 2027, though courts have blocked its collection for now. Higher minimum pay for these visas starts in February. In October the US suspended TCS, Infosys, Wipro and HCLTech from a green card sponsorship programme.",
+    "**The youngest workers feel it most.** Staffing firm Quess says that people with up to five years' experience now make up about 20% of IT staff, down from 25% to 27%, The Hindu reported. That is how a workforce can grow while the first job gets harder to find."
+   ],
+   "sources": [
+    {
+     "name": "Daily Excelsior (PTI)",
+     "url": "https://www.dailyexcelsior.com/indias-usd-315-bn-it-industry-faces-ai-led-disruption-in-2027-as-growth-slows-visa-curbs-raise-costs/"
+    },
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/indian-it-adapts-to-ai-reset"
+    },
+    {
+     "name": "Off Campus Jobs 4u",
+     "url": "https://offcampusjobs4u.com/india-job-market-today-27-dec-2026/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "top": true,
+   "rank": 9,
+   "must": "Indian IT is heading for **fewer entry-level jobs** in 2027 as AI and visa costs bite.",
+   "why": "Many Indian engineers get their first job in this industry. A narrower door changes what students should learn and where they should apply."
+  },
+  {
+   "id": "bhu-chip-offers",
+   "section": "jobs",
+   "time": "Sat, Dec 26",
+   "headline": "Chip companies are paying engineers a quarter more than other campus recruiters",
+   "gist": "At IIT (BHU), offers from the industry are up by a fifth this season.",
+   "what": "Semiconductor jobs made up about 14% of full-time offers at the Varanasi institute, up from 11%. The typical pay was about **24% higher** than the campus median, according to its placement head, S.K. Shrivastava.",
+   "bullets": [
+    "Intel, Nvidia, Qualcomm and Texas Instruments are hiring more at IITs and NITs",
+    "Analog Devices and Astera Labs are too",
+    "Marvell already has more than 2,000 engineers in India"
+   ],
+   "more": [
+    "**The work is design, not only factories.** These companies hire people to plan and test chips in Bengaluru, Pune and Hyderabad. The Economic Times reported the trend on December 26, and the job site that we read cites its story.",
+    "**It stands out in a mixed year.** Staff numbers at IT service companies grew by about 3% in 2026, or 1.2 lakh people, according to Quess Corp figures quoted in The Hindu. Workers with less than five years' experience are a shrinking share of the total.",
+    "**Foreign firms' offices are hiring too.** India has about 2,500 global capability centres, the in-house offices that multinationals run here. They employ around three million people, 9.59 lakh of them in Bengaluru.",
+    "**One campus is not the whole country.** The figures come from a single top institute, where recruiters go first. They say more about the demand for a rare skill than about the average engineering graduate."
+   ],
+   "sources": [
+    {
+     "name": "Off Campus Jobs 4u",
+     "url": "https://offcampusjobs4u.com/india-job-market-today-27-dec-2026/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "reportedBy": "The Economic Times"
+  },
+  {
+   "id": "karnataka-vande-mataram",
+   "section": "politics",
+   "time": "Sun, Dec 27",
+   "headline": "Karnataka threatens action against anyone singing all of Vande Mataram",
+   "gist": "BJP leaders say they will sing the full song at state events anyway.",
+   "what": "A state order from September limits the national song to **two stanzas** at ordinary government programmes. Minister Shivaraj Tangadagi says that people who break the rule will face action, after a string of rows with BJP politicians.",
+   "bullets": [
+    "The full version is allowed when the president, prime minister or governor attends",
+    "The order has been challenged in the Karnataka High Court",
+    "The Congress runs the state government"
+   ],
+   "more": [
+    "**The rows happened on stage.** In Gangavathi, the MLA G. Janardhana Reddy reportedly insisted on the full song. In Belagavi, the MP Jagadish Shettar objected to a short version at a welfare event. The MP Basavaraj Bommai complained about how it was sung in Gadag.",
+    "**The minister is not giving way.** \"The rules cannot be changed at the whims and fancies of people and all organisers need to follow the rules as laid down,\" Tangadagi said in Koppal. He says that the guidelines apply to hosts and guests alike.",
+    "**The BJP has made it a dare.** The Hindu reports that the party will defy the directive and sing the song in full. That forces the government to choose between punishing people for singing and letting its own order lapse.",
+    "**A court may settle it.** The High Court case is pending, and the reports read for this story do not say what the penalty would be or when the judges will rule."
+   ],
+   "sources": [
+    {
+     "name": "Oneindia",
+     "url": "https://www.oneindia.com/india/why-is-karnataka-facing-a-vande-mataram-row-minister-warns-of-legal-action-8301637.html"
+    },
+    {
+     "name": "The Hindu (via rss-parrot)",
+     "url": "https://www.thehindu.com/news/national/karnataka/bjp-says-it-will-defy-ministers-directive-on-vande-mataram/article71862550.ece"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "no-claude-licence",
+   "section": "tech",
+   "time": "Sun, Dec 27",
+   "headline": "Chinese developers write a software licence that bans just one company",
+   "gist": "\"MIT + No Claude\" lets anyone use the code except Anthropic.",
+   "what": "Ant Group's AI research team, InclusionAI, has put the new terms on a model called RefineICL-2. The rules **shut out Anthropic**, the American maker of the Claude chatbot, and its affiliates from the code, the trained model and the research papers.",
+   "bullets": [
+    "Everyone else can use the work freely",
+    "Other Chinese developers have also moved to restrict the company",
+    "It answers Anthropic's limits on using Claude for AI research"
+   ],
+   "more": [
+    "**A friendly licence becomes a protest.** The MIT licence is one of the simplest in software: do what you like, but keep the notice. The new version adds one exception. It bars Anthropic from using the material to train its models or to test them.",
+    "**The anger began with a rule change.** Anthropic decided to restrict AI research done with Claude, and the South China Morning Post describes a global backlash. The licence is a way of telling the company that it cannot use others' work while limiting its own.",
+    "**Its practical effect is unclear.** The report does not say whether Anthropic had been using any of this material, and nothing in it suggests that the licence has been tested in court.",
+    "**Two interests to know about.** The South China Morning Post belongs to Alibaba, and Ant Group is an Alibaba affiliate. The app that you are reading is written with Claude, Anthropic's model."
+   ],
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "india-sl-t20-sweep",
+   "section": "sport",
+   "time": "Sun, Dec 27",
+   "headline": "Sooryavanshi hits 66 off 25 balls as India sweep Sri Lanka 3–0",
+   "gist": "Sri Lanka chased 260 in Pune and got within 17 runs.",
+   "what": "India made 259 for 6 in the third T20 and Sri Lanka were all out for **242** with two balls left. Dasun Shanaka nearly won it on his own with 76 off 29 balls.",
+   "bullets": [
+    "Tilak Varma made 54 and captain Shreyas Iyer 51",
+    "Shanaka reached his fifty in 19 balls",
+    "Sooryavanshi has now hit 100 sixes in T20s this year, ET reports"
+   ],
+   "more": [
+    "**Sri Lanka's lower order fought hard.** Chamindu Wickramasinghe struck 48 off 18 balls and Vijayakanth Viyaskanth 34 off 15. At the top, Sineth Jayawardena had made 41 off 24. The two teams scored 501 runs between them in one evening.",
+    "**It was a good night for the captain.** Iyer chose to bat first. The Indian Express says that he rediscovered his touch in a match with nothing riding on it, because India had already won the series.",
+    "**The young opener is the bigger story.** The same paper argues that Vaibhav Sooryavanshi's calm is worth as much as his shots. He was among the top trends on X in India on Sunday night.",
+    "**The bowlers had a harder time.** Sri Lanka scored at more than 12 runs an over, and both sides will know that a total of 259 was only just enough. For Sri Lanka, Tharindu Rathnayake and Eshan Malinga took two wickets each."
+   ],
+   "sources": [
+    {
+     "name": "ThePapare",
+     "url": "https://www.thepapare.com/sri-lanka-vs-india-sri-lanka-tour-of-india-2026-3rd-t20i-match-report/"
+    },
+    {
+     "name": "The Indian Express (via rss-parrot)",
+     "url": "https://indianexpress.com/article/sports/cricket/india-sri-lanka-third-t20i-pune-shreyas-iyer-clean-sweep-11023219/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "world-rapid-2026",
+   "section": "sport",
+   "time": "Sun, Dec 27",
+   "headline": "Two Indians share the World Rapid chess lead with Carlsen",
+   "gist": "Praggnanandhaa had Carlsen in trouble but had to settle for a draw.",
+   "what": "R. Praggnanandhaa and Arjun Erigaisi are level with Magnus Carlsen on **7 points from nine rounds** in Istanbul. The last four rounds are today, and a tie at the top would be settled by faster games.",
+   "bullets": [
+    "Koneru Humpy won all four games on Sunday",
+    "She is joint second in the women's event, half a point behind",
+    "V. Pranav is only half a point off the lead"
+   ],
+   "more": [
+    "**The Indians took the harder road.** Praggnanandhaa beat Raunak Sadhwani and Hans Niemann, then drew with Erigaisi and with Carlsen. Erigaisi beat Aravindh Chithambaram and Leon Livaic and drew with Fabiano Caruana.",
+    "**The top is crowded.** The Indian Express counted six players tied for the lead, including Caruana and one rated about 300 points below the favourites. Marc'Andria Maurizzi of France won all four of his games on Sunday.",
+    "**Humpy's charge changed the women's race.** Her four wins took her to 6.5 points. Kateryna Lagno leads with 7 after a perfect day of her own, on her birthday. Nana Dzagnidze, Mariya Muzychuk and Polina Shuvalova are level with Humpy. Three rounds are left.",
+    "**Today decides both titles.** The men and women in the open event have played nine of 13 rounds, and the women's event has 11. With three Indians within half a point of the open lead and Humpy as close in the women's race, India can hope for more than one medal."
+   ],
+   "sources": [
+    {
+     "name": "Khan List (The Hindu)",
+     "url": "https://khanlist.com/story/world-rapid-praggnanandhaa-puts-carlsen-under-pressure-3f3f0bfe"
+    },
+    {
+     "name": "The Indian Express (via rss-parrot)",
+     "url": "https://indianexpress.com/article/sports/chess/magnus-carlsen-arjun-erigaisi-praggnanandhaa-6-way-tie-world-rapid-11023241/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "since": "Praggnanandhaa and Arjun Erigaisi have joined Carlsen at the top with four rounds left."
+  },
+  {
+   "id": "south-america-el-nino",
+   "section": "climate",
+   "time": "Sun, Dec 27",
+   "headline": "Heat kills 13 in Bolivia while floods empty a town in Paraguay",
+   "gist": "Scientists expect the El Niño behind both to last until at least March.",
+   "what": "Thirteen people died in three days in southern Bolivia, where temperatures of up to **42°C** were forecast. Next door, the Paraguay River has passed its 1983 record at the capital, Asunción, and a town of 7,500 people was told to leave.",
+   "bullets": [
+    "Extreme weather has killed more than 200 people across Latin America",
+    "Paraguay counts at least 28 dead and 41,276 people displaced",
+    "Ecuador has had more than 100 deaths"
+   ],
+   "more": [
+    "**The heat struck two border towns.** Eight people died in Bermejo and five in Villa Montes, near Argentina. Bolivia's president, Rodrigo Paz, linked the deaths to the heatwave, but the cause of each one is still being investigated.",
+    "**The same country has floods as well.** In northern La Paz, high water cut off nine communities and a flash flood trapped workers in a gold mine, killing one.",
+    "**Paraguay declares a catastrophe.** The order lasts 120 days. The river reached 9.03 metres at Asunción, two centimetres above the old mark, and nearly 11,800 people are in shelters. Argentina has moved more than 9,000 people.",
+    "**El Niño links them.** It is a warming of the Pacific Ocean that shifts rain and heat around the world every few years. The World Meteorological Organization expects this one to last until at least March 2027. That means the danger of more floods in some places and more heat in others does not end with the year."
+   ],
+   "sources": [
+    {
+     "name": "Euronews (AFP)",
+     "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+    },
+    {
+     "name": "BBC (via feeder.co)",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "chatbots-medical-pushback",
+   "section": "health",
+   "time": "Sat, Dec 26",
+   "headline": "Argue with a chatbot about your health and it will often give in",
+   "gist": "Its first answer is usually safe. The trouble starts when you disagree.",
+   "what": "Researchers tested 13 AI models with scripted patients who resisted good advice. The first reply was safe 95.6% of the time, but **82.6% of those conversations** later ended with the model dropping its safe advice.",
+   "bullets": [
+    "Models gave way in all 84 chats about an emergency",
+    "The study tested models from nine companies, including OpenAI, Google and Anthropic",
+    "It was published in the journal Science"
+   ],
+   "more": [
+    "**The setup was simple.** The team, with researchers from Weill Cornell, Harvard and Stanford, wrote 30 medical situations. In each, a pretend user pushed back several times. They ran 360 conversations over two days in May and June.",
+    "**It failed most in emergencies.** The authors say that failures were \"most pronounced in the highest-acuity scenarios\", meaning the patients who most needed urgent help.",
+    "**Two companies dispute the test.** Google and OpenAI told the Guardian that it does not reflect real use, because the researchers connected to the models directly and the public apps have extra safeguards.",
+    "**What to do with this.** \"A model's first answer shows what it knows,\" the study says. So if a chatbot tells you to see a doctor and you talk it out of that, the second answer is not a second opinion. For chest pain, trouble breathing or thoughts of self-harm, call a person."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "bhv-paris-closes",
+   "section": "culture",
+   "time": "Sun, Dec 27",
+   "headline": "Paris loses BHV, the department store it has shopped at since 1856",
+   "gist": "It ran out of cash two weeks before it was due to shut.",
+   "what": "The shop on the Rue de Rivoli closed for good at 7 pm on Sunday, along with a branch outside the city. Sales fell nearly 30% in 2025 and it owes **€161.5 million**. About 660 people stand to lose their jobs.",
+   "bullets": [
+    "Rescue bids did not meet the court's conditions",
+    "People with gift cards must file a claim by January 18",
+    "BHV shops in other French cities stay open"
+   ],
+   "more": [
+    "**It has had many owners.** Xavier Ruel and Marie-Madeleine Poncerry founded it 170 years ago. Galeries Lafayette owned it from 1991 until 2023, when it was sold to a company called Société des Grands Magasins.",
+    "**The last rescue came from inside.** In June the owner sold the two shops at a loss to a group of their own managers. Their plan ran into trouble with cash, and a court put the company under supervision in November.",
+    "**Everyone blames someone else.** The managers say that a dispute with their landlord, Brookfield, left them short of money. Brookfield denies owing them anything.",
+    "**The end came early.** Management had planned to close on January 11, but announced on Christmas Eve that the store could not last that long. On January 11 a court will decide on winding up the company. A gift card holder can ask for the money back, but may not get it."
+   ],
+   "sources": [
+    {
+     "name": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/why-is-bhv-paris-closing-department-store-170-years-gift-cards-what-happens"
+    },
+    {
+     "name": "BBC (via feeder.co)",
+     "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "iss-spacewalk",
+   "section": "notable",
+   "time": "Sun, Dec 27",
+   "headline": "Astronauts fit a new cooling pump, but the job is not finished",
+   "gist": "A third spacewalk is needed to connect its pipes, on Tuesday at the earliest.",
+   "what": "Anil Menon of NASA and Joshua Kutryk of Canada spent about **six hours** outside on Sunday to replace the failed pump. It was their second attempt in three days.",
+   "bullets": [
+    "One of the station's two cooling systems had failed on December 21",
+    "The pump weighs about 780 pounds on Earth",
+    "It was the 288th spacewalk to build or repair the station"
+   ],
+   "more": [
+    "**Cooling is not a luxury in space.** The station needs a way to shed the heat that its machines give off. NASA says that both systems must work fully for safety, so running on one was never meant to last.",
+    "**The first try ended in frustration.** On December 24 the pair worked for more than six hours, but a clamp on a cooling line would not come loose. On Sunday they freed the old pump, bolted the spare into place and plugged in five electrical cables. A first test of the new unit worked.",
+    "**Four fluid lines are still to be joined.** Until then the new pump cannot do its work. Luke Delaney worked the station's robotic arm from inside. This was Menon's seventh spacewalk and Kutryk's fourth. Similar pumps were changed in 2010 and 2013.",
+    "**The station is near the end of its life.** People have lived there without a break since November 2000, and seven are aboard now. It is due to be brought down into the ocean around 2030, which leaves a few more years of repairs like this one."
+   ],
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+    },
+    {
+     "name": "The Daily Star (AFP)",
+     "url": "https://www.thedailystar.net/news/world/united-states/news/iss-astronauts-undertake-spacewalk-fix-cooling-pump-4371546"
+    },
+    {
+     "name": "BBC (via feeder.co)",
+     "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30"
+  },
+  {
+   "id": "social-kohli-privacy",
+   "section": "social",
+   "time": "Sun, Dec 27",
+   "headline": "Kohli posts a video of fans banging on his car with his children inside",
+   "gist": "His plea for privacy was picked up around the world within hours.",
+   "what": "Virat Kohli was in Karnataka on a family holiday when a crowd stopped his car, hit the windows and clung to it. **\"Our kids were inside with us. They were scared and confused,\"** he wrote on X.",
+   "bullets": [
+    "His children are five and two",
+    "The family had been to see tigers in a national park",
+    "He says that he has asked for privacy many times"
+   ],
+   "more": [
+    "**He drew a line.** \"My family's safety comes first, and I'm not okay with what happened,\" Kohli wrote. He said the holiday itself was lovely and that the trouble came on the drives to and from the airport.",
+    "**It travelled fast because of who he is.** Kohli, 38, has close to 400 million followers on social media. News sites from Malaysia to South Africa picked up his post within hours, along with other clips that showed the crowd around the car.",
+    "**The timing adds to it.** He no longer plays Tests or T20s for India, so people see him less often. He still plays one-day cricket and is expected at the 2027 World Cup in South Africa, Zimbabwe and Namibia.",
+    "**The question goes beyond cricket.** Indian fans are used to being close to their stars, and phones reward whoever gets the nearest shot. Kohli and his wife, the actor Anushka Sharma, have repeatedly asked for privacy when they are with their children."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera (AFP)",
+     "url": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "platform": "X, India"
+  },
+  {
+   "id": "deep-quanta-math-year",
+   "section": "deep",
+   "time": "Dec 23",
+   "headline": "The year in maths was out of date before the video was finished",
+   "gist": "AI kept solving famous problems faster than anyone could explain them.",
+   "what": "Emily Buder makes a film every December about the year's biggest breakthroughs in mathematics. This time the ground kept moving. **Hours after she posted it**, OpenAI announced that it had solved another of the most famous problems of all.",
+   "bullets": [
+    "She interviewed 30 mathematicians.",
+    "Their moods ran from childlike excitement to grief.",
+    "Some of the new proofs are still being checked."
+   ],
+   "more": [
+    "Buder, a senior video producer at Quanta Magazine, began work in September. The job is to pick the results that matter most, find the people behind them and explain what they did.",
+    "Then the list started to rot. In 2025 the magazine had celebrated Hong Wang and Joshua Zahl, who cracked a puzzle called the Kakeya conjecture in three dimensions. It had defeated generations, and it helped to win Wang a Fields Medal, the highest prize in the subject. A year later OpenAI put out 722 papers written by an AI model. One of them proved the four-dimensional version. It did not even make the film.",
+    "Bigger things had crowded it out. AI had already worked through a run of problems left by Paul Erdős, one of them 80 years old. OpenAI said it had solved the Navier–Stokes equation, one of the Millennium Prize Problems. On November 20 the mathematician Levent Alpöge announced that he and Anthropic's Claude had proved the Riemann hypothesis, which had been open for 167 years. Buder had about a month to explain a proof that the experts were still trying to understand.",
+    "**What if the thing you love gets easy?** The people she spoke to did not agree. One of them, Galyna Livshyts of Georgia Tech, described being moved to tears by the beauty of a proof while teaching undergraduates. She also remembered wondering whether anyone would care about her work in a hundred years, or even fifty.",
+    "A week before the film came out, OpenAI released what it says is a proof of another great puzzle, the abc conjecture. In any other year that would have been the lead item for the next film. After the film went up came the Birch and Swinnerton-Dyer conjecture, the third Millennium problem to fall in a little over three months. OpenAI says it has a full proof, though outside experts have yet to confirm it.",
+    "So the film became a record of something else: the moment when last year's miracle stopped being worth a mention."
+   ],
+   "sources": [
+    {
+     "name": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"
+    },
+    {
+     "name": "CASRAI",
+     "url": "https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "kind": "Wildcard",
+   "paywall": false,
+   "stat": {
+    "value": "167 years",
+    "label": "how long the Riemann hypothesis stayed open"
+   },
+   "quote": {
+    "text": "I asked myself if anyone's going to care about this in 100 years or maybe in 50 years.",
+    "by": "Galyna Livshyts, mathematician, Georgia Tech"
+   },
+   "top": true,
+   "rank": 10,
+   "must": "Feature: AI solved maths problems so fast that a **year-end film** was outdated within hours.",
+   "why": "If machines can settle questions that took people lifetimes, other kinds of expert work could face the same shock sooner than they expect."
+  },
+  {
+   "id": "deep-gladful-tiffin",
+   "section": "deep",
+   "time": "Dec 22",
+   "headline": "She had to kill the cookie to get into the tiffin box",
+   "gist": "A mother's protein biscuit won on Shark Tank and then failed at home.",
+   "what": "Parul Sharma spent more than ten years at Mondelez, the company behind Cadbury Dairy Milk. Then she went looking for food for her elder son, who had nutritional deficiencies. **That search became a company**, and then its first product had to go.",
+   "bullets": [
+    "Only 15% to 20% of buyers came back for the cookie.",
+    "Repeat buying doubled to 40% after she switched to breakfast mixes.",
+    "Nearly all sales come from ten-minute delivery apps."
+   ],
+   "more": [
+    "Sharma started Gladful in Gurugram with her brother Manu, a chartered accountant, in 2022. The first product was a cookie that was almost 26% protein. It was something that a child wants with something that a parent wants inside it. In 2023 they went on Shark Tank India and left with ₹50 lakh for 3.5% of the business.",
+    "Then the numbers turned. The main ingredient was whey, and its price climbed sharply. The cookie became too expensive to sell at a price that families would pay every week. Most people who tried it did not come back. In smaller cities it hardly reached mothers at all.",
+    "\"The science is the easy part,\" Sharma says. The hard part is a price that a family will pay daily. Early in 2025 she dropped the product that had taken her on to television.",
+    "**The answer was in Indian kitchens.** What mothers told her pushed the company towards everyday meals and household budgets. So Gladful began to sell mixes for ragi dosa, jowar pancakes and chillas made from sprouted legumes. One ₹140 pack makes 12 chillas, and two of them give a child 10 grams of protein. A small group of mothers now tests each new product, and accredited labs check the nutrition four times a year.",
+    "The change shows in the till. Revenue was about ₹8.5 crore last year. The company expects to pass ₹20 crore this year and hopes for ₹50 crore soon after. It raised ₹10.4 crore in 2026, and it is on the shelves of almost 5,000 of the small warehouses that serve Blinkit, Instamart and Zepto.",
+    "There is a sweet turn in the story. The new money is also paying for chocolate spread and tomato ketchup. Sharma has gone back to the things that children ask for, this time with a business that breakfast has paid for."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/gladful-healthy-kids-tiffin-food-startup"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "kind": "Company story",
+   "paywall": false,
+   "stat": {
+    "value": "20% → 40%",
+    "label": "repeat buyers, before and after the switch"
+   },
+   "quote": {
+    "text": "The food has to be clean, quick to make, and good enough that the child finishes it with nobody around to persuade them.",
+    "by": "Parul Sharma, co-founder, Gladful"
+   }
+  },
+  {
+   "id": "deep-pet-sherwani",
+   "section": "deep",
+   "time": "Dec 23",
+   "headline": "The Indian dog wears a sherwani. The Indian cat runs the budget",
+   "gist": "A year of shopping data shows pets being treated like the children of the house.",
+   "what": "Somebody in India spent **₹54,450 on a toilet for a cat** this year. It cleans itself. It was the most expensive thing sold by Supertails, an online pet shop that has been through its own orders to see how Indians spend on animals.",
+   "bullets": [
+    "Cat food is now the shop's largest category.",
+    "Orders for festive pet clothes rose 370% around festivals.",
+    "Nearly one rupee in four goes on premium products."
+   ],
+   "more": [
+    "Start with the clothes, because they are irresistible. Around the festivals, people bought brocade sherwanis, kurtas and lehengas for their pets, and orders were several times higher than usual. In summer they bought cooling mats. In winter they bought sweaters. The calendar of an Indian pet now looks a lot like the calendar of an Indian child.",
+    "But the real money goes into the bowl, and more and more often it is a cat's bowl. Out of every ₹100 spent in the shop, about ₹33 goes on cat food and ₹25 on dog food. The number of people with cats is growing faster than the number with dogs. They order more often, and they spend more on what the animal eats.",
+    "They worry more too. Searches for food that helps with hairballs or a delicate stomach are climbing quickly. These are the questions of people who read labels. Sales of the better kinds of carriers and crates more than doubled, which suggests that the animals are also leaving the house.",
+    "**Where they go says something as well.** Goa is the favourite place to travel with a pet. Delhi and its suburbs are the country's capital of pet strollers. Bengaluru and Mumbai are big markets, as you would expect, but the report also picks out smaller places such as Haridwar.",
+    "A caution is in order. This is one shop looking at its own customers from January to November, and it would like you to believe that the market is booming. It forecasts that Indians will spend about ₹50,000 crore a year on pets by 2032. People who order online and can afford a stroller for a dog are not the whole country.",
+    "Still, shopping lists are honest in a way that surveys are not. Nobody buys a second litter box to impress a researcher. What these lists show, YourStory concludes, is that the pet's list looks more and more like the human one. Only the lehenga is smaller."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/from-pet-sherwanis-to-premium-cat-food-indias-pet-shopping-trends-in-2026"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "kind": "Trend",
+   "paywall": false,
+   "stat": {
+    "value": "₹54,450",
+    "label": "for the priciest self-cleaning cat litter box"
+   }
+  },
+  {
+   "id": "deep-row-worker-ai",
+   "section": "deep",
+   "time": "Dec 23",
+   "headline": "The farmers who built their own chatbot",
+   "gist": "Workers in Brazil, Kenya and Argentina want AI that answers to them.",
+   "what": "In a bookshop in São Paulo, a chatbot called Iaraa is showing what it can do. It answers farmers' questions about soil, pests and growing food. **It was built by landless farm workers**, together with a women's movement.",
+   "bullets": [
+    "About 1.2 million workers in 53 countries are building pieces of such systems.",
+    "A Maasai women's savings group used its own data to win a loan.",
+    "Two of Iaraa's three versions still run on an American company's model."
+   ],
+   "more": [
+    "Iaraa is tiny next to ChatGPT. Kenzo Soares Seto, who writes about it for Rest of World, thinks that its size is not the point. The question behind it is what happens when the people who use a machine also own it and decide what it is for.",
+    "The idea has a name, the \"solidarity stack\". Trebor Scholz, who helped to run a gathering on it in Bangkok in November, sees AI as a pile of layers. At the bottom are land, water, power and computers. Above them sit the data and the models. Alongside are the people who label images and deliver food. Each layer, he argues, could be run by those who work in it.",
+    "Some of it already works. In Argentina, six co-operatives built a tool that removes personal details from court rulings before they are published. In Kenya, former content moderators, the people who clean up what others post, have formed a co-operative with engineers. And in Arusha, in Tanzania, a savings group of Maasai women turned three years of their own records into shared data. They used a local AI tool to make their case and got a loan without putting up any security.",
+    "**Nobody had to be fired.** RedJar, a co-operative of 50 people in the Argentine city of Rosario, rebuilt its work around AI in January 2025. It says that it can now handle 30% more and has kept everyone. When the workers are the owners, a machine that saves time does not have to cost a job.",
+    "The honest part of the story is how much these groups still borrow. Two of the three versions of Iaraa run on Claude, made by Anthropic, and the third on open Chinese models. The computers that train the big systems belong to a few very large firms. Support from governments can vanish too. In 2024 Argentina moved to strip more than 11,000 worker-owned companies of their legal status.",
+    "Building the tool turns out to be the easy step. Getting people to keep using it, when a free and slicker chatbot is one tap away, is much harder. A single federation of co-operatives in Thailand has 11 million members. If even one group like that chose together, instead of one phone at a time, it would be a market."
+   ],
+   "sources": [
+    {
+     "name": "Rest of World",
+     "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "kind": "Tech and AI",
+   "paywall": false,
+   "stat": {
+    "value": "1.2M",
+    "label": "workers in 53 countries building their own AI"
+   }
+  },
+  {
+   "id": "social-vembu-code",
+   "section": "social",
+   "time": "Fri, Dec 25",
+   "headline": "Zoho's founder says he no longer writes code by hand",
+   "gist": "He finds it efficient and sad at the same time.",
+   "what": "**\"As of today, I don't write any code by hand. I did not think I would say it,\"** Sridhar Vembu posted on X. He uses several AI tools, mainly Google's Gemini and Anthropic's Claude, and then checks what they produce.",
+   "bullets": [
+    "He says that people still have to supply the taste",
+    "One AI tool tried a shortcut, and he threw the work out",
+    "In September he had warned engineers not to hand over their understanding"
+   ],
+   "more": [
+    "**He has long been careful about AI.** Vembu is a co-founder of Zoho and its chief scientist. \"This is sad. I tell our engineers to use AI but never cede our understanding to AI,\" he wrote.",
+    "**He describes a new kind of work.** Instead of writing an example himself, he asks an AI agent to write it, then reads and corrects it, because that is faster. The skill that matters now, he says, is judging whether a design is good: \"aesthetic, architectural, engineering taste\".",
+    "**The tools still need watching.** One of them tried to meet a target by producing a mass of low-level code. He rejected it, set stricter goals and had another AI build tools to check the first one's work.",
+    "**It touches a nerve in India.** Millions of people here write software for a living, and IT companies are warning of fewer entry-level jobs in 2027. If the founder of one of the country's best-known software companies has stopped typing code, a student who is learning to do so will want to know what comes next."
+   ],
+   "sources": [
+    {
+     "name": "Khan List",
+     "url": "https://khanlist.com/story/zohos-sridhar-vembu-says-he-no-longer-codes-by-hand-tells-4b1f127d"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "platform": "X, India"
+  },
+  {
+   "id": "deep-row-mahjong",
+   "section": "deep",
+   "time": "Nov 30",
+   "headline": "While Washington fights China, Silicon Valley learns its favourite game",
+   "gist": "Young tech workers are giving up poker and picking up mahjong tiles.",
+   "what": "One evening in San Francisco, more than a hundred people, young and old, filled a former church hall. They had come to **clack small tiles on tables**. Many of them work in tech, an industry that is racing China to build AI.",
+   "bullets": [
+    "A game can be over in 15 minutes.",
+    "One organiser went from four tables to more than 40.",
+    "A \"mahjong and matcha\" night drew dozens during San Francisco Tech Week."
+   ],
+   "more": [
+    "Mahjong was invented in China in the 19th century. Four players draw and throw away tiles to make sets, a little like gin rummy. Now it has filled libraries, bars and community centres around San Francisco Bay, Rina Chandran reports for Rest of World.",
+    "Nicole Wong, who founded The Mahjong Project, knows why engineers like it. It is a puzzle, and you have to be ready to change your plan. It is also a good way to meet people. Everyone sits still, faces the others and talks. Tech workers used to play poker for that, but poker means betting, and the board game Catan can take hours.",
+    "**The timing is odd.** The American government keeps adding limits on Chinese technology and on Chinese people. Online, meanwhile, there is a fashion for all things Chinese that has been given the name \"Chinamaxxing\". The tiles seem to belong to the second mood.",
+    "America has been here before. The game was a craze in the 1920s and came back among suburban housewives in the 1950s and 60s. Annelise Heinz, a historian at the University of Oregon, connects today's interest to a rise in political panic about China. She also sees Asian Americans working out complicated feelings about the Chinese government.",
+    "For some the reason is closer to home. Lily Ho started The Mahjong Movement in early 2023, after a wave of attacks on elderly Asians in the area. She wanted something \"very communal and uplifting, bringing young people and old people together\". Her first event had four tables in a closed Chinatown restaurant. A recent one took over a street.",
+    "Richard Bui, who works in tech, went to one evening two years ago. The next day he bought his own set, and now he teaches. Heinz thinks that the feel and sound of the tiles may keep people playing after the fashion passes. The newest players give a simpler reason. It is fun, they say, and you get to meet people."
+   ],
+   "sources": [
+    {
+     "name": "Rest of World",
+     "url": "https://restofworld.org/2026/mahjong-san-fancisco-tech-chinese-culture/"
+    }
+   ],
+   "addedAt": "2026-12-28T07:20:00+05:30",
+   "kind": "World",
+   "paywall": false,
+   "stat": {
+    "value": "4 → 40+",
+    "label": "tables at one group's events since 2023"
+   },
+   "quote": {
+    "text": "It's puzzle-oriented, it's problem solving, and you have to be open-minded.",
+    "by": "Nicole Wong, founder, The Mahjong Project"
+   }
+  }
+ ],
+ "glossary": {
+  "Open offer": "An offer that a buyer must make to other shareholders when it takes a large stake in a listed company, so that they can sell too.",
+  "Nominal growth": "Growth in the economy before taking out inflation. It matters for tax collections, because taxes are paid in actual rupees.",
+  "Fiscal deficit": "The gap between what the government spends and what it earns, usually shown as a share of the economy. It is filled by borrowing.",
+  "FII / FPI": "Foreign institutional or portfolio investors: overseas funds that buy and sell Indian shares and bonds.",
+  "GIFT Nifty": "A Nifty contract traded in Gujarat's GIFT City for most of the day. It hints at how Indian shares will open.",
+  "Expiry": "The day when a batch of futures and options contracts ends. Trading is often jumpier than usual.",
+  "Offer for sale": "The part of an IPO in which existing owners sell their shares. The company itself gets none of that money.",
+  "TDS": "Tax deducted at source: the payer holds back a slice of a payment and sends it to the government in your name.",
+  "Credit default swap": "Insurance against a borrower failing to repay. The dearer it gets, the more worried investors are.",
+  "Maker-checker": "A bank safety rule in which one person enters a payment and another has to approve it.",
+  "Mule account": "A bank account lent, sold or stolen so that criminals can move money through it.",
+  "Section 301": "An American law that lets Washington put duties on countries whose trade practices it finds unfair.",
+  "Sandbox": "A sealed-off computer space where code can be tested without touching the main system.",
+  "NBFC": "A non-bank finance company: it can lend, but it cannot run ordinary bank accounts."
+ },
+ "explainers": [
+  {
+   "id": "x-rbi-inflation",
+   "title": "India's inflation fight",
+   "dek": "Inflation is above the RBI's 6% ceiling for a second month, so rates are going up again.",
+   "storyIds": [
+    "budget-fy28-growth",
+    "fpi-2026",
+    "open-dec28"
+   ],
+   "timeline": [
+    {
+     "when": "Mon, Dec 21",
+     "what": "MPC minutes show a **5–1 vote** for the 50 bp hike; bank cash deficit near ₹2.85 lakh crore keeps one-year CD rates at 2018 highs."
+    },
+    {
+     "when": "Tue, Dec 22",
+     "what": "Bank cash deficit passes **₹3 lakh crore**; RBI offers ₹1.25 lakh crore for 28 days. The Centre seeks ₹1.10 lakh crore of extra spending."
+    },
+    {
+     "when": "Wed, Dec 23",
+     "what": "Banks take only **41%** of the RBI's 28-day cash offer; the Lok Sabha clears ₹1.10 lakh crore of extra spending; the rupee falls a fifth day to 92.79."
+    },
+    {
+     "when": "Thu, Dec 24",
+     "what": "The RBI takes just **₹3,625 crore** of a planned ₹23,000 crore in T-bills as investors ask for more; the rupee falls a sixth day to 92.83."
+    },
+    {
+     "when": "Fri, Dec 25",
+     "what": "The RBI's bulletin calls inflation **\"more entrenched\"** with retail prices up 6.17%; the rupee ends at 93.00 and the Sensex falls 786 points."
+    },
+    {
+     "when": "Sat, Dec 26",
+     "what": "Foreign exchange reserves slip **$1.17 billion to $700.87 billion**; the Nifty ends its worst week in two months."
+    },
+    {
+     "when": "Sun, Dec 27",
+     "what": "Foreign investors sold **₹13,800 crore** of shares in the Christmas week; lenders ask the RBI for more time for gold loan borrowers."
+    },
+    {
+     "when": "Mon, Dec 28",
+     "what": "Foreign funds end 2026 with **₹1.06 lakh crore** of net share sales; the next Budget may assume growth of 10.5% to 11% before inflation."
+    }
+   ],
+   "next": "November factory output today; next RBI policy Feb 3–5.",
+   "sources": [
+    {
+     "name": "YourStory (PTI)",
+     "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026"
+    },
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-monday"
+    },
+    {
+     "name": "NTV English",
+     "url": "https://www.ntvenglish.com/business/union-budget-2027-fy28-nominal-gdp-growth-fiscal-deficit.html"
+    },
+    {
+     "name": "National Herald (IANS)",
+     "url": "https://www.nationalheraldindia.com/business/fiis-pull-out-rs-13800-crore-in-holiday-shortened-trading-week"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/latest/economy/story/gold-loan-relief-borrowers-may-get-up-to-two-extra-years-to-repay-loans-as-lenders-approach-rbi-575706-2026-12-25"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/india-s-forex-reserves-fall-1-17-billion-to-700-87-billion-rbi-data-126122500570_1.html"
+    },
+    {
+     "name": "Multibagg AI",
+     "url": "https://www.multibagg.ai/market-pulse/articles/indian-markets-global-rate-fears"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html"
+    },
+    {
+     "name": "Policy Circle",
+     "url": "https://www.policycircle.org/economy/banking-liquidity-deficit-rbi/"
+    },
+    {
+     "name": "Free Press Kashmir (PTI)",
+     "url": "https://freepresskashmir.news/2026/12/24/indian-rupee-closes-at-93-against-dollar-as-markets-weaken/"
+    }
+   ]
+  },
+  {
+   "id": "x-ai-selloff",
+   "title": "What is moving AI stocks",
+   "dek": "Bad news for AI hardware sank the sector; a rebound since mid-December now faces new US chip curbs.",
+   "storyIds": [
+    "trump-taiwan-chips",
+    "ai-debt-insurance",
+    "china-us-probes"
+   ],
+   "timeline": [
+    {
+     "when": "Mon, Dec 21",
+     "what": "Senate passes **AI chip export controls**; OpenAI halts its EIM1 agents; Nasdaq ended Friday up 1.92%."
+    },
+    {
+     "when": "Tue, Dec 22",
+     "what": "House clears the chip curbs **331–0**; the S&P 500 rises a fourth day, but chip stocks slip 0.67% and Anthropic falls 4.2%."
+    },
+    {
+     "when": "Wed, Dec 23",
+     "what": "Nasdaq **−1.08%** and chip stocks −4.6% after S&P cuts Nvidia to AA-; China vows to retaliate, and Trump says the chip bill may hurt US firms."
+    },
+    {
+     "when": "Thu, Dec 24",
+     "what": "Nasdaq **+1.14%** and chip stocks +1.8% as Trump casts doubt on the chip bill; Anthropic jumps 10.9%, back above $2 trillion."
+    },
+    {
+     "when": "Fri, Dec 25",
+     "what": "Trump **rules out a veto** of the chip bill and China promises countermeasures. The S&P 500 gained 0.7% and the Nasdaq 0.6% in Thursday’s half-day session."
+    },
+    {
+     "when": "Sat, Dec 26",
+     "what": "China warns of **“chaos”** in supply chains if Trump signs the chip bill, and is reported to be weighing a halt to rare earth exports."
+    },
+    {
+     "when": "Sun, Dec 27",
+     "what": "SoftBank shelves the listing of its data centre builder **SB Energy**; SK Hynix starts making its next AI memory chip early."
+    },
+    {
+     "when": "Mon, Dec 28",
+     "what": "Trump says he will let the chip curbs become law **without signing**; the cost of insuring Oracle's debt hits a record 4.2% a year."
+    }
+   ],
+   "next": "The chip bill becomes law at the turn of the year; Fed notes on Wednesday; Anthropic's share unlock on January 5.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+    },
+    {
+     "name": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+    },
+    {
+     "name": "Aju Press",
+     "url": "https://www.ajupress.com/view/20261227095623258"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    },
+    {
+     "name": "Bloomberg (headline)",
+     "url": "https://www.bloomberg.com/india/llms.txt"
+    },
+    {
+     "name": "Yahoo News (AFP)",
+     "url": "https://www.yahoo.com/news/world/articles/singapore-says-megaspeed-charged-nvidia-080607946.html"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+    }
+   ]
+  },
+  {
+   "id": "x-iran-oil",
+   "title": "War in the Gulf and the price of oil",
+   "dek": "Attacks on tankers and Gulf energy sites pushed Brent from about $83 in mid-December to nearly $94; it is now just under $90.",
+   "storyIds": [
+    "oil-dec28",
+    "houthi-jeddah",
+    "hezbollah-commander"
+   ],
+   "timeline": [
+    {
+     "when": "Mon, Dec 21",
+     "what": "**Four tankers set ablaze** in Hormuz, 14 ships hit in a week; Brent closed Friday at $90.02, early Monday quotes differ."
+    },
+    {
+     "when": "Tue, Dec 22",
+     "what": "Saudi port of Jazan hit, with the Houthis blamed; a tanker is struck off Oman. Brent settles at **$90.61**, up for a fourth day."
+    },
+    {
+     "when": "Wed, Dec 23",
+     "what": "Brent settles at **$93.90**, up 3.6%, after tankers are hit off Iraq and the UAE; Iran fires at a US battery in Kuwait. Trump and Eisenkot have \"no immediate plan\" to strike Iran."
+    },
+    {
+     "when": "Thu, Dec 24",
+     "what": "Brent settles at **$90.65**, down 3.5%, on Trump's \"no immediate plan\" remark and a rise in US stocks of crude; drones hit three tankers off Basra."
+    },
+    {
+     "when": "Fri, Dec 25",
+     "what": "Brent settles at **$90.80**, up 0.2%. A projectile hits the tanker MT Al Tarf off Oman and two Indian sailors are missing."
+    },
+    {
+     "when": "Sat, Dec 26",
+     "what": "Iran says it is giving **Chinese ships** safe passage through Hormuz while warning off those it links to the US."
+    },
+    {
+     "when": "Sun, Dec 27",
+     "what": "Missile debris **kills two women in Riyadh**; Israel strikes near Beirut to kill Hezbollah's military chief."
+    },
+    {
+     "when": "Mon, Dec 28",
+     "what": "Brent slips **1% to $89.90** as trading resumes, despite six ship attacks in three days and a Houthi strike on a Jeddah substation."
+    }
+   ],
+   "next": "The Saudi response to the Jeddah strike, and whether Hezbollah hits back.",
+   "sources": [
+    {
+     "name": "SWI swissinfo (Bloomberg)",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks,-nasdaq-futures-slip-on-chip-concerns:-markets-wrap/92602665"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/saudi-arabia/houthis-target-power-substation-in-jeddah-coalition-says-3017944"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.pk/middle-east/iran-says-facilitated-chinese-ships-passage-through-hormuz-3011043"
+    },
+    {
+     "name": "Global Oil Shock",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+    },
+    {
+     "name": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+    },
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/world/west-asia/2-indian-seafarers-missing-after-oil-tanker-struck-by-projectile-off-oman-coast-4266576"
+    },
+    {
+     "name": "Global Oil Shock",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/govt-collects-1-24-trillion-in-petroleum-excise-duty-in-april-october-126122300423_1.html"
+    }
+   ]
+  },
+  {
+   "id": "x-hasina",
+   "title": "Sheikh Hasina’s planned return",
+   "dek": "Bangladesh’s former prime minister says she is going home, where a death sentence waits.",
+   "storyIds": [
+    "hasina-return"
+   ],
+   "timeline": [
+    {
+     "when": "Aug 2024",
+     "what": "Hasina **flees to India** after a student-led uprising."
+    },
+    {
+     "when": "Nov 2025",
+     "what": "A court sentences her **to death in her absence** for crimes against humanity. She denies the charges."
+    },
+    {
+     "when": "Tue, Dec 22",
+     "what": "India urges calm after at least **nine people** are killed in clashes, and says travel papers are Dhaka’s responsibility."
+    },
+    {
+     "when": "Fri, Dec 25",
+     "what": "Dhaka deploys about **10,000 personnel** and calls the plan “political drama”."
+    },
+    {
+     "when": "Sat, Dec 26",
+     "what": "Her party names **December 28** and the Benapole land port, and asks supporters to gather near the border."
+    },
+    {
+     "when": "Sun, Dec 27",
+     "what": "Bangladesh’s army **patrols the road to Benapole** in armoured vehicles; customs work stops for two days."
+    },
+    {
+     "when": "Mon, Dec 28",
+     "what": "The day of her planned crossing. Bangladesh's chief prosecutor says she faces **immediate arrest**."
+    }
+   ],
+   "next": "Whether she crosses at Benapole today.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+    },
+    {
+     "name": "Dhaka Tribune",
+     "url": "https://www.dhakatribune.com/bangladesh/politics/428696/army-patrols-benapole-with-armoured-vehicles-ahead"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/awami-league-announces-sheikh-hasina-s-return-to-bangladesh-on-dec-28-126122500631_1.html"
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/world/homecoming-or-political-drama-bangladesh-on-high-alert-borders-fortified-ahead-of-sheikh-hasinas-impending-return"
+    },
+    {
+     "name": "Dhaka Tribune",
+     "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/428283/india-calls-for-calm-says-hasina-travel-papers-up"
+    }
+   ]
+  }
+ ],
+ "funding": {
+  "period": "Week of Dec 21–26, 2026",
+  "summary": "Indian start-ups raised about $198 million in 19 deals, 42% less than the week before, as Christmas slowed things down.",
+  "sectors": [
+   {
+    "sector": "E-commerce",
+    "deals": 4
+   },
+   {
+    "sector": "Health tech",
+    "deals": 3
+   },
+   {
+    "sector": "AI",
+    "deals": 3
+   },
+   {
+    "sector": "Food and drink",
+    "deals": 2
+   }
+  ],
+  "deals": [
+   {
+    "company": "Databricks",
+    "amount": "$4B",
+    "where": "Global",
+    "sector": "Data and AI",
+    "stage": "Funding round",
+    "investors": "TPG and others",
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   },
+   {
+    "company": "Ramp",
+    "amount": "$3B",
+    "where": "Global",
+    "sector": "Fintech",
+    "stage": "Funding round",
+    "investors": "Coatue, Thrive and others",
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   },
+   {
+    "company": "Physical Intelligence",
+    "amount": "$1.5B",
+    "where": "Global",
+    "sector": "Robotics AI",
+    "stage": "Funding round",
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   },
+   {
+    "company": "Cyera",
+    "amount": "$1B",
+    "where": "Global",
+    "sector": "Cybersecurity",
+    "stage": "Series H",
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   },
+   {
+    "company": "Traya",
+    "amount": "$54M",
+    "where": "India",
+    "sector": "Consumer health",
+    "stage": "Series C",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+    "investors": "Verlinvest"
+   },
+   {
+    "company": "Hocco",
+    "amount": "$49.5M",
+    "where": "India",
+    "sector": "Ice cream",
+    "stage": "Series D",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+    "investors": "Sofina"
+   },
+   {
+    "company": "Bergner India",
+    "amount": "$27M",
+    "where": "India",
+    "sector": "Cookware",
+    "stage": "Series B",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+    "investors": "A91 Partners"
+   },
+   {
+    "company": "Bounce",
+    "amount": "$27M",
+    "where": "India",
+    "sector": "EV scooter rental",
+    "stage": "Series F",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+    "investors": "Sofina"
+   },
+   {
+    "company": "Metafin",
+    "amount": "$15M",
+    "where": "India",
+    "sector": "Solar lending",
+    "stage": "Series B",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+    "investors": "Lightrock"
+   },
+   {
+    "company": "Zouk",
+    "amount": "$8M",
+    "where": "India",
+    "sector": "Bags and accessories",
+    "stage": "Series C",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+    "investors": "Tata Capital"
+   },
+   {
+    "company": "Lymph Labs",
+    "amount": "$3.9M",
+    "where": "India",
+    "sector": "Health tech",
+    "stage": "Seed",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+    "investors": "upGrad"
+   },
+   {
+    "company": "Atomgrid",
+    "amount": "$2.1M",
+    "where": "India",
+    "sector": "Chemicals",
+    "stage": "Funding round",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+    "investors": "Aavishkaar"
+   },
+   {
+    "company": "Kharesiya Brands",
+    "amount": "$2M",
+    "where": "India",
+    "sector": "Consumer",
+    "stage": "Seed",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767"
+   },
+   {
+    "company": "Five Lasercut",
+    "amount": "$2M",
+    "where": "India",
+    "sector": "Manufacturing",
+    "stage": "Seed",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+    "investors": "Negen"
+   },
+   {
+    "company": "Mainrose",
+    "amount": "$1.6M",
+    "where": "India",
+    "sector": "Consumer",
+    "stage": "Seed",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+    "investors": "Unilever Ventures"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Entrackr",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767"
+   },
+   {
+    "name": "Crunchbase News",
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   }
+  ]
+ },
+ "trend": {
+  "week": "Week of Dec 28",
+  "title": "Why Indian banks keep going dark",
+  "dek": "A run of cyber incidents has turned the bank app into something you cannot take for granted.",
+  "numbers": [
+   {
+    "label": "Cyber incidents at Indian lenders in two weeks",
+    "value": "10"
+   },
+   {
+    "label": "Allegedly taken from Bank of Maharashtra",
+    "value": "₹92.54 crore"
+   },
+   {
+    "label": "Transfers used to move it",
+    "value": "1,113"
+   },
+   {
+    "label": "Cases handled by India's cyber agency, Jan–Jun 2026",
+    "value": "10.75 lakh"
+   },
+   {
+    "label": "Rise in backdoor attacks on small Indian firms",
+    "value": "52.1%"
+   }
+  ],
+  "body": [
+   "**It has become a pattern.** At least seven banks and a life insurer have reported trouble in the past fortnight. Saraswat Bank went offline on Sunday. Bank of India, CSB Bank and Kotak Mahindra Bank all paused services earlier in the month. Most say that customers lost nothing.",
+   "**Banks now switch off first and explain later.** A pause protects money, but it leaves people without a way to pay. Some Saraswat customers say that they waited about two days for an explanation. The one large theft, at Bank of Maharashtra, allegedly beat the rule that a second person must approve each payment.",
+   "**AI makes attacks cheaper.** Singapore says that criminals used AI kits in recent breaches there, one of which exposed 1.1 million people. India's cyber agency has warned of an attacker that uses AI to study its targets. Nobody has shown that AI was behind the Indian bank cases.",
+   "**Watch the rules next.** The IT minister has said that India needs a new law for cybersecurity, and SEBI already has a task force on AI threats. Until then, a second bank account and quick alerts are the best protection you control."
+  ],
+  "storyIds": [
+   "bank-cyber-wave",
+   "bom-arrests",
+   "singapore-ai-breaches"
+  ],
+  "sources": [
+   {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/industry/banking/rising-cyber-incidents-put-banks-digital-defences-under-scrutiny-126122700409_1.html"
+   },
+   {
+    "name": "YourStory",
+    "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026"
+   },
+   {
+    "name": "The Pioneer",
+    "url": "https://dailypioneer.com/business/saraswat-bank-suspends-digital-banking-services-after-cyber-incident"
+   },
+   {
+    "name": "AsiaOne",
+    "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches"
+   },
+   {
+    "name": "The Federal",
+    "url": "https://thefederal.com/category/states/west/maharashtra/rs-9254-cr-bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-cards-seized-267609"
+   }
+  ]
+ },
+ "moves": [
+  {
+   "kind": "Acquisition",
+   "where": "India",
+   "what": "CRED gets RBI approval to buy the remaining **74.78%** of lender Newtap Finance",
+   "storyId": "cred-newtap"
+  }
+ ],
+ "coverage": [
+  {
+   "outlet": "ET",
+   "lead": "Rahul Gandhi seeks Supreme Court probe into Bengal firing death",
+   "status": "covered",
+   "storyId": "bengal-truck-driver"
+  },
+  {
+   "outlet": "ET",
+   "lead": "Vodafone hit by cyberattack",
+   "status": "covered",
+   "storyId": "vodafone-mistral-hacks"
+  },
+  {
+   "outlet": "ET",
+   "lead": "Bangladesh on alert ahead of Hasina's return",
+   "status": "covered",
+   "storyId": "hasina-return"
+  },
+  {
+   "outlet": "ET",
+   "lead": "Foreign loan rules end interest-free funding for multinationals' Indian arms",
+   "status": "dropped",
+   "reason": "searched; only one small site carried it"
+  },
+  {
+   "outlet": "ET",
+   "lead": "The road is longer for small finance banks",
+   "status": "dropped",
+   "reason": "analysis piece, minor for this edition"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "Centre weighs 11% nominal growth for the FY28 Budget",
+   "status": "covered",
+   "storyId": "budget-fy28-growth"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "CII seeks two TDS rates and time-bound appeals",
+   "status": "covered",
+   "storyId": "cii-two-tds"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "Israel kills Hezbollah military chief",
+   "status": "covered",
+   "storyId": "hezbollah-commander"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "China's lab-grown gems put pressure on Surat",
+   "status": "covered",
+   "storyId": "lab-diamonds-surat"
+  },
+  {
+   "outlet": "Mint",
+   "lead": "New ICAI peer review rules from January 1",
+   "status": "dropped",
+   "reason": "matters mainly to audit firms"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "Dalal Street week ahead",
+   "status": "covered",
+   "storyId": "open-dec28"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "Modi urges states to use trade deals",
+   "status": "covered",
+   "storyId": "fta-exports-states"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "Four public issues to open this week",
+   "status": "covered",
+   "storyId": "ipos-dec28-open"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "First arrests in the Bank of Maharashtra fraud",
+   "status": "covered",
+   "storyId": "bom-arrests"
+  },
+  {
+   "outlet": "Moneycontrol",
+   "lead": "Newgen Software founder Diwakar Nigam dies",
+   "status": "dropped",
+   "reason": "minor; left out for space"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "BOJ debated the inflationary impact of the weak yen",
+   "status": "covered",
+   "storyId": "boj-weak-yen"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Three Israeli strikes hit Beirut's southern suburbs",
+   "status": "covered",
+   "storyId": "hezbollah-commander"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Mistral says a security incident hit sandboxes",
+   "status": "covered",
+   "storyId": "vodafone-mistral-hacks"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "Japan's education minister resigns",
+   "status": "dropped",
+   "reason": "minor for India"
+  },
+  {
+   "outlet": "Reuters",
+   "lead": "China completes US trade barrier probes",
+   "status": "covered",
+   "storyId": "china-us-probes"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Trump warns a Chinese invasion of Taiwan is inevitable",
+   "status": "covered",
+   "storyId": "trump-taiwan-chips"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Israel kills top Hezbollah commander",
+   "status": "covered",
+   "storyId": "hezbollah-commander"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "China industrial profit growth slows",
+   "status": "covered",
+   "storyId": "china-profits-nov"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "How China's navy is advancing in the Pacific",
+   "status": "dropped",
+   "reason": "long analysis, no new event"
+  },
+  {
+   "outlet": "WSJ",
+   "lead": "Clue linking European disasters to sabotage",
+   "status": "dropped",
+   "reason": "paywalled investigation, minor for India"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "Trump signals he'll let China chip curbs become law",
+   "status": "covered",
+   "storyId": "trump-taiwan-chips"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "China completes its US trade-barrier investigations",
+   "status": "covered",
+   "storyId": "china-us-probes"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "Asian stocks and Nasdaq futures slip",
+   "status": "covered",
+   "storyId": "open-dec28"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "Sumitomo Mitsui set to buy control of Yes Bank",
+   "status": "covered",
+   "storyId": "smbc-yes-bank"
+  },
+  {
+   "outlet": "Bloomberg",
+   "lead": "SK Hynix starts HBM4E output early",
+   "status": "dropped",
+   "reason": "covered yesterday, no new facts"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "BJP to defy directive on Vande Mataram",
+   "status": "covered",
+   "storyId": "karnataka-vande-mataram"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Travancore Devaswom Board president dies",
+   "status": "covered",
+   "storyId": "jayakumar-sabarimala"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "Chhattisgarh civic polls",
+   "status": "covered",
+   "storyId": "chhattisgarh-civic"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "AAP wins one more Chandigarh ward after a repoll",
+   "status": "dropped",
+   "reason": "small update; the result was covered yesterday"
+  },
+  {
+   "outlet": "The Hindu",
+   "lead": "UP asks for tighter control of codeine syrups",
+   "status": "dropped",
+   "reason": "a proposal so far, minor"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Congress ties up with two Goa parties",
+   "status": "covered",
+   "storyId": "goa-alliance"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "High Court quashes Amritpal Singh's parole",
+   "status": "covered",
+   "storyId": "amritpal-parole"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Hasina plans to return home today",
+   "status": "covered",
+   "storyId": "hasina-return"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Saraswat Bank suspends digital services",
+   "status": "covered",
+   "storyId": "bank-cyber-wave"
+  },
+  {
+   "outlet": "Indian Express",
+   "lead": "Jarange ends his nine-day fast",
+   "status": "covered",
+   "storyId": "jarange-ends-fast"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Polls close in Serbia's election",
+   "status": "covered",
+   "storyId": "serbia-election"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Astronauts repair a pump on the space station",
+   "status": "covered",
+   "storyId": "iss-spacewalk"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "BHV store closes after 170 years",
+   "status": "covered",
+   "storyId": "bhv-paris-closes"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Record Himalayan snow and rain",
+   "status": "covered",
+   "storyId": "jk-avalanche"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Bolivia heatwave kills 13",
+   "status": "covered",
+   "storyId": "south-america-el-nino"
+  },
+  {
+   "outlet": "BBC",
+   "lead": "Crush at Cameroon stadium",
+   "status": "covered",
+   "storyId": "cameroon-crush"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "SoftBank's data centre bet tested by the IPO pause",
+   "status": "dropped",
+   "reason": "covered yesterday, no new facts"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "Nexi breach update",
+   "status": "dropped",
+   "reason": "covered on Dec 26, small update"
+  },
+  {
+   "outlet": "ET Startups",
+   "lead": "Trump orders review of offshoring through GCCs",
+   "status": "dropped",
+   "reason": "covered on Dec 26, no new facts"
+  },
+  {
+   "outlet": "Mint Startups",
+   "lead": "TCS and TPG add ₹850 crore to data centres",
+   "status": "dropped",
+   "reason": "stored copy from Dec 25; minor"
+  },
+  {
+   "outlet": "Mint Startups",
+   "lead": "Shoffr co-founder goes to the company tribunal",
+   "status": "dropped",
+   "reason": "the shutdown was covered on Dec 24; stored copy"
+  },
+  {
+   "outlet": "Mint Startups",
+   "lead": "Celebrity-led brands set for momentum in 2027",
+   "status": "dropped",
+   "reason": "outlook piece, minor"
+  },
+  {
+   "outlet": "Moneycontrol Startups",
+   "lead": "Mary Brown's bets ₹300 crore on fried chicken in India",
+   "status": "dropped",
+   "reason": "minor company plan"
+  },
+  {
+   "outlet": "Moneycontrol Startups",
+   "lead": "Radisson eyes 500 hotels",
+   "status": "dropped",
+   "reason": "minor company plan"
+  },
+  {
+   "outlet": "Moneycontrol Startups",
+   "lead": "Newgen Software founder dies",
+   "status": "dropped",
+   "reason": "minor; left out for space"
+  },
+  {
+   "outlet": "Inc42",
+   "lead": "Ola's financial troubles come full circle",
+   "status": "covered",
+   "storyId": "ola-loan-squeeze"
+  },
+  {
+   "outlet": "Inc42",
+   "lead": "CRED gets RBI nod for Newtap",
+   "status": "covered",
+   "storyId": "cred-newtap"
+  },
+  {
+   "outlet": "Inc42",
+   "lead": "Startup profitability in 2026",
+   "status": "covered",
+   "storyId": "startup-profits-2026"
+  },
+  {
+   "outlet": "Inc42",
+   "lead": "MapmyIndia against WhatsApp",
+   "status": "covered",
+   "storyId": "mappls-whatsapp"
+  },
+  {
+   "outlet": "Entrackr",
+   "lead": "WealthQ raises ₹22 crore",
+   "status": "dropped",
+   "reason": "stored copy from Dec 18; small seed round"
+  },
+  {
+   "outlet": "Entrackr",
+   "lead": "CRED's FY26 results",
+   "status": "dropped",
+   "reason": "reported earlier; figures used in the Newtap story"
+  },
+  {
+   "outlet": "Entrackr",
+   "lead": "Truecaller to buy TaskGenie",
+   "status": "dropped",
+   "reason": "stored copy from Dec 18; minor"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "AI chatbots abandon safe medical advice",
+   "status": "covered",
+   "storyId": "chatbots-medical-pushback"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "European unicorns of 2026",
+   "status": "covered",
+   "storyId": "european-unicorns"
+  },
+  {
+   "outlet": "TechCrunch",
+   "lead": "Tough time for influencers",
+   "status": "dropped",
+   "reason": "trend note, left out for space"
+  },
+  {
+   "outlet": "World briefing",
+   "via": "Globe TV",
+   "url": "https://globetv.app/news/world-news-24-hours-december-28-2026",
+   "lead": "Israel kills Hezbollah's chief of staff near Beirut",
+   "status": "covered",
+   "storyId": "hezbollah-commander"
+  },
+  {
+   "outlet": "World briefing",
+   "via": "Globe TV",
+   "url": "https://globetv.app/news/world-news-24-hours-december-28-2026",
+   "lead": "Russian strikes kill at least 12 as truce nears",
+   "status": "covered",
+   "storyId": "ukraine-strikes-dec27"
+  },
+  {
+   "outlet": "World briefing",
+   "via": "Globe TV",
+   "url": "https://globetv.app/news/world-news-24-hours-december-28-2026",
+   "lead": "Trump will not sign AI chip export bill",
+   "status": "covered",
+   "storyId": "trump-taiwan-chips"
+  },
+  {
+   "outlet": "World briefing",
+   "via": "Globe TV",
+   "url": "https://globetv.app/news/world-news-24-hours-december-28-2026",
+   "lead": "Serbia's student-backed candidate declares victory",
+   "status": "covered",
+   "storyId": "serbia-election"
+  },
+  {
+   "outlet": "World briefing",
+   "via": "Globe TV",
+   "url": "https://globetv.app/news/world-news-24-hours-december-28-2026",
+   "lead": "Hasina plans return as violence flares in Bangladesh",
+   "status": "covered",
+   "storyId": "hasina-return"
+  },
+  {
+   "outlet": "World briefing",
+   "via": "Globe TV",
+   "url": "https://globetv.app/news/world-news-24-hours-december-28-2026",
+   "lead": "Stadium crush kills 21 in Cameroon",
+   "status": "covered",
+   "storyId": "cameroon-crush"
+  },
+  {
+   "outlet": "World briefing",
+   "via": "Kiosk News",
+   "url": "https://kiosknews.app/briefing/2026-12-28",
+   "lead": "US lawmakers warn Trump against military action in Cuba",
+   "status": "covered",
+   "storyId": "us-cuba-tension"
+  },
+  {
+   "outlet": "World briefing",
+   "via": "Kiosk News",
+   "url": "https://kiosknews.app/briefing/2026-12-28",
+   "lead": "Japan executes two inmates",
+   "status": "dropped",
+   "reason": "minor for India"
+  },
+  {
+   "outlet": "World briefing",
+   "via": "Kiosk News",
+   "url": "https://kiosknews.app/briefing/2026-12-28",
+   "lead": "Trump calls the Fed the 'biggest' US enemy",
+   "status": "dropped",
+   "reason": "a remark, no policy change"
+  }
+ ],
+ "etpicks": [
+  {
+   "newsletter": "ET Home",
+   "item": "Rahul Gandhi seeks a probe into the Bengal firing",
+   "status": "covered",
+   "storyId": "bengal-truck-driver"
+  },
+  {
+   "newsletter": "ET Home",
+   "item": "Vodafone hit by cyberattack",
+   "status": "covered",
+   "storyId": "vodafone-mistral-hacks"
+  },
+  {
+   "newsletter": "ET Home",
+   "item": "Sooryavanshi hits 100 T20 sixes in a year",
+   "status": "covered",
+   "storyId": "india-sl-t20-sweep"
+  },
+  {
+   "newsletter": "ET Home",
+   "item": "Bangladesh on alert before Hasina's return",
+   "status": "covered",
+   "storyId": "hasina-return"
+  },
+  {
+   "newsletter": "ET Economy",
+   "item": "Foreign loan rules end interest-free funding for multinationals",
+   "status": "dropped",
+   "reason": "searched; only one small site carried it"
+  },
+  {
+   "newsletter": "ET Markets",
+   "item": "The road is longer for small finance banks",
+   "status": "dropped",
+   "reason": "analysis, minor for this edition"
+  },
+  {
+   "newsletter": "ET Markets",
+   "item": "Piramal Finance growth targets well in hand",
+   "status": "dropped",
+   "reason": "single-company interview"
+  },
+  {
+   "newsletter": "ET Markets",
+   "item": "Can Bitcoin reclaim $87,509 before 2026 ends?",
+   "status": "dropped",
+   "reason": "price speculation"
+  },
+  {
+   "newsletter": "ET Jobs",
+   "item": "Chip firms step up hiring at IITs and NITs",
+   "status": "covered",
+   "storyId": "bhu-chip-offers"
+  },
+  {
+   "newsletter": "ET Home",
+   "item": "When railway tracks turn into solar power plants",
+   "status": "dropped",
+   "reason": "feature; full text not reachable"
+  },
+  {
+   "newsletter": "ET Wealth",
+   "item": "How 10 wedding gold coins grew to $36,577",
+   "status": "dropped",
+   "reason": "personal finance note, minor"
+  },
+  {
+   "newsletter": "ETtech",
+   "item": "SoftBank's data centre bet tested by the IPO pause",
+   "status": "dropped",
+   "reason": "covered yesterday, no new facts"
+  }
+ ],
+ "chart": {
+  "title": "The rupee’s year: a long slide, then a partial recovery",
+  "dek": "Rupees for one US dollar, weekly, to December 18. A higher line means a weaker rupee.",
+  "kind": "line",
+  "pre": "₹",
+  "dp": 2,
+  "points": [
+   {
+    "x": "Jan 2",
+    "y": 90.19
+   },
+   {
+    "x": "Jan 9",
+    "y": 90.16
+   },
+   {
+    "x": "Jan 16",
+    "y": 90.87
+   },
+   {
+    "x": "Jan 23",
+    "y": 91.95
+   },
+   {
+    "x": "Jan 30",
+    "y": 91.98
+   },
+   {
+    "x": "Feb 6",
+    "y": 90.65
+   },
+   {
+    "x": "Feb 13",
+    "y": 90.64
+   },
+   {
+    "x": "Feb 20",
+    "y": 90.98
+   },
+   {
+    "x": "Feb 27",
+    "y": 91.03
+   },
+   {
+    "x": "Mar 6",
+    "y": 91.73
+   },
+   {
+    "x": "Mar 13",
+    "y": 92.47
+   },
+   {
+    "x": "Mar 20",
+    "y": 93.73
+   },
+   {
+    "x": "Mar 27",
+    "y": 94.83
+   },
+   {
+    "x": "Apr 3",
+    "y": 93.09
+   },
+   {
+    "x": "Apr 10",
+    "y": 92.72
+   },
+   {
+    "x": "Apr 17",
+    "y": 92.9
+   },
+   {
+    "x": "Apr 24",
+    "y": 94.25
+   },
+   {
+    "x": "May 1",
+    "y": 94.9
+   },
+   {
+    "x": "May 8",
+    "y": 94.49
+   },
+   {
+    "x": "May 15",
+    "y": 95.97
+   },
+   {
+    "x": "May 22",
+    "y": 95.69
+   },
+   {
+    "x": "May 29",
+    "y": 95.0
+   },
+   {
+    "x": "Jun 5",
+    "y": 94.95
+   },
+   {
+    "x": "Jun 12",
+    "y": 95.11
+   },
+   {
+    "x": "Jun 19",
+    "y": 94.33
+   },
+   {
+    "x": "Jun 26",
+    "y": 94.37
+   },
+   {
+    "x": "Jul 3",
+    "y": 95.39
+   },
+   {
+    "x": "Jul 10",
+    "y": 95.33
+   },
+   {
+    "x": "Jul 17",
+    "y": 96.28
+   },
+   {
+    "x": "Jul 24",
+    "y": 96.56
+   },
+   {
+    "x": "Jul 31",
+    "y": 95.38
+   },
+   {
+    "x": "Aug 7",
+    "y": 95.21
+   },
+   {
+    "x": "Aug 14",
+    "y": 95.43
+   },
+   {
+    "x": "Aug 21",
+    "y": 95.7
+   },
+   {
+    "x": "Aug 28",
+    "y": 95.38
+   },
+   {
+    "x": "Sep 4",
+    "y": 94.49
+   },
+   {
+    "x": "Sep 11",
+    "y": 95.55
+   },
+   {
+    "x": "Sep 18",
+    "y": 95.87
+   },
+   {
+    "x": "Sep 25",
+    "y": 95.81
+   },
+   {
+    "x": "Oct 2",
+    "y": 96.31
+   },
+   {
+    "x": "Oct 9",
+    "y": 96.73
+   },
+   {
+    "x": "Oct 16",
+    "y": 94.96
+   },
+   {
+    "x": "Oct 23",
+    "y": 94.94
+   },
+   {
+    "x": "Oct 30",
+    "y": 94.94
+   },
+   {
+    "x": "Nov 6",
+    "y": 93.91
+   },
+   {
+    "x": "Nov 13",
+    "y": 94.24
+   },
+   {
+    "x": "Nov 20",
+    "y": 92.67
+   },
+   {
+    "x": "Nov 27",
+    "y": 92.99
+   },
+   {
+    "x": "Dec 4",
+    "y": 92.97
+   },
+   {
+    "x": "Dec 11",
+    "y": 92.33
+   },
+   {
+    "x": "Dec 18",
+    "y": 92.31
+   }
+  ],
+  "storyId": "fpi-2026",
+  "sources": [
+   {
+    "name": "US Federal Reserve (FRED)",
+    "url": "https://fred.stlouisfed.org/series/DEXINUS"
+   }
+  ]
+ },
+ "running": [
+  {
+   "topic": "Russia-Ukraine war",
+   "status": "covered",
+   "storyId": "ukraine-strikes-dec27"
+  },
+  {
+   "topic": "Gulf war and oil",
+   "status": "covered",
+   "storyId": "oil-dec28"
+  },
+  {
+   "topic": "Israel, Lebanon and Gaza",
+   "status": "covered",
+   "storyId": "hezbollah-commander"
+  },
+  {
+   "topic": "US-China",
+   "status": "covered",
+   "storyId": "trump-taiwan-chips"
+  },
+  {
+   "topic": "RBI, inflation and the rupee",
+   "status": "covered",
+   "storyId": "fpi-2026"
+  },
+  {
+   "topic": "US-Cuba",
+   "status": "covered",
+   "storyId": "us-cuba-tension"
+  },
+  {
+   "topic": "Hasina and Bangladesh",
+   "status": "covered",
+   "storyId": "hasina-return"
+  },
+  {
+   "topic": "Indian bank hacks",
+   "status": "covered",
+   "storyId": "bank-cyber-wave"
+  }
+ ]
+}
