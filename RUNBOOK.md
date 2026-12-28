@@ -443,3 +443,8 @@ On the brief, rank 1 opens the page as a large headline, so it needs a strong `h
 2. Copy to `data/archive/YYYY-MM-DD.json` (IST date), then run `python3 -I tools/build_index.py` to refresh `data/search.json` (the app's search across past editions). Commit both. Never delete archive files: they are the app's searchable history.
 3. Commit to `main` with message "Edition: <edition> <date>" and push.
 4. If anything fails, leave the previous `today.json` in place; never publish a half-built file.
+
+## Accounts (how an edition reaches readers)
+Readers sign in, and the page reads the news from the Supabase project `daily-news`, not from `data/` directly. The database copies `data/today.json`, `data/search.json` and today's archive file from `main` by itself (every 5 minutes from 6:30 to 8:25 am IST, then hourly) and re-checks all past editions daily at 9 am IST, so a run only has to push as in step 6. To publish at once, or to resend a corrected past edition, run in the Supabase SQL editor:
+`select private.sync_news();` or `select private.sync_file('2026-12-28','archive/2026-12-28.json');`
+Setup is in `supabase/migrations/`, the sign-in screens and syncing in `account.js`.

@@ -18,7 +18,8 @@
 <script>
 // apply saved reading prefs before first paint (no flash)
 (function(){try{var p=JSON.parse(localStorage.getItem('dn.prefs')||'{}'),h=document.documentElement;
- h.dataset.theme=p.theme||'system';h.dataset.size=p.size||'m';h.dataset.body=p.body||'sans';}catch(e){}})();
+ h.dataset.theme=p.theme||'system';h.dataset.size=p.size||'m';h.dataset.body=p.body||'sans';
+ if(!localStorage.getItem('dn-auth'))h.dataset.auth='out';}catch(e){}})();
 </script>
 <style>
 /* DESIGN LANGUAGE "Desk" v4, news first (keep every change inside these rules)
@@ -382,6 +383,25 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media (hover:hover) and (pointer:fine) and (min-width:760px){.cnav{display:flex}.pos .hint{display:inline}.cards{cursor:grab}}
 /* desktop: section rail on the left */
+/* account screens */
+#gate{display:none}
+:root[data-auth=out] .app{display:none}
+:root[data-auth=out] #gate{display:block;height:100dvh;overflow-y:auto}
+.gin{max-width:420px;margin:0 auto;padding:calc(var(--top) + 32px) 20px calc(var(--bot) + 40px)}
+.gin h1{margin:var(--s5) 0 var(--s2);outline:0}
+.gin .dek,.gin .big{margin:0 0 var(--s4);color:var(--text);font-size:17px;overflow-wrap:anywhere}
+.gerr{margin:0;color:var(--dn);font-weight:600;font-size:15px}.gerr:not(:empty){margin:0 0 var(--s3)}
+.gin label{display:block;font-weight:600;font-size:15px;margin:0 0 6px}
+.gin input{width:100%;height:50px;font:inherit;font-size:16px;padding:0 14px;margin:0 0 var(--s3);border:1px solid var(--sub);border-radius:var(--r1);background:var(--card);color:var(--ink)}
+.gin .pw{position:relative}.gin .pw input{padding-right:72px}.gin .pw button{position:absolute;right:3px;top:3px;height:44px;padding:0 12px;font-size:14px;font-weight:600;color:var(--sub)}
+.gin .hint{margin:-8px 0 var(--s3);font-size:14px;color:var(--sub)}.gin .big+.hint{margin:0 0 var(--s4)}
+.gin .btn,.gin .goog{width:100%;min-height:50px;font-size:16px;justify-content:center;gap:10px}
+.gin .btn:disabled{opacity:.6}
+.or{display:flex;align-items:center;gap:12px;margin:var(--s3) 0;color:var(--sub);font-size:14px}.or:before,.or:after{content:"";flex:1;border-top:1px solid var(--line)}
+.gin .legal{font-size:14px;color:var(--sub);margin:var(--s3) 0}.gin .alt{margin:var(--s2) 0 0;font-size:15px;color:var(--sub)}
+.gin .alt button{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.acct{margin:0 0 var(--s2);overflow-wrap:anywhere}.acts{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px}.acts .linkbtn{margin:0;display:inline-flex;align-items:center}
+.danger{background:var(--dn);color:var(--bg);width:100%}
 @media (min-width:980px){
  .app{grid-template-columns:236px 1fr;grid-template-areas:"nav head" "nav main"}
  nav{position:static;grid-area:nav;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border-top:0;border-right:1px solid var(--line);padding:calc(var(--top) + var(--s4)) 12px var(--s4);overflow-y:auto}
@@ -431,9 +451,12 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--
   </div></div></main>
   <nav aria-label="Sections"><div class="tabs" id="tabs"></div><div class="rail" id="rail"></div></nav>
 </div>
+<div id="gate"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true"><div id="sheetIn"></div></div>
 <div class="pop" id="pop" role="tooltip"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="vendor/supabase.js"></script>
+<script src="account.js"></script>
 <script>
 {
 // tabs shown to the reader; `of` lists the edition's section ids each one holds
@@ -448,7 +471,7 @@ const SECTIONS=[
  {id:'jobs',name:'Jobs',d:'Hiring, pay, campuses',c:'var(--c-jobs)',of:['jobs']},
  {id:'life',name:'Life',d:'Sport, culture, health, climate',c:'var(--c-social)',of:['sport','culture','health','climate','notable','social']},
  {id:'review',name:'Week in review',d:'The big threads',c:'var(--c-neutral)',of:['review']},
- {id:'saved',name:'Saved',d:'Kept on this device',c:'var(--c-neutral)',of:[]}];
+ {id:'saved',name:'Saved',d:'Kept in your account',c:'var(--c-neutral)',of:[]}];
 const TAB={};SECTIONS.forEach(s=>{TAB[s.id]=s.id;s.of.forEach(x=>TAB[x]=s.id)});
 const tabOf=x=>TAB[x]||'top';
 const SUB={markets:'Markets','econ-in':'India','econ-gl':'Global',politics:'Politics',sport:'Sport',culture:'Culture',health:'Health',climate:'Climate',notable:'Also notable',social:'Trending',etpicks:'ET read'};
@@ -474,7 +497,7 @@ let seen=null,seenBefore=new Set(),prevVisit=store.get('lastVisit',null),hiddenA
 store.set('lastVisit',bootAt);
 const nw=s=>!archived&&newIds.has(s.id)&&!read.has(s.id);
 const wasSeen=s=>!archived&&!read.has(s.id)&&!newIds.has(s.id)&&seenBefore.has(skey(s));
-let seenT;function markSeen(id){if(archived||!seen||!D)return;const s=D.stories.find(x=>x.id===id);if(!s)return;const k=skey(s);if(seen.has(k))return;seen.add(k);clearTimeout(seenT);seenT=setTimeout(()=>store.set('seen',[...seen].slice(-3000)),400)}
+let seenT;function markSeen(id){if(archived||!seen||!D)return;const s=D.stories.find(x=>x.id===id);if(!s)return;const k=skey(s);if(seen.has(k))return;seen.add(k);clearTimeout(seenT);seenT=setTimeout(()=>{store.set('seen',[...seen].slice(-3000));Acct.later()},400)}
 function watchSeen(root,sel){if(archived||!root)return;const tm=new Map();
   const io=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;if(e.isIntersecting)tm.set(el,setTimeout(()=>{markSeen(el.dataset.id);io.unobserve(el)},1000));else clearTimeout(tm.get(el))}),{root,threshold:.6});
   root.querySelectorAll(sel).forEach(x=>io.observe(x))}
@@ -482,7 +505,7 @@ const edDate=u=>new Date(new Date(u).getTime()+5.5*36e5).toISOString().slice(0,1
 function whenLbl(ts){const iso=new Date(ts).toISOString(),same=fmtDay(iso)===fmtDay(new Date().toISOString());return (same?'today':fmtDay(iso,{day:undefined,month:undefined}))+', '+fmtTime(iso)}
 const DIR={up:'▲',down:'▼',mixed:'▲▼'};
 const hitsTxt=h=>(h||[]).map(x=>esc(x.on)+(DIR[x.dir]?' '+DIR[x.dir]:'')).join(' · ');
-const save=()=>{store.set('read',[...read].slice(-800));store.set('skip',[...skip].slice(-800));store.set('saved',[...saved]);store.set('savedStories',savedStories)};
+const save=k=>{if(k)store.set(k+'At',Date.now());Acct.later();store.set('read',[...read].slice(-800));store.set('skip',[...skip].slice(-800));store.set('saved',[...saved]);store.set('savedStories',savedStories)};
 let savedStories=store.get('savedStories',{});
 const secOf=id=>SECTIONS.find(s=>s.id===tabOf(id))||SECTIONS[0];
 const byId=id=>D.stories.find(s=>s.id===id)||savedStories[id];
@@ -665,14 +688,14 @@ function renderList(){
      duo(block('o1',sinceLine()+(a.length?mustHtml(a):'')+weekBanner())+block('o3',chartHtml(D.chart)+explHtml())+block('o5',frontCheck(D.coverage)+AI),
       (f?'<div class="o2 bleed">'+slabHtml(f,(fi>=0?(fi+1)+' · ':'')+'Read this today')+'</div>':'')+'<section class="o4 deskonly" style="margin-top:var(--s5)">'+mk('Markets')+'</section>'+block('o4',days))}
   else{
-    h+='<div class="sechead"><div><span class="lbl">'+(cur==='saved'?'Kept on this device':!a.length?'':unread?unread+' unread of '+a.length:'All read')+'</span><h1 tabindex="-1" id="h1">'+esc(sec.name)+'</h1></div>'+(cur==='saved'||!a.length?'':seg())+'</div>';
+    h+='<div class="sechead"><div><span class="lbl">'+(cur==='saved'?'Kept in your account':!a.length?'':unread?unread+' unread of '+a.length:'All read')+'</span><h1 tabindex="-1" id="h1">'+esc(sec.name)+'</h1></div>'+(cur==='saved'||!a.length?'':seg())+'</div>';
     const none=(b,x)=>'<div class="empty"><b>'+b+'</b>'+x+'</div>';
     const end=(a.length&&!unread&&cur!=='saved'?caughtUp():'')+(skip.size&&cur!=='saved'&&D.stories.some(s=>inTab(s,cur)&&skip.has(s.id))?'<button class="linkbtn" id="unskip">Show skipped stories</button>':'');
     if(cur==='deep'){const f=a[0]&&a[0].section==='deep'?a[0]:null,n=a.length,ex=trendHtml(D.trend)+movesHtml(D.moves);
       h+=duo(block('o1',(n?'<p class="dek" style="font:400 18px/1.45 var(--serif)">'+(NUMW[n]||n)+' good read'+(n===1?'':'s')+' for today.</p>':none('No new features today','Nothing good enough came out since yesterday.'))+(f?'<div class="bleed" style="margin-top:var(--s3)">'+slabHtml(f,read.has(f.id)?'Read again':'Start here')+'</div>':'')+listHtml(f?a.slice(1):a)+end),block('o2',ex))}
     else if(cur==='money')h+=duo(block('o2',filters()+(a.length?listHtml(a):none('Nothing here today','No stories in this group.'))+end),
       block('o1','<div style="border-top:2px solid var(--ink)">'+tiles(D.markets)+'</div>'+(D.watchlist&&D.watchlist.length?'<div class="lab"><span class="lbl">Your watchlist</span></div><div class="tiles">'+D.watchlist.map(tile).join('')+'</div>':''))+block('o3',days));
-    else if(cur==='saved')h+=a.length?listHtml(a):none('Nothing saved yet','Open any story and tap Save. Saved stories stay on this device after the next edition replaces today\'s.');
+    else if(cur==='saved')h+=a.length?listHtml(a):none('Nothing saved yet','Open any story and tap Save. Saved stories stay in your account after the next edition replaces today\'s.');
     else{const body=(cur==='review'?weekHtml(D.week):'')+(a.length?listHtml(a):none('Nothing here today','This section has no stories in this edition.'))+(cur==='review'?weekNext(D.week):'')+end;
       const f=topFeat();
       h+=duo(block('o1',body),cur==='startups'?block('o2',fundHtml(D.funding)):f?'<div class="deskonly">'+slabHtml(f,'Read this today')+'</div>':'')}
@@ -752,8 +775,8 @@ function popover(btn){const k=btn.dataset.t,p=$('pop');p.innerHTML='<b>'+esc(k)+
   const below=r.bottom+8+p.offsetHeight<innerHeight-80;p.style.top=(below?r.bottom+8:Math.max(12,r.top-8-p.offsetHeight))+'px'}
 function toggleSave(id,btn){const was=saved.has(id);
   if(was){saved.delete(id)}else{saved.add(id);const s=byId(id);if(s)savedStories[id]=Object.assign({},s,{_ed:s._ed||D.updated})}
-  save();if(btn)btn.outerHTML=saveBtn(!was);tabs();
-  toast(was?'Removed from Saved':'Saved for later',()=>{if(was){saved.add(id)}else{saved.delete(id)}save();const b=document.querySelector('.card[data-id="'+CSS.escape(id)+'"] .save');if(b)b.outerHTML=saveBtn(saved.has(id));tabs()})}
+  save('saved');if(btn)btn.outerHTML=saveBtn(!was);tabs();
+  toast(was?'Removed from Saved':'Saved for later',()=>{if(was){saved.add(id)}else{saved.delete(id)}save('saved');const b=document.querySelector('.card[data-id="'+CSS.escape(id)+'"] .save');if(b)b.outerHTML=saveBtn(saved.has(id));tabs()})}
 function share(s){const url=location.origin+location.pathname+'#s='+encodeURIComponent(s.id);const text=s.headline+'\n'+(s.gist||'');
   if(navigator.share)navigator.share({title:s.headline,text,url}).catch(()=>{});else navigator.clipboard&&navigator.clipboard.writeText(text+'\n'+url).then(()=>toast('Link copied'))}
 function shareBrief(){const a=storiesFor('top');const text='Daily brief, '+fmtDay(D.updated)+'\n\n'+a.map((s,i)=>(i+1)+'. '+(s.must||s.headline).replace(/\*\*/g,'')).join('\n');
@@ -763,7 +786,9 @@ function sectionsSheet(){const o=orderedSecs().filter(s=>s.id!=='saved');
 function aaSheet(){const o=(k,v,l)=>'<button data-pref="'+k+'" data-v="'+v+'" aria-pressed="'+((prefs[k]||{size:'m',theme:'system',body:'sans'}[k])===v)+'">'+l+'</button>';
   sheet('<h3>Reading</h3><span class="lbl">Text size</span><div class="opts">'+o('size','s','<span style="font-size:14px">Aa</span>')+o('size','m','<span style="font-size:17px">Aa</span>')+o('size','l','<span style="font-size:21px">Aa</span>')+'</div>'+
    '<h4 class="lbl">Theme</h4><div class="opts">'+o('theme','light','Light')+o('theme','dark','Dark')+o('theme','system','System')+'</div>'+
-   '<h4 class="lbl">Story text</h4><div class="opts">'+o('body','sans','Sans')+o('body','serif','<span style="font-family:\'Source Serif 4\',Georgia,serif">Serif</span>')+'</div><button class="close">Done</button>','Reading settings')}
+   '<h4 class="lbl">Story text</h4><div class="opts">'+o('body','sans','Sans')+o('body','serif','<span style="font-family:\'Source Serif 4\',Georgia,serif">Serif</span>')+'</div>'+
+   '<h4 class="lbl">Account</h4><p class="acct">'+esc(Acct.email()||'Signed in')+'</p><div class="acts"><button class="btn2" id="signOut">Sign out</button><button class="linkbtn" id="delAcct">Delete account</button><a class="linkbtn" href="privacy.html">Privacy</a></div><button class="close">Done</button>','Reading settings')}
+function delSheet(){sheet('<h3>Delete account?</h3><p>This removes your account, saved stories and reading history for good. It can\'t be undone.</p><button class="btn danger" id="delYes">Delete my account</button><button class="close">Keep my account</button>','Delete account')}
 function keysSheet(){sheet('<h3>Shortcuts</h3><div class="kbd"><kbd>J / ↓</kbd><span>Next story</span><kbd>K / ↑</kbd><span>Previous story</span><kbd>← →</kbd><span>Previous / next section</span><kbd>S</kbd><span>Save the open story</span><kbd>/</kbd><span>Search</span><kbd>Esc</kbd><span>Close, or back to the list</span><kbd>?</kbd><span>This list</span></div><button class="close">Close</button>','Shortcuts')}
 function searchSheet(){const rec=store.get('recent',[]);
   sheet('<h3>Search</h3><input id="q" type="search" placeholder="Nifty, RBI, Trump, funding…" autocomplete="off" aria-label="Search today and past editions"><div id="res"></div><div id="pres"></div><button class="close">Close</button>','Search');
@@ -778,7 +803,7 @@ function searchSheet(){const rec=store.get('recent',[]);
     res.innerHTML=SECTIONS.filter(s=>g[s.id]).map(s=>'<div class="grp"><span class="lbl">'+esc(s.name)+' · '+g[s.id].length+'</span><ul class="list">'+g[s.id].slice(0,8).map(x=>rowHtml(x,true)).join('')+'</ul></div>').join('')};
   q.oninput=run;q.onkeydown=e=>{if(e.key==='Enter')remember(q.value)};recent();searchSheet.run=v=>{q.value=v;run()}}
 let IDX=null;
-function loadIdx(){return IDX?Promise.resolve(IDX):fetch('data/search.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>IDX=j).catch(()=>null)}
+function loadIdx(){return IDX?Promise.resolve(IDX):Acct.file('search').then(j=>IDX=j).catch(()=>null)}
 function pastSearch(v,terms,skipIds){const cd=edDate(D.updated);loadIdx().then(ix=>{const q=$('q'),p=$('pres');if(!q||!p||q.value.trim().toLowerCase()!==v)return;
   if(!ix){p.innerHTML='<p class="asof">Past editions are not reachable right now.</p>';return}
   const got=new Set(skipIds),out=[];
@@ -790,12 +815,11 @@ function remember(v){v=(v||'').trim();if(v.length<2)return;store.set('recent',[v
 async function archiveSheet(){sheet('<h3>Editions</h3><p class="asof">Looking for past editions…</p><button class="close">Close</button>','Editions');
   const ix=await loadIdx();let ok,wk={};
   if(ix){ok=ix.editions.map(e=>e.d);ix.editions.forEach(e=>{if(e.w)wk[e.d]=e.w})}
-  else{const days=[];for(let i=0;i<8;i++){const d=new Date(Date.now()+5.5*36e5-i*864e5);days.push(d.toISOString().slice(0,10))}
-    ok=(await Promise.all(days.map(d=>fetch('data/archive/'+d+'.json',{method:'HEAD',cache:'no-cache'}).then(r=>r.ok?d:null).catch(()=>null)))).filter(Boolean)}
+  else ok=[];
   if(!$('sheet').classList.contains('on'))return;
   $('sheetIn').innerHTML='<h3>Editions</h3><ul class="seclist"><li><button class="go" data-today="1">Today\'s edition<small>'+esc(TODAY?fmtDay(TODAY.updated):'')+'</small></button></li>'+ok.filter(d=>!TODAY||d!==new Date(new Date(TODAY.updated).getTime()+5.5*36e5).toISOString().slice(0,10)).map(d=>'<li><button class="go" data-arch="'+d+'">'+esc(new Date(d+'T12:00:00+05:30').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'short'}))+(wk[d]?'<small>Week in review</small>':'')+'</button></li>').join('')+'</ul>'+(ok.length?'':'<p class="asof">No past editions found (offline?).</p>')+'<button class="close">Close</button>'}
 function loadArchive(d,openId){if(TODAY&&d===edDate(TODAY.updated)){D=TODAY;archived=false;computeNew();closeAll();if(openId)return openStories([openId],openId);return render()}
-  fetch('data/archive/'+d+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;archived=true;newIds=new Set();cur='top';only=null;closeAll();render();if(openId&&D.stories.some(s=>s.id===openId))openStories([openId],openId)}).catch(()=>toast('Could not load that edition'))}
+  Acct.file(d).then(j=>{D=j;archived=true;newIds=new Set();cur='top';only=null;closeAll();render();if(openId&&D.stories.some(s=>s.id===openId))openStories([openId],openId)}).catch(()=>toast('Could not load that edition'))}
 document.addEventListener('click',e=>{
   if(!e.target.closest('.pop')&&!e.target.closest('.term'))$('pop').classList.remove('on');
   const t=e.target.closest('button');if(!t)return;
@@ -823,7 +847,7 @@ document.addEventListener('click',e=>{
   if(t.classList.contains('jump')){const id=t.dataset.id;if(D.stories.some(x=>x.id===id))return openStories([id],id);return}
   if(t.id==='readPicked')return openStories([...picked],[...picked][0]);
   if(t.id==='backList')return backToList();
-  if(t.id==='unskip'){D.stories.filter(s=>inTab(s,cur)).forEach(s=>skip.delete(s.id));save();return render()}
+  if(t.id==='unskip'){D.stories.filter(s=>inTab(s,cur)).forEach(s=>skip.delete(s.id));save('skip');return render()}
   if(t.classList.contains('morebtn')){const c=t.closest('.card');c.classList.toggle('x');const x=c.classList.contains('x');t.setAttribute('aria-expanded',x);t.textContent=x?'Show less ↑':t.dataset.l;return}
   if(t.classList.contains('save'))return toggleSave(t.closest('.card').dataset.id,t);
   if(t.classList.contains('share')){const s=byId(t.closest('.card').dataset.id);return s&&share(s)}
@@ -832,6 +856,9 @@ document.addEventListener('click',e=>{
   if(t.classList.contains('term')){e.stopPropagation();return popover(t)}
   if(t.classList.contains('close'))return closeAll();
   if(t.id==='aaBtn')return aaSheet();
+  if(t.id==='signOut'){t.disabled=true;t.textContent='Signing out…';return Acct.out()}
+  if(t.id==='delAcct')return delSheet();
+  if(t.id==='delYes'){t.disabled=true;t.textContent='Deleting…';return Acct.remove().catch(()=>{t.disabled=false;t.textContent='Delete my account';toast('Could not delete it. Check your connection and try again.')})}
   if(t.id==='searchBtn')return searchSheet();
 });
 $('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeAll()});
@@ -843,8 +870,8 @@ $('main').addEventListener('touchstart',e=>{const p=e.touches[0];sx=p.clientX;sy
 $('main').addEventListener('touchmove',e=>{if(lock==='n')return;const p=e.touches[0];dx=p.clientX-sx;const dy=p.clientY-sy;
   if(!lock)lock=Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)*1.4?'x':Math.abs(dy)>12?'y':null;
   if(lock==='x'&&row&&dx<0)row.querySelector('.in').style.transform='translateX('+dx+'px)'},{passive:true});
-function skipRow(r){const inn=r.querySelector('.in');inn.style.transform='translateX(-110%)';const id=r.dataset.id;skip.add(id);save();setTimeout(()=>{r.remove();tabs()},180);
-  toast('Hidden from this list',()=>{skip.delete(id);save();render()})}
+function skipRow(r){const inn=r.querySelector('.in');inn.style.transform='translateX(-110%)';const id=r.dataset.id;skip.add(id);save('skip');setTimeout(()=>{r.remove();tabs()},180);
+  toast('Hidden from this list',()=>{skip.delete(id);save('skip');render()})}
 $('main').addEventListener('touchend',()=>{
   if(lock==='x'&&row){if(dx<-90)skipRow(row);else row.querySelector('.in').style.transform=''}
   else if(lock==='x'&&!row&&Math.abs(dx)>70&&!only)step(dx<0?1:-1);
@@ -900,11 +927,20 @@ function boot(j,fromCache){const first=!D;const changed=!D||D.updated!==j.update
   if(first){const at=store.get('at',null);if(at&&at.sec===cur&&at.id&&D.stories.some(s=>s.id===at.id)){startAt=at.id;lastRow=at.id;if(at.only)only=at.only.filter(id=>D.stories.some(s=>s.id===id))||null;if(!at.only)mode='swipe'}
     const m=location.hash.match(/^#s=(.+)$/);if(m){const id=decodeURIComponent(m[1]);history.replaceState(null,'',location.pathname);if(D.stories.some(s=>s.id===id)){only=[id];startAt=id}else setTimeout(()=>toast('That story was in an earlier edition'),300)}}
   render()}
-function load(){offline=false;fetch('data/today.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const j=JSON.parse(t);try{localStorage.setItem('dn.ed',t)}catch(e){}offline=!navigator.onLine;boot(j);if(offline)header()})
+function load(){offline=false;Acct.file('today',true).then(j=>{try{localStorage.setItem('dn.ed',JSON.stringify(j))}catch(e){}offline=!navigator.onLine;boot(j);if(offline)header()})
   .catch(()=>{offline=true;if(D)return header();$('main').innerHTML='<div class="err"><div class="empty"><b>No connection</b>This device has no saved copy of an edition yet. Connect and try again.</div><button class="btn" id="retry">Try again</button></div>'})}
 applyPrefs();
-try{const c=localStorage.getItem('dn.ed');if(c)boot(JSON.parse(c),true)}catch(e){}
-load();
+// what follows a reader to their other devices
+const acctIO={read:()=>({read:[...read],seen:seen?[...seen]:store.get('seen',[]),skip:[...skip],skipAt:store.get('skipAt',0),saved:[...saved],savedAt:store.get('savedAt',0),savedStories}),
+ write(m){const was=[read.size,skip.size,[...saved].join()].join();
+  read=new Set(m.read);skip=new Set(m.skip);saved=new Set(m.saved);savedStories=m.savedStories;if(seen)m.seen.forEach(k=>seen.add(k));
+  ['read','skip','skipAt','saved','savedAt','savedStories','seen'].forEach(k=>store.set(k,m[k]));
+  if(D&&was!==[read.size,skip.size,[...saved].join()].join()){if($('cards')){header();tabs()}else render()}}};
+Acct.start(()=>{
+  // Acct may have cleared another reader's data from this device, so read it again
+  read=new Set(store.get('read',[]));skip=new Set(store.get('skip',[]));saved=new Set(store.get('saved',[]));savedStories=store.get('savedStories',{});
+  try{const c=localStorage.getItem('dn.ed');if(c)boot(JSON.parse(c),true)}catch(e){}
+  Acct.sync(acctIO).then(load)});
 document.addEventListener('visibilitychange',()=>{
   if(document.hidden){hiddenAt=Date.now();store.set('lastVisit',hiddenAt);return}
   if(hiddenAt&&Date.now()-hiddenAt>30*6e4&&seen&&D&&!archived){prevVisit=hiddenAt;seenBefore=new Set(seen);computeNew();if(!$('cards'))render()}});
