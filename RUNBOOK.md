@@ -12,7 +12,7 @@ Finance is still the biggest group but must not dominate (Dec 25): the aim is a 
 
 - **One edition a day, the morning edition** (run around 6:40 am IST): full rebuild for the new day. Replace the whole file. There is no 4 pm top-up any more; its share is folded into the morning.
 - **Sunday morning:** also write the week in review (step 3j): 5 to 8 `review` stories plus the `week` block, on top of the counts below. Only on Sundays; the validator rejects `review` stories on other days.
-- Read `data/today.json` first. Use the previous file only to avoid repeating yesterday's stories unless there is real news on them (then write the new development, same `id`, and fill `since`: one line on what is new since yesterday's edition; the page shows it as "Since yesterday" and tags the story "Developing"). The validator checks every repeated id against the previous archive file.
+- Read `data/today.json` first. Use the last three editions only to avoid repeating their stories unless there is real news on them (then write the new development, same `id`, and fill `since`: one line on what is new since that edition; the page shows it as "What's new" and tags the story "Developing"). Print the ids and headlines of the last three archive files before picking. The validator checks repeated ids against all three, and also rejects the same story under a new id (near-identical headline, or the same article link with a similar one).
 - Carry `explainers` forward from the previous file: keep the ones still running, add today's development as the newest timeline entry, drop ones that ended (step 3h).
 - If a one-off afternoon run is ever asked for: keep the morning's stories, add 8 to 10 new ones, set `updatedNote` on stories that moved, refresh `markets`, `today` and `brief`.
 
@@ -48,13 +48,13 @@ Order of work, cheapest first. Do not open a web page for something a connector 
 
 Helpers are subagents (Agent tool, `model: "haiku"`, `subagent_type: "general-purpose"`). They are **required**, not optional: this file asks for them. The main model does not call WebFetch or WebSearch itself, except for the fixes in step 5 and the connectors' fallbacks. Work in `/tmp/ed`; notes go in `/tmp/ed/notes/`.
 
-1. **Scout** (one helper, at most 22 WebFetches). Give it steps 3a, 3a-0, 3a-2, 3f, 3g, 3i and 3l to read in this file, and yesterday's `running` topics and headlines. It fetches the feeds, both briefings, the funding roundup, the trends page and 3 feature listing pages, and saves every item (headline, date, link) to `/tmp/ed/feeds/<outlet>.md`. It **replies with at most 120 lines**: the top 5 leads per outlet (3 for startup desks), ET items, jobs items, running topics with news, and 10 feature ideas, each as `outlet | headline | date | link`.
+1. **Scout** (one helper, at most 23 WebFetches). Give it steps 3a, 3a-0, 3a-2, 3f, 3g, 3i and 3l to read in this file, and yesterday's `running` topics and headlines. It fetches the feeds, both briefings, UN News, the funding roundup, the trends page and 3 feature listing pages, and saves every item (headline, date, link) to `/tmp/ed/feeds/<outlet>.md`. It **replies with at most 120 lines**: the top 5 leads per outlet (3 for startup desks), ET items, jobs items, running topics with news, and 10 feature ideas, each as `outlet | headline | date | link`.
 2. **Pick** (main model). Choose the whole edition from that list: about 55 stories, each with a short id, section, and the links to open. Save it as `/tmp/ed/picks.md`. Fetch the price strip, chart data and earnings calendar from the connectors now.
 3. **Gather** (two helpers at the same time, at most 27 WebFetches each: one for finance, jobs and startups, one for the rest and the features). Each gets its half of the picks and the brief below. They reply with one line per story (`id | saved, n outlets | problem`), never with the facts.
 4. **Write** (main model), in four batches by section. Print the notes of one batch, write its cards to a file in `/tmp/ed`, go on to the next. Write only what the notes say. Do not print the same notes, or your own finished cards, again. A story with thin notes is replaced by another pick, not padded.
 5. **Check, every card.** First `python3 -I tools/check_facts.py data/today.json /tmp/ed/notes` (free): it lists each number, name and quote that the card's own notes do not contain. Then one helper compares cards with notes, sentence by sentence (brief below). Settle every finding: fix the card, or open the page once to confirm. A quote must be the speaker's own words; a reporter's paraphrase is not a quote.
 
-Limits: **95 WebFetches a run in total**, helpers included (the tool stops at 100 an hour), so about 19 are left for step 5. If a helper reports the limit, carry on with what is saved; never `sleep` for it. Do not start a second round of gathering.
+Limits: **95 WebFetches a run in total**, helpers included (the tool stops at 100 an hour), so about 18 are left for step 5. If a helper reports the limit, carry on with what is saved; never `sleep` for it. Do not start a second round of gathering.
 
 **Brief for a gatherer** (copy it, then add the picks):
 
@@ -186,6 +186,7 @@ Show who raised money and which sectors are getting it, India and global.
 - Put `deals` in order, biggest first: the page shows the first 3 and folds the rest away.
 - `usdM` per sector only when the source gives amounts for every sector; otherwise leave it out of all of them and give `deals` counts (the chart then compares deal counts).
 - At most 2 rounds, funds or IPOs a day also get a `startups` story: the ones that say something about a market, not simply the largest. Shutdowns and layoffs do not count towards the 2.
+- **Spread the outlets.** At most 2 `startups` stories may have the same first source, and `startups` and `jobs` together use at least 3 first sources. (Inc42 led 16 of 33 in the week to Jan 2.) The first source is the one the card mainly rests on; never reorder sources to pass. Good others: YourStory, TechCrunch, Business Standard, Business Today, The News Minute, Rest of World, company filings.
 
 ### 3g. Trending online (`social` section)
 
@@ -262,7 +263,7 @@ Treat the missed jobs story (Dec 16) as one example of a wider gap, not a one-of
 2. **Broad sweep (2 WebFetches).** Fetch ET News India `https://feeder.co/de/discover/13a5a1cf6a/economictimes-indiatimes-com-news-india` and ET News home `https://feeder.co/de/discover/90b1466bf0/economictimes-indiatimes-com-newshome-cms` (both fresh Dec 16, broad mix: safety, consumer prices, courts, family policy). Skip their `/short-videos/` items.
 3. **Gap check (no new fetches).** Once the sections are drafted, list every headline from all the feeds fetched this run that is not in the edition. Pick the ones that ran in two or more outlets, or that touch many people's daily lives (exams and education, jobs, prices, safety, science, AI in everyday use). Put each in its natural section if it fits; otherwise write it as a `notable` story.
 4. **Running stories (`running`), every morning before you pick the top 10.** On Dec 28 the edition said nothing about 12 deaths in Ukraine, because no outlet feed led with it. Keep a list of the big running stories: the five in `RUNNING` (`tools/validate.py`) and any others from yesterday's `running`. For each one, look for news of the last 24 hours in the feeds, and run one WebSearch `mode: "extended"` when they show none (one search can cover two topics). Then log `{topic, status: "covered", storyId}` or `{topic, status: "quiet", reason: "searched <words>; nothing new since <date>"}`. Add a topic when a crisis starts. Drop one only by logging `status: "ended"` with a reason; the validator checks yesterday's list.
-5. **Two outside world briefings, before you publish.** Find today's with one WebSearch ("world news in 24 hours <date>", "daily briefing <date>"; Globe TV and Kiosk News worked on Dec 28) and open two. Log every lead in `coverage` as `{outlet: "World briefing", via: "Globe TV", url, lead, status, storyId or reason}`, at least 6. Use them only to spot gaps: write any missing story from proper sources. A death toll, a military threat or an election they lead with is never "minor".
+5. **Two outside world briefings, before you publish.** Find today's with one WebSearch ("world news in 24 hours <date>", "daily briefing <date>"; Globe TV and Kiosk News worked on Dec 28) and open two. Log every lead in `coverage` as `{outlet: "World briefing", via: "Globe TV", url, lead, status, storyId or reason}`, at least 6. **Also open UN News `https://news.un.org/en/`** (1 page) and log its 3 top items the same way with `via: "UN News"`. It is there for the big stories that no outlet feed leads with: epidemics, famines, wars outside our running list, and who leads a world body. (Until Jan 2 no edition had mentioned the Ebola outbreak in DR Congo, or that the UN had only a caretaker chief.) Something that large is written up even if it is a few days old, with `time` showing its real date. Use all of them only to spot gaps: write any missing story from proper sources. A death toll, a military threat or an election they lead with is never "minor".
 6. **`notable` section (shown in the Life tab), 2 stories (validator: 1 to 3), not counted in the core.** Same card format and accuracy rules. Skip celebrity, crime-of-the-day and listicle items.
 
 Budget: up to 11 WebSearches and 6 to 7 WebFetches, briefings included.
@@ -273,7 +274,7 @@ These were missing until Dec 26: 10 editions had about 4 sport and 2 climate sto
 
 | id | What to pick | Where to look |
 | --- | --- | --- |
-| sport | The result or decision people will talk about: cricket first, **women's matches as well as men's**, then chess, badminton, hockey, football, tennis. Say what happened and what is next | WebSearch extended "<event> day/result <date>"; Onmanorama, The Tribune, Sports Tak, WION |
+| sport | The result or decision people will talk about: cricket first, **women's matches as well as men's**, then football, tennis, badminton, hockey, athletics, Formula 1 and chess. Every sport story sets `game`. **At least every second edition has a story that is neither cricket nor chess** (all nine from Dec 29 to Jan 2 were one or the other); the validator checks. Say what happened and what is next | WebSearch extended "<event> day/result <date>"; Onmanorama, The Tribune, Sports Tak, WION |
 | climate | Heat, monsoon, floods, air, energy change, new studies. A plain weather warning counts only when it changes people's plans | Copernicus and IMD monthly notes, Down To Earth, Mongabay India, Carbon Brief |
 | health | A finding or rule that changes what people should do or know. Say who it applies to and how sure it is | EurekAlert (The Lancet, BMJ), CIDRAP, Deccan Herald health, ICMR, WHO |
 | culture | Films, books, music, art, festivals, food: what is worth knowing and why. No gossip | The Week, Business Today, Onmanorama |
@@ -291,6 +292,7 @@ One simple chart on the brief that shows what words cannot: a trend or a gap beh
 - Best sources, no page opens: FRED (rupee `DEXINUS`, US 10-year `DGS10`, US inflation), FMP (Brent, gold, US indices), Alpha Vantage. Or 3 to 7 comparable numbers from an article already open.
 - Format: `{title (what the chart shows, in words), dek (what is measured, the unit, the last date, and what "up" means if that is not obvious), kind: "line" | "bars", pre, suf, dp, points: [{x: "Dec 18", y: 92.31}], storyId, sources: [{name, url}]}`. A line wants 8 to 70 points at even steps (weekly for a year). Bars want 3 to 7 values from zero up, all the same measure.
 - The last point must not disagree with the price strip. If two feeds differ (Brent on Dec 28 did, because they follow different contracts), chart something else.
+- Bars that leave items out of a ranking say so: give the rank in the label ("Ola (8th)") and name the gap in `dek` ("the top four makers, and Ola in eighth place"). On Jan 2 a maker in eighth place was drawn as if it were fifth.
 - Change the subject from day to day; no more than three of seven about markets.
 
 ### 3o. Photos on the lead and the top feature (`photo`)
@@ -427,7 +429,8 @@ sources: [{name, url}] of pages opened. `name` is the real publication
   chunks of one article.
 reportedBy (optional): paywalled outlet that broke it
 top/rank (exactly 10 stories), must (top stories only: max 16 words, see section 2)
-since (required when the same id was in yesterday's edition): what is new since then, one line
+since (required when the same id was in any of the last three editions): what is new since then, one line
+game (sport stories only): "cricket", "chess", "football", "tennis" and so on, lower case
 angle (startups stories only): "funding" (money raised, new fund, IPO; max 2 a
   day), "company", "trend", "shutdown", "product", "people" or "policy"
 kind, paywall, stat, quote (features only): see step 3i
