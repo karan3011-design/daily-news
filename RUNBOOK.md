@@ -25,7 +25,7 @@ About 55 stories a day (Dec 25: less finance, more features): 40 to 48 core stor
 | markets | Markets: Nifty, Sensex, Bank Nifty, US indices, bonds, rupee, crude, gold, big movers, FII/DII flows | 6 |
 | econ-in | Economy and finance, India: RBI, inflation, GDP, budget, banks, SEBI, IPOs, earnings | 7 |
 | econ-gl | Economy and finance, global: Fed, ECB, China, US data, trade, oil | 4 |
-| india | India: national news, policy, courts, business, states | 5 |
+| india | India: national news, policy, courts, business, states: 5 stories, **plus one city story a day** (Jan 3). The city story has `city` set ("Bengaluru") and is about living there: metro and roads, air and water, rents, local rules, a civic fight. Rotate across big cities (Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad and others): no city twice within four editions. Skip crime and accidents. It never replaces one of the 5 | 6 |
 | politics | Indian politics | 4 |
 | world | World and geopolitics: US (incl. Trump administration), China, Russia–Ukraine, Middle East, India's foreign policy | 6 |
 | tech | Tech and AI, India and global: launches, AI models, chips, policy | 5 |
@@ -418,6 +418,7 @@ since (required when the same id was in yesterday's edition): what is new since 
 angle (startups stories only): "funding" (money raised, new fund, IPO; max 2 a
   day), "company", "trend", "shutdown", "product", "people" or "policy"
 kind, paywall, stat, quote (features only): see step 3i
+city (exactly one india story a day): the city the story is about, see section 2
 platform (social stories only): where it is trending, e.g. "X, India"
 updatedNote (optional), addedAt: ISO time of this run in +05:30
 ```
