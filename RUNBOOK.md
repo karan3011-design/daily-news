@@ -226,7 +226,7 @@ Long reads have **their own section**, not inside Startups (Dec 9), and good tre
 - Pick what a reader would tell a friend about: a surprising idea, real people, real numbers. No more than 2 of the 5 may be about money or markets. Skip news already covered today, listicles, "where to invest" pieces and sponsored content.
 - **Write it as a story, not a news note.** `headline` carries the idea and `gist` makes the reader want to open it. `what` opens with a person, a scene or a surprise that is in the article. `more` is 4 to 6 short paragraphs in an order that pulls the reader on, with no labels (at most 2, where the subject turns), and ends on the open question or the most telling fact, not a summary. `why` is optional. A scene, a feeling or a detail that the article does not give is never added.
 - **Paywalls: never bypass.** For the one paywalled piece set `paywall: true` and write only from the headline, the dek and free preview text. Then `what` says what the piece argues and that the full read is paid, `bullets` are 2 to 3 points from that free text, and leave `more` out unless the free preview is long.
-- **The number (`stat`).** The page has no photos; a feature's own number is its picture. Give each feature `stat: {value, label}` when the piece has one that carries the idea: `value` is at most 10 characters ("72%", "₹1,200 cr", "3 in 5"), `label` says what it counts in at most 8 words, and both come from the text you opened. Leave `stat` out when no number is central: the page then shows a larger headline, which looks right too. Never make one up or use a word count.
+- **The number (`stat`).** Only the lead and the top-10 feature may have a photo (step 3o); for every other feature its own number is its picture. Give each feature `stat: {value, label}` when the piece has one that carries the idea: `value` is at most 10 characters ("72%", "₹1,200 cr", "3 in 5"), `label` says what it counts in at most 8 words, and both come from the text you opened. Leave `stat` out when no number is central: the page then shows a larger headline, which looks right too. Never make one up or use a word count.
 - **A quote (`quote`, optional).** `{text, by}`: one line of at most 25 words, copied exactly from the article, with the speaker's name and role.
 - `sources[0]` is the piece itself (name = the outlet); the page shows "Read the full piece at Inc42 ↗". Every claim follows section 4.
 
@@ -292,6 +292,19 @@ One simple chart on the brief that shows what words cannot: a trend or a gap beh
 - Format: `{title (what the chart shows, in words), dek (what is measured, the unit, the last date, and what "up" means if that is not obvious), kind: "line" | "bars", pre, suf, dp, points: [{x: "Dec 18", y: 92.31}], storyId, sources: [{name, url}]}`. A line wants 8 to 70 points at even steps (weekly for a year). Bars want 3 to 7 values from zero up, all the same measure.
 - The last point must not disagree with the price strip. If two feeds differ (Brent on Dec 28 did, because they follow different contracts), chart something else.
 - Change the subject from day to day; no more than three of seven about markets.
+
+### 3o. Photos on the lead and the top feature (`photo`)
+
+Two photos at most, and only striking ones: the page shows them full width with the headline on top. **No photo is better than a dull or misleading one**; the page then looks as it did before. Give the lookup to one Haiku helper after the top 10 is set, while you write. It uses `tools/photo.py` (not WebFetch, so nothing counts toward the 95).
+
+1. `python3 -I tools/photo.py find "<place, person or thing>"` lists free photos on Wikimedia Commons. Try at most 3 searches a story.
+2. `python3 -I tools/photo.py get "<file name>" <YYYY-MM-DD>-lead` (or `-feature`) checks the licence, saves the picture to `data/photos/` and prints the `photo` object. Fetch at most 3 a story, one at a time, 10 seconds apart. On a "429" stop, and publish without that photo.
+3. Look at the picture with the Read tool. Keep it only if it is sharp, has one clear subject and has a calm lower third, because the headline covers it. `pos` keeps the subject in view on a tall phone crop ("32% 50%" = subject a third from the left).
+4. Before publishing, the main model looks at the two chosen pictures once.
+
+- **Never let it pass for the event.** These are archive pictures, so `cap` starts with "File photo", and says what it shows and the year. For war, disaster, crime or accidents it also says "not the strikes" (or "not the flood"), and the picture shows the place on a calm day: no fire, smoke, wreckage, weapons, crowds or streaks in a night sky (a star-trail photo of Tehran looked like missiles on Jan 2).
+- No private people, no victims, no children. A public figure only if the story is about that person.
+- `credit` is "Name, licence" with the name in English letters; `url` is the photo's Commons page; `alt` says what is in the picture. Delete files in `data/photos/` that you did not use; never delete one that a past edition uses.
 
 ### 3d. Fill the rest and write
 
@@ -418,6 +431,8 @@ since (required when the same id was in yesterday's edition): what is new since 
 angle (startups stories only): "funding" (money raised, new fund, IPO; max 2 a
   day), "company", "trend", "shutdown", "product", "people" or "policy"
 kind, paywall, stat, quote (features only): see step 3i
+photo (only the lead and the top-10 feature, optional): {src, alt, cap, credit,
+  url, pos}, see step 3o
 city (exactly one india story a day): the city the story is about, see section 2
 platform (social stories only): where it is trending, e.g. "X, India"
 updatedNote (optional), addedAt: ISO time of this run in +05:30
@@ -450,7 +465,7 @@ On the brief, rank 1 opens the page as a large headline, so it needs a strong `h
 ## 6. Publish
 
 1. `python3 -I tools/validate.py data/today.json` must print OK. Fix until it does. Run `tools/check_facts.py` again on any card you changed since the check.
-2. Copy to `data/archive/YYYY-MM-DD.json` (IST date), then run `python3 -I tools/build_index.py` to refresh `data/search.json` (the app's search across past editions). Commit both. Never delete archive files: they are the app's searchable history.
+2. Copy to `data/archive/YYYY-MM-DD.json` (IST date), then run `python3 -I tools/build_index.py` to refresh `data/search.json` (the app's search across past editions). Commit both, with the day's files in `data/photos/`. Never delete archive files: they are the app's searchable history.
 3. Commit to `main` with message "Edition: <edition> <date>" and push.
 4. If anything fails, leave the previous `today.json` in place; never publish a half-built file.
 
