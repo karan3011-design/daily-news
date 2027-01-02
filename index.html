@@ -167,7 +167,7 @@ h1:focus-visible{outline:0}.vtop .seg button{min-height:40px}
 .deskonly{display:none}
 .asof{font-size:12.5px;color:var(--sub);margin:var(--s2) 0 0}
 .cal{margin:0;padding:0;list-style:none}
-.cal li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.4;color:var(--text)}
+.cal li{display:grid;grid-template-columns:5.8em 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.4;color:var(--text)}
 .cal li:last-child{border:0}
 .cal li>span{font:500 13px/1.5 var(--mono);color:var(--ink)}
 .tag{font:600 12px/1 var(--sans);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--sub);margin-right:6px}
@@ -257,7 +257,7 @@ h1:focus-visible{outline:0}.vtop .seg button{min-height:40px}
 .ext .li,.trend .li{display:block;font-weight:700;color:var(--ink);margin-bottom:2px}
 .figs{font:500 13.5px/1.5 var(--mono);border:1px solid var(--line);padding:10px 12px;border-radius:var(--r1);margin:0 0 12px;color:var(--ink)}
 .src{font-size:13px;color:var(--sub);margin-top:var(--s2);line-height:1.5}
-.src a{color:var(--ink);text-underline-offset:3px}
+.src a{color:var(--ink);text-underline-offset:3px;padding:6px 0}.src .jump{padding:6px 0}
 .rs{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:var(--r1);padding:10px 12px;margin-top:var(--s3);font-size:14px}
 .rs .lbl{color:var(--cc)}.rs b{font-weight:650}.rs span{margin-left:auto;color:var(--sub)}
 .acts{display:flex;gap:var(--s2);margin-top:var(--s3);flex-wrap:wrap}
@@ -337,7 +337,7 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--
 .rail{display:none}
 /* sheets, popover, toast */
 .sheet{position:fixed;inset:0;background:#0007;display:none;align-items:flex-end;z-index:9}
-.sheet.on{display:flex}
+.sheet.on{display:flex}#sheetIn:focus{outline:0}
 .sheet>div{background:var(--bg);width:100%;max-width:640px;margin:0 auto;border-radius:var(--r2) var(--r2) 0 0;padding:var(--s4) 18px calc(var(--bot) + 18px);max-height:88dvh;overflow:auto;box-shadow:var(--sh)}
 .sheet h3{font:800 28px/1 var(--disp);font-stretch:78%;text-transform:uppercase;margin:0 0 var(--s3)}
 .sheet h4{margin:var(--s4) 0 var(--s2)}
@@ -462,7 +462,8 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--
  .bleed{margin:0}.deskonly{display:block}.lead{display:none}
  .leadgo .hl{font-size:calc(46px*var(--k))}
  .phgo .ph{margin:0}.must li .phgo .ov .hl{font-size:calc(48px*var(--k))}.ph .ov{padding:130px 24px 22px}.slab.phs .in2{padding:0 24px 24px}
- .ph.in{margin:0;height:380px}.fe .slab.phs{padding:0}
+ .ph.in{margin:0;height:min(380px,40vh)}.side .slab.phs .ph{height:240px}.side .slab.phs .ov{padding-top:70px}.side .slab.phs .ov .hl{font-size:calc(28px*var(--k))}
+ .sheet{align-items:center}.sheet>div{border-radius:var(--r2);padding:var(--s4) 24px 24px;max-height:84vh}.fe .slab.phs{padding:0}
  .fe .slab{margin:0;padding:20px 28px 30px}
  .pickbar{bottom:20px}
  .toast{bottom:28px}
@@ -496,7 +497,7 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:6px 8px calc(var(--
   <nav aria-label="Sections"><div class="tabs" id="tabs"></div><div class="rail" id="rail"></div></nav>
 </div>
 <div id="gate"></div>
-<div class="sheet" id="sheet" role="dialog" aria-modal="true"><div id="sheetIn"></div></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true"><div id="sheetIn" tabindex="-1"></div></div>
 <div class="pop" id="pop" role="tooltip"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="vendor/supabase.js"></script>
@@ -664,7 +665,7 @@ function caughtUp(){const secs=orderedSecs().filter(s=>!['top','saved'].includes
   (secs.length?'<div class="chips">'+secs.map(([s,n])=>'<button class="chip" data-go="'+s.id+'">'+esc(s.name)+' <small>'+n+'</small></button>').join('')+'</div>':'')+'</div><button class="linkbtn endfb" id="fbBtn">Something missing? Tell us</button>'}
 // photos (lead and top feature only): headline over the picture, caption and credit right under it
 const ph=(s,c)=>'<span class="ph'+(c||'')+'"><img src="'+esc(s.photo.src)+'" alt="'+esc(s.photo.alt)+'" style="object-position:'+esc(s.photo.pos||'50% 50%')+'">';
-const pcr=(s,link)=>'<span class="pcr">'+esc(s.photo.cap)+' '+(link&&/^https:/.test(s.photo.url||'')?'<a class="pl" href="'+esc(s.photo.url)+'" target="_blank" rel="noopener">'+esc(s.photo.credit)+'</a>':esc(s.photo.credit))+'</span>';
+const pcr=(s,link)=>'<span class="pcr">'+esc(s.photo.cap)+' '+(link&&/^https:/.test(s.photo.url||'')?'<a class="pl" href="'+esc(s.photo.url)+'" target="_blank" rel="noopener">'+esc(s.photo.credit)+'</a>':esc(s.photo.credit).replace(/CC [\w.-]+( [\d.]+)?/,'<span style="white-space:nowrap">$&</span>'))+'</span>';
 function mustHtml(a){
   const left=a.filter(s=>!read.has(s.id)),cls=s=>read.has(s.id)?'read':wasSeen(s)?'seen':'',nb=s=>nw(s)?' <span class="new">New</span>':'';
   return '<div class="bhead"><span class="lbl">'+a.length+' things to know</span><span class="lbl">'+briefMin(a)+' min</span></div><ol class="must">'+a.map((s,i)=>s.section==='deep'?'':!i&&s.photo?'<li class="'+cls(s)+'"><button class="mustgo phgo" data-id="'+esc(s.id)+'">'+ph(s)+'<span class="ov"><span class="tagl">'+(read.has(s.id)?'✓':'1')+' · '+esc(secOf(s.section).name)+'</span>'+nb(s)+'<span class="hl">'+esc(s.headline)+'</span></span></span>'+pcr(s)+'<span class="gist">'+md(esc(s.must||s.gist))+'</span></button></li>':
@@ -722,7 +723,7 @@ const NUMW=['No','One','Two','Three','Four','Five','Six','Seven','Eight'];
 const block=(o,h)=>h?'<section class="'+o+'">'+h+'</section>':'';
 const duo=(l,rt)=>'<div class="duo"><div>'+l+'</div><div>'+rt+'</div></div>';
 function listHtml(a){const dv={};
-  return (cur!=='saved'&&cur!=='deep'&&a.length>1&&!store.get('pickKnown',0)?'<p class="pickhint">Tap + to pick stories, then read them one after another.</p>':'')+'<ul class="list">'+a.map((s,i)=>{let x='';
+  return (cur!=='saved'&&cur!=='deep'&&a.length>1&&!store.get('pickKnown',0)?'<p class="pickhint">Use + to pick stories, then read them one after another.</p>':'')+'<ul class="list">'+a.map((s,i)=>{let x='';
     if(cur!=='saved'){
       if(nw(s)&&!dv.n&&a.some(y=>!nw(y))){dv.n=1;x='<li class="divider"><span class="lbl nw">New since you last read'+(prevVisit?' · '+esc(whenLbl(prevVisit)):'')+'</span></li>'}
       else if(dv.n&&!dv.s&&!nw(s)&&!read.has(s.id)){dv.s=1;x='<li class="divider"><span class="lbl">Seen before</span></li>'}
@@ -749,7 +750,7 @@ function renderList(){
     else if(cur==='saved')h+=a.length?listHtml(a):none('Nothing saved yet','Open any story and tap Save. Saved stories stay in your account after the next edition replaces today\'s.');
     else{const body=(cur==='review'?weekHtml(D.week):'')+(a.length?listHtml(a):none('Nothing here today','This section has no stories in this edition.'))+(cur==='review'?weekNext(D.week):'')+end;
       const f=topFeat();
-      h+=duo(block('o1',body),cur==='startups'?block('o2',fundHtml(D.funding)):f?'<div class="deskonly">'+slabHtml(f,'Read this today')+'</div>':'')}
+      h+=duo(block('o1',body),cur==='startups'?block('o2',fundHtml(D.funding)):f?'<div class="deskonly side">'+slabHtml(f,'Read this today')+'</div>':'')}
   }
   h+='<div class="pickbar" id="pickbar"></div></div></div>';
   $('main').innerHTML=h;pickbar();
@@ -832,7 +833,7 @@ addEventListener('popstate',()=>{if(backing){backing=false;return syncBack()}
   if(sheetOn())closeAll();else if(D&&storyOn()){if(!only&&store.get('mode','list')==='swipe')go('top');else backToList()} // Swipe as the chosen view has no list to return to
   syncBack()});
 // sheets, popover, toast
-function sheet(h,label){$('sheetIn').innerHTML=h;$('sheet').classList.add('on');$('sheet').setAttribute('aria-label',label||'Panel');const f=$('sheetIn').querySelector('input,button');if(f&&f.tagName!=='INPUT')f.focus();syncBack()}
+function sheet(h,label){$('sheetIn').innerHTML=h;$('sheet').classList.add('on');$('sheet').setAttribute('aria-label',label||'Panel');const f=$('sheetIn').querySelector('input,button');$('sheetIn').scrollTop=0;if(f&&f.tagName!=='INPUT')$('sheetIn').focus({preventScroll:true});syncBack()}
 function closeAll(){$('sheet').classList.remove('on');$('pop').classList.remove('on');syncBack()}
 let toastT;
 function toast(msg,undo){const t=$('toast');t.innerHTML='<span>'+esc(msg)+'</span>'+(undo?'<button id="undo">Undo</button>':'');t.classList.add('on');toast.undo=undo;clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),3500)}
