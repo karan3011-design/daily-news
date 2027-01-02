@@ -198,6 +198,15 @@ if 'morning' in d.get('edition', '').lower():
     if not 40 <= n <= 48: err.append(f'{n} core stories, want 40-48 in the morning edition')
     if not 15 <= fin <= 19: err.append(f'{fin} markets/economy stories, want 15-19')
     if not 2 <= soc <= 4: err.append(f'{soc} social stories, want 2-4')
+    # A city story a day on top of the India stories (from Jan 3)
+    if d.get('updated', '')[:10] >= '2027-01-03':
+        cities = [s for s in stories if s.get('city')]
+        if len(cities) != 1 or cities[0].get('section') != 'india': err.append(f'{len(cities)} city stories, want exactly one, in section india with `city` set')
+        rest = sum(1 for s in stories if s.get('section') == 'india' and not s.get('city'))
+        if rest < 5: err.append(f'{rest} India stories besides the city story, want at least 5')
+        past = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), 'archive', '*.json'))) if os.path.basename(f)[:10] < d['updated'][:10]][-3:]
+        used = {s['city'] for o in past for s in o.get('stories', []) if s.get('city')}
+        if cities and cities[0]['city'] in used: err.append(f'city story: {cities[0]["city"]} ran in the last three editions, pick another city')
     st = [s for s in core if s.get('section') == 'startups']
     if not 4 <= len(st) <= 6: err.append(f'{len(st)} startups stories, want 4-6')
     for s in st:

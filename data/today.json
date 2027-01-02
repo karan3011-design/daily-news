@@ -918,7 +918,7 @@
     "**The files are sensitive.** They include customer details and account-opening papers from two of the bank's systems, one of them its YONO 2.0 app. SBI filed the complaint.",
     "**Police point to Telegram.** Officers say that Mr Dubey was linked to a group called \"Scam Privately\" and was in touch with others in it. They seized a phone and a SIM card, which are going for forensic tests. These are allegations and have not been tested in court.",
     "**The main question is unanswered.** Investigators have not said who first took the data, or how. They are also checking who else received it and if anyone sold it. The dark web, where the files appeared, is a part of the internet that ordinary browsers cannot reach.",
-    "**The public has been warned.** Downloading, buying or sharing stolen personal data is an offence, the police said. Fraud can be reported on the helpline 1930 or at cybercrime.gov.in."
+    "**The public has been warned.** Downloading, buying or sharing stolen personal data could bring criminal charges, the police said. Fraud can be reported on the helpline 1930 or at cybercrime.gov.in."
    ],
    "sources": [
     {
@@ -1824,12 +1824,12 @@
     "Proteins link Homo erectus to the Denisovans"
    ],
    "more": [
-    "The wound is small and it never healed. A spear came in through the chest and went on to pierce the shoulder blade. Whoever it hit, in what is now northern Iraq, about 75,000 years ago, died of it. \"The evidence of this Neanderthal's violent demise is one of our favorite discoveries of 2026,\" write Ryan McRae and Briana Pobiner of the Smithsonian.",
-    "Every year the two pick the findings that matter most in the study of human origins. This year's list is full of Neanderthals, and they come out of it looking both rougher and gentler than before.",
+    "The wound never healed. A spear came in through the chest and went on to pierce the shoulder blade. Whoever it hit, in what is now northern Iraq, about 75,000 years ago, died of it. \"The evidence of this Neanderthal's violent demise is one of our favorite discoveries of 2026,\" write Ryan McRae and Briana Pobiner of the Smithsonian.",
+    "The two have picked the findings that mattered most this year in the study of human origins. Their list is full of Neanderthals, and they come out of it looking both rougher and gentler than before.",
     "**Somebody took care of a toothache.** In Chagyrskaya Cave in Russia, researchers looked closely at a molar about 59,000 years old. It had a cavity, and the cavity had marks from drilling. It is the earliest known treatment of a bad tooth.",
     "The list has darker entries as well. Neanderthals ate one another at times. Yet the two authors point to no evidence that they fought with our own species, Homo sapiens. Genes suggest something friendlier: a study in February found that Neanderthal males often chose females who had Homo sapiens ancestors.",
-    "Art keeps getting older too. A hand stencil on the island of Sulawesi in Indonesia is at least 67,800 years old, the earliest cave art known. In Spain and Portugal, scientists have begun to pull DNA out of the thin mineral crust that forms over paintings.",
-    "**Old bones give up new kinds of evidence.** DNA breaks down with age, especially in the heat. Proteins last longer. In May, researchers reported proteins from six fossils of Homo erectus, a much older cousin. One of them had been seen before only in Denisovans, an extinct group from Asia, which suggests that the two had children together.",
+    "Art keeps getting older too. A hand stencil on the island of Sulawesi in Indonesia is at least 67,800 years old, the earliest cave art known. In Spain and Portugal, scientists found that paintings under a mineral crust can hold human DNA for thousands of years.",
+    "**Old bones give up new kinds of evidence.** Proteins last longer than DNA. In May, researchers reported proteins from six fossils of Homo erectus, a much older cousin. One of them had been seen before only in Denisovans, an extinct group from Asia, which suggests that the two had children together.",
     "Denisovans themselves now have a face. Skulls from Harbin and Yunxian in China, long a puzzle, are being linked to them. And fossils from Morocco, 773,000 years old, take the search for our own roots further back.",
     "Put together, the finds make the family tree look less like a tree. Its branches kept growing back into one another."
    ],
@@ -1845,7 +1845,7 @@
    "paywall": false,
    "rank": 10,
    "must": "A **59,000-year-old** tooth shows that Neanderthals drilled cavities, the oldest dental work known.",
-   "why": "Most people outside Africa carry a little Neanderthal DNA. **Ancient proteins can now be read where DNA has rotted away**, so hot countries, India among them, may soon add to the story.",
+   "why": "Everyone alive today carries a little Neanderthal DNA. **Ancient proteins last longer than DNA**, so scientists could now place fossils that they had no way to identify before.",
    "stat": {
     "value": "59,000",
     "label": "years since the first known dental work"
@@ -1870,11 +1870,11 @@
    "more": [
     "In 2019 Oklo wanted to build a very small nuclear reactor. It would have made 1.5 megawatts. By 2024 the company was talking about 15 or 50. In 2025 it settled on 75, fifty times the first idea. \"We might go a little bigger over time,\" says its chief executive, Jacob DeWitte.",
     "The others tell the same story. Holtec's reactor began at 160 megawatts and is now 320, though its name, SMR-300, still has \"small\" in it. NuScale raised its design by a quarter to 77 megawatts. X-energy went from 50 to 80.",
-    "**Small was supposed to be the whole point.** Large nuclear plants are famous for running late and over budget. Small modular reactors, or SMRs, were meant to come out of a factory in pieces, like aircraft, and get cheaper with each one made.",
+    "**Small was supposed to be the whole point.** Small modular reactors, or SMRs, were meant to be built in factories, dozens a year instead of one or two. The hope was that making so many would bring the cost down.",
     "The trouble is that a nuclear site has costs which do not shrink. Much of the concrete and steel is needed whether the reactor is small or large. Spread those over more electricity and each unit costs less. So the designs creep upwards, and companies plan to put several on one site to share the bill.",
-    "Count them that way and \"small\" stops meaning much. Twelve NuScale modules together make 924 megawatts. The AP1000, one of the large reactors that they were meant to replace, makes about 1,150.",
-    "**It has happened before.** The first commercial reactors of the 1950s and 1960s grew out of the compact machines that drove ships. Each new one was bigger than the last, for the same reasons, until they became the giants that are so hard to build today.",
-    "The start-ups can say that a 75-megawatt unit is still far from a giant, and that factories have yet to get their chance. Data centres want steady power and are willing to sign up early. What nobody has shown so far is that a small reactor, built many times over, really is cheaper. Every step up in size makes that harder to find out."
+    "Count them that way and \"small\" stops meaning much. Twelve NuScale modules together make 924 megawatts. The AP1000, a more conventional large reactor, makes about 1,150.",
+    "**It has happened before.** The first commercial reactors of the 1950s and 1960s grew out of designs for nuclear ships and submarines, which were small and modular too. Then the industry found that larger ones needed less steel and concrete for the power they made.",
+    "The start-ups can say that a 75-megawatt unit is still far from a giant, and that factories have yet to get their chance. Large users of power, data centres above all, are driving the demand. What nobody has shown so far is that a small reactor, built many times over, really is cheaper. Every step up in size makes that harder to find out."
    ],
    "sources": [
     {
@@ -1899,7 +1899,7 @@
    "section": "deep",
    "time": "Dec 30",
    "headline": "Who is on the other side of the bet at America's prediction market?",
-   "gist": "Kalshi calls it trading. Its small customers have lost at least $1.5 billion in a year.",
+   "gist": "Kalshi calls it trading. Its small customers have lost at least $1.5 billion in a year on combined bets.",
    "what": "Kalshi lets people put money on elections, matches and much else, and says that it is **a place to trade, not gamble**. A growing group of critics asks who wins.",
    "bullets": [
     "Six trading firms avoid skilled players",
@@ -1907,13 +1907,13 @@
     "Calls to gambling helplines are up 22.8%"
    ],
    "more": [
-    "\"It's a place to trade, not gamble.\" That is how Kalshi likes to describe itself. The New York company runs a market where anyone can buy a contract that pays out if something happens, such as a team winning or a party taking a seat. By the Wall Street Journal's count it is worth more than the three largest listed casino companies in America put together.",
+    "A place to trade, not to gamble: that is how Kalshi likes to describe itself. It runs a market where anyone can buy a contract that pays out if something happens, such as a team winning or a party taking a seat. By the Wall Street Journal's count it is worth more than the three largest listed casino companies in America put together.",
     "On paper, customers bet against one another and the house takes only a fee. TechCrunch's Connie Loizos looked at who those others are. Often they are professional trading firms.",
-    "**The pros can choose their opponents.** Six such firms have refused to take the other side against players who are good at parlays, she reports. A parlay ties several bets together, and all of them must come true. They are hard to price and easy to lose, and they now bring in more than a fifth of Kalshi's fees.",
-    "Small customers have lost at least $1.5 billion in a year. Kalshi does not accept that the game is tilted. \"There's no structural advantage for any one counterparty,\" says Elisabeth Diana, who speaks for the company. \"Anyone can be a market-maker, too,\" she adds.",
+    "**The pros can choose their opponents.** Six such firms have refused to take the other side against players who are good at parlays, she reports. A parlay ties several bets together, and all of them must come true. They are long shots, and they now bring in more than a fifth of Kalshi's fees.",
+    "Small customers have lost at least $1.5 billion on parlays in a year. Kalshi does not accept that the game is tilted. \"There's no structural advantage for any one counterparty,\" says Elisabeth Diana, who speaks for the company. It adds that anyone can be a market-maker too.",
     "The question matters because of the law. Sports betting is legal in 39 American states and in Washington, DC, each with its own rules. Kalshi says that it answers to the federal regulator for futures trading and not to the states. That regulator has sued 13 states to defend the idea. Three federal appeals courts and the top court of Massachusetts have gone the other way.",
     "**The human cost is showing up in clinics.** Diagnoses of gambling disorder in America rose 61% between 2018 and 2026, from 3 to 4.8 in every 100,000 people. Calls to helplines went up 22.8%.",
-    "Two senators, a Democrat and a Republican, have a bill to rein in sports contracts. Until it passes or the Supreme Court steps in, the answer depends on a word. If it is trading, losing money is part of the market. If it is gambling, somebody is supposed to be protecting the player."
+    "Two senators, a Democrat and a Republican, have a bill to rein in sports contracts. Until the law is settled, the answer depends on a word. If it is trading, losing money is part of the market. If it is gambling, somebody is supposed to be protecting the player."
    ],
    "sources": [
     {
@@ -1926,7 +1926,7 @@
    "paywall": false,
    "stat": {
     "value": "$1.5bn",
-    "label": "lost by small customers in a year"
+    "label": "lost by small customers on combined bets in a year"
    },
    "quote": {
     "text": "There's no structural advantage for any one counterparty.",
