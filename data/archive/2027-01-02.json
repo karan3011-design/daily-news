@@ -977,7 +977,15 @@
     "who": "Iran",
     "text": "Ebrahim Azizi, who chairs parliament's security commission, says that America and Israel \"have lit a fire whose flames have no geographical limit\"."
    },
-   "watch": "Whether Iran strikes American bases in the Gulf, and word on Mr Khamenei"
+   "watch": "Whether Iran strikes American bases in the Gulf, and word on Mr Khamenei",
+   "photo": {
+    "src": "data/photos/2027-01-02-lead.jpg",
+    "alt": "Milad Tower in Tehran, with snow-covered Mount Damavand behind it",
+    "cap": "File photo: Tehran and Mount Damavand in 2013, not the strikes.",
+    "credit": "Seyed Mahmoud Javadi, CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%B1%D8%AC_%D9%85%DB%8C%D9%84%D8%A7%D8%AF_%D9%88_%DA%A9%D9%88%D9%87_%D8%AF%D9%85%D8%A7%D9%88%D9%86%D8%AF_%D8%A7%D8%B2_%D8%A2%D8%B2%D8%A7%D8%AF%D8%B1%D8%A7%D9%87_%D8%AA%D9%87%D8%B1%D8%A7%D9%86_%DA%A9%D8%B1%D8%AC_-_panoramio.jpg",
+    "pos": "32% 50%"
+   }
   },
   {
    "id": "us-war-powers-2027",
@@ -1853,6 +1861,14 @@
    "quote": {
     "text": "The evidence of this Neanderthal's violent demise is one of our favorite discoveries of 2026.",
     "by": "Ryan McRae and Briana Pobiner, Smithsonian"
+   },
+   "photo": {
+    "src": "data/photos/2027-01-02-feature.jpg",
+    "alt": "View from inside Shanidar Cave, with visitors small against the dark rock",
+    "cap": "File photo: inside Shanidar Cave in northern Iraq, where Neanderthal bones were found, in 2014.",
+    "credit": "Osama Shukir Muhammed Amin, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20._Shanidar_cave%2C_a_paleolithic_cave_in_Bradost_Mountain%2C_Erbil_Governorate%2C_Iraqi_Kurdistan._April_4%2C_2014.jpg",
+    "pos": "50% 50%"
    }
   },
   {

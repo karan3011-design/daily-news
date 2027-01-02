@@ -64,6 +64,22 @@ topfin = sum(1 for s in tops if s.get('section') in FIN)
 if topfin > 4: err.append(f'{topfin} markets/economy stories in the top 10, max 4')
 topfeat = [s for s in tops if s.get('section') == 'deep']
 if len(topfeat) != 1 or topfeat[0].get('paywall') is not False: err.append('top 10 needs exactly one feature (section deep), free to read')
+# Photos: lead and top feature only, free licence, credited, file in the repo (RUNBOOK step 3o)
+for s in stories:
+    p = s.get('photo')
+    if p is None: continue
+    sid = s.get('id', '?')
+    if not (s.get('top') and (s.get('rank') == 1 or s.get('section') == 'deep')): err.append(f'{sid}: photos go only on the lead and the top-10 feature')
+    if not isinstance(p, dict): err.append(f'{sid}: photo must be an object'); continue
+    for k in ('src', 'alt', 'cap', 'credit', 'url'):
+        if not p.get(k): err.append(f'{sid}: photo without {k}')
+    src = str(p.get('src', ''))
+    if not re.fullmatch(r'data/photos/[a-z0-9-]+\.jpg', src) or not os.path.exists(src): err.append(f'{sid}: photo file {src} not found in data/photos')
+    elif os.path.getsize(src) > 450_000: err.append(f'{sid}: photo file is over 450 KB')
+    if not re.search(r'\w.*, (CC BY(-SA)? \d\.\d|CC0|Public domain)$', str(p.get('credit', ''))): err.append(f'{sid}: photo credit must read "Name, CC BY-SA 4.0" (or CC BY, CC0, Public domain)')
+    if not str(p.get('url', '')).startswith('https://commons.wikimedia.org/wiki/File:'): err.append(f'{sid}: photo url must be its Wikimedia Commons page')
+    if not str(p.get('cap', '')).startswith('File photo'): err.append(f'{sid}: photo caption must start with "File photo"')
+    if len(str(p.get('cap', '')).split()) > 20: err.append(f'{sid}: photo caption over 20 words')
 # Top 10 must not lean on one outlet: a story counts toward an outlet when that
 # outlet is its only source; at most 2 such single-outlet top stories per outlet.
 import re as _re
