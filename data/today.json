@@ -3149,7 +3149,7 @@
  ],
  "chart": {
   "title": "Ola has fallen far behind in electric scooters",
-  "dek": "Electric two-wheelers registered in India in December 2026, by maker.",
+  "dek": "Electric two-wheelers registered in India in December 2026: the top four makers, and Ola in eighth place.",
   "kind": "bars",
   "pre": "",
   "suf": "",
@@ -3172,7 +3172,7 @@
     "y": 20400
    },
    {
-    "x": "Ola",
+    "x": "Ola (8th)",
     "y": 5759
    }
   ],

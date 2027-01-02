@@ -141,10 +141,23 @@ if c:
 here = os.path.dirname(os.path.abspath(sys.argv[1]))
 day = d.get('updated', '')[:10]
 prev = sorted(f for f in glob.glob(os.path.join(here, 'archive', '*.json')) if os.path.basename(f)[:10] < day)
-if prev:
-    old = {s.get('id') for s in json.load(open(prev[-1])).get('stories', [])}
-    for s in stories:
-        if s.get('id') in old and not s.get('since'): err.append(f'{s.get("id")}: was in {os.path.basename(prev[-1])}, needs a since line')
+STOP = set('with from that this after says will have their into over more than year years first india indian america american under about what when which they been were your'.split())
+def _words(h):
+    h = h.lower().replace('\u2019', "'").replace("'s", '').replace('-', '')
+    return {re.sub(r'(ing|ed|s)$', '', x) for x in re.findall(r'[a-z]{4,}|\d[\d.,]*', h) if x not in STOP}
+def _links(s): return {x.get('url') for x in s.get('sources', []) if not FEED.search(x.get('url', ''))}
+told = set()
+for f in reversed(prev[-3:]):
+    for o in json.load(open(f)).get('stories', []):
+        if o.get('section') in ('review', 'deep'): continue
+        for s in stories:
+            if s.get('section') in ('review', 'deep') or s.get('since') or s.get('id') in told: continue
+            if s.get('id') == o.get('id'):
+                told.add(s.get('id')); err.append(f'{s.get("id")}: was in {os.path.basename(f)}, needs a since line'); continue
+            a, b = _words(s.get('headline', '')), _words(o.get('headline', ''))
+            both = len(a & b)
+            if (both >= 4 and both >= .8 * min(len(a), len(b))) or (both >= 3 and _links(s) & _links(o)):
+                told.add(s.get('id')); err.append(f'{s.get("id")}: looks like {o.get("id")} in {os.path.basename(f)}; drop it, or use that id with a since line that says what is new')
 # Features: 4-6 a day, at most one paywalled, never one already run in any past edition (same id or same link)
 deep = [s for s in stories if s.get('section') == 'deep']
 if 'morning' in d.get('edition', '').lower() and not 4 <= len(deep) <= 6: err.append(f'{len(deep)} features, want 4-6 (RUNBOOK step 3i)')
@@ -180,6 +193,7 @@ for r in run:
     elif r.get('status') not in ('quiet', 'ended') or not r.get('reason'): err.append(f'running {r.get("topic")}: status covered with storyId, or quiet/ended with a reason that says what you searched')
 wb = [x for x in d.get('coverage') or [] if x.get('outlet') == 'World briefing']
 if 'morning' in d.get('edition', '').lower() and (len(wb) < 6 or len({x.get('via') for x in wb}) < 2): err.append('World briefing: log at least 6 leads from 2 briefings (via) in coverage (RUNBOOK step 3l)')
+if 'morning' in d.get('edition', '').lower() and day >= '2027-01-03' and sum(x.get('via') == 'UN News' for x in wb) < 3: err.append('World briefing: log 3 items with via "UN News" (RUNBOOK step 3l)')
 # Trend of the week (written Mondays, carried forward the rest of the week)
 t = d.get('trend')
 if 'morning' in d.get('edition', '').lower() and not t: err.append('missing trend (trend of the week; carry it forward if not Monday)')
@@ -235,6 +249,17 @@ if 'morning' in d.get('edition', '').lower():
     if not 1 <= nb <= 3: err.append(f'{nb} also-notable stories, want 1-3 (RUNBOOK step 3l)')
     life = [s.get('section') for s in stories if s.get('section') in LIFE]
     if not 4 <= len(life) <= 6: err.append(f'{len(life)} sport, culture, health and climate stories, want 4-6 (RUNBOOK step 3m)')
+    if day >= '2027-01-03':
+        # not only cricket and chess: another sport at least every second edition
+        games = [s.get('game') for s in stories if s.get('section') == 'sport']
+        if not all(games): err.append('sport story without game ("cricket", "football")')
+        last = [s.get('game') for s in json.load(open(prev[-1])).get('stories', []) if s.get('section') == 'sport'] if prev else []
+        if not any(g and g not in ('cricket', 'chess') for g in games + last): err.append('no sport but cricket or chess today or in the last edition, add another (RUNBOOK step 3m)')
+        # start-up news from more than one desk
+        lead = lambda s: _outlet((s.get('sources') or [{}])[0].get('name', ''))
+        for o in {lead(s) for s in st}:
+            if sum(lead(s) == o for s in st) > 2: err.append(f'more than 2 startups stories rest mainly on {o} (RUNBOOK step 3f)')
+        if len({lead(s) for s in core if s.get('section') in ('startups', 'jobs')}) < 3: err.append('startups and jobs use fewer than 3 main outlets (RUNBOOK step 3f)')
     for x in ('sport', 'climate'):
         if x not in life: err.append(f'no {x} story, want at least one a day (RUNBOOK step 3m)')
 # What's on today: list of {time, where, what}
